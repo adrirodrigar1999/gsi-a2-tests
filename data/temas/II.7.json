@@ -1,0 +1,625 @@
+{
+ "tema": "II.7",
+ "preguntas": [
+  {
+   "q": "El hipervisor de tipo 1 (bare metal) se caracteriza por:",
+   "o": [
+    "Ejecutarse directamente sobre el hardware, sin sistema operativo anfitrión.",
+    "Ejecutarse como una aplicación más sobre un sistema operativo anfitrión ya instalado.",
+    "Compartir el núcleo del anfitrión entre espacios de usuario aislados, sin invitados completos.",
+    "Reproducir por software una arquitectura de procesador distinta de la del equipo físico."
+   ],
+   "e": "La segunda opción describe el tipo 2; la tercera, los contenedores; la cuarta, la emulación."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un hipervisor de tipo 2 (alojado)?",
+   "o": [
+    "Oracle VirtualBox.",
+    "VMware ESXi.",
+    "Microsoft Hyper-V.",
+    "Xen."
+   ],
+   "e": "También VMware Workstation, Parallels Desktop o QEMU."
+  },
+  {
+   "q": "KVM se clasifica como hipervisor de tipo 1 porque:",
+   "o": [
+    "Convierte el propio núcleo Linux en hipervisor con acceso directo al hardware.",
+    "Se instala sin sistema operativo, directamente en el firmware del servidor físico.",
+    "Se ejecuta como una aplicación en espacio de usuario sobre una distribución Linux.",
+    "Solo puede ejecutar máquinas virtuales con sistemas operativos invitados Linux."
+   ],
+   "e": "Aunque se carga como módulo sobre un Linux instalado, la frontera entre tipos es difusa."
+  },
+  {
+   "q": "La técnica de virtualización en la que el sistema operativo invitado se modifica para colaborar con el hipervisor mediante hypercalls es:",
+   "o": [
+    "La paravirtualización.",
+    "La virtualización completa.",
+    "La emulación.",
+    "La virtualización de aplicaciones."
+   ],
+   "e": "El ejemplo clásico es Xen en modo PV; hoy pervive en drivers como virtio."
+  },
+  {
+   "q": "Las extensiones del procesador que dan soporte hardware a la virtualización completa son:",
+   "o": [
+    "Intel VT-x y AMD-V.",
+    "Intel SSE y AMD 3DNow!.",
+    "Intel TXT y AMD SEV.",
+    "Intel AVX y AMD XOP."
+   ],
+   "e": "Se complementan con EPT/RVI para la traducción de direcciones y VT-d/SR-IOV para la E/S."
+  },
+  {
+   "q": "La funcionalidad que permite mover una máquina virtual en ejecución de un host a otro sin interrumpir el servicio se denomina en VMware:",
+   "o": [
+    "vMotion.",
+    "DRS.",
+    "vSAN.",
+    "Fault Tolerance."
+   ],
+   "e": "En Hyper-V y KVM se denomina Live Migration. DRS balancea las VM entre hosts."
+  },
+  {
+   "q": "En virtualización, la técnica de asignar a los discos virtuales solo el espacio realmente escrito, no su tamaño nominal, se denomina:",
+   "o": [
+    "Thin provisioning.",
+    "Ballooning.",
+    "Overcommit de CPU.",
+    "Snapshot incremental."
+   ],
+   "e": "El ballooning permite al hipervisor reclamar memoria poco usada de unas VM para dársela a otras."
+  },
+  {
+   "q": "Respecto de las instantáneas (snapshots) de una máquina virtual, es correcto que:",
+   "o": [
+    "Permiten volver a un estado anterior, pero no sustituyen a la copia de seguridad.",
+    "Constituyen una copia de seguridad completa almacenada fuera del datastore.",
+    "Solo pueden realizarse con la máquina virtual apagada y sin discos thin.",
+    "Eliminan la necesidad de mantener un plan de recuperación ante desastres."
+   ],
+   "e": "Son útiles antes de cambios arriesgados."
+  },
+  {
+   "q": "Wine, que permite ejecutar aplicaciones de Windows en Linux, es:",
+   "o": [
+    "Una capa de compatibilidad con las API de Windows.",
+    "Un emulador completo de la arquitectura x86 sobre ARM.",
+    "Un hipervisor de tipo 2 para el escritorio Linux.",
+    "Un runtime de contenedores compatible con OCI."
+   ],
+   "e": "No es un emulador. QEMU, Bochs o MAME sí lo son."
+  },
+  {
+   "q": "Los contenedores son una forma de virtualización:",
+   "o": [
+    "A nivel de sistema operativo: comparten el núcleo del anfitrión.",
+    "Completa: cada contenedor tiene su propio núcleo y hardware virtual.",
+    "Por emulación: reproducen la arquitectura completa del procesador.",
+    "Paravirtualizada: el invitado usa hypercalls del hipervisor."
+   ],
+   "e": "Empaquetan la aplicación con sus dependencias en una unidad ligera y portable."
+  },
+  {
+   "q": "En el núcleo Linux, el mecanismo que proporciona a cada contenedor una vista privada de los procesos, la red o el sistema de ficheros es:",
+   "o": [
+    "Los namespaces.",
+    "Los cgroups.",
+    "seccomp.",
+    "Las capabilities."
+   ],
+   "e": "Los cgroups limitan y contabilizan los recursos consumidos por cada contenedor."
+  },
+  {
+   "q": "En el núcleo Linux, los cgroups (control groups) sirven para:",
+   "o": [
+    "Limitar y contabilizar los recursos (CPU, memoria, E/S) de cada contenedor.",
+    "Dar a cada contenedor una vista privada de los procesos y de la red.",
+    "Filtrar las llamadas al sistema que un contenedor puede realizar.",
+    "Firmar digitalmente las imágenes antes de publicarlas en el registro."
+   ],
+   "e": "La segunda opción corresponde a los namespaces y la tercera a seccomp."
+  },
+  {
+   "q": "Frente a una máquina virtual, un contenedor:",
+   "o": [
+    "Arranca en segundos y ocupa megabytes, pero ofrece un aislamiento más débil.",
+    "Arranca en minutos y ocupa gigabytes, pero ofrece un aislamiento más fuerte.",
+    "Puede ejecutar cualquier sistema operativo distinto del anfitrión.",
+    "Necesita un hipervisor de tipo 1 para ejecutarse."
+   ],
+   "e": "Al compartir el núcleo, el aislamiento es menor que el de una VM."
+  },
+  {
+   "q": "En Docker, una imagen es:",
+   "o": [
+    "Una plantilla inmutable de solo lectura construida por capas.",
+    "Una instancia en ejecución con una capa superior de escritura.",
+    "Un repositorio para almacenar y distribuir contenedores.",
+    "Un fichero YAML que describe varios servicios."
+   ],
+   "e": "Se define en un Dockerfile. La segunda opción es un contenedor; la tercera, un registro; la cuarta, Compose."
+  },
+  {
+   "q": "El fichero que define, mediante instrucciones como FROM, RUN, COPY o CMD, cómo construir una imagen de contenedor es:",
+   "o": [
+    "El Dockerfile.",
+    "El compose.yaml.",
+    "El manifiesto de Kubernetes.",
+    "El chart de Helm."
+   ],
+   "e": "compose.yaml describe aplicaciones multicontenedor."
+  },
+  {
+   "q": "En un Dockerfile, la instrucción que indica la imagen base de partida es:",
+   "o": [
+    "FROM.",
+    "RUN.",
+    "CMD.",
+    "WORKDIR."
+   ],
+   "e": "RUN ejecuta órdenes durante la construcción y CMD fija la orden por defecto al arrancar."
+  },
+  {
+   "q": "La herramienta de Docker para definir y ejecutar aplicaciones multicontenedor descritas en un fichero YAML es:",
+   "o": [
+    "Docker Compose.",
+    "Docker Swarm.",
+    "Docker Hub.",
+    "Docker Desktop."
+   ],
+   "e": "Swarm es el orquestador propio de Docker y Hub el registro público."
+  },
+  {
+   "q": "El comando que ejecuta un contenedor en segundo plano publicando el puerto 8000 del contenedor en el 80 del anfitrión es:",
+   "o": [
+    "docker run -d -p 80:8000 miapp:1.0",
+    "docker run -d -p 8000:80 miapp:1.0",
+    "docker start -b -e 80:8000 miapp:1.0",
+    "docker exec -d --port 80 miapp:1.0"
+   ],
+   "e": "El formato de -p es puerto_anfitrión:puerto_contenedor."
+  },
+  {
+   "q": "En la arquitectura de Docker, el runtime de bajo nivel de referencia en el que containerd delega la creación efectiva de los contenedores es:",
+   "o": [
+    "runc.",
+    "dockerd.",
+    "CRI-O.",
+    "kubelet."
+   ],
+   "e": "dockerd es el demonio de Docker Engine."
+  },
+  {
+   "q": "La iniciativa de la Linux Foundation que estandariza el formato de las imágenes y los runtimes de contenedores para que sean interoperables es:",
+   "o": [
+    "OCI (Open Container Initiative).",
+    "CNCF (Cloud Native Computing Foundation).",
+    "OASIS.",
+    "OpenStack Foundation."
+   ],
+   "e": "Especificaciones runtime-spec, image-spec y distribution-spec."
+  },
+  {
+   "q": "La alternativa a Docker, compatible con OCI, que funciona sin demonio y permite ejecutar contenedores sin privilegios de root es:",
+   "o": [
+    "Podman.",
+    "containerd.",
+    "Swarm.",
+    "Rancher."
+   ],
+   "e": "Orientada a la seguridad."
+  },
+  {
+   "q": "Kubernetes fue creado por:",
+   "o": [
+    "Google, a partir de su sistema interno Borg.",
+    "Docker Inc., como evolución de Docker Swarm.",
+    "Red Hat, a partir de OpenShift.",
+    "Microsoft, a partir de Azure Service Fabric."
+   ],
+   "e": "Donado a la CNCF en 2015."
+  },
+  {
+   "q": "En Kubernetes, el componente del plano de control que almacena todo el estado del clúster es:",
+   "o": [
+    "etcd.",
+    "kube-apiserver.",
+    "kube-scheduler.",
+    "kubelet."
+   ],
+   "e": "Es un almacén clave-valor distribuido y consistente."
+  },
+  {
+   "q": "En Kubernetes, el componente que decide en qué nodo se ejecuta cada pod según los recursos disponibles y las restricciones es:",
+   "o": [
+    "kube-scheduler.",
+    "kube-controller-manager.",
+    "kube-proxy.",
+    "etcd."
+   ],
+   "e": "Tiene en cuenta la afinidad y los taints."
+  },
+  {
+   "q": "En Kubernetes, el agente que se ejecuta en cada nodo de trabajo y garantiza que los contenedores de sus pods estén en ejecución y sanos es:",
+   "o": [
+    "kubelet.",
+    "kube-proxy.",
+    "kubectl.",
+    "kube-apiserver."
+   ],
+   "e": "kube-proxy mantiene las reglas de red de los Services y kubectl es la herramienta de línea de comandos."
+  },
+  {
+   "q": "La puerta de entrada al clúster de Kubernetes, que expone la API REST con la que interactúan usuarios y componentes, es:",
+   "o": [
+    "kube-apiserver.",
+    "kube-scheduler.",
+    "etcd.",
+    "Ingress."
+   ],
+   "e": "Ingress gestiona el tráfico HTTP/HTTPS de entrada a las aplicaciones."
+  },
+  {
+   "q": "La interfaz por la que Kubernetes se integra con los runtimes de contenedores como containerd o CRI-O es:",
+   "o": [
+    "CRI.",
+    "CNI.",
+    "CSI.",
+    "OCI."
+   ],
+   "e": "CNI es la interfaz de red y CSI la de almacenamiento. El soporte directo de Docker (dockershim) se eliminó en la v1.24."
+  },
+  {
+   "q": "En Kubernetes, la unidad mínima de despliegue, formada por uno o más contenedores que comparten red y almacenamiento, es:",
+   "o": [
+    "El pod.",
+    "El Deployment.",
+    "El nodo.",
+    "El Service."
+   ],
+   "e": "Los contenedores de un pod comparten la misma IP."
+  },
+  {
+   "q": "En Kubernetes, el objeto habitual para desplegar aplicaciones sin estado, con actualización continua (rolling update) y vuelta atrás, es:",
+   "o": [
+    "El Deployment.",
+    "El StatefulSet.",
+    "El DaemonSet.",
+    "El Job."
+   ],
+   "e": "Gestiona ReplicaSets."
+  },
+  {
+   "q": "En Kubernetes, el objeto adecuado para aplicaciones con estado, como bases de datos, que da a cada réplica identidad y almacenamiento estables, es:",
+   "o": [
+    "El StatefulSet.",
+    "El Deployment.",
+    "El ReplicaSet.",
+    "El ConfigMap."
+   ],
+   "e": "Se combina con volúmenes persistentes (PV y PVC)."
+  },
+  {
+   "q": "En Kubernetes, el objeto que asegura que haya una copia de un pod en cada nodo del clúster, como los agentes de monitorización o de logs, es:",
+   "o": [
+    "El DaemonSet.",
+    "El StatefulSet.",
+    "El CronJob.",
+    "El Namespace."
+   ],
+   "e": "Job y CronJob ejecutan tareas hasta su finalización."
+  },
+  {
+   "q": "En Kubernetes, el objeto que ofrece una IP virtual y un nombre DNS estables para acceder a un conjunto de pods es:",
+   "o": [
+    "El Service.",
+    "El Ingress.",
+    "El Endpoint.",
+    "El Pod."
+   ],
+   "e": "Tipos: ClusterIP, NodePort y LoadBalancer."
+  },
+  {
+   "q": "El tipo de Service de Kubernetes que solo es accesible desde dentro del clúster es:",
+   "o": [
+    "ClusterIP.",
+    "NodePort.",
+    "LoadBalancer.",
+    "ExternalName."
+   ],
+   "e": "NodePort abre un puerto fijo en cada nodo y LoadBalancer crea un balanceador externo."
+  },
+  {
+   "q": "En Kubernetes, la configuración y las credenciales se desacoplan de la imagen del contenedor mediante:",
+   "o": [
+    "ConfigMap y Secret.",
+    "Namespace y Label.",
+    "Ingress y Service.",
+    "PV y PVC."
+   ],
+   "e": "Los Secret están pensados para datos sensibles."
+  },
+  {
+   "q": "En Kubernetes, la solicitud de almacenamiento persistente que hace una aplicación se denomina:",
+   "o": [
+    "PersistentVolumeClaim (PVC).",
+    "PersistentVolume (PV) estático.",
+    "StorageClass de aprovisionamiento.",
+    "ConfigMap montado como volumen."
+   ],
+   "e": "El PV es el volumen de almacenamiento y el PVC la solicitud sobre él."
+  },
+  {
+   "q": "El comando que escala un Deployment de Kubernetes a cinco réplicas es:",
+   "o": [
+    "kubectl scale deployment miapp --replicas=5",
+    "kubectl apply deployment miapp --pods=5",
+    "kubectl rollout scale miapp 5",
+    "kubectl set replicas miapp=5"
+   ],
+   "e": "kubectl rollout undo deshace el último despliegue."
+  },
+  {
+   "q": "El gestor de paquetes de Kubernetes, que empaqueta y versiona conjuntos de manifiestos parametrizables en «charts», es:",
+   "o": [
+    "Helm.",
+    "Kustomize.",
+    "Operator SDK.",
+    "Argo CD."
+   ],
+   "e": "Argo CD es una herramienta GitOps de despliegue continuo."
+  },
+  {
+   "q": "En Kubernetes, el mecanismo que aumenta o reduce el número de pods según la carga (por ejemplo, el uso de CPU) es:",
+   "o": [
+    "El Horizontal Pod Autoscaler (HPA).",
+    "El Vertical Pod Autoscaler (VPA).",
+    "El Cluster Autoscaler.",
+    "El kube-scheduler."
+   ],
+   "e": "El VPA ajusta la CPU y memoria de cada pod y el Cluster Autoscaler añade nodos."
+  },
+  {
+   "q": "El escalado horizontal (scale out) consiste en:",
+   "o": [
+    "Añadir más instancias o nodos que se reparten la carga.",
+    "Añadir más CPU y memoria a una única instancia existente.",
+    "Reducir la carga desviando peticiones a una caché.",
+    "Migrar la aplicación a un servidor con mejor procesador."
+   ],
+   "e": "El escalado vertical (scale up) añade recursos a una misma instancia."
+  },
+  {
+   "q": "La distribución empresarial de Kubernetes de Red Hat, muy extendida en las administraciones públicas, es:",
+   "o": [
+    "OpenShift.",
+    "Rancher.",
+    "k3s.",
+    "Tanzu."
+   ],
+   "e": "Rancher y k3s son de SUSE; Tanzu, de VMware."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un servicio gestionado de Kubernetes en la nube?",
+   "o": [
+    "Amazon EKS.",
+    "Amazon EC2.",
+    "Amazon S3.",
+    "Amazon RDS."
+   ],
+   "e": "También Microsoft AKS y Google GKE: el proveedor opera el plano de control."
+  },
+  {
+   "q": "La estrategia de despliegue que mantiene dos entornos de producción idénticos y conmuta el tráfico de uno a otro al publicar una nueva versión es:",
+   "o": [
+    "Blue-green.",
+    "Canary.",
+    "Rolling update.",
+    "Recreate."
+   ],
+   "e": "Permite volver atrás de forma inmediata."
+  },
+  {
+   "q": "La estrategia de despliegue que dirige primero un pequeño porcentaje del tráfico a la nueva versión y lo amplía progresivamente si se comporta bien es:",
+   "o": [
+    "El despliegue canary.",
+    "El despliegue blue-green.",
+    "El despliegue recreate.",
+    "El despliegue big bang."
+   ],
+   "e": "El nombre procede de los canarios que se usaban en las minas."
+  },
+  {
+   "q": "La estrategia de despliegue por defecto de los Deployment de Kubernetes, que sustituye gradualmente los pods antiguos por los nuevos, es:",
+   "o": [
+    "Rolling update.",
+    "Blue-green.",
+    "Canary release.",
+    "Recreate."
+   ],
+   "e": "Recreate elimina todos los pods antiguos antes de crear los nuevos, con parada."
+  },
+  {
+   "q": "La herramienta de código abierto de monitorización que recoge métricas como series temporales mediante un modelo de extracción (pull) es:",
+   "o": [
+    "Prometheus.",
+    "Grafana.",
+    "Kibana.",
+    "Jaeger."
+   ],
+   "e": "Grafana visualiza las métricas, Kibana los logs de Elasticsearch y Jaeger las trazas distribuidas."
+  },
+  {
+   "q": "En la observabilidad de sistemas distribuidos, los tres pilares clásicos son:",
+   "o": [
+    "Métricas, logs y trazas.",
+    "Disponibilidad, rendimiento y seguridad.",
+    "Alertas, incidencias y problemas.",
+    "Monitorización, auditoría y backup."
+   ],
+   "e": "OpenTelemetry los unifica en un estándar abierto."
+  },
+  {
+   "q": "La pila ELK, habitual en la centralización y análisis de logs, está formada por:",
+   "o": [
+    "Elasticsearch, Logstash y Kibana.",
+    "Etcd, Loki y Kubernetes Dashboard.",
+    "Envoy, Linkerd y Kong Gateway.",
+    "Elastic, Lambda y Kafka Streams."
+   ],
+   "e": "Loki es otra solución de logs de Grafana Labs."
+  },
+  {
+   "q": "En Kubernetes, la comprobación periódica que determina si un contenedor sigue funcionando y debe reiniciarse si falla es la sonda:",
+   "o": [
+    "Liveness.",
+    "Readiness.",
+    "Startup.",
+    "Affinity."
+   ],
+   "e": "La de readiness determina si el pod está listo para recibir tráfico."
+  },
+  {
+   "q": "La práctica de gestionar la infraestructura y los despliegues declarando el estado deseado en un repositorio Git, que un agente reconcilia automáticamente con el clúster, se denomina:",
+   "o": [
+    "GitOps.",
+    "DevSecOps.",
+    "FinOps.",
+    "ChatOps."
+   ],
+   "e": "Herramientas: Argo CD y Flux."
+  },
+  {
+   "q": "La integración continua (CI) consiste en:",
+   "o": [
+    "Integrar con frecuencia los cambios en el repositorio común, compilando y probando automáticamente.",
+    "Desplegar automáticamente en producción cada cambio que supera todas las pruebas sin intervención.",
+    "Monitorizar de forma continua el rendimiento de las aplicaciones desplegadas en producción.",
+    "Mantener de forma continua la documentación técnica actualizada en el repositorio del proyecto."
+   ],
+   "e": "La segunda opción es el despliegue continuo (continuous deployment)."
+  },
+  {
+   "q": "La infraestructura como código (IaC) consiste en:",
+   "o": [
+    "Definir y aprovisionar la infraestructura mediante ficheros declarativos versionados.",
+    "Programar el firmware de los servidores físicos con lenguajes de alto nivel.",
+    "Ejecutar el código de las aplicaciones directamente sobre el hardware sin sistema operativo.",
+    "Documentar la infraestructura existente en el código fuente de las aplicaciones."
+   ],
+   "e": "Ejemplos: Terraform, Ansible o los manifiestos de Kubernetes."
+  },
+  {
+   "q": "Una de las doce características de las aplicaciones «Twelve-Factor App» establece que la configuración debe:",
+   "o": [
+    "Almacenarse en el entorno, separada del código.",
+    "Compilarse dentro de la imagen del contenedor.",
+    "Guardarse en la base de datos de la aplicación.",
+    "Definirse en ficheros dentro del código fuente."
+   ],
+   "e": "Metodología para construir aplicaciones nativas de la nube."
+  },
+  {
+   "q": "En el patrón sidecar, habitual en Kubernetes y en las mallas de servicios:",
+   "o": [
+    "Un contenedor auxiliar se despliega en el pod de la aplicación para aportarle funciones como proxy o logs.",
+    "Cada microservicio se despliega en un nodo dedicado del clúster sin compartir recursos con ningún otro.",
+    "Un servicio central recibe todas las peticiones externas y las reparte entre los microservicios.",
+    "Las transacciones entre servicios se descomponen en pasos locales con acciones de compensación."
+   ],
+   "e": "La tercera opción es el API gateway y la cuarta el patrón saga."
+  },
+  {
+   "q": "La fundación de la Linux Foundation que acoge Kubernetes y otros proyectos nativos de la nube, como Prometheus, es:",
+   "o": [
+    "La CNCF.",
+    "La OCI.",
+    "La OpenJS Foundation.",
+    "La Apache Software Foundation."
+   ],
+   "e": "Cloud Native Computing Foundation."
+  },
+  {
+   "q": "En el contexto de los microservicios, el descubrimiento de servicios permite:",
+   "o": [
+    "Que las instancias se registren dinámicamente y los clientes las localicen por nombre.",
+    "Que los desarrolladores encuentren en un portal la documentación de las APIs públicas.",
+    "Que los servicios publiquen eventos para que otros se suscriban a ellos.",
+    "Que el orquestador detecte automáticamente vulnerabilidades en las imágenes."
+   ],
+   "e": "Ejemplos: Consul, Eureka o el DNS interno de Kubernetes."
+  },
+  {
+   "q": "La partición lógica de un clúster de Kubernetes para separar equipos o entornos se denomina:",
+   "o": [
+    "Namespace.",
+    "Node pool.",
+    "ReplicaSet.",
+    "Label."
+   ],
+   "e": "Las etiquetas (labels) clasifican objetos y permiten seleccionarlos."
+  },
+  {
+   "q": "La virtualización de escritorio en la que el escritorio del usuario se ejecuta como máquina virtual en el CPD y se accede a él por red se denomina:",
+   "o": [
+    "VDI.",
+    "VPN.",
+    "VLAN.",
+    "VNC."
+   ],
+   "e": "Virtual Desktop Infrastructure. VNC es un protocolo de escritorio remoto."
+  },
+  {
+   "q": "El sistema de seguridad que analiza las imágenes de contenedor en busca de vulnerabilidades conocidas antes de desplegarlas es un:",
+   "o": [
+    "Escáner de imágenes, como Trivy o Clair.",
+    "Orquestador de contenedores, como Kubernetes.",
+    "Registro de imágenes, como Docker Hub.",
+    "Gestor de paquetes, como Helm."
+   ],
+   "e": "Forma parte de las prácticas DevSecOps."
+  },
+  {
+   "q": "En Kubernetes, el objeto que gestiona el enrutamiento HTTP/HTTPS de entrada al clúster por nombre de host y ruta, con terminación TLS, es:",
+   "o": [
+    "Ingress.",
+    "Service de tipo ClusterIP.",
+    "NetworkPolicy.",
+    "kube-proxy."
+   ],
+   "e": "Requiere un controlador; el proyecto evoluciona hacia la Gateway API."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un componente del plano de control de Kubernetes?",
+   "o": [
+    "kubelet.",
+    "etcd.",
+    "kube-scheduler.",
+    "kube-controller-manager."
+   ],
+   "e": "kubelet es el agente de cada nodo de trabajo. El plano de control lo forman kube-apiserver, etcd, kube-scheduler y kube-controller-manager."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un hipervisor de tipo 1?",
+   "o": [
+    "VMware Workstation.",
+    "VMware ESXi.",
+    "KVM.",
+    "Microsoft Hyper-V."
+   ],
+   "e": "VMware Workstation es de tipo 2 (alojado)."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre los contenedores es INCORRECTA?",
+   "o": [
+    "Cada contenedor incluye su propio núcleo del sistema operativo.",
+    "Comparten el núcleo del sistema operativo del equipo anfitrión.",
+    "Empaquetan la aplicación junto con todas sus dependencias.",
+    "Arrancan en segundos y ocupan menos espacio que una máquina virtual."
+   ],
+   "e": "Los contenedores comparten el núcleo del anfitrión; por eso su aislamiento es más débil que el de una máquina virtual."
+  }
+ ]
+}

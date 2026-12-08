@@ -1,0 +1,985 @@
+{
+ "tema": "II.8",
+ "preguntas": [
+  {
+   "q": "En la arquitectura de red en capas, el conjunto de reglas que gobierna el formato y el significado de los mensajes que intercambian las entidades pares es:",
+   "o": [
+    "El protocolo.",
+    "El servicio.",
+    "La interfaz.",
+    "El punto de acceso al servicio."
+   ],
+   "e": "El servicio es lo que una capa ofrece a la superior y la interfaz la frontera entre capas adyacentes."
+  },
+  {
+   "q": "En la terminología OSI, el servicio de una capa se accede a través de los:",
+   "o": [
+    "Puntos de acceso al servicio (SAP).",
+    "Puntos de demarcación de red.",
+    "Descriptores de protocolo (PCI).",
+    "Sockets de transporte."
+   ],
+   "e": "Service Access Points."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una de las cuatro primitivas de servicio definidas por OSI?",
+   "o": [
+    "Acknowledge.",
+    "Request.",
+    "Indication.",
+    "Confirm."
+   ],
+   "e": "Las cuatro son request, indication, response y confirm. Un servicio no confirmado usa solo request e indication."
+  },
+  {
+   "q": "En el modelo OSI, la unidad de datos que una capa intercambia con su entidad par, formada por la SDU más la información de control propia, se denomina:",
+   "o": [
+    "PDU.",
+    "SDU.",
+    "PCI.",
+    "SAP."
+   ],
+   "e": "Protocol Data Unit. La SDU son los datos recibidos de la capa superior."
+  },
+  {
+   "q": "La unidad de datos de la capa de enlace se denomina:",
+   "o": [
+    "Trama.",
+    "Paquete.",
+    "Segmento.",
+    "Datagrama de usuario."
+   ],
+   "e": "Red: paquete; transporte: segmento (TCP) o datagrama (UDP); física: bits."
+  },
+  {
+   "q": "La norma ISO que define el modelo de referencia OSI es la:",
+   "o": [
+    "ISO/IEC 7498.",
+    "ISO/IEC 8073.",
+    "ISO/IEC 9075.",
+    "ISO/IEC 27001."
+   ],
+   "e": "Equivalente a la recomendación UIT-T X.200. ISO 8073 define las clases de transporte OSI."
+  },
+  {
+   "q": "¿Cuántas capas tiene el modelo de referencia OSI?",
+   "o": [
+    "Siete.",
+    "Cuatro.",
+    "Cinco.",
+    "Seis."
+   ],
+   "e": "Física, enlace, red, transporte, sesión, presentación y aplicación."
+  },
+  {
+   "q": "En el modelo OSI, la capa responsable de la transferencia libre de errores entre dos nodos adyacentes es la capa de:",
+   "o": [
+    "Enlace de datos.",
+    "Red (o de internet).",
+    "Transporte.",
+    "Física (nivel 1)."
+   ],
+   "e": "En IEEE 802 se divide en las subcapas LLC y MAC."
+  },
+  {
+   "q": "En las redes IEEE 802, la capa de enlace de datos se subdivide en las subcapas:",
+   "o": [
+    "LLC y MAC.",
+    "PHY y PMD.",
+    "SAP y PDU.",
+    "IP y ARP."
+   ],
+   "e": "Control de enlace lógico y control de acceso al medio."
+  },
+  {
+   "q": "En el modelo OSI, la primera capa que comunica extremo a extremo el origen con el destino final es la capa de:",
+   "o": [
+    "Transporte.",
+    "Red (encaminamiento).",
+    "Sesión.",
+    "Enlace de datos."
+   ],
+   "e": "Las capas inferiores tratan con los nodos intermedios."
+  },
+  {
+   "q": "En el modelo OSI, la capa que controla el diálogo entre aplicaciones y permite la recuperación mediante puntos de comprobación es la capa de:",
+   "o": [
+    "Sesión.",
+    "Presentación.",
+    "Transporte.",
+    "Aplicación."
+   ],
+   "e": "Checkpoints para reanudar desde el último punto válido."
+  },
+  {
+   "q": "En el modelo OSI, la capa encargada de la representación común de los datos, la conversión de códigos, la compresión y el cifrado es la capa de:",
+   "o": [
+    "Presentación.",
+    "Sesión.",
+    "Aplicación.",
+    "Transporte."
+   ],
+   "e": "Utiliza la notación ASN.1."
+  },
+  {
+   "q": "La notación de sintaxis abstracta utilizada en la capa de presentación OSI para la representación común de los datos es:",
+   "o": [
+    "ASN.1.",
+    "XML Schema.",
+    "EBNF.",
+    "MIME."
+   ],
+   "e": "Abstract Syntax Notation One."
+  },
+  {
+   "q": "En el modelo OSI, el encaminamiento de los paquetes desde el origen hasta el destino a través de nodos intermedios corresponde a la capa de:",
+   "o": [
+    "Red.",
+    "Enlace.",
+    "Transporte.",
+    "Física."
+   ],
+   "e": "Funciones: direccionamiento lógico, encaminamiento y control de la congestión."
+  },
+  {
+   "q": "¿Cuántas capas tiene el modelo TCP/IP según los RFC 1122 y 1123?",
+   "o": [
+    "Cuatro.",
+    "Cinco.",
+    "Siete.",
+    "Tres."
+   ],
+   "e": "Acceso a la red, internet, transporte y aplicación."
+  },
+  {
+   "q": "En el modelo TCP/IP, las funciones de las capas de sesión y presentación de OSI quedan integradas en la capa de:",
+   "o": [
+    "Aplicación.",
+    "Transporte.",
+    "Internet.",
+    "Acceso a la red."
+   ],
+   "e": "Y la capa de acceso a la red agrupa la física y el enlace de OSI."
+  },
+  {
+   "q": "La capa de internet del modelo TCP/IP ofrece un servicio:",
+   "o": [
+    "No orientado a conexión y de mejor esfuerzo (best effort).",
+    "Orientado a conexión, con entrega garantizada y ordenada.",
+    "Orientado a conexión, sin garantía de entrega ni de orden.",
+    "No orientado a conexión, con entrega garantizada y ordenada."
+   ],
+   "e": "Las garantías, si se necesitan, las aporta la capa de transporte."
+  },
+  {
+   "q": "La migración de ARPANET a TCP/IP se produjo el:",
+   "o": [
+    "1 de enero de 1983.",
+    "1 de enero de 1974.",
+    "1 de octubre de 1989.",
+    "1 de septiembre de 1981."
+   ],
+   "e": "Cerf y Kahn publicaron el diseño en 1974 y los RFC 791 y 793 son de 1981."
+  },
+  {
+   "q": "Una diferencia entre los modelos OSI y TCP/IP es que:",
+   "o": [
+    "En OSI el modelo precedió a los protocolos; en TCP/IP los protocolos precedieron al modelo.",
+    "En TCP/IP el modelo precedió a los protocolos; en OSI los protocolos precedieron al modelo.",
+    "OSI no distingue entre servicio, interfaz y protocolo, mientras que TCP/IP sí lo hace.",
+    "TCP/IP solo ofrece servicio orientado a conexión en la capa de transporte."
+   ],
+   "e": "OSI es prescriptivo y TCP/IP descriptivo."
+  },
+  {
+   "q": "El principio de robustez del RFC 1122, atribuido a Jon Postel, establece:",
+   "o": [
+    "Sé conservador en lo que envías y liberal en lo que aceptas.",
+    "Sé liberal en lo que envías y conservador en lo que aceptas.",
+    "Rechaza cualquier paquete que no cumpla estrictamente la norma.",
+    "Retransmite siempre los paquetes que no reciban confirmación."
+   ],
+   "e": "Principio de diseño de la pila TCP/IP."
+  },
+  {
+   "q": "Las direcciones IPv4 tienen una longitud de:",
+   "o": [
+    "32 bits.",
+    "48 bits.",
+    "64 bits.",
+    "128 bits."
+   ],
+   "e": "IPv6 usa 128 bits y las direcciones MAC 48 bits."
+  },
+  {
+   "q": "La cabecera IPv4 sin opciones tiene un tamaño de:",
+   "o": [
+    "20 bytes.",
+    "40 bytes.",
+    "8 bytes.",
+    "60 bytes."
+   ],
+   "e": "Puede llegar a 60 bytes con opciones. La de IPv6 es fija de 40 bytes y la de UDP de 8."
+  },
+  {
+   "q": "El campo de la cabecera IPv4 que indica el número máximo de saltos antes de descartar el paquete, y que cada router decrementa, es el:",
+   "o": [
+    "TTL.",
+    "IHL.",
+    "Offset de fragmento.",
+    "Tipo de servicio."
+   ],
+   "e": "En IPv6 se denomina límite de saltos."
+  },
+  {
+   "q": "En la cabecera IPv4, el valor 6 en el campo «Protocolo» indica que el datagrama transporta:",
+   "o": [
+    "TCP.",
+    "UDP.",
+    "ICMP.",
+    "IGMP."
+   ],
+   "e": "1 ICMP, 6 TCP, 17 UDP."
+  },
+  {
+   "q": "En IPv4, el checksum de la cabecera verifica:",
+   "o": [
+    "Solo la integridad de la cabecera.",
+    "La integridad de la cabecera y de los datos.",
+    "Solo la integridad de los datos.",
+    "La autenticidad del origen del datagrama."
+   ],
+   "e": "TCP sí verifica cabecera y datos."
+  },
+  {
+   "q": "En IPv4, el reensamblado de un datagrama fragmentado se realiza:",
+   "o": [
+    "Solo en el host de destino.",
+    "En cada router intermedio.",
+    "En el primer router del camino.",
+    "En el router de salida de la red de origen."
+   ],
+   "e": "Los routers pueden fragmentar, pero solo el destino reensambla."
+  },
+  {
+   "q": "La cabecera de IPv6 tiene un tamaño fijo de:",
+   "o": [
+    "40 bytes.",
+    "20 bytes.",
+    "60 bytes.",
+    "32 bytes."
+   ],
+   "e": "Con solo 8 campos; las opciones van en cabeceras de extensión encadenadas."
+  },
+  {
+   "q": "En IPv6, la fragmentación de los paquetes:",
+   "o": [
+    "Solo la realiza el nodo de origen, tras descubrir la MTU del camino.",
+    "La realizan los routers intermedios cuando el paquete supera la MTU.",
+    "No es posible en ningún caso: los paquetes grandes se descartan siempre.",
+    "La realiza el router de destino antes de entregar el paquete."
+   ],
+   "e": "Los routers descartan y avisan mediante ICMPv6."
+  },
+  {
+   "q": "¿Cuál de los siguientes tipos de dirección NO existe en IPv6?",
+   "o": [
+    "Broadcast.",
+    "Unicast.",
+    "Multicast.",
+    "Anycast."
+   ],
+   "e": "Anycast entrega al miembro más cercano de un grupo."
+  },
+  {
+   "q": "En IPv6, el mecanismo de autoconfiguración de direcciones sin estado a partir de los anuncios de router se denomina:",
+   "o": [
+    "SLAAC.",
+    "DHCPv6.",
+    "NDP.",
+    "APIPA."
+   ],
+   "e": "Stateless Address Autoconfiguration."
+  },
+  {
+   "q": "La forma abreviada correcta de la dirección IPv6 2001:0db8:0000:0000:0000:0000:0000:0001 es:",
+   "o": [
+    "2001:db8::1",
+    "2001:db8:0:0::0:1::",
+    "2001::db8::1",
+    "21:db8::1"
+   ],
+   "e": "«::» solo puede usarse una vez y se omiten los ceros iniciales de cada grupo."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un mecanismo de transición entre IPv4 e IPv6?",
+   "o": [
+    "La subdivisión en subredes con VLSM.",
+    "La doble pila (dual stack) en los hosts.",
+    "Los túneles 6in4 sobre redes IPv4.",
+    "La traducción NAT64 combinada con DNS64."
+   ],
+   "e": "VLSM es una técnica de direccionamiento."
+  },
+  {
+   "q": "El rango de direcciones IPv6 de enlace local (link-local), autoconfiguradas en cada interfaz, es:",
+   "o": [
+    "fe80::/10.",
+    "fc00::/7.",
+    "ff00::/8.",
+    "2000::/3."
+   ],
+   "e": "fc00::/7 son las ULA (equivalentes a las privadas), ff00::/8 multicast y 2000::/3 unicast globales."
+  },
+  {
+   "q": "La herramienta traceroute descubre la ruta hasta un destino enviando paquetes con TTL creciente y recogiendo los mensajes ICMP de tipo:",
+   "o": [
+    "11 (tiempo excedido).",
+    "3 (destino inaccesible).",
+    "0 (echo reply).",
+    "5 (redirect)."
+   ],
+   "e": "ping usa los tipos 8 (echo request) y 0 (echo reply)."
+  },
+  {
+   "q": "El protocolo que resuelve direcciones IPv4 en direcciones MAC dentro de una red local es:",
+   "o": [
+    "ARP.",
+    "RARP.",
+    "ICMP.",
+    "DHCP."
+   ],
+   "e": "RARP hacía la función inversa y está obsoleto."
+  },
+  {
+   "q": "En ARP, la solicitud «¿quién tiene esta IP?» se envía:",
+   "o": [
+    "En difusión (broadcast) y la respuesta llega en unicast.",
+    "En unicast y la respuesta llega en difusión.",
+    "En multicast y la respuesta llega en multicast.",
+    "En unicast al router, que responde en nombre del host."
+   ],
+   "e": "Las asociaciones se guardan en la caché ARP."
+  },
+  {
+   "q": "En IPv6, la función de ARP la desempeña:",
+   "o": [
+    "NDP (Neighbor Discovery Protocol), mediante mensajes ICMPv6.",
+    "ARPv6, un protocolo independiente sobre la capa de enlace.",
+    "DHCPv6, que asocia direcciones MAC a direcciones IPv6.",
+    "MLD, que gestiona la pertenencia a grupos multicast."
+   ],
+   "e": "NDP también descubre routers y detecta direcciones duplicadas (DAD)."
+  },
+  {
+   "q": "El protocolo de gestión de la pertenencia a grupos multicast en IPv4 es:",
+   "o": [
+    "IGMP.",
+    "ICMP.",
+    "MLD.",
+    "PIM-SM."
+   ],
+   "e": "En IPv6 esta función la realiza MLD, integrado en ICMPv6."
+  },
+  {
+   "q": "El rango de puertos «bien conocidos» de TCP y UDP es:",
+   "o": [
+    "0-1023.",
+    "1024-49151.",
+    "49152-65535.",
+    "0-255."
+   ],
+   "e": "1024-49151 registrados y 49152-65535 dinámicos o efímeros."
+  },
+  {
+   "q": "El establecimiento de una conexión TCP se realiza mediante:",
+   "o": [
+    "Un intercambio en tres pasos: SYN, SYN-ACK y ACK.",
+    "Un intercambio en dos pasos: SYN y ACK.",
+    "Un intercambio en cuatro pasos: SYN, ACK, SYN y ACK.",
+    "Un único mensaje SYN sin necesidad de confirmación."
+   ],
+   "e": "Three-way handshake. El cierre se hace en cuatro pasos."
+  },
+  {
+   "q": "El cierre de una conexión TCP se realiza en cuatro pasos porque:",
+   "o": [
+    "Cada sentido de la comunicación se cierra por separado.",
+    "Hay que confirmar dos veces el número de secuencia final.",
+    "Se necesita un paso de autenticación antes de liberar la conexión.",
+    "Ambos extremos deben enviar un RST antes de cerrar."
+   ],
+   "e": "Permite el cierre a medias (half-close)."
+  },
+  {
+   "q": "En TCP, el mecanismo por el que el receptor anuncia cuántos bytes puede aceptar y el emisor se ajusta a ese límite es:",
+   "o": [
+    "El control de flujo mediante ventana deslizante.",
+    "El control de congestión mediante slow start.",
+    "La retransmisión rápida tras tres ACK duplicados.",
+    "La multiplexación de conexiones por puertos."
+   ],
+   "e": "El control de congestión ajusta la ventana de congestión según el estado de la red."
+  },
+  {
+   "q": "En el control de congestión de TCP, la fase en la que la ventana de congestión comienza siendo pequeña y se duplica en cada ida y vuelta es:",
+   "o": [
+    "Slow start.",
+    "Congestion avoidance.",
+    "Fast recovery.",
+    "Fast retransmit."
+   ],
+   "e": "Superado un umbral, el crecimiento pasa a ser lineal (congestion avoidance)."
+  },
+  {
+   "q": "En TCP, la retransmisión rápida (fast retransmit) se produce al recibir:",
+   "o": [
+    "Tres ACK duplicados.",
+    "Un paquete con el flag RST.",
+    "Un mensaje ICMP de destino inaccesible.",
+    "Una ventana de recepción igual a cero."
+   ],
+   "e": "No espera a que venza el temporizador."
+  },
+  {
+   "q": "La cabecera de UDP tiene un tamaño de:",
+   "o": [
+    "8 bytes.",
+    "20 bytes.",
+    "4 bytes.",
+    "16 bytes."
+   ],
+   "e": "Puerto origen, puerto destino, longitud y checksum. La de TCP tiene al menos 20 bytes."
+  },
+  {
+   "q": "¿Cuál de los siguientes servicios utiliza habitualmente UDP como protocolo de transporte?",
+   "o": [
+    "DHCP.",
+    "SSH.",
+    "SMTP.",
+    "IMAP."
+   ],
+   "e": "También DNS (consultas), NTP, SNMP, TFTP y el streaming en tiempo real."
+  },
+  {
+   "q": "El protocolo de transporte cifrado sobre UDP en el que se basa HTTP/3 es:",
+   "o": [
+    "QUIC.",
+    "SCTP.",
+    "DCCP.",
+    "RTP."
+   ],
+   "e": "Integra TLS 1.3 y elimina el bloqueo de cabeza de línea de TCP."
+  },
+  {
+   "q": "La versión de TLS definida en el RFC 8446 (2018), que simplifica el handshake a un solo viaje de ida y vuelta, es:",
+   "o": [
+    "TLS 1.3.",
+    "TLS 1.2.",
+    "TLS 1.1.",
+    "SSL 3.0."
+   ],
+   "e": "TLS 1.0 y 1.1 están formalmente deprecadas por el RFC 8996 (2021)."
+  },
+  {
+   "q": "En TLS, el intercambio de claves mediante Diffie-Hellman efímero (ECDHE) aporta:",
+   "o": [
+    "Secreto hacia adelante (forward secrecy).",
+    "Autenticación mutua del cliente y del servidor.",
+    "Compresión de los datos transmitidos.",
+    "Firma de los registros DNS consultados."
+   ],
+   "e": "Comprometer la clave privada del servidor no permite descifrar sesiones pasadas."
+  },
+  {
+   "q": "Las clases de protocolo de transporte OSI van de TP0 a TP4. La clase con detección y recuperación completas de errores, equivalente a TCP, es:",
+   "o": [
+    "TP4.",
+    "TP0.",
+    "TP2.",
+    "TP3."
+   ],
+   "e": "Está pensada para redes de tipo C (no fiables)."
+  },
+  {
+   "q": "El puerto por defecto del servicio DNS es el:",
+   "o": [
+    "53.",
+    "67.",
+    "123.",
+    "389."
+   ],
+   "e": "UDP para las consultas habituales y TCP para transferencias de zona y respuestas grandes."
+  },
+  {
+   "q": "En DNS, el registro que define los servidores de correo de un dominio, con su prioridad, es el registro:",
+   "o": [
+    "MX.",
+    "NS.",
+    "PTR.",
+    "SOA."
+   ],
+   "e": "NS indica los servidores autoritativos, PTR la resolución inversa y SOA el inicio de autoridad de la zona."
+  },
+  {
+   "q": "En DNS, el registro que asocia un nombre a una dirección IPv6 es el registro:",
+   "o": [
+    "AAAA.",
+    "A.",
+    "A6.",
+    "CNAME."
+   ],
+   "e": "A asocia direcciones IPv4 y CNAME define un alias."
+  },
+  {
+   "q": "En DNS, el registro utilizado para la resolución inversa (de dirección IP a nombre) es el registro:",
+   "o": [
+    "PTR.",
+    "SRV.",
+    "TXT.",
+    "MX."
+   ],
+   "e": "SRV localiza servicios y TXT contiene texto libre como SPF."
+  },
+  {
+   "q": "¿Cuántas identidades de servidores raíz existen en el sistema DNS?",
+   "o": [
+    "13, replicadas globalmente mediante anycast.",
+    "7, una por continente habitado.",
+    "26, una por cada letra del alfabeto inglés.",
+    "Un único servidor raíz con copias de respaldo."
+   ],
+   "e": "De a.root-servers.net a m.root-servers.net."
+  },
+  {
+   "q": "En DNS, la resolución en la que el servidor devuelve la mejor referencia que conoce y es el solicitante quien continúa la búsqueda se denomina:",
+   "o": [
+    "Iterativa.",
+    "Recursiva.",
+    "Inversa.",
+    "Autoritativa."
+   ],
+   "e": "En la recursiva el servidor asume la resolución completa y devuelve la respuesta final."
+  },
+  {
+   "q": "DNSSEC proporciona:",
+   "o": [
+    "Autenticidad e integridad de los registros DNS mediante firmas.",
+    "Confidencialidad de las consultas DNS mediante cifrado del canal.",
+    "Balanceo de carga entre los servidores DNS autoritativos de la zona.",
+    "Resolución de nombres en redes sin servidor DNS."
+   ],
+   "e": "No cifra. La confidencialidad la aportan DoT y DoH."
+  },
+  {
+   "q": "El puerto por defecto de DNS sobre TLS (DoT) es el:",
+   "o": [
+    "853.",
+    "443.",
+    "53.",
+    "8853."
+   ],
+   "e": "DoH (DNS over HTTPS) usa el 443."
+  },
+  {
+   "q": "La versión de HTTP que es binaria, multiplexa varias peticiones sobre una conexión y comprime las cabeceras con HPACK es:",
+   "o": [
+    "HTTP/2.",
+    "HTTP/1.1.",
+    "HTTP/3.",
+    "HTTP/1.0."
+   ],
+   "e": "HTTP/3 funciona sobre QUIC."
+  },
+  {
+   "q": "En el protocolo SMTP, el puerto destinado al envío autenticado de correo desde el cliente, con STARTTLS, es el:",
+   "o": [
+    "587.",
+    "25.",
+    "465.",
+    "110."
+   ],
+   "e": "25 entre servidores y 465 para SMTPS con TLS implícito."
+  },
+  {
+   "q": "El protocolo de recepción de correo que gestiona los mensajes en el servidor, con carpetas y sincronización entre varios dispositivos, es:",
+   "o": [
+    "IMAP.",
+    "POP3.",
+    "SMTP.",
+    "MIME."
+   ],
+   "e": "POP3 descarga los mensajes y normalmente los borra del servidor."
+  },
+  {
+   "q": "El puerto de IMAP sobre TLS es el:",
+   "o": [
+    "993.",
+    "995.",
+    "143.",
+    "465."
+   ],
+   "e": "IMAP usa el 143; POP3 el 110 y POP3 sobre TLS el 995."
+  },
+  {
+   "q": "En FTP, la conexión de control utiliza el puerto:",
+   "o": [
+    "21.",
+    "20.",
+    "22.",
+    "69."
+   ],
+   "e": "El 20 se usa para los datos en modo activo; el 22 es SSH y el 69 TFTP."
+  },
+  {
+   "q": "En FTP, el modo de conexión de datos en el que el servidor indica un puerto y es el cliente quien inicia la conexión, compatible con cortafuegos, es el modo:",
+   "o": [
+    "Pasivo (PASV).",
+    "Activo (PORT).",
+    "Extendido (EPRT).",
+    "Binario (TYPE I)."
+   ],
+   "e": "En el modo activo el servidor inicia la conexión de datos."
+  },
+  {
+   "q": "Respecto de SFTP, es correcto que:",
+   "o": [
+    "Es un subsistema de transferencia de ficheros de SSH, distinto de FTP.",
+    "Es FTP cifrado con TLS sobre el puerto 990 en modo implícito.",
+    "Es una versión simplificada de FTP sin autenticación sobre UDP.",
+    "Es la denominación de FTP cuando se usa el modo pasivo."
+   ],
+   "e": "La segunda opción describe FTPS y la tercera TFTP."
+  },
+  {
+   "q": "En el proceso DORA de DHCP, el orden de los mensajes es:",
+   "o": [
+    "Discover, Offer, Request y Acknowledge.",
+    "Discover, Request, Offer y Acknowledge.",
+    "Request, Offer, Discover y Acknowledge.",
+    "Offer, Discover, Acknowledge y Request."
+   ],
+   "e": "El cliente busca, los servidores ofrecen, el cliente solicita y el servidor confirma."
+  },
+  {
+   "q": "Los puertos UDP utilizados por DHCP son:",
+   "o": [
+    "67 en el servidor y 68 en el cliente.",
+    "68 en el servidor y 67 en el cliente.",
+    "53 en el servidor y 54 en el cliente.",
+    "546 en el servidor y 547 en el cliente."
+   ],
+   "e": "Los puertos 546 y 547 corresponden a DHCPv6."
+  },
+  {
+   "q": "El elemento que reenvía las peticiones DHCP de difusión a un servidor situado en otra subred es el:",
+   "o": [
+    "Agente de retransmisión (DHCP relay).",
+    "Servidor DHCP secundario de respaldo.",
+    "Reenviador DNS condicional de la subred.",
+    "Punto de acceso inalámbrico en modo puente."
+   ],
+   "e": "Permite centralizar el servicio DHCP."
+  },
+  {
+   "q": "El protocolo de terminal remota que transmite las credenciales en texto plano y ha sido sustituido por SSH es:",
+   "o": [
+    "TELNET.",
+    "SNMP.",
+    "TFTP.",
+    "RDP."
+   ],
+   "e": "Usa el puerto 23."
+  },
+  {
+   "q": "El protocolo de sincronización horaria jerárquica por estratos utiliza el puerto:",
+   "o": [
+    "UDP 123.",
+    "TCP 123.",
+    "UDP 161.",
+    "TCP 37."
+   ],
+   "e": "NTP. SNMP usa UDP 161 y 162."
+  },
+  {
+   "q": "El protocolo de transferencia de archivos sin autenticación, sobre UDP 69, usado en el arranque por red (PXE), es:",
+   "o": [
+    "TFTP.",
+    "FTP.",
+    "SFTP.",
+    "NFS."
+   ],
+   "e": "Trivial File Transfer Protocol."
+  },
+  {
+   "q": "El dispositivo de interconexión que aprende las direcciones MAC en una tabla y reenvía cada trama solo por el puerto del destino es:",
+   "o": [
+    "El conmutador (switch).",
+    "El concentrador (hub).",
+    "El repetidor.",
+    "El router."
+   ],
+   "e": "Opera en la capa 2 y cada puerto es un dominio de colisión independiente."
+  },
+  {
+   "q": "El dispositivo que separa los dominios de difusión (broadcast) e interconecta redes con distintos prefijos IP es:",
+   "o": [
+    "El router.",
+    "El switch de capa 2.",
+    "El hub.",
+    "El puente."
+   ],
+   "e": "Las VLAN también separan dominios de difusión."
+  },
+  {
+   "q": "En una red Ethernet, el método de acceso al medio clásico, hoy sin uso práctico en las redes conmutadas full-duplex, es:",
+   "o": [
+    "CSMA/CD.",
+    "CSMA/CA.",
+    "Token passing.",
+    "TDMA."
+   ],
+   "e": "CSMA/CA es el método de las redes inalámbricas 802.11."
+  },
+  {
+   "q": "En una dirección MAC de 48 bits, los primeros 24 bits (OUI) identifican:",
+   "o": [
+    "Al fabricante de la tarjeta de red.",
+    "A la subred a la que pertenece el equipo.",
+    "Al tipo de interfaz física utilizada.",
+    "A la VLAN a la que está asignado el puerto."
+   ],
+   "e": "Organizationally Unique Identifier."
+  },
+  {
+   "q": "La norma que define el etiquetado de tramas para las redes de área local virtuales (VLAN) es:",
+   "o": [
+    "IEEE 802.1Q.",
+    "IEEE 802.1X.",
+    "IEEE 802.3ad.",
+    "IEEE 802.11i."
+   ],
+   "e": "802.1X es el control de acceso a la red y 802.3ad la agregación de enlaces."
+  },
+  {
+   "q": "El identificador de VLAN (VLAN ID) de la etiqueta 802.1Q tiene 12 bits, lo que permite hasta:",
+   "o": [
+    "4094 VLAN utilizables.",
+    "1024 VLAN utilizables.",
+    "256 VLAN utilizables.",
+    "65 534 VLAN utilizables."
+   ],
+   "e": "Los valores 0 y 4095 están reservados."
+  },
+  {
+   "q": "En una red con VLAN, el enlace que transporta varias VLAN etiquetadas entre conmutadores se denomina enlace:",
+   "o": [
+    "Troncal (trunk).",
+    "De acceso.",
+    "Nativo.",
+    "Agregado (LAG)."
+   ],
+   "e": "Los enlaces de acceso transportan una sola VLAN hacia los equipos."
+  },
+  {
+   "q": "Para comunicar equipos situados en VLAN distintas es necesario:",
+   "o": [
+    "Un dispositivo de capa 3, como un router o un switch de capa 3.",
+    "Un concentrador (hub) que una ambos segmentos físicos.",
+    "Un punto de acceso inalámbrico configurado en modo puente.",
+    "Un repetidor que regenere la señal entre las VLAN."
+   ],
+   "e": "Por ejemplo, la configuración router-on-a-stick."
+  },
+  {
+   "q": "En una zona desmilitarizada (DMZ), el principio básico de seguridad es que:",
+   "o": [
+    "Desde la DMZ no se permite iniciar conexiones hacia la red interna.",
+    "Desde la red interna no se permite iniciar conexiones hacia la DMZ.",
+    "Los servidores de la DMZ no pueden ser accesibles desde Internet.",
+    "La DMZ debe compartir la misma subred que la red interna."
+   ],
+   "e": "Si un servidor expuesto se compromete, el atacante no alcanza la red corporativa."
+  },
+  {
+   "q": "La técnica de conmutación WAN que conmuta los paquetes según etiquetas cortas asignadas a la entrada de la red, considerada de «capa 2,5», es:",
+   "o": [
+    "MPLS.",
+    "Frame Relay.",
+    "ATM.",
+    "X.25."
+   ],
+   "e": "Es la base de las VPN de nivel 3 de los operadores."
+  },
+  {
+   "q": "En ATM, las celdas tienen un tamaño fijo de:",
+   "o": [
+    "53 bytes, de los que 48 son de datos.",
+    "64 bytes, de los que 60 son de datos.",
+    "1500 bytes, de los que 1480 son de datos.",
+    "48 bytes, de los que 40 son de datos."
+   ],
+   "e": "5 bytes de cabecera."
+  },
+  {
+   "q": "En Frame Relay, cada circuito virtual se identifica localmente mediante un:",
+   "o": [
+    "DLCI.",
+    "VPI/VCI.",
+    "VLAN ID.",
+    "LSP."
+   ],
+   "e": "VPI/VCI identifican trayectos y canales virtuales en ATM; LSP es el camino en MPLS."
+  },
+  {
+   "q": "En el protocolo PPP, el método de autenticación por desafío-respuesta, que no envía la contraseña en claro, es:",
+   "o": [
+    "CHAP.",
+    "PAP.",
+    "EAP-MD5.",
+    "LCP."
+   ],
+   "e": "PAP envía la contraseña en claro; LCP es el protocolo de control del enlace."
+  },
+  {
+   "q": "¿Cuál de los siguientes rangos de direcciones IPv4 NO es privado según el RFC 1918?",
+   "o": [
+    "169.254.0.0/16.",
+    "10.0.0.0/8.",
+    "172.16.0.0/12.",
+    "192.168.0.0/16."
+   ],
+   "e": "169.254.0.0/16 es el rango link-local (APIPA), autoasignado cuando falla DHCP."
+  },
+  {
+   "q": "Según el direccionamiento con clases, una dirección cuyo primer octeto es 172 pertenece a la clase:",
+   "o": [
+    "B.",
+    "A.",
+    "C.",
+    "D."
+   ],
+   "e": "Clase A: 1-126; B: 128-191; C: 192-223; D (multicast): 224-239; E: 240-255."
+  },
+  {
+   "q": "La clase D de direcciones IPv4, del rango 224 a 239 en el primer octeto, se utiliza para:",
+   "o": [
+    "Multicast.",
+    "Redes privadas.",
+    "Uso experimental.",
+    "Direcciones de loopback."
+   ],
+   "e": "La clase E (240-255) es experimental."
+  },
+  {
+   "q": "La máscara 255.255.255.192 equivale al prefijo:",
+   "o": [
+    "/26.",
+    "/24.",
+    "/27.",
+    "/25."
+   ],
+   "e": "192 = 11000000: dos bits más sobre /24."
+  },
+  {
+   "q": "En una subred con prefijo /27, el número de direcciones útiles para hosts es:",
+   "o": [
+    "30.",
+    "32.",
+    "62.",
+    "14."
+   ],
+   "e": "Quedan 5 bits de host: 2^5 − 2 = 30."
+  },
+  {
+   "q": "Si se divide la red 192.168.48.0/24 en cuatro subredes de igual tamaño, la dirección de difusión (broadcast) de la segunda subred es:",
+   "o": [
+    "192.168.48.127.",
+    "192.168.48.128.",
+    "192.168.48.63.",
+    "192.168.48.126."
+   ],
+   "e": "Subredes /26 de 64 direcciones: la segunda va de .64 a .127."
+  },
+  {
+   "q": "La técnica que elimina las clases de direcciones y permite prefijos de cualquier longitud, facilitando la agregación de rutas, es:",
+   "o": [
+    "CIDR.",
+    "NAT.",
+    "DHCP.",
+    "ARP."
+   ],
+   "e": "VLSM aplica la misma idea dentro de una organización con subredes de distinto tamaño."
+  },
+  {
+   "q": "La variante de NAT que permite que muchos equipos compartan una sola dirección IP pública, distinguiendo las conexiones por el puerto, es:",
+   "o": [
+    "PAT (NAT con sobrecarga).",
+    "NAT estático uno a uno.",
+    "NAT64.",
+    "DNAT."
+   ],
+   "e": "Ha sido el gran paliativo del agotamiento de IPv4."
+  },
+  {
+   "q": "El protocolo de encaminamiento interior de estado de enlace que calcula las rutas con el algoritmo de Dijkstra es:",
+   "o": [
+    "OSPF.",
+    "RIP.",
+    "BGP.",
+    "EIGRP."
+   ],
+   "e": "RIP es de vector distancia; BGP es de vector de rutas entre sistemas autónomos."
+  },
+  {
+   "q": "El protocolo de encaminamiento RIP, de vector distancia, considera inalcanzable un destino cuando la métrica alcanza:",
+   "o": [
+    "16 saltos.",
+    "15 saltos.",
+    "255 saltos.",
+    "32 saltos."
+   ],
+   "e": "El máximo de saltos válidos es 15."
+  },
+  {
+   "q": "El protocolo de encaminamiento exterior utilizado entre sistemas autónomos en Internet es:",
+   "o": [
+    "BGP.",
+    "OSPF.",
+    "IS-IS.",
+    "RIPv2."
+   ],
+   "e": "Es un protocolo de vector de rutas (path vector)."
+  },
+  {
+   "q": "En la tabla de encaminamiento de un router, ante varias rutas que coinciden con el destino, se elige:",
+   "o": [
+    "La de prefijo más largo (coincidencia más específica).",
+    "La de prefijo más corto (coincidencia más general).",
+    "La que se aprendió en primer lugar.",
+    "La de la interfaz con mayor número."
+   ],
+   "e": "Principio de longest prefix match."
+  },
+  {
+   "q": "La topología de red en la que todas las estaciones se conectan a un punto central, habitual en las LAN actuales, es la topología en:",
+   "o": [
+    "Estrella.",
+    "Bus.",
+    "Anillo.",
+    "Malla completa."
+   ],
+   "e": "La malla ofrece la máxima redundancia."
+  },
+  {
+   "q": "La comunicación bidireccional pero no simultánea, como la de un walkie-talkie, se denomina:",
+   "o": [
+    "Semidúplex (half-duplex).",
+    "Dúplex completo (full-duplex).",
+    "Símplex unidireccional.",
+    "Multiplexada por tiempo."
+   ],
+   "e": "Símplex es unidireccional y dúplex bidireccional simultánea."
+  }
+ ]
+}

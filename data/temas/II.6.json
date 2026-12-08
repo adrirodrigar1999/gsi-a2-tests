@@ -1,0 +1,615 @@
+{
+ "tema": "II.6",
+ "preguntas": [
+  {
+   "q": "En una arquitectura cliente-servidor de tres capas, las capas son habitualmente:",
+   "o": [
+    "Presentación, lógica de negocio y datos.",
+    "Cliente, red y servidor de ficheros.",
+    "Física, enlace y aplicación.",
+    "Interfaz, middleware y sistema operativo."
+   ],
+   "e": "Cada capa puede desplegarse y escalarse por separado."
+  },
+  {
+   "q": "En una arquitectura cliente-servidor, un «cliente ligero» (thin client) se caracteriza por:",
+   "o": [
+    "Delegar la mayor parte del procesamiento en el servidor y limitarse a la presentación.",
+    "Ejecutar en local la lógica de negocio y acceder directamente a la base de datos corporativa.",
+    "Almacenar una copia completa de la base de datos para trabajar sin conexión.",
+    "Instalar en cada puesto el servidor de aplicaciones de la organización."
+   ],
+   "e": "El cliente pesado (fat client) ejecuta localmente buena parte de la lógica."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un inconveniente de la arquitectura cliente-servidor de dos capas con cliente pesado?",
+   "o": [
+    "El despliegue y la actualización del software en cada puesto cliente.",
+    "La imposibilidad de que varios usuarios accedan a la vez a los datos.",
+    "La necesidad de un bus de servicios empresarial para comunicar las capas.",
+    "La ausencia de un servidor de base de datos centralizado."
+   ],
+   "e": "Las arquitecturas web multicapa centralizan la lógica en el servidor."
+  },
+  {
+   "q": "El software que se sitúa entre las aplicaciones y los servicios del sistema operativo o la red para facilitar la comunicación entre componentes distribuidos se denomina:",
+   "o": [
+    "Middleware.",
+    "Firmware.",
+    "Hipervisor.",
+    "Driver."
+   ],
+   "e": "Ejemplos: brokers de mensajes, servidores de aplicaciones, ORB de CORBA."
+  },
+  {
+   "q": "El estándar del OMG para la comunicación entre objetos distribuidos escritos en distintos lenguajes, basado en un ORB y en un lenguaje de definición de interfaces (IDL), es:",
+   "o": [
+    "CORBA.",
+    "DCOM.",
+    "RMI.",
+    "SOAP."
+   ],
+   "e": "DCOM es la tecnología de Microsoft y RMI la de Java."
+  },
+  {
+   "q": "La tecnología de Java para invocar métodos de objetos situados en otra máquina virtual Java es:",
+   "o": [
+    "RMI (Remote Method Invocation).",
+    "JDBC (Java Database Connectivity).",
+    "JNDI (Java Naming and Directory Interface).",
+    "JMS (Java Message Service)."
+   ],
+   "e": "JMS es la API de mensajería de Java."
+  },
+  {
+   "q": "La arquitectura orientada a servicios (SOA) organiza la funcionalidad en:",
+   "o": [
+    "Servicios reutilizables con interfaces estandarizadas e independientes de la plataforma.",
+    "Módulos compilados que se enlazan estáticamente en un único ejecutable monolítico.",
+    "Funciones sin estado que se ejecutan exclusivamente como respuesta a eventos en la nube pública.",
+    "Capas físicas que deben desplegarse siempre en servidores distintos de la misma red."
+   ],
+   "e": "Surgió a principios de los 2000 para integrar sistemas heterogéneos."
+  },
+  {
+   "q": "En el triángulo SOA, el proveedor publica la descripción del servicio en un registro y el consumidor:",
+   "o": [
+    "Lo descubre en el registro y se enlaza con el proveedor para invocarlo.",
+    "Lo invoca a través del registro, que actúa siempre como intermediario obligatorio.",
+    "Lo descarga del registro y lo ejecuta en su propia infraestructura.",
+    "Lo replica en un bus de servicios para su uso por otros consumidores."
+   ],
+   "e": "Publicar, descubrir y enlazar."
+  },
+  {
+   "q": "En la composición de servicios, el estilo en el que un elemento central controla el flujo e invoca a los servicios en el orden debido es:",
+   "o": [
+    "La orquestación.",
+    "La coreografía.",
+    "La federación.",
+    "La mediación."
+   ],
+   "e": "Es el modelo de WS-BPEL. En la coreografía no hay control central."
+  },
+  {
+   "q": "En la composición de servicios, la coreografía se caracteriza por:",
+   "o": [
+    "La ausencia de control central: cada servicio conoce las reglas de interacción y reacciona a los demás.",
+    "Un coordinador central que controla el flujo e invoca a cada servicio en el orden previamente establecido.",
+    "La ejecución secuencial de los servicios dentro de una única transacción distribuida ACID.",
+    "La agrupación de todos los servicios en un único despliegue sobre el bus de servicios."
+   ],
+   "e": "Es más escalable y desacoplada, pero más difícil de seguir de extremo a extremo."
+  },
+  {
+   "q": "La infraestructura de integración característica de SOA, por la que circulan los mensajes entre consumidores y proveedores en lugar de conexiones punto a punto, es:",
+   "o": [
+    "El ESB (bus de servicios empresarial).",
+    "El API gateway (pasarela de APIs).",
+    "La service mesh (malla de servicios).",
+    "El registro UDDI de servicios web."
+   ],
+   "e": "Funciones: enrutado, transformación, conversión de protocolos, seguridad y monitorización."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una función típica de un bus de servicios empresarial (ESB)?",
+   "o": [
+    "La compilación del código fuente de los servicios.",
+    "El enrutado de mensajes por contenido o por reglas.",
+    "La transformación de formatos y modelos de datos.",
+    "La conversión entre protocolos de comunicación."
+   ],
+   "e": "También la mediación entre versiones, la seguridad centralizada y la monitorización."
+  },
+  {
+   "q": "Según el W3C, un servicio web es un sistema software diseñado para:",
+   "o": [
+    "Soportar la interacción máquina a máquina a través de una red de forma interoperable.",
+    "Presentar páginas HTML a los usuarios a través de un navegador web.",
+    "Almacenar documentos XML en un repositorio accesible mediante HTTP.",
+    "Ejecutar código JavaScript en el servidor web para generar contenido dinámico en las páginas."
+   ],
+   "e": "Con interfaz descrita en WSDL e invocable mediante mensajes SOAP."
+  },
+  {
+   "q": "En la estructura de un mensaje SOAP, el elemento raíz obligatorio que identifica el documento como mensaje SOAP es:",
+   "o": [
+    "Envelope.",
+    "Header.",
+    "Body.",
+    "Fault."
+   ],
+   "e": "Header es opcional, Body es obligatorio y Fault va dentro del Body con la información de error."
+  },
+  {
+   "q": "En un mensaje SOAP, el elemento opcional que transporta información de procesamiento y extensiones, como la seguridad, es:",
+   "o": [
+    "Header.",
+    "Body.",
+    "Envelope.",
+    "Fault."
+   ],
+   "e": "Las extensiones WS-* se apoyan en él."
+  },
+  {
+   "q": "En un mensaje SOAP, la información sobre los errores producidos se transmite en el elemento:",
+   "o": [
+    "Fault, dentro del Body.",
+    "Error, dentro del Header.",
+    "Exception, dentro del Envelope.",
+    "Status, fuera del Envelope."
+   ],
+   "e": "Fault es un bloque dentro del Body."
+  },
+  {
+   "q": "Respecto del transporte de los mensajes SOAP, es correcto que:",
+   "o": [
+    "Es neutral al transporte: lo habitual es HTTP, pero puede usar SMTP o colas de mensajes.",
+    "Solo puede utilizar HTTP, al estar definido como una extensión de este protocolo.",
+    "Solo puede utilizar TCP directamente, sin ningún protocolo de nivel de aplicación intermedio.",
+    "Solo puede utilizar HTTPS, ya que el cifrado del transporte es obligatorio."
+   ],
+   "e": "REST, en cambio, se apoya exclusivamente en HTTP."
+  },
+  {
+   "q": "El mecanismo del W3C para transmitir de forma eficiente contenido binario en mensajes SOAP, evitando la codificación base64, es:",
+   "o": [
+    "MTOM.",
+    "WSDL.",
+    "XOP-REST.",
+    "MIME-XML."
+   ],
+   "e": "Message Transmission Optimization Mechanism."
+  },
+  {
+   "q": "El lenguaje basado en XML que describe el contrato de un servicio web (operaciones, mensajes, tipos de datos, protocolo y dirección) es:",
+   "o": [
+    "WSDL.",
+    "UDDI.",
+    "SOAP.",
+    "WS-BPEL."
+   ],
+   "e": "Web Services Description Language."
+  },
+  {
+   "q": "En WSDL 2.0, los elementos portType y port de WSDL 1.1 pasaron a denominarse respectivamente:",
+   "o": [
+    "interface y endpoint.",
+    "operation y service.",
+    "binding y address.",
+    "message y types."
+   ],
+   "e": "WSDL 2.0 es una Recomendación W3C de 2007, pero la versión usada en la práctica es la 1.1."
+  },
+  {
+   "q": "En WSDL 1.1, el elemento que asocia las operaciones abstractas a un protocolo y formato concretos es:",
+   "o": [
+    "binding.",
+    "portType.",
+    "message.",
+    "types."
+   ],
+   "e": "service/port indica la dirección del punto de acceso."
+  },
+  {
+   "q": "UDDI es:",
+   "o": [
+    "Un estándar de OASIS de registro para publicar y descubrir servicios web.",
+    "Un lenguaje para describir las operaciones y los mensajes de un servicio web.",
+    "Un protocolo de mensajería basado en XML para invocar servicios remotos.",
+    "Un perfil de interoperabilidad que restringe las opciones de SOAP y WSDL."
+   ],
+   "e": "La tercera opción es SOAP y la cuarta el WS-I Basic Profile."
+  },
+  {
+   "q": "En un registro UDDI, la información técnica de los servicios corresponde a las:",
+   "o": [
+    "Páginas verdes.",
+    "Páginas blancas.",
+    "Páginas amarillas.",
+    "Páginas azules."
+   ],
+   "e": "Blancas: identificación y contacto; amarillas: clasificación por taxonomías."
+  },
+  {
+   "q": "La extensión de los servicios web SOAP que proporciona integridad, cifrado y tokens de seguridad a nivel del propio mensaje es:",
+   "o": [
+    "WS-Security.",
+    "WS-Policy.",
+    "WS-ReliableMessaging.",
+    "WS-AtomicTransaction."
+   ],
+   "e": "WS-ReliableMessaging garantiza la entrega y WS-AtomicTransaction las transacciones distribuidas."
+  },
+  {
+   "q": "El lenguaje de OASIS para la orquestación de procesos de negocio sobre servicios web es:",
+   "o": [
+    "WS-BPEL.",
+    "WS-Policy.",
+    "WS-Trust.",
+    "WS-I."
+   ],
+   "e": "Business Process Execution Language."
+  },
+  {
+   "q": "REST es:",
+   "o": [
+    "Un estilo arquitectónico definido por Roy Fielding en su tesis doctoral del año 2000.",
+    "Un protocolo estándar del W3C para el intercambio de mensajes XML entre servicios.",
+    "Un lenguaje de consultas que permite al cliente pedir exactamente los campos que necesita.",
+    "Un framework de llamada a procedimiento remoto sobre HTTP/2 con mensajes binarios."
+   ],
+   "e": "La tercera opción describe GraphQL y la cuarta gRPC."
+  },
+  {
+   "q": "¿Cuál de las siguientes restricciones de REST es opcional?",
+   "o": [
+    "El código bajo demanda.",
+    "La interfaz uniforme.",
+    "La ausencia de estado.",
+    "El sistema en capas."
+   ],
+   "e": "Las restricciones son: cliente-servidor, sin estado, cacheable, interfaz uniforme, sistema en capas y código bajo demanda."
+  },
+  {
+   "q": "En REST, la restricción «sin estado» significa que:",
+   "o": [
+    "Cada petición contiene toda la información necesaria y el servidor no guarda sesión.",
+    "Las respuestas no pueden almacenarse en ninguna caché intermedia ni en el propio cliente.",
+    "Los recursos no pueden modificarse una vez creados en el servidor.",
+    "El cliente no puede almacenar ningún dato entre dos peticiones sucesivas al mismo servidor."
+   ],
+   "e": "Facilita la escalabilidad horizontal."
+  },
+  {
+   "q": "¿Cuál de los siguientes métodos HTTP es seguro, además de idempotente?",
+   "o": [
+    "GET.",
+    "PUT.",
+    "DELETE.",
+    "POST."
+   ],
+   "e": "Seguros: GET, HEAD y OPTIONS. PUT y DELETE son idempotentes pero no seguros; POST no es ni lo uno ni lo otro."
+  },
+  {
+   "q": "¿Cuál de los siguientes métodos HTTP NO es idempotente?",
+   "o": [
+    "POST.",
+    "PUT.",
+    "DELETE.",
+    "GET."
+   ],
+   "e": "Para evitar duplicados por reintentos se usa una clave de idempotencia."
+  },
+  {
+   "q": "En una API REST, el método HTTP adecuado para sustituir completamente un recurso existente es:",
+   "o": [
+    "PUT.",
+    "PATCH.",
+    "POST.",
+    "GET."
+   ],
+   "e": "PATCH realiza una modificación parcial."
+  },
+  {
+   "q": "El código de estado HTTP que indica que un recurso se ha creado correctamente es:",
+   "o": [
+    "201 Created.",
+    "200 OK.",
+    "204 No Content.",
+    "202 Accepted."
+   ],
+   "e": "Se acompaña habitualmente de la cabecera Location con la URI del nuevo recurso."
+  },
+  {
+   "q": "El código de estado HTTP que indica que el cliente no está autenticado es:",
+   "o": [
+    "401.",
+    "403.",
+    "404.",
+    "400."
+   ],
+   "e": "403 significa que está autenticado pero no tiene permiso."
+  },
+  {
+   "q": "El código de estado HTTP que indica que el cliente ha superado el límite de peticiones permitido es:",
+   "o": [
+    "429 Too Many Requests.",
+    "503 Service Unavailable.",
+    "409 Conflict.",
+    "413 Payload Too Large."
+   ],
+   "e": "Suele acompañarse de la cabecera Retry-After."
+  },
+  {
+   "q": "El código de estado HTTP 304 Not Modified se utiliza para:",
+   "o": [
+    "Indicar que la copia en caché del cliente sigue siendo válida y no hay que retransmitirla.",
+    "Indicar que el recurso se ha trasladado de forma permanente a una nueva dirección URI distinta.",
+    "Indicar que la petición se ha aceptado pero todavía no se ha terminado de procesar.",
+    "Indicar que el servidor no admite el método HTTP utilizado en la petición."
+   ],
+   "e": "Se apoya en validadores como ETag/If-None-Match o Last-Modified."
+  },
+  {
+   "q": "HATEOAS es la restricción de REST según la cual:",
+   "o": [
+    "Las respuestas incluyen enlaces a las acciones posibles y el cliente navega la API como hipertexto.",
+    "Las respuestas deben poder almacenarse en cachés intermedias para mejorar el rendimiento global del sistema.",
+    "El servidor puede enviar código ejecutable al cliente para ampliar su funcionalidad.",
+    "El cliente solo ve la capa inmediata, siendo transparentes los proxies y las pasarelas."
+   ],
+   "e": "Hypermedia as the Engine of Application State; nivel 3 del modelo de Richardson."
+  },
+  {
+   "q": "En el modelo de madurez de Richardson, una API que usa recursos con URI, verbos HTTP y códigos de estado, pero no HATEOAS, está en el nivel:",
+   "o": [
+    "2.",
+    "1.",
+    "3.",
+    "0."
+   ],
+   "e": "Es el nivel habitual en la práctica."
+  },
+  {
+   "q": "El formato estándar para describir el contrato de una API REST en un documento legible por máquinas (YAML o JSON), que nació como Swagger, es:",
+   "o": [
+    "OpenAPI.",
+    "WSDL.",
+    "AsyncAPI.",
+    "RAML."
+   ],
+   "e": "Mantenido por la OpenAPI Initiative (Linux Foundation). AsyncAPI describe APIs asíncronas."
+  },
+  {
+   "q": "El enfoque de diseño que define primero el contrato OpenAPI de una API y la programa después se denomina:",
+   "o": [
+    "Contract-first (API-first).",
+    "Code-first (código primero).",
+    "Database-first (modelo primero).",
+    "Test-last (pruebas al final)."
+   ],
+   "e": "Permite validar el diseño con los consumidores y trabajar en paralelo."
+  },
+  {
+   "q": "El estilo de API desarrollado por Facebook en el que el cliente pide exactamente los campos que necesita a un único punto de acceso es:",
+   "o": [
+    "GraphQL.",
+    "gRPC.",
+    "SOAP.",
+    "OData."
+   ],
+   "e": "Liberado en 2015."
+  },
+  {
+   "q": "El framework de llamada a procedimiento remoto de Google, que funciona sobre HTTP/2 con mensajes binarios Protocol Buffers, es:",
+   "o": [
+    "gRPC.",
+    "GraphQL.",
+    "JSON-RPC.",
+    "XML-RPC."
+   ],
+   "e": "Habitual en la comunicación interna entre microservicios de alto rendimiento."
+  },
+  {
+   "q": "En la gestión de APIs, el componente que actúa como punto único de entrada y se ocupa del enrutado, la autenticación, los límites de uso y la caché es:",
+   "o": [
+    "El API gateway (pasarela).",
+    "El portal del desarrollador.",
+    "El registro UDDI.",
+    "El bus de eventos."
+   ],
+   "e": "El portal del desarrollador publica el catálogo y emite las credenciales."
+  },
+  {
+   "q": "El formato estándar para el cuerpo de las respuestas de error de las APIs HTTP (Problem Details) está definido en el:",
+   "o": [
+    "RFC 9457.",
+    "RFC 8259.",
+    "RFC 7231.",
+    "RFC 6749."
+   ],
+   "e": "Sucesor del RFC 7807. El RFC 8259 define JSON y el 6749 OAuth 2.0."
+  },
+  {
+   "q": "Para la autorización de una aplicación que accede a una API en nombre propio, de máquina a máquina, el flujo de OAuth 2.0 adecuado es:",
+   "o": [
+    "Client credentials.",
+    "Authorization code con PKCE.",
+    "Implicit.",
+    "Device code."
+   ],
+   "e": "Authorization code con PKCE es el adecuado cuando actúa un usuario final."
+  },
+  {
+   "q": "La arquitectura de microservicios se caracteriza por:",
+   "o": [
+    "Servicios pequeños e independientes, cada uno en su propio proceso, desplegables por separado.",
+    "Un único proceso que agrupa toda la lógica de la aplicación en módulos bien separados.",
+    "Un bus central que concentra la lógica de integración y transformación de los mensajes.",
+    "Servicios que comparten una misma base de datos centralizada para garantizar transacciones ACID."
+   ],
+   "e": "Término consolidado por Lewis y Fowler en 2014: «extremos inteligentes, tuberías bobas»."
+  },
+  {
+   "q": "En la arquitectura de microservicios, la gestión de los datos es:",
+   "o": [
+    "Descentralizada: cada servicio es dueño de su base de datos y la coherencia es eventual.",
+    "Centralizada: todos los servicios comparten una única base de datos relacional corporativa.",
+    "Delegada en el bus de servicios, que almacena los datos de todos los servicios.",
+    "Inexistente, ya que los microservicios no pueden mantener datos persistentes."
+   ],
+   "e": "Las transacciones entre servicios se resuelven con el patrón saga."
+  },
+  {
+   "q": "El patrón de microservicios que descompone una transacción que cruza varios servicios en una secuencia de transacciones locales con acciones compensatorias es:",
+   "o": [
+    "Saga.",
+    "Circuit breaker.",
+    "Bulkhead.",
+    "API gateway."
+   ],
+   "e": "Sustituye a las transacciones distribuidas ACID."
+  },
+  {
+   "q": "El patrón de tolerancia a fallos que deja de llamar temporalmente a un servicio que falla hasta que se recupere es:",
+   "o": [
+    "Circuit breaker (cortocircuito).",
+    "Bulkhead (compartimentos estancos).",
+    "Saga.",
+    "Service discovery."
+   ],
+   "e": "Bulkhead aísla recursos para que un fallo no arrastre al resto."
+  },
+  {
+   "q": "La capa de infraestructura que saca de las aplicaciones la comunicación segura (mTLS), el enrutado y la observabilidad entre microservicios es:",
+   "o": [
+    "La service mesh, como Istio o Linkerd.",
+    "El bus de servicios empresarial, como Mule.",
+    "El registro de servicios, como UDDI.",
+    "El orquestador de procesos, como WS-BPEL."
+   ],
+   "e": "Se suele desplegar con proxies sidecar."
+  },
+  {
+   "q": "El estándar abierto de observabilidad para la recogida de trazas, métricas y logs en arquitecturas distribuidas es:",
+   "o": [
+    "OpenTelemetry.",
+    "OpenAPI.",
+    "OpenID Connect.",
+    "OpenSearch."
+   ],
+   "e": "Permite la trazabilidad distribuida de cada petición a través de los servicios."
+  },
+  {
+   "q": "La «ley de Conway», citada en relación con los microservicios, sostiene que:",
+   "o": [
+    "Los sistemas reflejan la estructura de comunicación de las organizaciones que los diseñan.",
+    "El número de transistores de un circuito integrado se duplica cada dos años.",
+    "Añadir personas a un proyecto de software que va retrasado lo retrasa todavía más.",
+    "El trabajo se expande hasta ocupar todo el tiempo de que se dispone para realizarlo y terminarlo."
+   ],
+   "e": "Por eso se organizan equipos por capacidades de negocio. Las otras opciones son las leyes de Moore, Brooks y Parkinson."
+  },
+  {
+   "q": "Un documento XML es «válido» cuando:",
+   "o": [
+    "Está bien formado y se ajusta a una gramática definida en un DTD o un esquema XSD.",
+    "Respeta la sintaxis XML, con un solo elemento raíz y las etiquetas bien anidadas y cerradas.",
+    "Incluye la declaración XML y una referencia a una hoja de estilos XSLT.",
+    "Contiene únicamente elementos y no utiliza atributos ni espacios de nombres."
+   ],
+   "e": "La segunda opción define un documento bien formado."
+  },
+  {
+   "q": "Respecto del DTD y el XML Schema (XSD), es correcto que:",
+   "o": [
+    "El XSD se escribe en sintaxis XML y soporta tipos de datos; el DTD usa una sintaxis propia.",
+    "El DTD se escribe en sintaxis XML y soporta tipos de datos; el XSD usa una sintaxis propia.",
+    "Ambos se escriben en sintaxis XML y soportan los mismos tipos de datos.",
+    "Ninguno de los dos permite definir el orden de los subelementos."
+   ],
+   "e": "El XSD es la alternativa moderna al DTD."
+  },
+  {
+   "q": "El modelo de procesamiento de XML que carga el documento completo en memoria como un árbol de nodos, permitiendo navegar y modificar, es:",
+   "o": [
+    "DOM.",
+    "SAX.",
+    "StAX.",
+    "XSLT."
+   ],
+   "e": "SAX es una lectura secuencial por eventos, adecuada para ficheros grandes."
+  },
+  {
+   "q": "En XML, las secciones CDATA sirven para:",
+   "o": [
+    "Incluir texto que el analizador no interpreta como marcado.",
+    "Declarar los tipos de datos de los elementos del documento.",
+    "Definir los espacios de nombres de los vocabularios utilizados.",
+    "Insertar instrucciones de procesamiento para la aplicación."
+   ],
+   "e": "Ejemplo: <![CDATA[ ... ]]>."
+  },
+  {
+   "q": "El formato JSON está definido en:",
+   "o": [
+    "El RFC 8259 y la norma ECMA-404.",
+    "El RFC 9110 y la norma ISO 8879.",
+    "La Recomendación W3C de 1998.",
+    "El RFC 4180 y la norma ECMA-262."
+   ],
+   "e": "ISO 8879 es SGML; el RFC 4180 define CSV y ECMA-262 es JavaScript."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre JSON es correcta?",
+   "o": [
+    "No admite comentarios y las cadenas van siempre entre comillas dobles.",
+    "Admite comentarios de una línea y las cadenas pueden ir entre comillas simples o dobles.",
+    "Admite atributos y espacios de nombres como XML.",
+    "Solo admite números enteros y cadenas de texto."
+   ],
+   "e": "Tipos: objetos, arrays, cadenas, números, true/false y null."
+  },
+  {
+   "q": "El tipo MIME de los documentos JSON es:",
+   "o": [
+    "application/json.",
+    "text/json.",
+    "application/javascript.",
+    "text/x-json."
+   ],
+   "e": "El de los errores Problem Details es application/problem+json."
+  },
+  {
+   "q": "El vocabulario para validar documentos JSON contra un esquema, análogo al papel del XSD en XML, es:",
+   "o": [
+    "JSON Schema.",
+    "JSON-LD.",
+    "JSONPath.",
+    "JSON Patch."
+   ],
+   "e": "OpenAPI basa sus esquemas de datos en JSON Schema."
+  },
+  {
+   "q": "Las aplicaciones multidispositivo que adaptan su presentación al tamaño de la pantalla del dispositivo mediante técnicas como las media queries de CSS siguen el enfoque de diseño:",
+   "o": [
+    "Adaptativo o responsive (responsive design).",
+    "Monolítico de dos capas con cliente pesado.",
+    "Cliente pesado de escritorio instalado en local.",
+    "Orientado a servicios con un bus ESB central."
+   ],
+   "e": "Permite servir una misma aplicación web a ordenadores, tabletas y móviles."
+  },
+  {
+   "q": "En la publicación de APIs, una API «de socios» (partner) es aquella que:",
+   "o": [
+    "Se expone a colaboradores concretos bajo un acuerdo.",
+    "Integra solo sistemas de la propia organización.",
+    "Está disponible para cualquier desarrollador.",
+    "Se ofrece exclusivamente a otras Administraciones públicas."
+   ],
+   "e": "Según su visibilidad, las APIs pueden ser privadas, de socios o públicas."
+  }
+ ]
+}
