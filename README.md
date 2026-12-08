@@ -30,6 +30,7 @@ data/temario.json          bloques, 58 temas, grupos, áreas transversales y tam
 data/temas/<tema>.json     banco de preguntas de cada tema (la opción correcta va siempre la primera)
 data/oficiales/<id>.json   exámenes oficiales con la respuesta de la plantilla y las anuladas
 web/app.html               la app (pantallas, estilos y lógica)
+tools/revisar.py           revisa los bancos (formato y sesgo de longitud de la correcta)
 tools/build.py             une web/app.html con data/ y genera app/src/main/assets/index.html
 tools/extraer_oficiales.py script usado para sacar las preguntas de los PDF de los exámenes
 app/                       envoltorio Android (WebView) con firma fija
@@ -53,6 +54,8 @@ Cada vez que se sube un cambio a `main`, GitHub Actions hace lo siguiente:
 
 Para instalarlo, ábrelo desde el móvil. Se instala encima de la versión anterior sin perder nada, porque la firma es siempre la misma (`app/gsitests.keystore`).
 
+Antes de subir preguntas nuevas conviene pasar `python3 tools/revisar.py`, que comprueba el formato y el sesgo de longitud de las respuestas.
+
 En local: `python3 tools/build.py` y después Android Studio (Build → Build APK) o `gradle assembleRelease`.
 
 ## Copia en Google Drive
@@ -65,7 +68,7 @@ Es un script distinto del de OposTIC: guarda en la carpeta *Oposiciones GSI - co
 
 | Bloque | Temas con banco | Preguntas |
 |---|---|---|
-| I | I.1 | 98 |
+| I | I.1 – I.4 | 279 |
 | II | – | – |
 | III | – | – |
 | IV | – | – |

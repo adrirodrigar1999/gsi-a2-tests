@@ -1,0 +1,595 @@
+{
+ "tema": "I.3",
+ "preguntas": [
+  {
+   "q": "Según el artículo 97 de la Constitución Española de 1978, el Gobierno dirige:",
+   "o": [
+    "La política interior y exterior, la Administración civil y militar y la defensa del Estado.",
+    "La política interior y exterior y controla la acción de las Cortes Generales.",
+    "La política exterior bajo la autoridad del Rey y la Administración civil del Estado.",
+    "La Administración civil y militar y la política judicial del Estado."
+   ],
+   "e": "Art. 97 CE: ejerce además la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes."
+  },
+  {
+   "q": "Según el artículo 98.1 de la Constitución, el Gobierno se compone de:",
+   "o": [
+    "El Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que establezca la ley.",
+    "El Presidente, los Vicepresidentes, los Ministros y los Secretarios de Estado.",
+    "El Presidente, los Ministros y los Subsecretarios de cada Departamento.",
+    "El Presidente y los Ministros, siendo los Vicepresidentes órganos de apoyo sin la condición de miembros."
+   ],
+   "e": "Art. 98.1 CE. Según la Ley 50/1997, los Secretarios de Estado no son miembros del Gobierno."
+  },
+  {
+   "q": "Según el artículo 98.2 de la Constitución, el Presidente del Gobierno:",
+   "o": [
+    "Dirige la acción del Gobierno y coordina las funciones de los demás miembros, sin perjuicio de la responsabilidad directa de estos.",
+    "Dirige la acción del Gobierno y responde individualmente ante el Senado de la gestión política de cada uno de los Ministros.",
+    "Dirige la acción del Gobierno y responde de los actos del Rey en todo caso.",
+    "Coordina las funciones de los Ministros, que responden exclusivamente ante él de su gestión y no ante el Congreso de los Diputados."
+   ],
+   "e": "Art. 98.2 CE."
+  },
+  {
+   "q": "Según el artículo 98.3 de la Constitución, los miembros del Gobierno:",
+   "o": [
+    "No podrán ejercer otras funciones representativas que las propias del mandato parlamentario.",
+    "No podrán ser Diputados ni Senadores mientras ejerzan su cargo en el Gobierno de la Nación.",
+    "Podrán ejercer actividades profesionales siempre que no sean mercantiles.",
+    "Podrán compatibilizar su cargo con la presidencia de una Comunidad Autónoma o de una Diputación provincial."
+   ],
+   "e": "Art. 98.3 CE: tampoco otra función pública que no derive de su cargo ni actividad profesional o mercantil alguna."
+  },
+  {
+   "q": "Según el artículo 99.1 de la Constitución, el candidato a la Presidencia del Gobierno lo propone:",
+   "o": [
+    "El Rey, previa consulta con los representantes de los grupos políticos con representación parlamentaria, a través del Presidente del Congreso.",
+    "El Presidente del Congreso, previa consulta con los portavoces de los grupos parlamentarios y con el Presidente del Senado.",
+    "El Rey, a propuesta del partido político que haya obtenido el mayor número de escaños, previa consulta con el Presidente del Congreso.",
+    "El Congreso de los Diputados por mayoría simple, previa consulta con el Rey y con los portavoces de todos los grupos parlamentarios."
+   ],
+   "e": "Art. 99.1 CE."
+  },
+  {
+   "q": "Según el artículo 99.3 de la Constitución, el candidato a la Presidencia del Gobierno obtiene la confianza del Congreso en una primera votación si:",
+   "o": [
+    "Vota a su favor la mayoría absoluta de los miembros del Congreso.",
+    "Vota a su favor la mayoría simple de los Diputados presentes.",
+    "Vota a su favor una mayoría de tres quintos de los Diputados.",
+    "Vota a su favor la mayoría absoluta de los Diputados y de los Senadores."
+   ],
+   "e": "Art. 99.3 CE. Si no la obtiene, se somete a nueva votación 48 horas después y basta la mayoría simple."
+  },
+  {
+   "q": "Si el candidato a Presidente del Gobierno no obtiene la mayoría absoluta en la primera votación de investidura, según el artículo 99.3 de la Constitución:",
+   "o": [
+    "Se someterá la misma propuesta a nueva votación cuarenta y ocho horas después, y bastará la mayoría simple.",
+    "Se someterá la misma propuesta a nueva votación veinticuatro horas después, y se exigirá de nuevo la mayoría absoluta.",
+    "El Rey propondrá de forma inmediata a otro candidato, que necesitará la mayoría simple.",
+    "Se disolverán las Cámaras y se convocarán nuevas elecciones en el plazo de dos meses."
+   ],
+   "e": "Art. 99.3 CE."
+  },
+  {
+   "q": "Según el artículo 99.5 de la Constitución, si ningún candidato obtiene la confianza del Congreso, el Rey disolverá ambas Cámaras y convocará nuevas elecciones transcurrido el plazo de:",
+   "o": [
+    "Dos meses a partir de la primera votación de investidura.",
+    "Dos meses a partir de la constitución del Congreso.",
+    "Un mes a partir de la primera votación de investidura.",
+    "Tres meses a partir de la celebración de las elecciones."
+   ],
+   "e": "Art. 99.5 CE. Esa disolución la refrenda el Presidente del Congreso (art. 64.1)."
+  },
+  {
+   "q": "Según el artículo 100 de la Constitución, los demás miembros del Gobierno serán nombrados y separados:",
+   "o": [
+    "Por el Rey, a propuesta de su Presidente.",
+    "Por el Presidente del Gobierno, dando cuenta al Rey.",
+    "Por el Rey, previa autorización del Congreso de los Diputados.",
+    "Por el Presidente del Gobierno, previa deliberación del Consejo de Ministros."
+   ],
+   "e": "Art. 100 CE."
+  },
+  {
+   "q": "Según el artículo 101.1 de la Constitución, ¿cuál de los siguientes supuestos NO es causa de cese del Gobierno?",
+   "o": [
+    "La dimisión de un Vicepresidente.",
+    "La celebración de elecciones generales.",
+    "La pérdida de la confianza parlamentaria.",
+    "El fallecimiento de su Presidente."
+   ],
+   "e": "Art. 101.1 CE: elecciones generales, pérdida de la confianza parlamentaria y dimisión o fallecimiento del Presidente."
+  },
+  {
+   "q": "Según el artículo 101.2 de la Constitución, el Gobierno cesante:",
+   "o": [
+    "Continuará en funciones hasta la toma de posesión del nuevo Gobierno.",
+    "Cesará de inmediato y será sustituido por la Diputación Permanente del Congreso.",
+    "Continuará en funciones durante un plazo máximo de dos meses.",
+    "Será sustituido por un Gobierno provisional que nombra el Rey."
+   ],
+   "e": "Art. 101.2 CE."
+  },
+  {
+   "q": "Según el artículo 102.1 de la Constitución, la responsabilidad criminal del Presidente y los demás miembros del Gobierno será exigible ante:",
+   "o": [
+    "La Sala de lo Penal del Tribunal Supremo.",
+    "La Sala de lo Penal de la Audiencia Nacional.",
+    "El Tribunal Constitucional.",
+    "El Congreso de los Diputados constituido en tribunal."
+   ],
+   "e": "Art. 102.1 CE."
+  },
+  {
+   "q": "Según el artículo 102.2 de la Constitución, si la acusación contra miembros del Gobierno fuera por traición o por cualquier delito contra la seguridad del Estado en el ejercicio de sus funciones, solo podrá ser planteada:",
+   "o": [
+    "Por iniciativa de la cuarta parte de los miembros del Congreso, y con la aprobación de la mayoría absoluta del mismo.",
+    "Por iniciativa de la décima parte de los miembros del Congreso, y con la aprobación de la mayoría absoluta del mismo.",
+    "Por iniciativa del Fiscal General del Estado, con la autorización de las Cortes Generales.",
+    "Por iniciativa de la cuarta parte de los miembros de cada Cámara, con aprobación por tres quintos."
+   ],
+   "e": "Art. 102.2 CE. La prerrogativa real de gracia no es aplicable a estos casos (art. 102.3)."
+  },
+  {
+   "q": "Según el artículo 103.1 de la Constitución, la Administración Pública actúa de acuerdo con los principios de:",
+   "o": [
+    "Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.",
+    "Legalidad, eficiencia, transparencia, participación y coordinación, con sometimiento pleno al Gobierno.",
+    "Eficacia, jerarquía, centralización, cooperación y lealtad institucional, con sometimiento a la ley.",
+    "Eficacia, eficiencia, economía, objetividad y transparencia, con sometimiento pleno a la Constitución y al Gobierno."
+   ],
+   "e": "Art. 103.1 CE: sirve con objetividad los intereses generales."
+  },
+  {
+   "q": "Según el artículo 107 de la Constitución, el supremo órgano consultivo del Gobierno es:",
+   "o": [
+    "El Consejo de Estado.",
+    "La Comisión General de Secretarios de Estado y Subsecretarios.",
+    "El Consejo Económico y Social.",
+    "El Tribunal de Cuentas."
+   ],
+   "e": "Art. 107 CE; se regula en la LO 3/1980."
+  },
+  {
+   "q": "¿Cuál de las siguientes leyes regula la composición, organización y funcionamiento del Gobierno?",
+   "o": [
+    "La Ley 50/1997, de 27 de noviembre, del Gobierno.",
+    "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+    "La Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la AGE.",
+    "La Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado."
+   ],
+   "e": "Ley 50/1997, del Gobierno. La Ley 6/1997 (LOFAGE) fue derogada por la Ley 40/2015."
+  },
+  {
+   "q": "Según la Ley 50/1997, del Gobierno, los miembros del Gobierno se reúnen en:",
+   "o": [
+    "Consejo de Ministros y en Comisiones Delegadas del Gobierno.",
+    "Consejo de Ministros y en la Comisión General de Secretarios de Estado y Subsecretarios.",
+    "Consejo de Ministros exclusivamente.",
+    "Pleno del Gobierno y en Consejos Sectoriales."
+   ],
+   "e": "Art. 1.3 Ley 50/1997."
+  },
+  {
+   "q": "Según la Ley 50/1997, del Gobierno, ¿a quién corresponde proponer al Rey la disolución del Congreso, del Senado o de las Cortes Generales?",
+   "o": [
+    "Al Presidente del Gobierno, previa deliberación del Consejo de Ministros.",
+    "Al Consejo de Ministros, por acuerdo adoptado por mayoría.",
+    "Al Presidente del Congreso, previa consulta con los grupos parlamentarios.",
+    "Al Presidente del Gobierno, previa autorización del Congreso de los Diputados."
+   ],
+   "e": "Art. 2.2 d) Ley 50/1997 y art. 115.1 CE."
+  },
+  {
+   "q": "¿Cuál de las siguientes funciones corresponde en todo caso al Presidente del Gobierno según el artículo 2 de la Ley 50/1997?",
+   "o": [
+    "Crear, modificar y suprimir, por Real Decreto, los Departamentos Ministeriales y las Secretarías de Estado.",
+    "Aprobar el proyecto de ley de Presupuestos Generales del Estado y remitirlo al Congreso de los Diputados.",
+    "Aprobar los Reales Decretos-leyes y los Reales Decretos Legislativos que afecten a varios Departamentos.",
+    "Declarar los estados de alarma y de excepción."
+   ],
+   "e": "Art. 2.2 j) Ley 50/1997. Las otras funciones corresponden al Consejo de Ministros (art. 5)."
+  },
+  {
+   "q": "¿Cuál de las siguientes funciones corresponde al Consejo de Ministros según el artículo 5 de la Ley 50/1997?",
+   "o": [
+    "Aprobar los Reales Decretos-leyes y los Reales Decretos Legislativos.",
+    "Plantear ante el Congreso la cuestión de confianza.",
+    "Proponer al Rey el nombramiento y separación de los Ministros.",
+    "Refrendar, en su caso, los actos del Rey."
+   ],
+   "e": "Art. 5.1 c) Ley 50/1997. Las demás son funciones del Presidente (art. 2)."
+  },
+  {
+   "q": "Según la Ley 50/1997, la declaración del estado de sitio corresponde:",
+   "o": [
+    "Al Congreso de los Diputados; el Consejo de Ministros solo puede proponerla.",
+    "Al Consejo de Ministros, dando cuenta inmediata al Congreso de los Diputados y al Senado.",
+    "Al Presidente del Gobierno, previa autorización del Congreso.",
+    "Al Consejo de Ministros, previa autorización del Senado."
+   ],
+   "e": "Art. 5.1 f) Ley 50/1997: el Consejo de Ministros declara la alarma y la excepción y propone la declaración del estado de sitio, que corresponde al Congreso (art. 116.4 CE)."
+  },
+  {
+   "q": "Según la Ley 50/1997, del Gobierno, actúa como Secretario del Consejo de Ministros:",
+   "o": [
+    "El Ministro de la Presidencia.",
+    "El Vicepresidente primero del Gobierno.",
+    "El Subsecretario de la Presidencia.",
+    "El Secretario de Estado de Relaciones con las Cortes."
+   ],
+   "e": "Art. 5.3 Ley 50/1997."
+  },
+  {
+   "q": "Según la Ley 50/1997, la creación, modificación y supresión de las Comisiones Delegadas del Gobierno se realiza:",
+   "o": [
+    "Por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno.",
+    "Por Real Decreto del Presidente del Gobierno, sin intervención del Consejo de Ministros.",
+    "Por Orden del Ministro de la Presidencia, previo acuerdo del Consejo de Ministros.",
+    "Por ley aprobada por las Cortes Generales."
+   ],
+   "e": "Art. 6.1 Ley 50/1997."
+  },
+  {
+   "q": "Según la Ley 50/1997, la Comisión General de Secretarios de Estado y Subsecretarios:",
+   "o": [
+    "Prepara las sesiones del Consejo de Ministros y sus deliberaciones son reservadas.",
+    "Es un órgano colegiado del Gobierno con capacidad para adoptar decisiones por delegación.",
+    "Está presidida por el Presidente del Gobierno y sus acuerdos son públicos.",
+    "Es el órgano encargado de la asistencia al Rey en sus relaciones con el Gobierno."
+   ],
+   "e": "Art. 8 Ley 50/1997: la preside un Vicepresidente o, en su defecto, el Ministro de la Presidencia; sus deliberaciones son reservadas y no puede adoptar decisiones por delegación del Gobierno."
+  },
+  {
+   "q": "Según la Ley 50/1997, los Secretarios de Estado:",
+   "o": [
+    "Son órganos superiores de la Administración General del Estado, pero no son miembros del Gobierno.",
+    "Son miembros del Gobierno con voz pero sin voto en las deliberaciones del Consejo de Ministros.",
+    "Son miembros del Gobierno cuando así lo determine el Presidente.",
+    "Son órganos directivos de los Ministerios con rango de Subsecretario y nombrados por el Ministro."
+   ],
+   "e": "Art. 7 Ley 50/1997."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un requisito para ser miembro del Gobierno según el artículo 11 de la Ley 50/1997?",
+   "o": [
+    "Ser Diputado o Senador.",
+    "Ser español.",
+    "Ser mayor de edad.",
+    "Disfrutar de los derechos de sufragio activo y pasivo."
+   ],
+   "e": "Art. 11 Ley 50/1997: ser español, mayor de edad, disfrutar de los derechos de sufragio activo y pasivo y no estar inhabilitado. No hace falta ser parlamentario."
+  },
+  {
+   "q": "Según la Ley 50/1997, en caso de vacante, ausencia o enfermedad, el Presidente del Gobierno será suplido por:",
+   "o": [
+    "Los Vicepresidentes, según su orden de prelación y, en su defecto, los Ministros según el orden de precedencia de los Departamentos.",
+    "El Ministro de la Presidencia en todo caso.",
+    "El Vicepresidente primero y, en su defecto, el Presidente del Congreso de los Diputados, hasta el nombramiento de un nuevo Presidente.",
+    "El Ministro de mayor edad, salvo que el Presidente haya designado expresamente a otro."
+   ],
+   "e": "Art. 13.1 Ley 50/1997."
+  },
+  {
+   "q": "Según la Ley 50/1997, el Presidente del Gobierno en funciones NO podrá:",
+   "o": [
+    "Proponer al Rey la disolución de alguna de las Cámaras o de las Cortes Generales.",
+    "Convocar y presidir las reuniones del Consejo de Ministros.",
+    "Despachar los asuntos públicos ordinarios ni firmar las resoluciones de su competencia.",
+    "Adoptar medidas en casos de urgencia debidamente acreditados."
+   ],
+   "e": "Art. 21.4 Ley 50/1997: tampoco plantear la cuestión de confianza ni proponer la convocatoria de un referéndum consultivo."
+  },
+  {
+   "q": "Según el artículo 21.5 de la Ley 50/1997, el Gobierno en funciones NO podrá:",
+   "o": [
+    "Aprobar el proyecto de Ley de Presupuestos Generales del Estado ni presentar proyectos de ley al Congreso o al Senado.",
+    "Aprobar reales decretos en el ámbito de sus competencias ordinarias ni nombrar a ningún alto cargo de la Administración.",
+    "Adoptar medidas en casos de urgencia, siempre que estén debidamente acreditados.",
+    "Gestionar los asuntos públicos ordinarios ni despachar la correspondencia oficial."
+   ],
+   "e": "Art. 21.5 Ley 50/1997. Las delegaciones legislativas otorgadas por las Cortes quedan en suspenso mientras el Gobierno esté en funciones (art. 21.6)."
+  },
+  {
+   "q": "Según el artículo 24 de la Ley 50/1997, las decisiones del Presidente del Gobierno que aprueben normas reglamentarias de su competencia adoptan la forma de:",
+   "o": [
+    "Reales Decretos del Presidente del Gobierno.",
+    "Órdenes de la Presidencia del Gobierno.",
+    "Acuerdos del Presidente del Gobierno.",
+    "Reales Decretos acordados en Consejo de Ministros."
+   ],
+   "e": "Art. 24.1 a) y c) Ley 50/1997."
+  },
+  {
+   "q": "Según la Ley 50/1997, los reglamentos se ordenan jerárquicamente de la siguiente forma:",
+   "o": [
+    "Reales Decretos del Presidente o acordados en Consejo de Ministros y, en segundo lugar, órdenes ministeriales.",
+    "Órdenes ministeriales, y en segundo lugar Reales Decretos del Presidente del Gobierno.",
+    "Reales Decretos acordados en Consejo de Ministros, Reales Decretos del Presidente y órdenes de las Comisiones Delegadas.",
+    "Todas las disposiciones reglamentarias del Gobierno tienen el mismo rango."
+   ],
+   "e": "Art. 24.2 Ley 50/1997."
+  },
+  {
+   "q": "Según el artículo 25 de la Ley 50/1997, el Gobierno aprobará anualmente:",
+   "o": [
+    "Un Plan Anual Normativo con las iniciativas legislativas o reglamentarias que vayan a elevarse para su aprobación el año siguiente.",
+    "Un informe de evaluación de todas las normas vigentes en el año anterior, que remitirá a las Cortes Generales para su debate.",
+    "Un calendario de convalidación de los decretos-leyes aprobados en el año anterior.",
+    "Una memoria del análisis de impacto normativo de todas las leyes en vigor, que se publicará en el Portal de la Transparencia."
+   ],
+   "e": "Art. 25 Ley 50/1997."
+  },
+  {
+   "q": "Según el artículo 26 de la Ley 50/1997, con carácter previo a la elaboración del texto de un anteproyecto de ley o de un proyecto de reglamento se sustanciará:",
+   "o": [
+    "Una consulta pública a través del portal web del departamento competente.",
+    "Una información pública en el Boletín Oficial del Estado durante veinte días.",
+    "Un dictamen preceptivo del Consejo de Estado.",
+    "Una audiencia a las Comunidades Autónomas en la Conferencia Sectorial."
+   ],
+   "e": "Art. 26.2 Ley 50/1997: recaba la opinión de sujetos y organizaciones potencialmente afectados."
+  },
+  {
+   "q": "Según el artículo 108 de la Constitución, el Gobierno responde solidariamente en su gestión política:",
+   "o": [
+    "Ante el Congreso de los Diputados.",
+    "Ante las Cortes Generales en pleno.",
+    "Ante el Rey.",
+    "Ante el Senado."
+   ],
+   "e": "Art. 108 CE."
+  },
+  {
+   "q": "Según el artículo 110 de la Constitución, los miembros del Gobierno:",
+   "o": [
+    "Tienen acceso a las sesiones de las Cámaras y a sus Comisiones y la facultad de hacerse oír en ellas.",
+    "Solo pueden acceder a las sesiones de las Cámaras y de sus Comisiones cuando sean previamente convocados.",
+    "Tienen acceso a las sesiones de las Cámaras con voz y con voto en todo caso.",
+    "Solo pueden comparecer ante las Comisiones, nunca ante el Pleno."
+   ],
+   "e": "Art. 110.2 CE: también pueden solicitar que informen ante ellas funcionarios de sus Departamentos."
+  },
+  {
+   "q": "Según el artículo 111 de la Constitución, el Gobierno y cada uno de sus miembros están sometidos a:",
+   "o": [
+    "Las interpelaciones y preguntas que se les formulen en las Cámaras, con un tiempo mínimo semanal fijado por los Reglamentos.",
+    "Las interpelaciones que formule el Senado, que podrán dar lugar en todo caso a la presentación de una moción de censura.",
+    "Las preguntas de los ciudadanos formuladas a través del Defensor del Pueblo.",
+    "Las preguntas que formulen las Cámaras, para lo que los Reglamentos reservarán al menos una sesión plenaria al mes."
+   ],
+   "e": "Art. 111.1 CE. Toda interpelación podrá dar lugar a una moción en la que la Cámara manifieste su posición (art. 111.2)."
+  },
+  {
+   "q": "Según el artículo 112 de la Constitución, la cuestión de confianza:",
+   "o": [
+    "La plantea el Presidente del Gobierno, previa deliberación del Consejo de Ministros, sobre su programa o una declaración de política general.",
+    "La plantea cualquier miembro del Gobierno sobre un proyecto de ley concreto.",
+    "La plantea el Presidente del Gobierno, previa autorización del Rey y del Congreso, sobre su programa o una declaración de política general.",
+    "La plantea la décima parte de los Diputados, que deberá incluir un candidato a la Presidencia del Gobierno y un programa."
+   ],
+   "e": "Art. 112 CE. La última opción describe la moción de censura (art. 113)."
+  },
+  {
+   "q": "La confianza se entenderá otorgada, según el artículo 112 de la Constitución, cuando vote a favor de la misma:",
+   "o": [
+    "La mayoría simple de los Diputados.",
+    "La mayoría absoluta de los Diputados.",
+    "La mayoría de tres quintos de los Diputados.",
+    "La mayoría simple de los miembros de ambas Cámaras."
+   ],
+   "e": "Art. 112 CE."
+  },
+  {
+   "q": "Según el artículo 113 de la Constitución, la moción de censura deberá ser propuesta:",
+   "o": [
+    "Al menos por la décima parte de los Diputados, y habrá de incluir un candidato a la Presidencia del Gobierno.",
+    "Al menos por la quinta parte de los Diputados, y habrá de incluir un candidato a la Presidencia del Gobierno.",
+    "Al menos por la décima parte de los Diputados, sin necesidad de incluir un candidato.",
+    "Al menos por cincuenta Diputados o cincuenta Senadores, con un candidato a la Presidencia."
+   ],
+   "e": "Art. 113.2 CE. Es una moción de censura constructiva."
+  },
+  {
+   "q": "La adopción de la moción de censura requiere, según el artículo 113.1 de la Constitución:",
+   "o": [
+    "La mayoría absoluta del Congreso de los Diputados.",
+    "La mayoría simple del Congreso de los Diputados.",
+    "La mayoría absoluta de ambas Cámaras.",
+    "La mayoría de tres quintos del Congreso de los Diputados."
+   ],
+   "e": "Art. 113.1 CE."
+  },
+  {
+   "q": "Según el artículo 113.3 de la Constitución, la moción de censura no podrá ser votada:",
+   "o": [
+    "Hasta que transcurran cinco días desde su presentación.",
+    "Hasta que transcurran cuarenta y ocho horas desde su presentación.",
+    "Hasta que transcurran diez días desde su presentación.",
+    "Hasta que el Senado emita su informe sobre ella."
+   ],
+   "e": "Art. 113.3 CE. En los dos primeros días de ese plazo pueden presentarse mociones alternativas."
+  },
+  {
+   "q": "Si la moción de censura no fuera aprobada por el Congreso, según el artículo 113.4 de la Constitución, sus signatarios:",
+   "o": [
+    "No podrán presentar otra durante el mismo período de sesiones.",
+    "No podrán presentar otra durante el resto de la legislatura.",
+    "No podrán presentar otra hasta transcurrido un año.",
+    "Podrán presentar otra transcurridos cinco días."
+   ],
+   "e": "Art. 113.4 CE."
+  },
+  {
+   "q": "Según el artículo 114.2 de la Constitución, si el Congreso adopta una moción de censura:",
+   "o": [
+    "El Gobierno presentará su dimisión al Rey y el candidato incluido en aquella se entenderá investido de la confianza de la Cámara.",
+    "El Rey disolverá las Cortes Generales y convocará nuevas elecciones generales en el plazo máximo de dos meses.",
+    "El Gobierno presentará su dimisión al Rey y este iniciará una nueva ronda de consultas con los grupos según el artículo 99.",
+    "El candidato incluido en la moción deberá someterse a una votación de investidura."
+   ],
+   "e": "Art. 114.2 CE. El Rey le nombra Presidente del Gobierno."
+  },
+  {
+   "q": "Si el Congreso niega su confianza al Gobierno en una cuestión de confianza, según el artículo 114.1 de la Constitución:",
+   "o": [
+    "El Gobierno presentará su dimisión al Rey, procediéndose a continuación a la designación de Presidente del Gobierno según el artículo 99.",
+    "El Presidente del Gobierno deberá proponer al Rey la disolución de las Cortes Generales en el plazo de un mes desde la votación.",
+    "El Gobierno continuará en plenitud de funciones hasta que se presente una moción de censura.",
+    "El Presidente del Congreso asumirá provisionalmente la Presidencia del Gobierno hasta que se celebre una nueva investidura."
+   ],
+   "e": "Art. 114.1 CE."
+  },
+  {
+   "q": "Según el artículo 115.1 de la Constitución, la disolución del Congreso, del Senado o de las Cortes Generales la propone el Presidente del Gobierno:",
+   "o": [
+    "Previa deliberación del Consejo de Ministros, y bajo su exclusiva responsabilidad.",
+    "Previa autorización del Congreso de los Diputados, otorgada por la mayoría absoluta de sus miembros.",
+    "Previo acuerdo del Consejo de Ministros adoptado por mayoría.",
+    "Previa consulta con los Presidentes de ambas Cámaras."
+   ],
+   "e": "Art. 115.1 CE: la decreta el Rey y el decreto fija la fecha de las elecciones."
+  },
+  {
+   "q": "Según el artículo 115.2 de la Constitución, la propuesta de disolución NO podrá presentarse:",
+   "o": [
+    "Cuando esté en trámite una moción de censura.",
+    "Cuando esté en trámite una cuestión de confianza.",
+    "Durante el primer año de la legislatura.",
+    "Durante los períodos de sesiones ordinarios."
+   ],
+   "e": "Art. 115.2 CE."
+  },
+  {
+   "q": "Según el artículo 115.3 de la Constitución, no procederá nueva disolución antes de que transcurra:",
+   "o": [
+    "Un año desde la anterior, salvo lo dispuesto en el artículo 99.5.",
+    "Seis meses desde la anterior, salvo lo dispuesto en el artículo 99.5.",
+    "Dos años desde la anterior, sin excepción alguna.",
+    "Un año desde la anterior, salvo que lo autorice el Congreso."
+   ],
+   "e": "Art. 115.3 CE: la excepción es la disolución automática por falta de investidura."
+  },
+  {
+   "q": "Según el artículo 109 de la Constitución, las Cámaras y sus Comisiones podrán recabar del Gobierno y de sus Departamentos:",
+   "o": [
+    "La información y ayuda que precisen, así como de cualesquiera autoridades del Estado y de las Comunidades Autónomas.",
+    "Exclusivamente los informes que hayan sido elaborados por el Consejo de Estado.",
+    "La información que precisen, salvo la relativa a materias de las Comunidades Autónomas.",
+    "La comparecencia de cualquier ciudadano relacionado con la acción de gobierno, que estará obligado a acudir a su requerimiento."
+   ],
+   "e": "Art. 109 CE."
+  },
+  {
+   "q": "¿Qué mecanismo de control parlamentario sobre el Gobierno es el único que puede provocar directamente su cese por iniciativa del Congreso?",
+   "o": [
+    "La moción de censura.",
+    "La interpelación.",
+    "La comisión de investigación.",
+    "La pregunta parlamentaria."
+   ],
+   "e": "La moción de censura aprobada obliga al Gobierno a dimitir (arts. 101 y 114.2 CE). La cuestión de confianza la plantea el propio Presidente."
+  },
+  {
+   "q": "Según la Ley 50/1997, los actos del Gobierno y de los órganos y autoridades regulados en ella son impugnables:",
+   "o": [
+    "Ante la jurisdicción contencioso-administrativa, de conformidad con lo dispuesto en su Ley reguladora.",
+    "Únicamente ante el Tribunal Constitucional, mediante el recurso de amparo o el conflicto de atribuciones.",
+    "Ante el Consejo de Estado, cuyo dictamen tiene carácter vinculante.",
+    "Ante el Congreso de los Diputados, mediante la presentación de una moción."
+   ],
+   "e": "Art. 29.1 Ley 50/1997."
+  },
+  {
+   "q": "Según el artículo 4 de la Ley 50/1997, a los Ministros, como titulares de sus Departamentos, les corresponde, entre otras funciones:",
+   "o": [
+    "Ejercer la potestad reglamentaria en las materias propias de su Departamento.",
+    "Aprobar los Reales Decretos que afecten a su ámbito de competencias.",
+    "Proponer al Rey el nombramiento de los Secretarios de Estado.",
+    "Plantear ante el Congreso de los Diputados la cuestión de confianza sobre la gestión de su Departamento."
+   ],
+   "e": "Art. 4.1 b) Ley 50/1997: la potestad reglamentaria se ejerce por orden ministerial."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una función del Consejo de Ministros según el artículo 5 de la Ley 50/1997?",
+   "o": [
+    "Aprobar los proyectos de ley y su remisión al Congreso de los Diputados o, en su caso, al Senado.",
+    "Dirigir la política de defensa y ejercer respecto de las Fuerzas Armadas las funciones previstas en la legislación.",
+    "Resolver los conflictos de atribuciones que puedan surgir entre los diferentes Ministerios.",
+    "Establecer el programa político del Gobierno y determinar las directrices de la política interior y exterior."
+   ],
+   "e": "Art. 5.1 a) Ley 50/1997. Las otras tres son funciones del Presidente (art. 2)."
+  },
+  {
+   "q": "Según el artículo 5.1 de la Ley 50/1997, la disposición de la emisión de Deuda Pública o la contracción de crédito, cuando haya sido autorizada por una ley, corresponde:",
+   "o": [
+    "Al Consejo de Ministros.",
+    "Al Ministro de Hacienda.",
+    "Al Presidente del Gobierno.",
+    "A la Comisión Delegada del Gobierno para Asuntos Económicos."
+   ],
+   "e": "Art. 5.1 e) Ley 50/1997."
+  },
+  {
+   "q": "El Consejo de Estado se regula en:",
+   "o": [
+    "La Ley Orgánica 3/1980, de 22 de abril.",
+    "La Ley Orgánica 2/1979, de 3 de octubre.",
+    "La Ley 50/1997, de 27 de noviembre.",
+    "La Ley Orgánica 3/1981, de 6 de abril."
+   ],
+   "e": "LO 3/1980, del Consejo de Estado."
+  },
+  {
+   "q": "Según el artículo 103.3 de la Constitución, el acceso a la función pública se hará de acuerdo con los principios de:",
+   "o": [
+    "Mérito y capacidad.",
+    "Igualdad, mérito y antigüedad.",
+    "Publicidad, mérito y libre designación.",
+    "Capacidad, antigüedad y libre concurrencia."
+   ],
+   "e": "Art. 103.3 CE; el art. 23.2 añade la igualdad en el acceso a las funciones y cargos públicos."
+  },
+  {
+   "q": "Según el artículo 106.1 de la Constitución, los Tribunales controlan:",
+   "o": [
+    "La potestad reglamentaria y la legalidad de la actuación administrativa, así como el sometimiento de esta a los fines que la justifican.",
+    "La potestad legislativa de las Cortes y la constitucionalidad de las leyes aprobadas por las Comunidades Autónomas.",
+    "La actuación política del Gobierno y la oportunidad de sus decisiones.",
+    "La potestad reglamentaria, salvo la del Consejo de Ministros, cuyo control corresponde al Consejo de Estado de forma exclusiva."
+   ],
+   "e": "Art. 106.1 CE."
+  },
+  {
+   "q": "Según el artículo 106.2 de la Constitución, los particulares tendrán derecho a ser indemnizados por toda lesión que sufran en sus bienes y derechos:",
+   "o": [
+    "Salvo en los casos de fuerza mayor, siempre que la lesión sea consecuencia del funcionamiento de los servicios públicos.",
+    "Solo cuando la lesión se deba al funcionamiento anormal de los servicios públicos y exista culpa del empleado público.",
+    "Incluso en los casos de fuerza mayor, cuando la lesión se produzca en un servicio público.",
+    "Siempre que exista culpa o negligencia de la autoridad o del empleado público responsable."
+   ],
+   "e": "Art. 106.2 CE: responsabilidad patrimonial objetiva, por funcionamiento normal o anormal, desarrollada en la Ley 40/2015."
+  },
+  {
+   "q": "Según el artículo 3 de la Ley 50/1997, cuando existan, a los Vicepresidentes del Gobierno les corresponderá:",
+   "o": [
+    "El ejercicio de las funciones que les encomiende el Presidente.",
+    "La suplencia del Presidente solo en caso de fallecimiento.",
+    "La presidencia de todas las Comisiones Delegadas del Gobierno.",
+    "La dirección de la política exterior por delegación del Rey."
+   ],
+   "e": "Art. 3.1 Ley 50/1997. Si asumen la titularidad de un Departamento, tienen además la condición de Ministro (art. 3.2)."
+  },
+  {
+   "q": "Según el artículo 99.2 de la Constitución, el candidato propuesto por el Rey expondrá ante el Congreso de los Diputados:",
+   "o": [
+    "El programa político del Gobierno que pretenda formar y solicitará la confianza de la Cámara.",
+    "La relación de Ministros que formarán su Gobierno y solicitará la confianza de las Cortes.",
+    "Su programa político ante ambas Cámaras en sesión conjunta.",
+    "Una declaración de política general, que será votada por el Senado."
+   ],
+   "e": "Art. 99.2 CE."
+  }
+ ]
+}

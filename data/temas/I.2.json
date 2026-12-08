@@ -1,0 +1,605 @@
+{
+ "tema": "I.2",
+ "preguntas": [
+  {
+   "q": "Según el artículo 66.2 de la Constitución, las Cortes Generales:",
+   "o": [
+    "Ejercen la potestad legislativa del Estado, aprueban sus Presupuestos y controlan la acción del Gobierno.",
+    "Ejercen la potestad legislativa y reglamentaria del Estado, aprueban sus Presupuestos y dirigen la política interior y exterior.",
+    "Ejercen la potestad legislativa del Estado, elaboran sus Presupuestos y dirigen la Administración civil y militar del Estado.",
+    "Ejercen la potestad legislativa del Estado y aprueban los Presupuestos elaborados por el Tribunal de Cuentas."
+   ],
+   "e": "Art. 66.2 CE. La potestad reglamentaria y la elaboración de los Presupuestos corresponden al Gobierno (arts. 97 y 134)."
+  },
+  {
+   "q": "Conforme al artículo 67 de la Constitución, los miembros de las Cortes Generales:",
+   "o": [
+    "No estarán ligados por mandato imperativo.",
+    "Estarán ligados por el mandato de su grupo parlamentario.",
+    "Podrán ser simultáneamente miembros del Congreso y del Senado.",
+    "Podrán acumular el acta de una Asamblea autonómica con la de Diputado."
+   ],
+   "e": "Art. 67.2 CE. El art. 67.1 prohíbe ser miembro de las dos Cámaras a la vez y acumular el acta autonómica con la de Diputado."
+  },
+  {
+   "q": "Según el artículo 68.1 de la Constitución, el Congreso se compone de:",
+   "o": [
+    "Un mínimo de 300 y un máximo de 400 Diputados.",
+    "Un mínimo de 350 y un máximo de 400 Diputados.",
+    "Un mínimo de 300 y un máximo de 350 Diputados.",
+    "350 Diputados exactamente."
+   ],
+   "e": "Art. 68.1 CE: entre 300 y 400. La LOREG fija el número en 350."
+  },
+  {
+   "q": "Según la Constitución, las poblaciones de Ceuta y Melilla estarán representadas en el Congreso por:",
+   "o": [
+    "Un Diputado cada una.",
+    "Dos Diputados cada una.",
+    "Un Diputado conjuntamente.",
+    "Dos Diputados y dos Senadores cada una."
+   ],
+   "e": "Art. 68.2 CE: un Diputado cada una. En el Senado eligen dos Senadores cada una (art. 69.4)."
+  },
+  {
+   "q": "De acuerdo con el artículo 68.6 de la Constitución, las elecciones al Congreso tendrán lugar:",
+   "o": [
+    "Entre los treinta días y los sesenta días desde la terminación del mandato.",
+    "Entre los quince y los cuarenta y cinco días desde la terminación del mandato.",
+    "Dentro de los veinticinco días siguientes a la terminación del mandato.",
+    "Entre los sesenta y los noventa días desde la terminación del mandato."
+   ],
+   "e": "Art. 68.6 CE. El Congreso electo debe ser convocado dentro de los 25 días siguientes a la celebración de las elecciones."
+  },
+  {
+   "q": "Según el artículo 68.6 de la Constitución, el Congreso electo deberá ser convocado:",
+   "o": [
+    "Dentro de los veinticinco días siguientes a la celebración de las elecciones.",
+    "Dentro de los quince días siguientes a la celebración de las elecciones.",
+    "Dentro de los treinta días siguientes a la proclamación de los electos.",
+    "Dentro del mes siguiente a la terminación del mandato anterior."
+   ],
+   "e": "Art. 68.6 CE: 25 días desde la celebración de las elecciones."
+  },
+  {
+   "q": "En cada provincia, según el artículo 69.2 de la Constitución, se elegirán por sufragio universal, libre, igual, directo y secreto:",
+   "o": [
+    "Cuatro Senadores.",
+    "Tres Senadores.",
+    "Dos Senadores.",
+    "Cinco Senadores."
+   ],
+   "e": "Art. 69.2 CE: cuatro Senadores por provincia."
+  },
+  {
+   "q": "Según el artículo 69.5 de la Constitución, las Comunidades Autónomas designarán:",
+   "o": [
+    "Un Senador y otro más por cada millón de habitantes de su respectivo territorio.",
+    "Dos Senadores y otro más por cada millón de habitantes de su territorio.",
+    "Un Senador por cada quinientos mil habitantes de su territorio.",
+    "Un Senador por cada provincia que integre la Comunidad Autónoma."
+   ],
+   "e": "Art. 69.5 CE. La designación corresponde a la Asamblea legislativa o, en su defecto, al órgano colegiado superior de la Comunidad."
+  },
+  {
+   "q": "¿Cuántos Senadores elige cada una de las islas mayores (Gran Canaria, Mallorca y Tenerife)?",
+   "o": [
+    "Tres.",
+    "Dos.",
+    "Uno.",
+    "Cuatro."
+   ],
+   "e": "Art. 69.3 CE: tres cada isla mayor y uno cada una de las islas o agrupaciones menores."
+  },
+  {
+   "q": "¿Cuál de las siguientes personas NO es inelegible ni incompatible para ser Diputado o Senador según el artículo 70.1 de la Constitución?",
+   "o": [
+    "Los alcaldes y concejales.",
+    "Los componentes del Tribunal Constitucional.",
+    "El Defensor del Pueblo.",
+    "Los Magistrados, Jueces y Fiscales en activo."
+   ],
+   "e": "El art. 70.1 cita, entre otros, al TC, altos cargos, Defensor del Pueblo, jueces y fiscales en activo, militares profesionales, policías en activo y miembros de las Juntas Electorales. Los cargos locales no figuran."
+  },
+  {
+   "q": "Según el artículo 71.3 de la Constitución, en las causas contra Diputados y Senadores será competente:",
+   "o": [
+    "La Sala de lo Penal del Tribunal Supremo.",
+    "La Sala de lo Penal de la Audiencia Nacional.",
+    "El Tribunal Superior de Justicia de la Comunidad Autónoma.",
+    "La Sala de lo Contencioso-Administrativo del Tribunal Supremo."
+   ],
+   "e": "Art. 71.3 CE."
+  },
+  {
+   "q": "Conforme al artículo 71.2 de la Constitución, durante el período de su mandato los Diputados y Senadores:",
+   "o": [
+    "Gozarán de inmunidad y solo podrán ser detenidos en caso de flagrante delito.",
+    "Gozarán de inviolabilidad y nunca podrán ser detenidos.",
+    "Solo podrán ser detenidos con autorización del Tribunal Supremo.",
+    "Gozarán de inmunidad salvo en los delitos contra la seguridad del Estado."
+   ],
+   "e": "Art. 71.2 CE: no pueden ser inculpados ni procesados sin la previa autorización de la Cámara respectiva (suplicatorio)."
+  },
+  {
+   "q": "La inviolabilidad de los Diputados y Senadores reconocida en el artículo 71.1 de la Constitución se refiere a:",
+   "o": [
+    "Las opiniones manifestadas en el ejercicio de sus funciones.",
+    "La imposibilidad de ser detenidos salvo en flagrante delito.",
+    "La necesidad de autorización de la Cámara para ser procesados.",
+    "La exención del pago de impuestos sobre su asignación."
+   ],
+   "e": "Art. 71.1 CE. Las otras dos primeras opciones describen la inmunidad (art. 71.2)."
+  },
+  {
+   "q": "Según el artículo 72.1 de la Constitución, la aprobación de los Reglamentos de cada Cámara requiere:",
+   "o": [
+    "La mayoría absoluta en una votación final sobre su totalidad.",
+    "La mayoría de tres quintos de los miembros de la Cámara.",
+    "La mayoría simple de los miembros presentes.",
+    "La mayoría absoluta de ambas Cámaras en sesión conjunta."
+   ],
+   "e": "Art. 72.1 CE."
+  },
+  {
+   "q": "Las sesiones conjuntas de ambas Cámaras, según el artículo 72.2 de la Constitución, serán presididas por:",
+   "o": [
+    "El Presidente del Congreso.",
+    "El Presidente del Senado.",
+    "El Presidente del Gobierno.",
+    "El Presidente de la Cámara que haya convocado la sesión."
+   ],
+   "e": "Art. 72.2 CE: se rigen por un Reglamento de las Cortes Generales aprobado por mayoría absoluta de cada Cámara."
+  },
+  {
+   "q": "Según el artículo 73.1 de la Constitución, las Cámaras se reunirán anualmente en dos períodos ordinarios de sesiones:",
+   "o": [
+    "El primero, de septiembre a diciembre, y el segundo, de febrero a junio.",
+    "El primero, de enero a junio, y el segundo, de septiembre a diciembre.",
+    "El primero, de octubre a diciembre, y el segundo, de febrero a julio.",
+    "El primero, de septiembre a enero, y el segundo, de marzo a junio."
+   ],
+   "e": "Art. 73.1 CE."
+  },
+  {
+   "q": "¿Quién NO puede solicitar la reunión de las Cámaras en sesiones extraordinarias según el artículo 73.2 de la Constitución?",
+   "o": [
+    "El Presidente del Congreso por propia iniciativa.",
+    "El Gobierno.",
+    "La Diputación Permanente.",
+    "La mayoría absoluta de los miembros de cualquiera de las Cámaras."
+   ],
+   "e": "Art. 73.2 CE: Gobierno, Diputación Permanente o mayoría absoluta de los miembros de cualquiera de las Cámaras."
+  },
+  {
+   "q": "Según el artículo 75.3 de la Constitución, ¿cuál de las siguientes materias SÍ puede delegarse en las Comisiones Legislativas Permanentes?",
+   "o": [
+    "La aprobación de una ley ordinaria sobre contratos del sector público.",
+    "La reforma constitucional por el procedimiento ordinario del artículo 167.",
+    "Las cuestiones internacionales.",
+    "Los Presupuestos Generales del Estado y sus modificaciones posteriores."
+   ],
+   "e": "Quedan exceptuadas la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos Generales del Estado."
+  },
+  {
+   "q": "De acuerdo con el artículo 76 de la Constitución, las conclusiones de las comisiones de investigación:",
+   "o": [
+    "No serán vinculantes para los Tribunales ni afectarán a las resoluciones judiciales.",
+    "Serán vinculantes para los Tribunales en lo que se refiera a los hechos investigados.",
+    "Deberán ser ratificadas por el Pleno del Tribunal Supremo para tener efectos.",
+    "Sustituyen a la instrucción judicial en los asuntos de interés público."
+   ],
+   "e": "Art. 76.1 CE: el resultado puede comunicarse al Ministerio Fiscal para el ejercicio de las acciones oportunas."
+  },
+  {
+   "q": "Según el artículo 78 de la Constitución, la Diputación Permanente de cada Cámara estará compuesta por:",
+   "o": [
+    "Un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.",
+    "Veintiún miembros exactamente, elegidos por el Pleno de cada Cámara por mayoría absoluta entre sus Diputados o Senadores.",
+    "Un mínimo de treinta miembros, uno por cada grupo parlamentario.",
+    "Los miembros de la Mesa y los portavoces de los grupos parlamentarios."
+   ],
+   "e": "Art. 78.1 CE. La preside el Presidente de la Cámara respectiva."
+  },
+  {
+   "q": "Según el artículo 79 de la Constitución, el voto de Senadores y Diputados es:",
+   "o": [
+    "Personal e indelegable.",
+    "Personal, pero delegable en el portavoz de su grupo.",
+    "Delegable en otro miembro de la Cámara en caso de enfermedad.",
+    "Secreto en todo caso."
+   ],
+   "e": "Art. 79.3 CE. Los acuerdos exigen la asistencia de la mayoría de los miembros y la mayoría de los presentes, salvo mayorías especiales (art. 79.1 y 2)."
+  },
+  {
+   "q": "Según el artículo 81.2 de la Constitución, la aprobación, modificación o derogación de las leyes orgánicas exigirá:",
+   "o": [
+    "Mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto.",
+    "Mayoría absoluta del Congreso y del Senado en sesión conjunta, en una votación final sobre el conjunto.",
+    "Mayoría de tres quintos del Congreso en una votación final.",
+    "Mayoría simple del Congreso y mayoría absoluta del Senado."
+   ],
+   "e": "Art. 81.2 CE."
+  },
+  {
+   "q": "Según el artículo 82.2 de la Constitución, la delegación legislativa para la formación de textos articulados deberá otorgarse mediante:",
+   "o": [
+    "Una ley de bases.",
+    "Una ley ordinaria.",
+    "Una ley orgánica.",
+    "Un acuerdo del Pleno del Congreso."
+   ],
+   "e": "Art. 82.2 CE: ley de bases para textos articulados y ley ordinaria para refundir varios textos legales en uno solo."
+  },
+  {
+   "q": "Las disposiciones del Gobierno que contengan legislación delegada recibirán, según el artículo 85 de la Constitución, el título de:",
+   "o": [
+    "Decretos Legislativos.",
+    "Decretos-leyes.",
+    "Reales Decretos.",
+    "Leyes delegadas del Gobierno."
+   ],
+   "e": "Art. 85 CE."
+  },
+  {
+   "q": "Según el artículo 82.3 de la Constitución, la delegación legislativa:",
+   "o": [
+    "Se otorgará al Gobierno de forma expresa para materia concreta y con fijación del plazo para su ejercicio.",
+    "Podrá otorgarse por tiempo indeterminado si así lo acuerda el Congreso.",
+    "Podrá ser subdelegada por el Gobierno en los Ministros competentes.",
+    "Se entenderá concedida de forma tácita si el Congreso no se opone expresamente en el plazo de treinta días hábiles."
+   ],
+   "e": "Art. 82.3 CE: no puede entenderse concedida de modo implícito ni por tiempo indeterminado, ni subdelegarse en autoridades distintas del Gobierno."
+  },
+  {
+   "q": "Conforme al artículo 86 de la Constitución, los decretos-leyes deberán ser sometidos a debate y votación de totalidad del Congreso en el plazo de:",
+   "o": [
+    "Los treinta días siguientes a su promulgación.",
+    "Los quince días siguientes a su promulgación.",
+    "Los dos meses siguientes a su publicación.",
+    "Los treinta días siguientes a su aprobación por el Consejo de Ministros."
+   ],
+   "e": "Art. 86.2 CE: el Congreso se pronuncia sobre su convalidación o derogación en 30 días."
+  },
+  {
+   "q": "¿Cuál de las siguientes materias NO puede ser regulada mediante decreto-ley según el artículo 86.1 de la Constitución?",
+   "o": [
+    "El derecho electoral general.",
+    "La creación de un organismo autónomo.",
+    "La concesión de un crédito extraordinario.",
+    "Las medidas urgentes en materia de vivienda."
+   ],
+   "e": "Los decretos-leyes no pueden afectar a las instituciones básicas del Estado, a los derechos, deberes y libertades del Título I, al régimen de las CCAA ni al derecho electoral general."
+  },
+  {
+   "q": "Según el artículo 87.3 de la Constitución, la iniciativa legislativa popular exige la presentación de:",
+   "o": [
+    "No menos de 500.000 firmas acreditadas.",
+    "No menos de 750.000 firmas acreditadas.",
+    "No menos de 300.000 firmas acreditadas.",
+    "No menos de 1.000.000 de firmas acreditadas."
+   ],
+   "e": "Art. 87.3 CE y LO 3/1984."
+  },
+  {
+   "q": "¿En cuál de las siguientes materias procede la iniciativa legislativa popular?",
+   "o": [
+    "Protección del medio ambiente.",
+    "Materias propias de ley orgánica.",
+    "Materias tributarias.",
+    "Prerrogativa de gracia."
+   ],
+   "e": "Art. 87.3 CE: no procede en materias de ley orgánica, tributarias, de carácter internacional ni en la prerrogativa de gracia."
+  },
+  {
+   "q": "Según el artículo 87.2 de la Constitución, las Asambleas de las Comunidades Autónomas podrán remitir a la Mesa del Congreso una proposición de ley, delegando ante dicha Cámara:",
+   "o": [
+    "Un máximo de tres miembros de la Asamblea encargados de su defensa.",
+    "Un máximo de cinco miembros de la Asamblea encargados de su defensa.",
+    "Al Presidente de la Comunidad Autónoma para su defensa.",
+    "A los Senadores designados por la Comunidad Autónoma."
+   ],
+   "e": "Art. 87.2 CE."
+  },
+  {
+   "q": "Según el artículo 90.2 de la Constitución, el Senado, en el plazo de dos meses desde la recepción del texto, puede oponer su veto:",
+   "o": [
+    "Por mayoría absoluta, o introducir enmiendas por mayoría simple.",
+    "Por mayoría simple, o introducir enmiendas por mayoría absoluta.",
+    "Por mayoría de tres quintos, o introducir enmiendas por mayoría absoluta.",
+    "Por mayoría absoluta, o introducir enmiendas por mayoría de tres quintos."
+   ],
+   "e": "Art. 90.2 CE."
+  },
+  {
+   "q": "Si el Senado ha opuesto su veto a un proyecto de ley, el Congreso podrá levantarlo según el artículo 90.2 de la Constitución:",
+   "o": [
+    "Ratificando por mayoría absoluta el texto inicial o, pasados dos meses desde la interposición, por mayoría simple.",
+    "Ratificando por mayoría de tres quintos el texto inicial, en cualquier momento y sin necesidad de esperar plazo alguno.",
+    "Solo por mayoría absoluta, una vez transcurridos dos meses desde la interposición del veto, y nunca por mayoría simple.",
+    "Por mayoría simple de forma inmediata, sin necesidad de esperar plazo alguno."
+   ],
+   "e": "Art. 90.2 CE."
+  },
+  {
+   "q": "En los proyectos declarados urgentes por el Gobierno o por el Congreso, el plazo de dos meses del Senado para vetar o enmendar se reduce a:",
+   "o": [
+    "Veinte días naturales.",
+    "Quince días hábiles.",
+    "Un mes.",
+    "Diez días naturales."
+   ],
+   "e": "Art. 90.3 CE."
+  },
+  {
+   "q": "Según el artículo 91 de la Constitución, el Rey sancionará las leyes aprobadas por las Cortes Generales en el plazo de:",
+   "o": [
+    "Quince días, y las promulgará y ordenará su inmediata publicación.",
+    "Treinta días, y las promulgará y ordenará su inmediata publicación.",
+    "Diez días, previa deliberación del Consejo de Ministros.",
+    "Un mes, previo informe del Consejo de Estado."
+   ],
+   "e": "Art. 91 CE."
+  },
+  {
+   "q": "Según el artículo 92 de la Constitución, el referéndum consultivo sobre decisiones políticas de especial trascendencia será convocado por:",
+   "o": [
+    "El Rey, mediante propuesta del Presidente del Gobierno, previamente autorizada por el Congreso de los Diputados.",
+    "El Presidente del Gobierno, previa autorización de las Cortes Generales en sesión conjunta.",
+    "El Rey, a propuesta del Presidente del Congreso, previa deliberación del Consejo de Ministros.",
+    "El Congreso de los Diputados por mayoría absoluta, a propuesta del Gobierno y previo dictamen del Consejo de Estado."
+   ],
+   "e": "Art. 92.2 CE. Las modalidades se regulan en la LO 2/1980."
+  },
+  {
+   "q": "La celebración de tratados por los que se atribuya a una organización internacional el ejercicio de competencias derivadas de la Constitución se autorizará, según el artículo 93, mediante:",
+   "o": [
+    "Ley orgánica.",
+    "Ley ordinaria.",
+    "Acuerdo de las Cortes Generales por mayoría simple.",
+    "Referéndum consultivo."
+   ],
+   "e": "Art. 93 CE. Fue la vía para la adhesión de España a las Comunidades Europeas."
+  },
+  {
+   "q": "¿Cuál de los siguientes tratados NO requiere la previa autorización de las Cortes Generales según el artículo 94.1 de la Constitución?",
+   "o": [
+    "Un tratado de cooperación técnica que no implique obligaciones financieras ni modificación de leyes.",
+    "Un tratado de carácter militar.",
+    "Un tratado que afecte a los derechos y deberes fundamentales establecidos en el Título I de la Constitución.",
+    "Un tratado que implique obligaciones financieras para la Hacienda Pública."
+   ],
+   "e": "Para los demás tratados, el Congreso y el Senado son inmediatamente informados de su conclusión (art. 94.2)."
+  },
+  {
+   "q": "Según el artículo 95 de la Constitución, la celebración de un tratado internacional que contenga estipulaciones contrarias a la Constitución:",
+   "o": [
+    "Exigirá la previa revisión constitucional.",
+    "Exigirá su aprobación por ley orgánica.",
+    "Exigirá un dictamen favorable del Consejo de Estado.",
+    "Estará prohibida en todo caso."
+   ],
+   "e": "Art. 95.1 CE. El Gobierno o cualquiera de las Cámaras puede requerir al TC para que declare si existe contradicción (art. 95.2)."
+  },
+  {
+   "q": "Según el artículo 159.1 de la Constitución, el Tribunal Constitucional se compone de:",
+   "o": [
+    "Doce miembros nombrados por el Rey.",
+    "Doce miembros nombrados por las Cortes Generales.",
+    "Diez miembros nombrados por el Rey.",
+    "Quince miembros nombrados por el Rey."
+   ],
+   "e": "Art. 159.1 CE: 4 a propuesta del Congreso, 4 del Senado, 2 del Gobierno y 2 del CGPJ."
+  },
+  {
+   "q": "¿Cuántos miembros del Tribunal Constitucional se nombran a propuesta del Consejo General del Poder Judicial?",
+   "o": [
+    "Dos.",
+    "Cuatro.",
+    "Tres.",
+    "Uno."
+   ],
+   "e": "Art. 159.1 CE: dos a propuesta del Gobierno y dos del CGPJ."
+  },
+  {
+   "q": "Los miembros del Tribunal Constitucional propuestos por el Congreso y por el Senado deben contar con el respaldo de una mayoría de:",
+   "o": [
+    "Tres quintos de sus miembros.",
+    "Dos tercios de sus miembros.",
+    "La mayoría absoluta de sus miembros.",
+    "Tres quintos en el Congreso y mayoría absoluta en el Senado."
+   ],
+   "e": "Art. 159.1 CE. Los del Senado se eligen entre los candidatos presentados por las Asambleas autonómicas (art. 16 LOTC)."
+  },
+  {
+   "q": "Según el artículo 159.2 de la Constitución, los miembros del Tribunal Constitucional deberán ser juristas de reconocida competencia con más de:",
+   "o": [
+    "Quince años de ejercicio profesional.",
+    "Diez años de ejercicio profesional.",
+    "Veinte años de ejercicio profesional.",
+    "Doce años de ejercicio profesional."
+   ],
+   "e": "Art. 159.2 CE: magistrados, fiscales, profesores de universidad, funcionarios públicos y abogados."
+  },
+  {
+   "q": "Según el artículo 159.3 de la Constitución, los miembros del Tribunal Constitucional serán designados por un período de:",
+   "o": [
+    "Nueve años y se renovarán por terceras partes cada tres.",
+    "Doce años y se renovarán por mitades cada seis.",
+    "Seis años y se renovarán por mitades cada tres.",
+    "Nueve años y se renovarán en su totalidad al término del mandato."
+   ],
+   "e": "Art. 159.3 CE."
+  },
+  {
+   "q": "El Presidente del Tribunal Constitucional, según el artículo 160 de la Constitución, será nombrado:",
+   "o": [
+    "Por el Rey entre sus miembros, a propuesta del mismo Tribunal en pleno, por un período de tres años.",
+    "Por el Rey entre sus miembros, a propuesta del Gobierno y previa audiencia del Pleno, por un período de nueve años.",
+    "Por las Cortes Generales entre sus miembros, por un período de tres años.",
+    "Por el Pleno del Tribunal entre sus miembros, por un período de cuatro años."
+   ],
+   "e": "Art. 160 CE."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una competencia del Tribunal Constitucional según el artículo 161 de la Constitución?",
+   "o": [
+    "Conocer de los recursos contra los reglamentos del Gobierno por infracción de la ley.",
+    "Conocer del recurso de inconstitucionalidad contra leyes y disposiciones normativas con fuerza de ley.",
+    "Conocer del recurso de amparo por violación de derechos y libertades.",
+    "Conocer de los conflictos de competencia entre el Estado y las Comunidades Autónomas."
+   ],
+   "e": "El control de la legalidad de los reglamentos corresponde a los tribunales ordinarios, en la jurisdicción contencioso-administrativa (art. 106 CE)."
+  },
+  {
+   "q": "Según el artículo 161.2 de la Constitución, cuando el Gobierno impugne ante el Tribunal Constitucional las disposiciones y resoluciones de los órganos de las Comunidades Autónomas:",
+   "o": [
+    "Se suspenderá la disposición recurrida, y el Tribunal deberá ratificar o levantar la suspensión en un plazo no superior a cinco meses.",
+    "No se producirá la suspensión de la disposición salvo que el Tribunal la acuerde expresamente en un plazo no superior a cinco meses.",
+    "Se suspenderá la disposición recurrida, y el Senado deberá ratificar o levantar la suspensión por mayoría absoluta en el plazo de un mes.",
+    "Se suspenderá la disposición recurrida durante tres meses, transcurridos los cuales la suspensión se levanta de forma automática."
+   ],
+   "e": "Art. 161.2 CE."
+  },
+  {
+   "q": "¿Quién NO está legitimado para interponer el recurso de inconstitucionalidad según el artículo 162.1.a) de la Constitución?",
+   "o": [
+    "El Fiscal General del Estado.",
+    "El Presidente del Gobierno.",
+    "El Defensor del Pueblo.",
+    "Cincuenta Senadores."
+   ],
+   "e": "Legitimados: Presidente del Gobierno, Defensor del Pueblo, 50 Diputados, 50 Senadores y los órganos colegiados ejecutivos y, en su caso, las Asambleas de las CCAA. El Ministerio Fiscal sí está legitimado para el amparo."
+  },
+  {
+   "q": "Según el artículo 162.1.b) de la Constitución, están legitimados para interponer el recurso de amparo:",
+   "o": [
+    "Toda persona natural o jurídica que invoque un interés legítimo, así como el Defensor del Pueblo y el Ministerio Fiscal.",
+    "Solo las personas físicas españolas que sean titulares del derecho fundamental vulnerado, así como el Ministerio Fiscal.",
+    "Toda persona natural o jurídica que invoque un interés legítimo, así como cincuenta Diputados o cincuenta Senadores.",
+    "Toda persona natural o jurídica, siempre que actúe representada por el Defensor del Pueblo."
+   ],
+   "e": "Art. 162.1.b) CE."
+  },
+  {
+   "q": "El plazo para interponer el recurso de inconstitucionalidad, según la Ley Orgánica 2/1979, del Tribunal Constitucional, es de:",
+   "o": [
+    "Tres meses a partir de la publicación de la ley, disposición o acto con fuerza de ley.",
+    "Dos meses a partir de la publicación de la ley, disposición o acto con fuerza de ley.",
+    "Un mes a partir de la entrada en vigor de la ley impugnada.",
+    "Seis meses a partir de la publicación de la ley, disposición o acto con fuerza de ley."
+   ],
+   "e": "Art. 33.1 LOTC. Puede ampliarse a nueve meses en determinados conflictos entre el Estado y las CCAA (art. 33.2)."
+  },
+  {
+   "q": "La cuestión de inconstitucionalidad del artículo 163 de la Constitución la plantea:",
+   "o": [
+    "Un órgano judicial que considere que una norma con rango de ley aplicable al caso puede ser contraria a la Constitución.",
+    "Cualquier ciudadano afectado por la aplicación de una ley que considere contraria a sus derechos constitucionales.",
+    "El Defensor del Pueblo cuando reciba quejas sobre una norma con rango de ley.",
+    "El Gobierno respecto de las leyes aprobadas por las Asambleas legislativas de las Comunidades Autónomas."
+   ],
+   "e": "Art. 163 CE: en ningún caso tiene efectos suspensivos."
+  },
+  {
+   "q": "Según el artículo 164.1 de la Constitución, las sentencias del Tribunal Constitucional:",
+   "o": [
+    "Tienen el valor de cosa juzgada a partir del día siguiente de su publicación y no cabe recurso alguno contra ellas.",
+    "Tienen el valor de cosa juzgada desde su notificación a las partes y cabe recurso de súplica ante el Pleno.",
+    "Tienen el valor de cosa juzgada a partir de su publicación, y cabe recurso ante el Tribunal Supremo.",
+    "Solo producen efectos entre las partes, salvo que el Congreso acuerde su publicación."
+   ],
+   "e": "Art. 164.1 CE: se publican en el BOE con los votos particulares, si los hay."
+  },
+  {
+   "q": "¿Qué ley orgánica regula el funcionamiento del Tribunal Constitucional?",
+   "o": [
+    "La Ley Orgánica 2/1979, de 3 de octubre.",
+    "La Ley Orgánica 3/1981, de 6 de abril.",
+    "La Ley Orgánica 6/1985, de 1 de julio.",
+    "La Ley Orgánica 5/1985, de 19 de junio."
+   ],
+   "e": "LOTC. La LO 3/1981 es la del Defensor del Pueblo, la LO 6/1985 la del Poder Judicial y la LO 5/1985 la del Régimen Electoral General."
+  },
+  {
+   "q": "Según el artículo 54 de la Constitución, el Defensor del Pueblo es:",
+   "o": [
+    "Alto comisionado de las Cortes Generales, designado por estas para la defensa de los derechos comprendidos en el Título I.",
+    "Alto comisionado del Gobierno, designado por el Consejo de Ministros para la defensa de los derechos del Título I.",
+    "Órgano consultivo de las Cortes Generales en materia de derechos y libertades fundamentales.",
+    "Alto comisionado del Congreso, designado para supervisar exclusivamente la actuación de la Administración del Estado."
+   ],
+   "e": "Art. 54 CE: puede supervisar la actividad de la Administración y dar cuenta a las Cortes Generales."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/1981, el Defensor del Pueblo será elegido por un período de:",
+   "o": [
+    "Cinco años.",
+    "Cuatro años.",
+    "Seis años.",
+    "Nueve años."
+   ],
+   "e": "Art. 2 LO 3/1981: cinco años."
+  },
+  {
+   "q": "Para la designación del Defensor del Pueblo, la Ley Orgánica 3/1981 exige:",
+   "o": [
+    "Una mayoría de tres quintos del Congreso y, en los veinte días siguientes, la ratificación por la misma mayoría del Senado.",
+    "Una mayoría absoluta del Congreso y, en el mes siguiente, la ratificación por mayoría simple del Senado de la propuesta.",
+    "Una mayoría de dos tercios de las Cortes Generales reunidas en sesión conjunta.",
+    "Una mayoría de tres quintos del Senado y, en los veinte días siguientes, la ratificación por mayoría absoluta del Congreso."
+   ],
+   "e": "Art. 2.4 LO 3/1981. Si no se alcanzan esas mayorías, en una segunda votación basta la mayoría absoluta del Senado con tres quintos del Congreso."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/1981, el plazo máximo para presentar una queja ante el Defensor del Pueblo es de:",
+   "o": [
+    "Un año contado a partir del momento en que se tuvo conocimiento de los hechos.",
+    "Seis meses contados a partir del momento en que se produjeron los hechos.",
+    "Tres meses contados desde la notificación del acto administrativo.",
+    "Dos años contados a partir del momento en que se produjeron los hechos."
+   ],
+   "e": "Art. 15.1 LO 3/1981. La tramitación es gratuita y no requiere abogado ni procurador."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre el Defensor del Pueblo es INCORRECTA?",
+   "o": [
+    "Puede anular o modificar los actos administrativos contrarios a derecho.",
+    "Está legitimado para interponer el recurso de inconstitucionalidad.",
+    "Está legitimado para interponer el recurso de amparo.",
+    "Da cuenta anualmente de su gestión a las Cortes Generales."
+   ],
+   "e": "El Defensor no anula ni modifica actos: formula advertencias, recomendaciones, recordatorios y sugerencias (art. 30 LO 3/1981)."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/1981, el Defensor del Pueblo NO entrará en el examen individual de aquellas quejas:",
+   "o": [
+    "Sobre las que esté pendiente resolución judicial.",
+    "Que se refieran a la actuación de la Administración General del Estado.",
+    "Que hayan sido presentadas por personas extranjeras.",
+    "Que se refieran a la actuación de las Comunidades Autónomas."
+   ],
+   "e": "Art. 17.2 LO 3/1981. Pueden presentar quejas todas las personas, sin restricción por nacionalidad, residencia o edad (art. 10)."
+  },
+  {
+   "q": "El Defensor del Pueblo estará auxiliado, según la Ley Orgánica 3/1981, por:",
+   "o": [
+    "Un Adjunto Primero y un Adjunto Segundo.",
+    "Un Vicedefensor nombrado por el Gobierno.",
+    "Tres Adjuntos, uno por cada área de actuación.",
+    "Un Adjunto designado por cada Comunidad Autónoma."
+   ],
+   "e": "Art. 8 LO 3/1981: los Adjuntos los nombra el Defensor, previa conformidad de las Cortes."
+  },
+  {
+   "q": "Desde la Ley Orgánica 1/2009, el Defensor del Pueblo ejerce además las funciones de:",
+   "o": [
+    "Mecanismo Nacional de Prevención de la Tortura.",
+    "Autoridad Independiente para la Igualdad de Trato.",
+    "Autoridad de control en materia de protección de datos.",
+    "Consejo de Transparencia y Buen Gobierno."
+   ],
+   "e": "Disposición final única de la LO 1/2009, que añadió la disposición adicional quinta a la LO 3/1981."
+  }
+ ]
+}

@@ -304,10 +304,10 @@
   {
    "q": "¿Cuál de los siguientes derechos NO está incluido en la Sección 1.ª del Capítulo II del Título I de la Constitución?",
    "o": [
-    "El derecho a la negociación colectiva laboral.",
+    "El derecho a la negociación colectiva.",
     "El derecho de huelga.",
     "El derecho de petición.",
-    "El derecho a sindicarse libremente."
+    "El derecho a sindicarse libremente y a fundar sindicatos."
    ],
    "e": "La negociación colectiva es el art. 37.1, en la Sección 2.ª. Sindicación y huelga (art. 28) y petición (art. 29) están en la Sección 1.ª."
   },
@@ -315,8 +315,8 @@
    "q": "Según el artículo 15 de la Constitución Española de 1978, queda abolida la pena de muerte:",
    "o": [
     "Salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.",
-    "Sin excepción alguna.",
-    "Salvo en los supuestos de terrorismo previstos en el artículo 55.2.",
+    "Sin excepción alguna, tras la reforma de la Ley Orgánica 11/1995.",
+    "Salvo en los supuestos de terrorismo previstos en el artículo 55.2 de la Constitución.",
     "Salvo durante la vigencia del estado de sitio."
    ],
    "e": "Art. 15 CE. La LO 11/1995 la suprimió también en tiempo de guerra, pero la excepción sigue en el texto constitucional."
@@ -385,9 +385,9 @@
    "q": "De acuerdo con el artículo 21 de la Constitución, el ejercicio del derecho de reunión pacífica y sin armas:",
    "o": [
     "No necesitará autorización previa, y en lugares de tránsito público se dará comunicación previa a la autoridad.",
-    "Necesitará autorización previa de la autoridad cuando se celebre en lugares de tránsito público.",
+    "Necesitará autorización previa de la autoridad gubernativa cuando se celebre en lugares de tránsito público.",
     "Necesitará autorización previa de la autoridad en todo caso.",
-    "No necesitará autorización ni comunicación previa en ningún caso."
+    "No necesitará autorización ni comunicación previa en ningún caso, aunque se celebre en la vía pública."
    ],
    "e": "Art. 21 CE: sin autorización previa; en lugares de tránsito público y manifestaciones, comunicación previa. La autoridad solo puede prohibirlas por razones fundadas de alteración del orden público."
   },
@@ -405,7 +405,7 @@
    "q": "Conforme al artículo 25.3 de la Constitución, la Administración civil:",
    "o": [
     "No podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
-    "Solo podrá imponer sanciones privativas de libertad previa autorización judicial.",
+    "Solo podrá imponer sanciones privativas de libertad cuando cuente con la previa autorización judicial.",
     "Podrá imponer sanciones privativas de libertad de hasta setenta y dos horas.",
     "No podrá imponer sanciones económicas sin previa audiencia del interesado."
    ],
@@ -434,9 +434,9 @@
   {
    "q": "En el artículo 28.1 de la Constitución, la ley podrá limitar o exceptuar el ejercicio del derecho de sindicación a:",
    "o": [
-    "Las Fuerzas o Institutos armados o a los demás Cuerpos sometidos a disciplina militar.",
+    "Las Fuerzas o Institutos armados y los demás Cuerpos sometidos a disciplina militar.",
     "Todos los funcionarios públicos.",
-    "Los jueces, magistrados y fiscales, exclusivamente.",
+    "Los jueces, magistrados y fiscales en activo, exclusivamente, y al personal de la Administración de Justicia.",
     "El personal laboral de las Administraciones públicas."
    ],
    "e": "Art. 28.1 CE. El art. 127.1 prohíbe además a jueces, magistrados y fiscales en activo pertenecer a sindicatos."
@@ -446,8 +446,8 @@
    "o": [
     "El derecho a la libre elección de profesión u oficio.",
     "El derecho a la libertad de cátedra.",
-    "El derecho a la tutela judicial efectiva.",
-    "El derecho de asociación."
+    "El derecho a obtener la tutela efectiva de jueces y tribunales.",
+    "El derecho de asociación con fines lícitos."
    ],
    "e": "Art. 35 CE, Sección 2.ª. La libertad de cátedra (20.1 c), la tutela judicial (24) y la asociación (22) son de la Sección 1.ª."
   },
@@ -536,7 +536,7 @@
    "o": [
     "La suficiencia económica mediante pensiones adecuadas y periódicamente actualizadas.",
     "Una pensión pública mínima equivalente al salario mínimo interprofesional.",
-    "El acceso gratuito a los servicios sociales y sanitarios.",
+    "El acceso gratuito y preferente a los servicios sociales, sanitarios y residenciales públicos.",
     "Una pensión vitalicia financiada exclusivamente por el Estado."
    ],
    "e": "Art. 50 CE."
@@ -585,9 +585,9 @@
    "q": "¿Cuál de los siguientes derechos puede ser objeto de recurso de amparo ante el Tribunal Constitucional?",
    "o": [
     "La libertad ideológica, religiosa y de culto.",
-    "El derecho a la propiedad privada.",
+    "El derecho a la propiedad privada y a la herencia.",
     "El derecho a la protección de la salud.",
-    "El derecho a la libertad de empresa."
+    "El derecho a la libertad de empresa en la economía de mercado."
    ],
    "e": "El art. 16 está en la Sección 1.ª. Propiedad (33) y libertad de empresa (38) son de la Sección 2.ª y la salud (43), principio rector."
   },
@@ -615,7 +615,7 @@
    "q": "Según el artículo 55.1 de la Constitución, ¿cuál de los siguientes derechos podrá ser suspendido cuando se acuerde la declaración del estado de excepción o de sitio?",
    "o": [
     "La libertad de circulación por el territorio nacional.",
-    "El derecho a la vida y a la integridad física.",
+    "El derecho a la vida y a la integridad física y moral.",
     "El derecho a la tutela judicial efectiva.",
     "La libertad ideológica, religiosa y de culto."
    ],
@@ -716,7 +716,7 @@
    "o": [
     "Los ciudadanos mediante iniciativa legislativa popular.",
     "El Gobierno.",
-    "El Congreso de los Diputados.",
+    "El Congreso de los Diputados o el Senado.",
     "Las Asambleas de las Comunidades Autónomas."
    ],
    "e": "El art. 166 remite solo a los apartados 1 y 2 del art. 87, no al apartado 3 (iniciativa popular)."
@@ -755,9 +755,9 @@
    "q": "Conforme al artículo 169 de la Constitución, NO podrá iniciarse la reforma constitucional:",
    "o": [
     "En tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116.",
-    "Durante el primer año de cada legislatura.",
+    "Durante el primer año de cada legislatura, salvo acuerdo unánime de ambas Cámaras.",
     "Cuando el Gobierno esté en funciones.",
-    "Mientras esté pendiente una moción de censura."
+    "Mientras esté pendiente de votación una moción de censura contra el Gobierno."
    ],
    "e": "Art. 169 CE."
   },
@@ -765,9 +765,9 @@
    "q": "Según el artículo 56.1 de la Constitución Española de 1978, el Rey:",
    "o": [
     "Es el Jefe del Estado, símbolo de su unidad y permanencia, y arbitra y modera el funcionamiento regular de las instituciones.",
-    "Es el Jefe del Estado y ejerce la función ejecutiva de acuerdo con la Constitución y las leyes.",
+    "Es el Jefe del Estado y ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes.",
     "Es el Jefe del Estado y dirige la política exterior en nombre de las Cortes Generales.",
-    "Es el Jefe del Estado y del Gobierno, y arbitra el funcionamiento de las instituciones."
+    "Es el Jefe del Estado y del Gobierno, y arbitra y modera el funcionamiento regular de las instituciones."
    ],
    "e": "Art. 56.1 CE. La función ejecutiva y la dirección de la política exterior corresponden al Gobierno (art. 97)."
   },
@@ -825,9 +825,9 @@
    "q": "Según el artículo 57.4 de la Constitución, quedarán excluidas de la sucesión a la Corona por sí y sus descendientes las personas con derecho a la sucesión que:",
    "o": [
     "Contrajeren matrimonio contra la expresa prohibición del Rey y de las Cortes Generales.",
-    "Contrajeren matrimonio sin autorización del Gobierno.",
+    "Contrajeren matrimonio sin la autorización previa del Consejo de Ministros.",
     "Renunciaren a la nacionalidad española de origen.",
-    "Fueren declaradas incapaces por resolución judicial."
+    "Fueren declaradas incapaces para reinar por resolución firme del Tribunal Supremo."
    ],
    "e": "Art. 57.4 CE."
   },

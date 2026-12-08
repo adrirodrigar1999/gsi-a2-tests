@@ -1,0 +1,625 @@
+{
+ "tema": "I.4",
+ "preguntas": [
+  {
+   "q": "Según el artículo 1 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, su objeto es:",
+   "o": [
+    "Ampliar la transparencia de la actividad pública, garantizar el derecho de acceso a la información y fijar las obligaciones de buen gobierno.",
+    "Regular la reutilización de la información del sector público y garantizar el derecho de acceso a los archivos y registros.",
+    "Establecer el régimen de incompatibilidades de los altos cargos y regular el derecho de petición ante las Administraciones públicas.",
+    "Garantizar la protección de los datos personales que obren en poder de las Administraciones públicas."
+   ],
+   "e": "Art. 1 Ley 19/2013. La reutilización se regula en la Ley 37/2007."
+  },
+  {
+   "q": "Según su disposición final novena, el Título II de la Ley 19/2013, relativo al buen gobierno, entró en vigor:",
+   "o": [
+    "Al día siguiente de su publicación en el BOE.",
+    "Al año de su publicación en el BOE.",
+    "A los veinte días de su publicación en el BOE.",
+    "A los dos años de su publicación en el BOE."
+   ],
+   "e": "El Título II entró en vigor el 11-12-2013; el título preliminar y los Títulos I y III, al año. Las CCAA y entidades locales tuvieron hasta dos años para adaptarse."
+  },
+  {
+   "q": "La Ley 19/2013 se estructura en un título preliminar y:",
+   "o": [
+    "Tres títulos: transparencia de la actividad pública, buen gobierno y Consejo de Transparencia y Buen Gobierno.",
+    "Cuatro títulos: publicidad activa, derecho de acceso, buen gobierno y régimen sancionador.",
+    "Dos títulos: transparencia de la actividad pública y buen gobierno.",
+    "Tres títulos: publicidad activa, derecho de acceso a la información pública y reutilización de la información del sector público."
+   ],
+   "e": "Título I (transparencia), Título II (buen gobierno) y Título III (CTBG)."
+  },
+  {
+   "q": "¿Cuál de las siguientes entidades privadas está sujeta a las obligaciones de publicidad activa de la Ley 19/2013 según su artículo 3?",
+   "o": [
+    "La que perciba durante un año ayudas o subvenciones públicas por importe superior a 100.000 euros.",
+    "La que perciba durante un año ayudas o subvenciones públicas por importe superior a 50.000 euros.",
+    "La que perciba ayudas públicas que supongan al menos el 25 % de sus ingresos anuales.",
+    "Cualquier entidad privada que haya recibido alguna subvención pública en los últimos tres años."
+   ],
+   "e": "Art. 3 b): más de 100.000 € al año, o que al menos el 40 % de sus ingresos anuales sean ayudas públicas, con un mínimo de 5.000 €."
+  },
+  {
+   "q": "Según el artículo 3 de la Ley 19/2013, los partidos políticos, las organizaciones sindicales y las organizaciones empresariales:",
+   "o": [
+    "Están sujetos a las disposiciones de publicidad activa en todo caso.",
+    "Están sujetos a publicidad activa solo si reciben más de 100.000 euros en subvenciones.",
+    "Están excluidos del ámbito de aplicación de la ley.",
+    "Están sujetos a todo el Título I, incluido el derecho de acceso."
+   ],
+   "e": "Art. 3 a) Ley 19/2013."
+  },
+  {
+   "q": "Según el artículo 2 de la Ley 19/2013, las sociedades mercantiles están incluidas en el ámbito subjetivo del Título I cuando:",
+   "o": [
+    "El capital social de las entidades del artículo 2 sea, directa o indirectamente, superior al 50 por 100.",
+    "Presten un servicio público o ejerzan potestades administrativas, cualquiera que sea la composición de su capital.",
+    "Reciban más de 100.000 euros anuales de financiación pública.",
+    "El capital público sea al menos del 25 por 100."
+   ],
+   "e": "Art. 2.1 g) Ley 19/2013."
+  },
+  {
+   "q": "Los órganos constitucionales como la Casa de Su Majestad el Rey, el Congreso, el Senado o el Tribunal Constitucional quedan sujetos al Título I de la Ley 19/2013:",
+   "o": [
+    "En relación con sus actividades sujetas a Derecho Administrativo.",
+    "En la totalidad de su actividad.",
+    "Solo en cuanto a las obligaciones de publicidad activa, nunca en cuanto al derecho de acceso.",
+    "En ningún caso, al estar excluidos de la ley."
+   ],
+   "e": "Art. 2.1 f) Ley 19/2013."
+  },
+  {
+   "q": "Según el artículo 5 de la Ley 19/2013, la información sujeta a publicidad activa:",
+   "o": [
+    "Se publicará en las sedes electrónicas o páginas web, de forma clara, estructurada y entendible y preferiblemente reutilizable.",
+    "Se publicará exclusivamente en el Boletín Oficial del Estado y en los diarios oficiales de las Comunidades Autónomas.",
+    "Solo se publicará cuando la soliciten al menos diez personas en el plazo de un año.",
+    "Se publicará en el Portal de la Transparencia tras la autorización expresa del Consejo de Transparencia."
+   ],
+   "e": "Art. 5.4 Ley 19/2013."
+  },
+  {
+   "q": "¿Cuál de las siguientes informaciones forma parte de la «información económica, presupuestaria y estadística» del artículo 8 de la Ley 19/2013?",
+   "o": [
+    "Las retribuciones percibidas anualmente por los altos cargos y máximos responsables de las entidades.",
+    "Las funciones que desarrollan y la normativa que les sea de aplicación.",
+    "Las directrices, instrucciones, acuerdos y circulares que supongan una interpretación del Derecho.",
+    "Los anteproyectos de ley y los proyectos de decretos legislativos."
+   ],
+   "e": "Art. 8.1 f). Las funciones y la normativa son información institucional (art. 6); las directrices y anteproyectos, información de relevancia jurídica (art. 7)."
+  },
+  {
+   "q": "Según el artículo 8.1 a) de la Ley 19/2013, la publicación de los contratos menores:",
+   "o": [
+    "Podrá realizarse trimestralmente.",
+    "Deberá realizarse en el plazo de diez días desde su adjudicación.",
+    "No es obligatoria en ningún caso.",
+    "Deberá realizarse anualmente en el informe de cuentas."
+   ],
+   "e": "Art. 8.1 a) Ley 19/2013."
+  },
+  {
+   "q": "El artículo 6 bis de la Ley 19/2013, añadido por la Ley Orgánica 3/2018, obliga a publicar:",
+   "o": [
+    "El inventario de actividades de tratamiento de datos personales.",
+    "El registro de las solicitudes de acceso a la información pública recibidas.",
+    "La agenda de los altos cargos de la Administración.",
+    "El catálogo de datos abiertos reutilizables."
+   ],
+   "e": "Art. 6 bis Ley 19/2013, en relación con el art. 31 LOPDGDD."
+  },
+  {
+   "q": "Según el artículo 10 de la Ley 19/2013, el Portal de la Transparencia de la Administración General del Estado depende de:",
+   "o": [
+    "El Ministerio de la Presidencia.",
+    "El Consejo de Transparencia y Buen Gobierno.",
+    "El Ministerio de Hacienda.",
+    "La Agencia Española de Protección de Datos."
+   ],
+   "e": "Art. 10.1 Ley 19/2013: incluye también la información cuyo acceso se solicita con mayor frecuencia."
+  },
+  {
+   "q": "Según el artículo 11 de la Ley 19/2013, el Portal de la Transparencia se rige por los principios técnicos de:",
+   "o": [
+    "Accesibilidad, interoperabilidad y reutilización.",
+    "Accesibilidad, gratuidad y neutralidad tecnológica.",
+    "Seguridad, integridad y disponibilidad.",
+    "Publicidad, veracidad y actualización."
+   ],
+   "e": "Art. 11 Ley 19/2013: la interoperabilidad conforme al ENI y la reutilización conforme a la Ley 37/2007."
+  },
+  {
+   "q": "Según el artículo 12 de la Ley 19/2013, el derecho de acceso a la información pública corresponde a:",
+   "o": [
+    "Todas las personas, en los términos previstos en el artículo 105.b) de la Constitución.",
+    "Los ciudadanos españoles y los extranjeros con residencia legal en España.",
+    "Los interesados en un procedimiento administrativo en curso.",
+    "Las personas que acrediten un interés legítimo y directo en la información solicitada."
+   ],
+   "e": "Art. 12 Ley 19/2013."
+  },
+  {
+   "q": "Según el artículo 13 de la Ley 19/2013, se entiende por información pública:",
+   "o": [
+    "Los contenidos o documentos, cualquiera que sea su formato, en poder de los sujetos obligados y elaborados o adquiridos en el ejercicio de sus funciones.",
+    "Los documentos que formen parte de un expediente administrativo ya terminado y archivado en el archivo electrónico único de cada Administración.",
+    "Los contenidos publicados en el Portal de la Transparencia y en las sedes electrónicas de las Administraciones, cualquiera que sea su formato.",
+    "Los documentos elaborados por los sujetos obligados, con exclusión de los adquiridos de terceros."
+   ],
+   "e": "Art. 13 Ley 19/2013."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los límites al derecho de acceso del artículo 14 de la Ley 19/2013?",
+   "o": [
+    "La información que requiera una acción previa de reelaboración.",
+    "La igualdad de las partes en los procesos judiciales y la tutela judicial efectiva.",
+    "Los intereses económicos y comerciales.",
+    "La protección del medio ambiente."
+   ],
+   "e": "La reelaboración es una causa de inadmisión (art. 18.1 c), no un límite del art. 14."
+  },
+  {
+   "q": "¿Cuántos límites al derecho de acceso enumera el artículo 14.1 de la Ley 19/2013?",
+   "o": [
+    "Doce.",
+    "Diez.",
+    "Quince.",
+    "Ocho."
+   ],
+   "e": "Son doce, a los que se suma la protección de datos personales del art. 15."
+  },
+  {
+   "q": "Según el artículo 14.2 de la Ley 19/2013, la aplicación de los límites al derecho de acceso:",
+   "o": [
+    "Será justificada y proporcionada a su objeto y finalidad, atendiendo a las circunstancias del caso concreto.",
+    "Será automática siempre que la información solicitada se refiera a alguna de las materias del artículo 14.1.",
+    "Requerirá en todo caso el informe previo del Consejo de Transparencia y Buen Gobierno.",
+    "Solo procederá cuando lo solicite expresamente un tercero afectado."
+   ],
+   "e": "Art. 14.2: especialmente a la posible concurrencia de un interés público o privado superior que justifique el acceso."
+  },
+  {
+   "q": "Según el artículo 15.2 de la Ley 19/2013, con carácter general se concederá el acceso a la información que contenga:",
+   "o": [
+    "Datos meramente identificativos relacionados con la organización, funcionamiento o actividad pública del órgano.",
+    "Datos relativos a la salud de los empleados públicos.",
+    "Datos que revelen la ideología o la afiliación sindical del afectado, aunque este no haya prestado su consentimiento.",
+    "Datos relativos a infracciones administrativas que no conlleven amonestación pública."
+   ],
+   "e": "Art. 15.2, salvo que en el caso concreto prevalezca la protección de datos u otros derechos."
+  },
+  {
+   "q": "Según el artículo 15.1 de la Ley 19/2013, si la información contiene datos que revelen la ideología, afiliación sindical, religión o creencias, el acceso solo se autorizará:",
+   "o": [
+    "Con el consentimiento expreso y por escrito del afectado, salvo que este hubiese hecho manifiestamente públicos los datos.",
+    "Con autorización previa del Consejo de Transparencia y Buen Gobierno, oído el afectado en el plazo de quince días.",
+    "Cuando lo ampare una norma con rango de ley o concurra un interés público superior debidamente justificado.",
+    "Cuando hayan transcurrido veinticinco años desde la fecha de los documentos."
+   ],
+   "e": "Art. 15.1, párrafo primero."
+  },
+  {
+   "q": "Según el artículo 16 de la Ley 19/2013, cuando un límite no afecte a la totalidad de la información:",
+   "o": [
+    "Se concederá el acceso parcial omitiendo la información afectada, salvo que resulte una información distorsionada o sin sentido.",
+    "Se denegará el acceso a la totalidad de la información solicitada.",
+    "Se concederá el acceso total, advirtiendo al solicitante de la existencia del límite.",
+    "Se remitirá la solicitud al Consejo de Transparencia y Buen Gobierno para que decida sobre el acceso en el plazo de un mes."
+   ],
+   "e": "Art. 16: se indica al solicitante qué parte de la información ha sido omitida."
+  },
+  {
+   "q": "Según el artículo 17.3 de la Ley 19/2013, el solicitante de información pública:",
+   "o": [
+    "No está obligado a motivar su solicitud, aunque podrá exponer los motivos, que se tendrán en cuenta al dictar la resolución.",
+    "Debe motivar su solicitud en todo caso, indicando el uso que dará a la información y el interés que le mueve.",
+    "Debe acreditar un interés directo, personal y legítimo en la información solicitada.",
+    "Debe motivar la solicitud solo cuando la información contenga datos personales de terceros o datos especialmente protegidos."
+   ],
+   "e": "Art. 17.3: la ausencia de motivación no es por sí sola causa de rechazo."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una causa de inadmisión de las solicitudes de acceso según el artículo 18 de la Ley 19/2013?",
+   "o": [
+    "Que se refieran a información que esté en curso de elaboración o de publicación general.",
+    "Que el acceso suponga un perjuicio para la seguridad pública o para la prevención de ilícitos penales.",
+    "Que afecten a las relaciones exteriores.",
+    "Que contengan datos personales especialmente protegidos."
+   ],
+   "e": "Art. 18.1 a). Las demás opciones son límites (arts. 14 y 15)."
+  },
+  {
+   "q": "Según el artículo 18.1 de la Ley 19/2013, se inadmitirán a trámite las solicitudes:",
+   "o": [
+    "Que sean manifiestamente repetitivas o tengan un carácter abusivo no justificado con la finalidad de transparencia de la ley.",
+    "Que no estén redactadas en castellano o en alguna de las lenguas cooficiales del territorio.",
+    "Que se presenten por medios no electrónicos cuando el solicitante sea una persona jurídica o una entidad sin personalidad.",
+    "Que no indiquen la modalidad de acceso preferida ni una dirección electrónica para notificaciones."
+   ],
+   "e": "Art. 18.1 e) Ley 19/2013."
+  },
+  {
+   "q": "Cuando la solicitud se dirija a un órgano en cuyo poder no obre la información y se desconozca el competente, según el artículo 18.2 de la Ley 19/2013:",
+   "o": [
+    "El órgano que acuerde la inadmisión deberá indicar en la resolución el órgano que, a su juicio, es competente.",
+    "Se archivará la solicitud sin necesidad de dictar resolución.",
+    "Se remitirá la solicitud de oficio al Consejo de Transparencia y Buen Gobierno para que localice el órgano competente.",
+    "Se entenderá estimada por silencio y se dará traslado al Portal de la Transparencia."
+   ],
+   "e": "Art. 18.2 Ley 19/2013."
+  },
+  {
+   "q": "Si la información solicitada puede afectar a derechos o intereses de terceros, según el artículo 19.3 de la Ley 19/2013, se les concederá un plazo para alegaciones de:",
+   "o": [
+    "Quince días.",
+    "Diez días.",
+    "Un mes.",
+    "Veinte días."
+   ],
+   "e": "Art. 19.3: el plazo para resolver queda suspendido hasta que se reciban las alegaciones o transcurra el plazo."
+  },
+  {
+   "q": "Según el artículo 20.1 de la Ley 19/2013, la resolución que conceda o deniegue el acceso deberá notificarse en el plazo máximo de:",
+   "o": [
+    "Un mes desde la recepción de la solicitud por el órgano competente, ampliable por otro mes.",
+    "Tres meses desde la presentación de la solicitud, ampliable por otros tres.",
+    "Quince días hábiles desde la recepción de la solicitud, sin posibilidad de ampliación.",
+    "Dos meses desde la presentación de la solicitud en cualquier registro."
+   ],
+   "e": "Art. 20.1: la ampliación procede si el volumen o la complejidad de la información lo hacen necesario, previa notificación al solicitante."
+  },
+  {
+   "q": "Según el artículo 20.4 de la Ley 19/2013, transcurrido el plazo máximo para resolver sin que se haya dictado y notificado resolución expresa:",
+   "o": [
+    "Se entenderá que la solicitud ha sido desestimada.",
+    "Se entenderá que la solicitud ha sido estimada.",
+    "Se ampliará automáticamente el plazo por otro mes.",
+    "El Consejo de Transparencia resolverá de oficio."
+   ],
+   "e": "Art. 20.4: silencio negativo. El incumplimiento reiterado de la obligación de resolver en plazo es infracción grave (art. 20.6)."
+  },
+  {
+   "q": "Según el artículo 22.1 de la Ley 19/2013, el acceso a la información:",
+   "o": [
+    "Se realizará preferentemente por vía electrónica, salvo cuando no sea posible o el solicitante haya señalado expresamente otro medio.",
+    "Se realizará siempre en papel, mediante copia autenticada, salvo que el solicitante pida expresamente el formato electrónico.",
+    "Se realizará exclusivamente mediante comparecencia personal en la oficina del órgano.",
+    "Se realizará por vía electrónica en todo caso y sin excepciones, al ser la única modalidad prevista por la ley."
+   ],
+   "e": "Art. 22.1. El acceso es gratuito, aunque la expedición de copias o el cambio de formato pueden dar lugar a exacciones (art. 22.4)."
+  },
+  {
+   "q": "Si el acceso concedido no puede facilitarse en el momento de la notificación de la resolución, según el artículo 22.2 de la Ley 19/2013, deberá otorgarse en un plazo no superior a:",
+   "o": [
+    "Diez días.",
+    "Un mes.",
+    "Quince días.",
+    "Cinco días."
+   ],
+   "e": "Art. 22.2 Ley 19/2013."
+  },
+  {
+   "q": "Según los artículos 23 y 24 de la Ley 19/2013, la reclamación ante el Consejo de Transparencia y Buen Gobierno:",
+   "o": [
+    "Es potestativa y previa a la impugnación en vía contencioso-administrativa, y sustituye a los recursos administrativos.",
+    "Es obligatoria y previa a la vía contencioso-administrativa, sin que quepa acudir directamente a los tribunales.",
+    "Es compatible con la interposición simultánea del recurso de alzada.",
+    "Es potestativa y posterior al recurso de reposición, que deberá interponerse en el plazo de un mes."
+   ],
+   "e": "Art. 23.1 Ley 19/2013, conforme al art. 112.2 de la Ley 39/2015."
+  },
+  {
+   "q": "La reclamación ante el Consejo de Transparencia y Buen Gobierno se interpondrá en el plazo de:",
+   "o": [
+    "Un mes desde el día siguiente a la notificación del acto impugnado o a aquel en que se produzcan los efectos del silencio.",
+    "Dos meses desde el día siguiente a la notificación del acto impugnado, ampliables en caso de silencio administrativo.",
+    "Quince días hábiles desde la notificación del acto impugnado.",
+    "Tres meses desde la presentación de la solicitud de acceso."
+   ],
+   "e": "Art. 24.2 Ley 19/2013."
+  },
+  {
+   "q": "Según el artículo 24.4 de la Ley 19/2013, el plazo máximo para resolver y notificar la reclamación ante el Consejo de Transparencia es de:",
+   "o": [
+    "Tres meses, transcurridos los cuales se entenderá desestimada.",
+    "Un mes, transcurrido el cual se entenderá estimada.",
+    "Dos meses, transcurridos los cuales se entenderá desestimada.",
+    "Seis meses, transcurridos los cuales se entenderá estimada."
+   ],
+   "e": "Art. 24.4 Ley 19/2013."
+  },
+  {
+   "q": "Contra las resoluciones dictadas por los órganos constitucionales del artículo 2.1 f) de la Ley 19/2013 en materia de acceso:",
+   "o": [
+    "Solo cabrá la interposición de recurso contencioso-administrativo.",
+    "Cabrá reclamación ante el Consejo de Transparencia y Buen Gobierno.",
+    "Cabrá recurso de alzada ante el Presidente del órgano.",
+    "Cabrá recurso de amparo ante el Tribunal Constitucional en todo caso."
+   ],
+   "e": "Art. 23.2 Ley 19/2013."
+  },
+  {
+   "q": "En el ámbito de las Comunidades Autónomas, según la disposición adicional cuarta de la Ley 19/2013, la reclamación del artículo 24:",
+   "o": [
+    "Corresponde al órgano independiente que determine cada Comunidad Autónoma, que puede atribuirla al Consejo por convenio.",
+    "Corresponde en todo caso al Consejo de Transparencia y Buen Gobierno, sin posibilidad de que la asuman las Comunidades.",
+    "Corresponde al Defensor del Pueblo o al comisionado autonómico análogo.",
+    "Corresponde a la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia."
+   ],
+   "e": "DA 4.ª Ley 19/2013."
+  },
+  {
+   "q": "Según el artículo 21 de la Ley 19/2013, en la Administración General del Estado las solicitudes de acceso las tramitan:",
+   "o": [
+    "Unidades de información especializadas en cada departamento, que llevan además un registro de solicitudes.",
+    "Las oficinas de asistencia en materia de registros de cada Ministerio.",
+    "El Consejo de Transparencia y Buen Gobierno de forma centralizada.",
+    "Las Delegaciones y Subdelegaciones del Gobierno en cada territorio, bajo la coordinación del Ministerio de Hacienda."
+   ],
+   "e": "Art. 21 Ley 19/2013."
+  },
+  {
+   "q": "Según el artículo 25 de la Ley 19/2013, el Título II de buen gobierno se aplica a:",
+   "o": [
+    "Los miembros del Gobierno, los Secretarios de Estado y los demás altos cargos de la AGE y del sector público estatal.",
+    "Todos los empleados públicos de la Administración General del Estado, incluido el personal laboral y el eventual.",
+    "Los cargos electos de las Cortes Generales y de las Asambleas autonómicas.",
+    "Los funcionarios de los subgrupos A1 y A2 que ocupen puestos de libre designación."
+   ],
+   "e": "Art. 25.1; también se aplica a los altos cargos o asimilados de las CCAA y entidades locales (art. 25.2)."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un principio de actuación de buen gobierno del artículo 26 de la Ley 19/2013?",
+   "o": [
+    "No aceptar para sí regalos que superen los usos habituales, sociales o de cortesía.",
+    "Aceptar cualquier regalo siempre que se declare en el registro de intereses.",
+    "Acumular la gestión de asuntos en los que tenga un interés personal, si lo autoriza su superior.",
+    "Hacer uso de su posición para obtener ventajas personales, cuando no supongan perjuicio a terceros."
+   ],
+   "e": "Art. 26.2 b) 6.º: los obsequios de mayor relevancia se incorporan al patrimonio público."
+  },
+  {
+   "q": "Según el artículo 28 de la Ley 19/2013, las infracciones en materia de gestión económico-presupuestaria tienen la consideración de:",
+   "o": [
+    "Infracciones muy graves.",
+    "Infracciones graves.",
+    "Infracciones leves o graves, según su cuantía.",
+    "Infracciones administrativas de carácter disciplinario leve."
+   ],
+   "e": "Art. 28: todas las conductas que enumera son infracciones muy graves."
+  },
+  {
+   "q": "Según el artículo 30 de la Ley 19/2013, la comisión de una infracción muy grave puede conllevar, además de la declaración del incumplimiento y su publicación en el BOE:",
+   "o": [
+    "La destitución del cargo y la imposibilidad de ser nombrado alto cargo durante un período de entre cinco y diez años.",
+    "La separación del servicio como funcionario de carrera y una multa de hasta cien mil euros.",
+    "La suspensión del cargo durante un año y la pérdida de la pensión.",
+    "La inhabilitación para ejercer cualquier cargo público durante un período de entre uno y tres años desde la sanción."
+   ],
+   "e": "Art. 30.2 y 30.4 Ley 19/2013."
+  },
+  {
+   "q": "Según el artículo 30.1 de la Ley 19/2013, las infracciones leves se sancionan con:",
+   "o": [
+    "Amonestación.",
+    "Declaración del incumplimiento y su publicación en el BOE.",
+    "Destitución del cargo.",
+    "Multa de hasta 6.000 euros."
+   ],
+   "e": "Art. 30.1 Ley 19/2013."
+  },
+  {
+   "q": "Cuando el responsable sea miembro del Gobierno o Secretario de Estado, según el artículo 31 de la Ley 19/2013, la competencia para ordenar la incoación del procedimiento sancionador e imponer la sanción corresponde a:",
+   "o": [
+    "El Consejo de Ministros.",
+    "El Ministro de Hacienda.",
+    "El Presidente del Consejo de Transparencia y Buen Gobierno.",
+    "La Oficina de Conflictos de Intereses."
+   ],
+   "e": "Art. 31.2: para los demás altos cargos de la AGE es competente el Ministro de Hacienda; instruye la Oficina de Conflictos de Intereses."
+  },
+  {
+   "q": "Según el artículo 32 de la Ley 19/2013, las infracciones muy graves prescriben a los:",
+   "o": [
+    "Cinco años.",
+    "Tres años.",
+    "Cuatro años.",
+    "Diez años."
+   ],
+   "e": "Art. 32: muy graves, cinco años; graves, tres años; leves, un año."
+  },
+  {
+   "q": "Según el artículo 33 de la Ley 19/2013, el Consejo de Transparencia y Buen Gobierno es:",
+   "o": [
+    "Un organismo público con personalidad jurídica propia y plena capacidad de obrar, que actúa con autonomía y plena independencia.",
+    "Un órgano colegiado sin personalidad jurídica integrado en el Ministerio de la Presidencia, con independencia funcional.",
+    "Un órgano dependiente de las Cortes Generales que actúa como comisionado de estas.",
+    "Una dirección general de la Administración General del Estado con funciones de inspección y potestad sancionadora."
+   ],
+   "e": "Art. 33.1 Ley 19/2013. Su Estatuto vigente es el RD 615/2024."
+  },
+  {
+   "q": "Según el artículo 35 de la Ley 19/2013, el Consejo de Transparencia y Buen Gobierno está integrado por los siguientes órganos:",
+   "o": [
+    "La Comisión de Transparencia y Buen Gobierno y el Presidente del Consejo.",
+    "El Pleno, la Comisión Permanente y el Secretario General.",
+    "El Presidente, el Vicepresidente y el Consejo Asesor.",
+    "La Comisión de Transparencia, la Comisión de Buen Gobierno y el Presidente."
+   ],
+   "e": "Art. 35 Ley 19/2013."
+  },
+  {
+   "q": "¿Cuál de las siguientes instituciones NO está representada en la Comisión de Transparencia y Buen Gobierno según el artículo 36 de la Ley 19/2013?",
+   "o": [
+    "El Consejo General del Poder Judicial.",
+    "El Tribunal de Cuentas.",
+    "El Defensor del Pueblo.",
+    "La Agencia Española de Protección de Datos."
+   ],
+   "e": "Art. 36: Presidente, un Diputado, un Senador y un representante del Tribunal de Cuentas, del Defensor del Pueblo, de la AEPD, de la Secretaría de Estado de Administraciones Públicas y de la AIReF."
+  },
+  {
+   "q": "Según el artículo 37 de la Ley 19/2013, el Presidente del Consejo de Transparencia y Buen Gobierno será nombrado por un período de:",
+   "o": [
+    "Cinco años no renovable.",
+    "Cuatro años renovable por una sola vez.",
+    "Seis años no renovable.",
+    "Cinco años renovable por una sola vez."
+   ],
+   "e": "Art. 37.1: por Real Decreto, a propuesta del titular del Ministerio, previa comparecencia ante la Comisión del Congreso, que debe refrendar el nombramiento por mayoría absoluta en el plazo de un mes."
+  },
+  {
+   "q": "Según el artículo 40 de la Ley 19/2013, el Consejo de Transparencia y Buen Gobierno elevará anualmente a las Cortes Generales:",
+   "o": [
+    "Una memoria sobre el desarrollo de sus actividades y sobre el grado de cumplimiento de las disposiciones de la ley.",
+    "El proyecto de ley de reforma de la normativa de transparencia que considere necesario para el año siguiente.",
+    "La relación de los altos cargos sancionados para su ratificación.",
+    "El inventario de solicitudes de acceso denegadas durante el año para su revisión por las Cámaras."
+   ],
+   "e": "Art. 40 Ley 19/2013."
+  },
+  {
+   "q": "¿Cuál de las siguientes funciones corresponde al Presidente del Consejo de Transparencia y Buen Gobierno según el artículo 38.2 de la Ley 19/2013?",
+   "o": [
+    "Conocer de las reclamaciones que se presenten en aplicación del artículo 24.",
+    "Imponer las sanciones por infracciones de buen gobierno a los miembros del Gobierno.",
+    "Aprobar los proyectos normativos estatales en materia de transparencia.",
+    "Resolver los recursos contencioso-administrativos en materia de acceso."
+   ],
+   "e": "Art. 38.2 c). Las sanciones a miembros del Gobierno las impone el Consejo de Ministros (art. 31)."
+  },
+  {
+   "q": "La Agenda 2030 para el Desarrollo Sostenible fue aprobada por la Asamblea General de las Naciones Unidas el:",
+   "o": [
+    "25 de septiembre de 2015.",
+    "12 de diciembre de 2015.",
+    "8 de junio de 2021.",
+    "20 de noviembre de 2014."
+   ],
+   "e": "El 12-12-2015 se adoptó el Acuerdo de París sobre el clima, y el 8-6-2021 España aprobó su Estrategia de Desarrollo Sostenible 2030."
+  },
+  {
+   "q": "La Agenda 2030 se estructura en:",
+   "o": [
+    "17 Objetivos de Desarrollo Sostenible y 169 metas.",
+    "17 Objetivos de Desarrollo Sostenible y 230 metas.",
+    "8 Objetivos de Desarrollo del Milenio y 21 metas.",
+    "15 Objetivos de Desarrollo Sostenible y 169 metas."
+   ],
+   "e": "El seguimiento se hace con algo más de 230 indicadores. Los 8 Objetivos de Desarrollo del Milenio fueron sus predecesores (2000-2015)."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una de las «cinco P» con que se resume la Agenda 2030?",
+   "o": [
+    "Participación.",
+    "Personas.",
+    "Planeta.",
+    "Prosperidad."
+   ],
+   "e": "Las cinco P son personas, planeta, prosperidad, paz y alianzas (partnership)."
+  },
+  {
+   "q": "El Objetivo de Desarrollo Sostenible número 16 se refiere a:",
+   "o": [
+    "Paz, justicia e instituciones sólidas.",
+    "Alianzas para lograr los objetivos.",
+    "Reducción de las desigualdades.",
+    "Industria, innovación e infraestructura."
+   ],
+   "e": "ODS 16. Su meta 16.10 pide garantizar el acceso público a la información, objeto de la Ley 19/2013. El 17 son las alianzas, el 10 la reducción de desigualdades y el 9 la industria e innovación."
+  },
+  {
+   "q": "El ODS número 5 de la Agenda 2030 es:",
+   "o": [
+    "Igualdad de género.",
+    "Educación de calidad.",
+    "Trabajo decente y crecimiento económico.",
+    "Salud y bienestar."
+   ],
+   "e": "ODS 5. Educación es el 4, salud el 3 y trabajo decente el 8."
+  },
+  {
+   "q": "¿Cuál es el lema de la Agenda 2030?",
+   "o": [
+    "No dejar a nadie atrás.",
+    "Pensar globalmente, actuar localmente.",
+    "Transformar nuestro mundo sin fronteras.",
+    "Un planeta, un futuro común."
+   ],
+   "e": "«No dejar a nadie atrás» (leave no one behind)."
+  },
+  {
+   "q": "El seguimiento mundial de la Agenda 2030 corresponde a:",
+   "o": [
+    "El Foro Político de Alto Nivel sobre el Desarrollo Sostenible, que se reúne cada año bajo los auspicios del ECOSOC.",
+    "El Consejo de Seguridad de las Naciones Unidas, que se reúne cada cuatro años.",
+    "El Programa de las Naciones Unidas para el Desarrollo, mediante informes anuales de carácter vinculante para los Estados.",
+    "La Organización para la Cooperación y el Desarrollo Económicos, con evaluaciones bienales."
+   ],
+   "e": "Los países presentan Exámenes Nacionales Voluntarios; España lo hizo en 2018, 2021 y 2024."
+  },
+  {
+   "q": "En España, la Estrategia de Desarrollo Sostenible 2030 fue aprobada por el Consejo de Ministros en:",
+   "o": [
+    "Junio de 2021.",
+    "Junio de 2018.",
+    "Septiembre de 2015.",
+    "Enero de 2020."
+   ],
+   "e": "8-6-2021. En junio de 2018 se aprobó el Plan de Acción para la Implementación de la Agenda 2030."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre la Agenda 2030 es correcta?",
+   "o": [
+    "No es jurídicamente vinculante y sus objetivos son integrados e indivisibles.",
+    "Es un tratado internacional vinculante ratificado por las Cortes Generales.",
+    "Sus objetivos pueden cumplirse por separado, a elección de cada Estado.",
+    "Solo se aplica a los países en desarrollo, como los Objetivos del Milenio."
+   ],
+   "e": "Su fuerza viene del compromiso político y del seguimiento. Abarca las dimensiones económica, social y ambiental y es universal."
+  },
+  {
+   "q": "La Alianza para el Gobierno Abierto (Open Government Partnership), a la que España se incorporó en su año de fundación, se creó en:",
+   "o": [
+    "2011.",
+    "2013.",
+    "2015.",
+    "2009."
+   ],
+   "e": "Los países miembros asumen compromisos mediante planes de acción evaluados de forma independiente."
+  },
+  {
+   "q": "El Foro de Gobierno Abierto, que reúne de forma paritaria a las Administraciones públicas y a la sociedad civil, se creó mediante:",
+   "o": [
+    "La Orden HFP/134/2018, de 15 de febrero.",
+    "La Ley 19/2013, de 9 de diciembre.",
+    "El Real Decreto 615/2024, de 2 de julio.",
+    "La Ley 40/2015, de 1 de octubre."
+   ],
+   "e": "Orden HFP/134/2018. El RD 615/2024 es el Estatuto del CTBG."
+  },
+  {
+   "q": "¿Cuál de los siguientes Planes de Gobierno Abierto de España abarca el período 2020-2024?",
+   "o": [
+    "El IV Plan.",
+    "El III Plan.",
+    "El V Plan.",
+    "El II Plan."
+   ],
+   "e": "El IV Plan (2020-2024) introdujo la cogobernanza con la sociedad civil; el V Plan abarca 2025-2029."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los pilares del gobierno abierto?",
+   "o": [
+    "La simplificación administrativa.",
+    "La transparencia.",
+    "La participación.",
+    "La rendición de cuentas de los responsables."
+   ],
+   "e": "Los pilares son transparencia, participación, colaboración y rendición de cuentas."
+  }
+ ]
+}
