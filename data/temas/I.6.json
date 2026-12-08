@@ -1,0 +1,605 @@
+{
+ "tema": "I.6",
+ "preguntas": [
+  {
+   "q": "¿Qué norma regula en España los servicios de la sociedad de la información y el comercio electrónico?",
+   "o": [
+    "La Ley 34/2002, de 11 de julio.",
+    "La Ley 6/2020, de 11 de noviembre, de servicios electrónicos de confianza.",
+    "La Ley 59/2003, de 19 de diciembre, de firma electrónica.",
+    "La Ley 11/2022, de 28 de junio, General de Telecomunicaciones."
+   ],
+   "e": "LSSI: Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico."
+  },
+  {
+   "q": "Según el anexo de la Ley 34/2002, un servicio de la sociedad de la información es todo servicio prestado normalmente:",
+   "o": [
+    "A título oneroso, a distancia, por vía electrónica y a petición individual del destinatario.",
+    "A título gratuito, de forma presencial o a distancia, por cualquier medio y a petición colectiva de los usuarios.",
+    "A título oneroso, por cualquier medio de comunicación audiovisual y dirigido al público en general.",
+    "Por una Administración pública, por vía electrónica y a través de su sede electrónica."
+   ],
+   "e": "Anexo a) LSSI. Incluye también servicios no remunerados por sus destinatarios cuando constituyan una actividad económica para el prestador."
+  },
+  {
+   "q": "Según el artículo 6 de la Ley 34/2002, la prestación de servicios de la sociedad de la información:",
+   "o": [
+    "No estará sujeta a autorización previa.",
+    "Requiere autorización previa del Ministerio competente en materia de telecomunicaciones y la inscripción en un registro.",
+    "Requiere la inscripción previa en el Registro Mercantil y la comunicación a la Agencia Española de Protección de Datos.",
+    "Está sujeta a licencia administrativa cuando el prestador esté establecido fuera de la Unión Europea."
+   ],
+   "e": "Art. 6 LSSI: principio de libre prestación, sin perjuicio de los regímenes de autorización no dirigidos específicamente a estos servicios."
+  },
+  {
+   "q": "Según el artículo 21 de la Ley 34/2002, queda prohibido el envío de comunicaciones publicitarias o promocionales por correo electrónico u otro medio equivalente:",
+   "o": [
+    "Que no hubieran sido solicitadas o autorizadas expresamente por sus destinatarios, salvo relación contractual previa y productos similares.",
+    "Salvo que el remitente esté inscrito en el registro de prestadores de servicios del Ministerio competente y el mensaje se identifique como publicidad.",
+    "Durante el horario nocturno, entre las diez de la noche y las ocho de la mañana, salvo que el destinatario lo haya consentido de forma expresa.",
+    "Cuando el destinatario sea menor de catorce años, aunque sus padres o tutores hayan dado su consentimiento expreso y por escrito al envío."
+   ],
+   "e": "Art. 21 LSSI."
+  },
+  {
+   "q": "Según el artículo 22.2 de la Ley 34/2002, los prestadores de servicios podrán utilizar dispositivos de almacenamiento y recuperación de datos en equipos terminales de los destinatarios (cookies):",
+   "o": [
+    "A condición de que estos hayan dado su consentimiento tras recibir información clara y completa, salvo las de carácter técnico.",
+    "Libremente, siempre que las cookies no almacenen datos personales y caduquen en el plazo máximo de un año desde su instalación.",
+    "Solo si el destinatario es mayor de dieciocho años y ha aceptado expresamente las condiciones generales de contratación.",
+    "Siempre que la página web muestre un aviso, aunque el usuario no haya realizado ninguna acción de aceptación."
+   ],
+   "e": "Art. 22.2 LSSI: no se exige consentimiento para las cookies estrictamente necesarias para la comunicación o para prestar el servicio solicitado."
+  },
+  {
+   "q": "La responsabilidad de los prestadores de servicios de intermediación en la Ley 34/2002 se regula para los operadores de redes, los de copia temporal (caching), los de alojamiento de datos y:",
+   "o": [
+    "Los que faciliten enlaces a contenidos o instrumentos de búsqueda.",
+    "Los que comercialicen terminales móviles y equipos de usuario con acceso a Internet.",
+    "Los que diseñen páginas web por encargo de terceros y gestionen su contenido.",
+    "Los que presten servicios de firma electrónica y de sellado de tiempo."
+   ],
+   "e": "Arts. 14 a 17 LSSI."
+  },
+  {
+   "q": "En el ámbito de la Unión Europea, el Reglamento (UE) 2022/2065, que regula las obligaciones de las plataformas y los prestadores de servicios intermediarios, se conoce como:",
+   "o": [
+    "Reglamento de Servicios Digitales (DSA).",
+    "Reglamento de Mercados Digitales (DMA).",
+    "Reglamento de Gobernanza de Datos (DGA).",
+    "Reglamento de Ciberresiliencia (CRA)."
+   ],
+   "e": "DSA: Reglamento 2022/2065. El DMA (2022/1925) regula a los guardianes de acceso."
+  },
+  {
+   "q": "La Agenda Digital para España se aprobó en:",
+   "o": [
+    "2013.",
+    "2010.",
+    "2020.",
+    "2016."
+   ],
+   "e": "Febrero de 2013. España Digital 2025 se presentó en 2020 y se actualizó como España Digital 2026."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un objetivo de la Década Digital de la Unión Europea para 2030?",
+   "o": [
+    "Que el 100 % de los servicios públicos clave estén disponibles en línea.",
+    "Que el 100 % de los adultos tengan competencias digitales avanzadas.",
+    "Que haya 10 millones de especialistas TIC empleados en la Unión.",
+    "Que el 50 % de las empresas usen servicios de computación cuántica."
+   ],
+   "e": "Década Digital (Decisión UE 2022/2481): 80 % de adultos con competencias digitales básicas, 20 millones de especialistas TIC, conectividad gigabit, 100 % de servicios públicos clave en línea."
+  },
+  {
+   "q": "Según la Década Digital 2030 de la Unión Europea, el objetivo de competencias digitales básicas de la población adulta es:",
+   "o": [
+    "Que al menos el 80 % las tenga.",
+    "Que al menos el 60 % las tenga.",
+    "Que el 100 % las tenga.",
+    "Que al menos el 50 % las tenga."
+   ],
+   "e": "80 % de los adultos con competencias digitales básicas."
+  },
+  {
+   "q": "El Reglamento (UE) 910/2014, relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior, se conoce como:",
+   "o": [
+    "Reglamento eIDAS.",
+    "Reglamento General de Protección de Datos.",
+    "Reglamento de Servicios Digitales.",
+    "Reglamento de Ciberseguridad."
+   ],
+   "e": "eIDAS, aplicable en su mayor parte desde el 1 de julio de 2016."
+  },
+  {
+   "q": "¿Qué directiva derogó el Reglamento (UE) 910/2014 (eIDAS)?",
+   "o": [
+    "La Directiva 1999/93/CE, por la que se establece un marco comunitario para la firma electrónica.",
+    "La Directiva 95/46/CE, relativa a la protección de las personas físicas en lo que respecta al tratamiento de datos.",
+    "La Directiva 2000/31/CE, relativa a determinados aspectos jurídicos del comercio electrónico.",
+    "La Directiva (UE) 2016/1148, relativa a la seguridad de las redes y sistemas de información."
+   ],
+   "e": "Art. 50 eIDAS. La Directiva 95/46 la derogó el RGPD y la 2016/1148 (NIS) la sustituyó la NIS2."
+  },
+  {
+   "q": "Según el Reglamento eIDAS, los sistemas de identificación electrónica notificados se clasifican en los niveles de seguridad:",
+   "o": [
+    "Bajo, sustancial y alto.",
+    "Básico, medio y alto.",
+    "Bajo, medio, alto y muy alto.",
+    "Simple, avanzado y cualificado."
+   ],
+   "e": "Art. 8 eIDAS. Simple, avanzada y cualificada son tipos de firma, y básico, medio y alto, categorías del ENS."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un servicio de confianza según el artículo 3.16 del Reglamento eIDAS en su redacción original?",
+   "o": [
+    "La custodia de claves privadas en el teléfono móvil del firmante.",
+    "La creación, verificación y validación de firmas electrónicas, sellos electrónicos o sellos de tiempo electrónicos.",
+    "La creación, verificación y validación de certificados para la autenticación de sitios web.",
+    "La preservación de firmas, sellos o certificados electrónicos relativos a estos servicios."
+   ],
+   "e": "Art. 3.16 eIDAS: firmas, sellos, sellos de tiempo, entrega electrónica certificada, certificados de autenticación de sitios web y preservación."
+  },
+  {
+   "q": "Según el artículo 26 del Reglamento eIDAS, ¿cuál de los siguientes NO es un requisito de la firma electrónica avanzada?",
+   "o": [
+    "Estar basada en un certificado cualificado de firma electrónica.",
+    "Estar vinculada al firmante de manera única.",
+    "Permitir la identificación del firmante.",
+    "Estar vinculada con los datos firmados de modo que cualquier modificación ulterior sea detectable."
+   ],
+   "e": "La firma avanzada no exige certificado cualificado; la cualificada sí (art. 3.12). El cuarto requisito es haber sido creada con datos que el firmante puede utilizar bajo su control exclusivo."
+  },
+  {
+   "q": "Según el Reglamento eIDAS, la firma electrónica cualificada es:",
+   "o": [
+    "Una firma avanzada creada mediante un dispositivo cualificado de creación de firmas y basada en un certificado cualificado.",
+    "Cualquier firma electrónica basada en un certificado, sea o no cualificado, y emitida por un prestador público.",
+    "Una firma avanzada basada en un certificado cualificado, aunque no se cree mediante un dispositivo cualificado.",
+    "Cualquier firma electrónica que se haya sellado con un sello de tiempo cualificado en el momento de su creación."
+   ],
+   "e": "Art. 3.12 eIDAS."
+  },
+  {
+   "q": "Según el artículo 25.2 del Reglamento eIDAS, la firma electrónica que tendrá un efecto jurídico equivalente al de una firma manuscrita es:",
+   "o": [
+    "La firma electrónica cualificada.",
+    "Cualquier firma electrónica avanzada, sin necesidad de certificado.",
+    "La firma electrónica simple, si así lo acepta el destinatario.",
+    "La firma avanzada basada en certificado reconocido por cualquier Estado."
+   ],
+   "e": "Art. 25.2 eIDAS. Además, no se denegarán efectos jurídicos a una firma por el mero hecho de ser electrónica (art. 25.1)."
+  },
+  {
+   "q": "Según el Reglamento eIDAS, el sello electrónico es:",
+   "o": [
+    "Los datos en formato electrónico anexos a otros datos para garantizar su origen y su integridad, cuyo creador es una persona jurídica.",
+    "Los datos en formato electrónico que vinculan otros datos a un instante concreto, aportando la prueba de que existían en ese momento.",
+    "Los datos que el firmante, persona física, utiliza para firmar y que vincula de manera única con su identidad.",
+    "La declaración electrónica que vincula los datos de validación de una firma con una persona física y confirma su nombre."
+   ],
+   "e": "Art. 3.24 eIDAS. La segunda opción es el sello de tiempo y la cuarta, el certificado de firma."
+  },
+  {
+   "q": "Según el Reglamento eIDAS, el sello de tiempo electrónico es:",
+   "o": [
+    "Los datos electrónicos que vinculan otros datos a un instante concreto, aportando la prueba de que estos existían en ese instante.",
+    "Los datos electrónicos que vinculan una firma con una persona jurídica y garantizan su origen y su integridad.",
+    "El servicio que permite transmitir datos entre terceros por medios electrónicos con prueba del envío y de la recepción.",
+    "La declaración electrónica que permite autenticar un sitio web y lo vincula con la persona a quien se ha expedido."
+   ],
+   "e": "Art. 3.33 eIDAS. La tercera opción es el servicio de entrega electrónica certificada."
+  },
+  {
+   "q": "El Reglamento (UE) 2024/1183, que modifica el Reglamento eIDAS (eIDAS 2), introduce como principal novedad:",
+   "o": [
+    "La Cartera Europea de Identidad Digital, que los Estados miembros deben ofrecer a sus ciudadanos.",
+    "La supresión de la firma electrónica avanzada y su sustitución por la firma basada en la nube.",
+    "La obligación de que todos los ciudadanos de la Unión dispongan de un DNI electrónico con tecnología NFC.",
+    "La creación de una autoridad de certificación única para toda la Unión Europea gestionada por ENISA."
+   ],
+   "e": "eIDAS 2 crea la European Digital Identity Wallet y nuevos servicios de confianza, como los archivos y los libros mayores electrónicos."
+  },
+  {
+   "q": "La Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, derogó:",
+   "o": [
+    "La Ley 59/2003, de 19 de diciembre, de firma electrónica.",
+    "La Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información.",
+    "La Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los servicios públicos.",
+    "El Real Decreto 1553/2005, de 23 de diciembre, por el que se regula el DNI y sus certificados de firma."
+   ],
+   "e": "Disposición derogatoria de la Ley 6/2020."
+  },
+  {
+   "q": "Según el artículo 4 de la Ley 6/2020, el período de vigencia de los certificados cualificados no será superior a:",
+   "o": [
+    "Cinco años.",
+    "Cuatro años.",
+    "Diez años.",
+    "Dos años."
+   ],
+   "e": "Art. 4.2 Ley 6/2020."
+  },
+  {
+   "q": "Según la Ley 6/2020, la identificación de la persona física que solicite un certificado cualificado podrá realizarse:",
+   "o": [
+    "Mediante presencia física o por métodos a distancia, como la videoidentificación, que aporten una seguridad equivalente.",
+    "Exclusivamente mediante su presencia física ante el prestador o ante una oficina de registro, sin otras alternativas.",
+    "Mediante una declaración responsable firmada de forma manuscrita y enviada por correo postal certificado al prestador.",
+    "Mediante un correo electrónico de confirmación enviado a una dirección previamente verificada por el propio prestador."
+   ],
+   "e": "Art. 7 Ley 6/2020, desarrollado por la Orden ETD/465/2021 sobre identificación remota por vídeo."
+  },
+  {
+   "q": "Según la Ley 6/2020, los prestadores cualificados de servicios electrónicos de confianza deberán conservar la información relativa a los servicios prestados durante:",
+   "o": [
+    "Quince años desde la extinción del certificado o la finalización del servicio prestado.",
+    "Cinco años desde la expedición del certificado o desde el inicio del servicio prestado.",
+    "Diez años desde la expedición del certificado, con independencia de su extinción.",
+    "Todo el período de vigencia del certificado y los dos años siguientes a su caducidad."
+   ],
+   "e": "Art. 9.3 a) Ley 6/2020."
+  },
+  {
+   "q": "Según el artículo 3 de la Ley 6/2020, los documentos electrónicos públicos, administrativos y privados:",
+   "o": [
+    "Tendrán el valor y la eficacia jurídica que correspondan a su naturaleza, conforme a la legislación que les sea aplicable.",
+    "Solo tendrán validez si están firmados con una firma electrónica cualificada y sellados con un sello de tiempo cualificado.",
+    "Tendrán valor de documento privado en todo caso, hasta que sean cotejados por un fedatario público o por un funcionario habilitado.",
+    "Solo tendrán validez cuando se impriman en papel y se firmen de forma manuscrita por sus autores ante un funcionario público."
+   ],
+   "e": "Art. 3.1 Ley 6/2020."
+  },
+  {
+   "q": "La criptografía en que se basa la firma electrónica es:",
+   "o": [
+    "Asimétrica: el firmante cifra el resumen del documento con su clave privada y cualquiera lo verifica con su clave pública.",
+    "Simétrica: el firmante y el verificador comparten la misma clave secreta, que se transmite de forma segura junto al documento.",
+    "Asimétrica: el firmante cifra el documento completo con la clave pública del destinatario, que lo descifra con la suya privada.",
+    "Simétrica: el firmante cifra el resumen del documento con su clave pública y el verificador lo descifra con la clave privada del firmante."
+   ],
+   "e": "La firma usa la clave privada del firmante; el cifrado para confidencialidad usa la clave pública del destinatario."
+  },
+  {
+   "q": "¿Cuál de las siguientes propiedades NO garantiza por sí misma la firma electrónica?",
+   "o": [
+    "La confidencialidad del documento firmado.",
+    "La integridad del documento firmado.",
+    "La autenticidad del origen del documento.",
+    "El no repudio por parte del firmante."
+   ],
+   "e": "La firma garantiza integridad, autenticación y no repudio, pero no cifra el contenido."
+  },
+  {
+   "q": "¿Cuál de los siguientes formatos de firma avanzada se utiliza para firmar documentos PDF?",
+   "o": [
+    "PAdES.",
+    "XAdES.",
+    "CAdES.",
+    "JAdES."
+   ],
+   "e": "PAdES (PDF), XAdES (XML), CAdES (CMS, binario) y JAdES (JSON)."
+  },
+  {
+   "q": "En los formatos de firma avanzada AdES, el nivel que añade un sello de tiempo a la firma básica es el nivel:",
+   "o": [
+    "T.",
+    "B.",
+    "LT.",
+    "LTA."
+   ],
+   "e": "B (básico), T (con sello de tiempo), LT (con información de validación a largo plazo) y LTA (con sellos de archivo periódicos)."
+  },
+  {
+   "q": "¿Qué protocolo permite consultar en tiempo real el estado de revocación de un certificado X.509?",
+   "o": [
+    "OCSP.",
+    "CRL.",
+    "LDAP.",
+    "SCEP."
+   ],
+   "e": "OCSP (RFC 6960) responde en línea; la CRL es una lista publicada periódicamente."
+  },
+  {
+   "q": "Según el Real Decreto 1553/2005, el Documento Nacional de Identidad es obligatorio a partir de los:",
+   "o": [
+    "Catorce años.",
+    "Doce años.",
+    "Dieciséis años.",
+    "Dieciocho años."
+   ],
+   "e": "Art. 2.1 RD 1553/2005."
+  },
+  {
+   "q": "¿Qué certificados electrónicos incorpora el chip del DNI electrónico?",
+   "o": [
+    "Un certificado de autenticación y un certificado de firma.",
+    "Un certificado de firma y un certificado de sello electrónico de la Dirección General de la Policía.",
+    "Un certificado de autenticación de sitio web y un certificado de firma cualificada.",
+    "Un único certificado que sirve a la vez para autenticación, firma y cifrado."
+   ],
+   "e": "El DNIe lleva un certificado de autenticación y otro de firma electrónica, protegidos por un PIN."
+  },
+  {
+   "q": "Desde la versión 3.0, el DNI electrónico incorpora una interfaz que permite usarlo con el teléfono móvil, que es:",
+   "o": [
+    "NFC.",
+    "Bluetooth.",
+    "Wi-Fi Direct.",
+    "Infrarrojos."
+   ],
+   "e": "La interfaz NFC exige introducir el número CAN de seis dígitos impreso en la tarjeta."
+  },
+  {
+   "q": "Para usar el DNI electrónico mediante la tecnología NFC, además del PIN, es necesario introducir:",
+   "o": [
+    "El número CAN de seis dígitos impreso en el documento.",
+    "El número de soporte del documento, de nueve caracteres.",
+    "La fecha de expedición del documento en formato numérico.",
+    "El código de activación enviado por SMS al teléfono del titular."
+   ],
+   "e": "El CAN (Card Access Number) establece el canal seguro con el chip."
+  },
+  {
+   "q": "¿Cuál es el período de validez del DNI para una persona que en la fecha de su expedición tiene entre 30 y 70 años?",
+   "o": [
+    "Diez años.",
+    "Cinco años.",
+    "Quince años.",
+    "Permanente."
+   ],
+   "e": "Art. 6 RD 1553/2005: menos de 5 años, 2 años; de 5 a 30, 5 años; de 30 a 70, 10 años; mayores de 70, permanente."
+  },
+  {
+   "q": "¿Cuál es el período de validez del DNI para una persona mayor de setenta años?",
+   "o": [
+    "Permanente.",
+    "Diez años.",
+    "Quince años.",
+    "Cinco años."
+   ],
+   "e": "Art. 6.1 d) RD 1553/2005."
+  },
+  {
+   "q": "La aplicación oficial que permite llevar el DNI en el teléfono móvil se denomina:",
+   "o": [
+    "MiDNI.",
+    "Mi Carpeta Ciudadana.",
+    "Cl@ve Móvil.",
+    "Wallet DNIe."
+   ],
+   "e": "MiDNI. Para usarla es necesario disponer del DNI físico en vigor."
+  },
+  {
+   "q": "¿Cuál de los siguientes sistemas es la plataforma común del sector público estatal para la identificación y firma electrónica mediante claves concertadas?",
+   "o": [
+    "Cl@ve.",
+    "@firma.",
+    "VALIDe.",
+    "Notific@."
+   ],
+   "e": "@firma es la plataforma de validación, VALIDe la aplicación web de validación y Notific@ la de notificaciones."
+  },
+  {
+   "q": "¿Qué solución de la Administración General del Estado permite firmar documentos con certificados almacenados en un servidor seguro en la nube?",
+   "o": [
+    "Cl@ve Firma.",
+    "AutoFirma.",
+    "VALIDe.",
+    "Port@firmas."
+   ],
+   "e": "Cl@ve Firma ofrece firma centralizada. AutoFirma firma con el certificado instalado en el equipo y TS@ es la autoridad de sellado de tiempo."
+  },
+  {
+   "q": "La aplicación de escritorio de la Administración General del Estado que permite firmar electrónicamente desde las sedes electrónicas con el certificado instalado en el equipo del usuario es:",
+   "o": [
+    "AutoFirma.",
+    "Cl@ve PIN.",
+    "Port@firmas.",
+    "FIRe."
+   ],
+   "e": "AutoFirma sustituyó al antiguo applet de @firma."
+  },
+  {
+   "q": "¿Qué servicio en línea de la AGE permite a ciudadanos y empresas validar certificados y firmas electrónicas?",
+   "o": [
+    "VALIDe.",
+    "Cl@ve.",
+    "DIR3.",
+    "Notific@."
+   ],
+   "e": "VALIDe. DIR3 es el directorio común de unidades y SIA el sistema de información administrativa."
+  },
+  {
+   "q": "En una infraestructura de clave pública, la entidad que comprueba la identidad del solicitante antes de que se emita el certificado es:",
+   "o": [
+    "La autoridad de registro.",
+    "La autoridad de certificación.",
+    "La autoridad de validación.",
+    "La autoridad de sellado de tiempo."
+   ],
+   "e": "La autoridad de registro identifica al solicitante; la de certificación firma y emite el certificado."
+  },
+  {
+   "q": "El formato estándar de los certificados de clave pública utilizado en la firma electrónica es:",
+   "o": [
+    "X.509.",
+    "X.500.",
+    "PKCS #12.",
+    "ASN.1."
+   ],
+   "e": "X.509 v3 (RFC 5280). X.500 es el estándar de directorio, PKCS #12 un formato de almacenamiento y ASN.1 una notación."
+  },
+  {
+   "q": "Según el Reglamento eIDAS, el «sello electrónico cualificado» tiene a su favor la presunción de:",
+   "o": [
+    "Integridad de los datos y de corrección del origen de los datos a los que esté vinculado.",
+    "Exactitud de la fecha y la hora que indica y de integridad de los datos a los que se vincula.",
+    "Equivalencia con la firma manuscrita de la persona física representante de la entidad.",
+    "Validez en todos los Estados miembros solo si ha sido emitido por una autoridad pública."
+   ],
+   "e": "Art. 35.2 eIDAS. La segunda opción corresponde al sello de tiempo cualificado (art. 41.2)."
+  },
+  {
+   "q": "Según el Reglamento eIDAS, una firma electrónica cualificada basada en un certificado cualificado emitido en un Estado miembro:",
+   "o": [
+    "Será reconocida como firma electrónica cualificada en todos los demás Estados miembros.",
+    "Solo será reconocida en otros Estados miembros previa homologación por su órgano de supervisión.",
+    "Será reconocida en otros Estados miembros como firma avanzada, pero no como cualificada.",
+    "Solo será válida en el Estado miembro en que se haya expedido el certificado."
+   ],
+   "e": "Art. 25.3 eIDAS."
+  },
+  {
+   "q": "La lista de confianza de prestadores de servicios de confianza cualificados de España (TSL) la publica:",
+   "o": [
+    "El ministerio con competencias en transformación digital, como órgano de supervisión.",
+    "La Agencia Española de Protección de Datos, como autoridad de control.",
+    "El Centro Criptológico Nacional, como organismo de certificación.",
+    "La Fábrica Nacional de Moneda y Timbre, como prestador público."
+   ],
+   "e": "Art. 22 eIDAS y art. 14 Ley 6/2020: el órgano de supervisión es el ministerio con competencias en servicios electrónicos de confianza."
+  },
+  {
+   "q": "La Fábrica Nacional de Moneda y Timbre – Real Casa de la Moneda actúa en materia de firma electrónica como:",
+   "o": [
+    "Prestador de servicios de confianza que emite certificados electrónicos.",
+    "Órgano de supervisión de los prestadores de servicios de confianza.",
+    "Autoridad de control en materia de protección de datos personales.",
+    "Organismo de evaluación de la conformidad de los dispositivos de firma."
+   ],
+   "e": "La FNMT-RCM, a través de CERES, emite certificados de persona física, de representante y de sede, entre otros."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre la Ley 6/2020 es correcta?",
+   "o": [
+    "Complementa al Reglamento eIDAS en los aspectos que este deja a los Estados miembros.",
+    "Sustituye al Reglamento eIDAS en España, que deja de ser aplicable en territorio español.",
+    "Regula exclusivamente la firma electrónica de los empleados públicos.",
+    "Establece que los certificados cualificados tendrán una vigencia máxima de diez años."
+   ],
+   "e": "Art. 1 Ley 6/2020: regula los aspectos de los servicios de confianza que complementan el Reglamento eIDAS."
+  },
+  {
+   "q": "Según el artículo 23 de la Ley 34/2002, los contratos celebrados por vía electrónica:",
+   "o": [
+    "Producirán todos sus efectos cuando concurran el consentimiento y los demás requisitos necesarios para su validez.",
+    "Solo serán válidos si se firman con firma electrónica cualificada y se depositan ante un tercero de confianza acreditado.",
+    "Solo serán válidos cuando su importe no supere los treinta mil euros y se confirmen después por escrito en papel.",
+    "Requieren para su validez la intervención de un notario o de otro fedatario público que dé fe del consentimiento."
+   ],
+   "e": "Art. 23.1 LSSI: no es necesario el previo acuerdo de las partes sobre la utilización de medios electrónicos."
+  },
+  {
+   "q": "Según el artículo 28 de la Ley 34/2002, el oferente está obligado a confirmar la recepción de la aceptación de un contrato electrónico:",
+   "o": [
+    "Mediante acuse de recibo por correo electrónico u otro medio equivalente, en las veinticuatro horas siguientes.",
+    "Mediante carta certificada enviada en el plazo de quince días naturales desde la recepción de la aceptación.",
+    "Mediante llamada telefónica grabada realizada en las setenta y dos horas siguientes a la recepción de la aceptación.",
+    "Solo cuando el contrato tenga por objeto la prestación de servicios financieros a distancia a consumidores."
+   ],
+   "e": "Art. 28.1 a) LSSI."
+  },
+  {
+   "q": "En el ámbito de la protección de las cookies y las comunicaciones comerciales no solicitadas de la Ley 34/2002, la competencia sancionadora corresponde a:",
+   "o": [
+    "La Agencia Española de Protección de Datos.",
+    "La Comisión Nacional de los Mercados y la Competencia.",
+    "El Instituto Nacional de Ciberseguridad.",
+    "La Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales."
+   ],
+   "e": "Art. 43.1 LSSI."
+  },
+  {
+   "q": "¿Cuál de los siguientes datos NO es obligatorio que el prestador de servicios de la sociedad de la información ponga a disposición de los destinatarios según el artículo 10 de la Ley 34/2002?",
+   "o": [
+    "El número de trabajadores de su plantilla.",
+    "Su nombre o denominación social y su domicilio.",
+    "Su dirección de correo electrónico.",
+    "Su número de identificación fiscal."
+   ],
+   "e": "Art. 10.1 LSSI: nombre, domicilio, correo electrónico, datos de inscripción registral, NIF, precios, entre otros."
+  },
+  {
+   "q": "El nombre de dominio de primer nivel geográfico correspondiente a España es gestionado por:",
+   "o": [
+    "La entidad pública empresarial Red.es.",
+    "La Agencia Española de Protección de Datos.",
+    "El Instituto Nacional de Ciberseguridad.",
+    "La Corporación de Internet para la Asignación de Nombres y Números."
+   ],
+   "e": "Red.es es la autoridad de asignación del dominio «.es»; la ICANN coordina los nombres a nivel mundial."
+  },
+  {
+   "q": "Según el Reglamento eIDAS, un certificado cualificado de firma electrónica revocado:",
+   "o": [
+    "Perderá su validez desde el momento de su revocación y no podrá recuperar su estado.",
+    "Podrá recuperar su validez si el titular lo solicita dentro del mes siguiente a la revocación.",
+    "Mantendrá su validez para las firmas realizadas en los tres meses siguientes a la revocación.",
+    "Mantendrá su validez hasta que se publique la siguiente lista de revocación del prestador."
+   ],
+   "e": "Art. 28.4 eIDAS. La suspensión sí es temporal, si la prevé el Estado miembro (art. 28.5)."
+  },
+  {
+   "q": "La plataforma @firma del Ministerio competente en transformación digital ofrece principalmente:",
+   "o": [
+    "Servicios de validación multi-PKI de certificados y firmas electrónicas.",
+    "Servicios de notificación electrónica a ciudadanos y empresas.",
+    "Servicios de registro electrónico e intercambio de asientos registrales.",
+    "Servicios de emisión de certificados electrónicos para empleados públicos."
+   ],
+   "e": "@firma valida certificados de todos los prestadores reconocidos. Las notificaciones son Notific@ y el intercambio registral, SIR."
+  },
+  {
+   "q": "¿Cuál de los siguientes métodos de Cl@ve se basa en una contraseña duradera elegida por el usuario?",
+   "o": [
+    "Cl@ve permanente.",
+    "Cl@ve PIN.",
+    "Cl@ve Firma.",
+    "Cl@ve Móvil (app)."
+   ],
+   "e": "Cl@ve PIN usa un código temporal, Cl@ve Firma permite firmar en la nube y Cl@ve Móvil confirma la identidad desde la app."
+  },
+  {
+   "q": "¿Cuál de las siguientes funciones de resumen (hash) se considera insegura y no debe utilizarse en la firma electrónica?",
+   "o": [
+    "SHA-1.",
+    "SHA-256.",
+    "SHA-512.",
+    "SHA3-256."
+   ],
+   "e": "SHA-1 sufrió una colisión práctica (SHAttered, 2017). La familia SHA-2 y SHA-3 siguen siendo seguras."
+  },
+  {
+   "q": "Un certificado electrónico de representante de persona jurídica:",
+   "o": [
+    "Identifica a la persona física que actúa en nombre de la entidad y a la propia entidad representada.",
+    "Identifica únicamente a la entidad y se utiliza para sellar documentos de forma automatizada.",
+    "Identifica a un empleado público y al órgano en el que presta sus servicios.",
+    "Identifica un sitio web y a la organización titular de su dominio."
+   ],
+   "e": "El sello identifica solo a la entidad; el de empleado público, al empleado y al órgano; el de sitio web, al dominio."
+  },
+  {
+   "q": "¿Qué servicio de confianza garantiza la prueba de que unos datos se enviaron y recibieron por medios electrónicos, incluida la fecha y la hora, protegiéndolos frente a pérdida o alteración?",
+   "o": [
+    "El servicio de entrega electrónica certificada.",
+    "El servicio de sellado de tiempo electrónico.",
+    "El servicio de preservación de firmas electrónicas.",
+    "El servicio de validación de sellos electrónicos."
+   ],
+   "e": "Art. 3.36 eIDAS."
+  },
+  {
+   "q": "La firma electrónica longeva o a largo plazo se caracteriza porque:",
+   "o": [
+    "Incluye información de validación y sellos de tiempo que permiten verificarla tras caducar el certificado.",
+    "Se crea con un certificado de vigencia superior a diez años emitido por una autoridad de certificación pública.",
+    "Se almacena cifrada en el dispositivo seguro del firmante durante toda la vida útil del documento firmado.",
+    "No necesita certificado electrónico, ya que se basa exclusivamente en un sello de tiempo electrónico cualificado."
+   ],
+   "e": "Niveles LT y LTA de los formatos AdES."
+  }
+ ]
+}

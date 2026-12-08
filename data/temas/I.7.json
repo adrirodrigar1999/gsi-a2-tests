@@ -1,0 +1,605 @@
+{
+ "tema": "I.7",
+ "preguntas": [
+  {
+   "q": "¿Qué artículo de la Constitución Española es el fundamento del derecho fundamental a la protección de datos personales?",
+   "o": [
+    "El artículo 18.4.",
+    "El artículo 20.4.",
+    "El artículo 105.b).",
+    "El artículo 18.1."
+   ],
+   "e": "Art. 18.4 CE, configurado como derecho autónomo por la STC 292/2000. El art. 18.1 protege el honor y la intimidad."
+  },
+  {
+   "q": "El Reglamento (UE) 2016/679, General de Protección de Datos, es de aplicación desde el:",
+   "o": [
+    "25 de mayo de 2018.",
+    "25 de mayo de 2016.",
+    "6 de diciembre de 2018.",
+    "1 de enero de 2019."
+   ],
+   "e": "Entró en vigor el 25-5-2016 y se aplica desde el 25-5-2018. La LOPDGDD entró en vigor el 7-12-2018."
+  },
+  {
+   "q": "La norma española que adapta el ordenamiento al Reglamento General de Protección de Datos es:",
+   "o": [
+    "La Ley Orgánica 3/2018, de 5 de diciembre.",
+    "La Ley Orgánica 15/1999, de 13 de diciembre.",
+    "El Real Decreto 1720/2007, de 21 de diciembre.",
+    "La Ley Orgánica 7/2021, de 26 de mayo."
+   ],
+   "e": "LOPDGDD. La LO 15/1999 (LOPD) quedó derogada; la LO 7/2021 regula los datos en el ámbito penal."
+  },
+  {
+   "q": "Según el artículo 4 del Reglamento General de Protección de Datos, se entiende por dato personal:",
+   "o": [
+    "Toda información sobre una persona física identificada o identificable.",
+    "Toda información sobre una persona física o jurídica que conste en un fichero automatizado.",
+    "Solo la información que permita identificar directamente a una persona, como su nombre o su DNI.",
+    "Toda información sobre una persona física o jurídica, identificada o no, que trate una Administración pública."
+   ],
+   "e": "Art. 4.1 RGPD. No protege a las personas jurídicas."
+  },
+  {
+   "q": "Según el Reglamento General de Protección de Datos, los datos seudonimizados:",
+   "o": [
+    "Siguen siendo datos personales.",
+    "Dejan de ser datos personales, al no poder atribuirse a una persona sin información adicional.",
+    "Se consideran datos anonimizados a todos los efectos.",
+    "Solo son datos personales si los trata una Administración pública."
+   ],
+   "e": "Considerando 26 RGPD. Los datos anonimizados sí quedan fuera de su ámbito."
+  },
+  {
+   "q": "Según el Reglamento General de Protección de Datos, el encargado del tratamiento es:",
+   "o": [
+    "La persona física o jurídica, autoridad pública u otro organismo que trate datos personales por cuenta del responsable.",
+    "La persona física o jurídica que determina los fines y los medios del tratamiento de datos personales.",
+    "La persona designada para supervisar el cumplimiento de la normativa de protección de datos en una organización.",
+    "La autoridad pública independiente que controla la aplicación del Reglamento en cada Estado miembro."
+   ],
+   "e": "Art. 4.8 RGPD. La segunda opción es el responsable (art. 4.7), la tercera el delegado de protección de datos y la cuarta la autoridad de control."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un principio relativo al tratamiento del artículo 5 del Reglamento General de Protección de Datos?",
+   "o": [
+    "Publicidad.",
+    "Minimización de datos.",
+    "Limitación de la finalidad.",
+    "Exactitud."
+   ],
+   "e": "Art. 5 RGPD: licitud, lealtad y transparencia; limitación de la finalidad; minimización; exactitud; limitación del plazo de conservación; integridad y confidencialidad; y responsabilidad proactiva."
+  },
+  {
+   "q": "El principio del Reglamento General de Protección de Datos según el cual los datos serán adecuados, pertinentes y limitados a lo necesario en relación con los fines para los que son tratados es el de:",
+   "o": [
+    "Minimización de datos.",
+    "Limitación de la finalidad.",
+    "Exactitud.",
+    "Limitación del plazo de conservación."
+   ],
+   "e": "Art. 5.1 c) RGPD."
+  },
+  {
+   "q": "El principio de «responsabilidad proactiva» del Reglamento General de Protección de Datos implica que:",
+   "o": [
+    "El responsable debe cumplir los principios y ser capaz de demostrarlo.",
+    "El encargado del tratamiento responde de forma solidaria de todas las infracciones del responsable.",
+    "El interesado debe acreditar el daño sufrido para exigir responsabilidad al responsable.",
+    "La autoridad de control debe revisar de oficio todos los tratamientos antes de su inicio."
+   ],
+   "e": "Art. 5.2 RGPD (accountability)."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una base jurídica del tratamiento del artículo 6.1 del Reglamento General de Protección de Datos?",
+   "o": [
+    "El interés general de la empresa responsable.",
+    "El consentimiento del interesado.",
+    "El cumplimiento de una obligación legal aplicable al responsable.",
+    "La protección de intereses vitales del interesado o de otra persona física."
+   ],
+   "e": "Art. 6.1 RGPD: consentimiento, contrato, obligación legal, intereses vitales, misión de interés público o ejercicio de poderes públicos e interés legítimo del responsable o de un tercero."
+  },
+  {
+   "q": "Según el artículo 6.1 del Reglamento General de Protección de Datos, la base de licitud del interés legítimo:",
+   "o": [
+    "No es aplicable al tratamiento realizado por las autoridades públicas en el ejercicio de sus funciones.",
+    "Es la base de licitud preferente para los tratamientos realizados por las Administraciones públicas.",
+    "Permite tratar categorías especiales de datos sin necesidad de consentimiento explícito del interesado.",
+    "Exige en todo caso la autorización previa de la autoridad de control antes del inicio del tratamiento."
+   ],
+   "e": "Art. 6.1, párrafo segundo, RGPD."
+  },
+  {
+   "q": "Según el Reglamento General de Protección de Datos, el consentimiento del interesado es toda manifestación de voluntad:",
+   "o": [
+    "Libre, específica, informada e inequívoca, mediante una declaración o una clara acción afirmativa.",
+    "Libre y expresa, manifestada siempre por escrito y con firma manuscrita del interesado.",
+    "Libre, general e informada, que puede deducirse del silencio o de la inacción del interesado.",
+    "Expresa y por escrito, que se presume otorgada mientras el interesado no la revoque."
+   ],
+   "e": "Art. 4.11 RGPD. El silencio, las casillas premarcadas o la inacción no constituyen consentimiento."
+  },
+  {
+   "q": "Según el artículo 7 de la Ley Orgánica 3/2018, el tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea:",
+   "o": [
+    "Mayor de catorce años.",
+    "Mayor de dieciséis años.",
+    "Mayor de trece años.",
+    "Mayor de doce años."
+   ],
+   "e": "Art. 7.1 LOPDGDD. El RGPD fija 16 años y permite a los Estados rebajarlo hasta 13 (art. 8)."
+  },
+  {
+   "q": "¿Cuál de los siguientes datos NO es una categoría especial de datos del artículo 9 del Reglamento General de Protección de Datos?",
+   "o": [
+    "Los datos económicos y financieros.",
+    "Los datos relativos a la salud.",
+    "Los datos biométricos dirigidos a identificar de manera unívoca a una persona.",
+    "Los datos que revelen la afiliación sindical."
+   ],
+   "e": "Art. 9.1 RGPD: origen étnico o racial, opiniones políticas, convicciones religiosas o filosóficas, afiliación sindical, datos genéticos, biométricos, de salud y de vida u orientación sexual."
+  },
+  {
+   "q": "Según el artículo 12.3 del Reglamento General de Protección de Datos, el responsable facilitará al interesado información relativa a sus actuaciones sobre una solicitud de ejercicio de derechos:",
+   "o": [
+    "En el plazo de un mes, prorrogable otros dos meses en caso necesario.",
+    "En el plazo de diez días hábiles, sin posibilidad de prórroga.",
+    "En el plazo de un mes, prorrogable otro mes más en caso necesario.",
+    "En el plazo de tres meses, prorrogable otros tres en caso necesario."
+   ],
+   "e": "Art. 12.3 RGPD."
+  },
+  {
+   "q": "El derecho del interesado a recibir los datos que haya facilitado a un responsable en un formato estructurado, de uso común y lectura mecánica, y a transmitirlos a otro responsable, se denomina:",
+   "o": [
+    "Derecho a la portabilidad de los datos.",
+    "Derecho de acceso.",
+    "Derecho a la limitación del tratamiento.",
+    "Derecho de oposición."
+   ],
+   "e": "Art. 20 RGPD: solo cuando el tratamiento se base en el consentimiento o en un contrato y se efectúe por medios automatizados."
+  },
+  {
+   "q": "El denominado «derecho al olvido» se corresponde, en el Reglamento General de Protección de Datos, con el derecho:",
+   "o": [
+    "De supresión.",
+    "De rectificación.",
+    "De oposición.",
+    "De limitación del tratamiento."
+   ],
+   "e": "Art. 17 RGPD."
+  },
+  {
+   "q": "Según el artículo 22 del Reglamento General de Protección de Datos, todo interesado tendrá derecho a no ser objeto de:",
+   "o": [
+    "Una decisión basada únicamente en el tratamiento automatizado, incluida la elaboración de perfiles, que le afecte significativamente.",
+    "Un tratamiento de sus datos personales por parte de responsables o encargados establecidos fuera de la Unión Europea.",
+    "Cualquier tratamiento de sus datos con fines estadísticos o de investigación científica sin su consentimiento previo.",
+    "Una comunicación comercial por correo electrónico, aunque exista una relación contractual previa con el remitente."
+   ],
+   "e": "Art. 22 RGPD, con las excepciones del art. 22.2."
+  },
+  {
+   "q": "Según el artículo 33 del Reglamento General de Protección de Datos, en caso de violación de la seguridad de los datos personales, el responsable la notificará a la autoridad de control competente:",
+   "o": [
+    "Sin dilación indebida y, de ser posible, a más tardar 72 horas después de que haya tenido constancia de ella.",
+    "En el plazo máximo de 24 horas desde que se produjo la violación de la seguridad.",
+    "En el plazo de un mes desde que tuvo constancia de la violación, junto con el informe de la auditoría.",
+    "Solo si la violación afecta a más de cien interesados y a categorías especiales de datos."
+   ],
+   "e": "Art. 33.1 RGPD. No es necesaria si es improbable que la violación constituya un riesgo para los derechos y libertades."
+  },
+  {
+   "q": "Según el artículo 34 del Reglamento General de Protección de Datos, el responsable comunicará la violación de la seguridad al interesado:",
+   "o": [
+    "Cuando sea probable que entrañe un alto riesgo para sus derechos y libertades.",
+    "En todo caso, en el plazo de 72 horas desde que tuvo constancia de ella.",
+    "Solo cuando lo ordene expresamente la autoridad de control tras la notificación.",
+    "Solo cuando la violación afecte a datos de salud o a datos de menores de edad."
+   ],
+   "e": "Art. 34.1 RGPD."
+  },
+  {
+   "q": "Según el artículo 35 del Reglamento General de Protección de Datos, la evaluación de impacto relativa a la protección de datos es obligatoria:",
+   "o": [
+    "Cuando sea probable que el tratamiento entrañe un alto riesgo para los derechos y libertades de las personas físicas.",
+    "En todos los tratamientos realizados por las Administraciones públicas, cualquiera que sea su nivel de riesgo.",
+    "Solo cuando se traten datos personales de más de diez mil interesados en un mismo año natural.",
+    "Solo cuando el tratamiento se realice fuera de la Unión Europea o lo lleve a cabo un encargado del tratamiento."
+   ],
+   "e": "Art. 35.1 RGPD. Si el riesgo no se mitiga, debe consultarse a la autoridad de control (art. 36)."
+  },
+  {
+   "q": "Según el artículo 37 del Reglamento General de Protección de Datos, el delegado de protección de datos es obligatorio, entre otros supuestos, cuando:",
+   "o": [
+    "El tratamiento lo lleve a cabo una autoridad u organismo público, excepto los tribunales en su función judicial.",
+    "La organización tenga más de doscientos cincuenta trabajadores en plantilla, cualquiera que sea su actividad.",
+    "El responsable trate datos personales de cualquier tipo de sus clientes, proveedores o trabajadores.",
+    "El responsable tenga su sede fuera de la Unión Europea y trate datos personales de residentes en España."
+   ],
+   "e": "Art. 37.1 RGPD. También cuando haya observación habitual y sistemática a gran escala o tratamiento a gran escala de categorías especiales."
+  },
+  {
+   "q": "Según el Reglamento General de Protección de Datos, el delegado de protección de datos:",
+   "o": [
+    "No podrá ser destituido ni sancionado por desempeñar sus funciones y rendirá cuentas al más alto nivel jerárquico.",
+    "Será nombrado por la autoridad de control a propuesta del responsable del tratamiento, por un mandato de cuatro años.",
+    "Deberá ser en todo caso un empleado de la propia organización con formación jurídica acreditada en la materia.",
+    "Será responsable personal de las sanciones que se impongan a la organización por los incumplimientos detectados."
+   ],
+   "e": "Art. 38.3 RGPD. Puede ser empleado o prestar servicios mediante contrato (art. 37.6)."
+  },
+  {
+   "q": "Según el artículo 30 del Reglamento General de Protección de Datos, cada responsable deberá llevar:",
+   "o": [
+    "Un registro de las actividades de tratamiento efectuadas bajo su responsabilidad.",
+    "Un fichero inscrito en el Registro General de Protección de Datos de la autoridad de control.",
+    "Un libro de incidencias diligenciado por la autoridad de control.",
+    "Un documento de seguridad aprobado por el delegado de protección de datos."
+   ],
+   "e": "Art. 30 RGPD. La inscripción de ficheros era propia de la antigua LOPD de 1999."
+  },
+  {
+   "q": "Según el artículo 31 de la Ley Orgánica 3/2018, los sujetos del sector público deberán hacer público:",
+   "o": [
+    "Un inventario de sus actividades de tratamiento, accesible por medios electrónicos.",
+    "La relación nominal de todos los interesados cuyos datos traten.",
+    "El texto íntegro de las evaluaciones de impacto que hayan realizado.",
+    "La lista de las violaciones de seguridad notificadas a la autoridad de control."
+   ],
+   "e": "Art. 31.2 LOPDGDD, en relación con el art. 6 bis de la Ley 19/2013."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/2018, el bloqueo de los datos consiste en:",
+   "o": [
+    "La identificación y reserva de los datos para impedir su tratamiento, salvo su puesta a disposición de jueces, fiscales o Administraciones.",
+    "La supresión definitiva e irreversible de los datos tras la finalización de la relación contractual con el interesado.",
+    "El cifrado de los datos para que solo pueda acceder a ellos el delegado de protección de datos de la organización.",
+    "La anonimización de los datos para que puedan seguir utilizándose con fines estadísticos o de investigación científica."
+   ],
+   "e": "Art. 32 LOPDGDD: el responsable está obligado a bloquear los datos cuando proceda a su rectificación o supresión."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/2018, la obligación de bloquear los datos corresponde:",
+   "o": [
+    "Al responsable del tratamiento, cuando proceda a su rectificación o supresión.",
+    "Al encargado del tratamiento, cuando así lo ordene el interesado.",
+    "Al delegado de protección de datos, cuando lo solicite la autoridad de control.",
+    "A la Agencia Española de Protección de Datos, cuando tramite una reclamación."
+   ],
+   "e": "Art. 32.1 LOPDGDD."
+  },
+  {
+   "q": "Según el artículo 22 de la Ley Orgánica 3/2018, las imágenes captadas por sistemas de videovigilancia con fines de seguridad serán suprimidas en el plazo máximo de:",
+   "o": [
+    "Un mes desde su captación, salvo que deban conservarse para acreditar actos contra personas, bienes o instalaciones.",
+    "Quince días desde su captación, sin excepciones, salvo que exista una orden judicial que obligue a conservarlas.",
+    "Tres meses desde su captación, salvo que exista una reclamación pendiente ante la autoridad de control.",
+    "Una semana desde su captación, salvo autorización expresa de la autoridad de control para un plazo mayor."
+   ],
+   "e": "Art. 22.3 LOPDGDD."
+  },
+  {
+   "q": "La Ley Orgánica 3/2018 no será de aplicación a los tratamientos de datos de personas fallecidas, sin perjuicio de que:",
+   "o": [
+    "Las personas vinculadas al fallecido por razones familiares o de hecho, o sus herederos, puedan pedir el acceso, rectificación o supresión.",
+    "Los herederos puedan exigir una indemnización a cualquier responsable que haya tratado los datos del fallecido sin su autorización.",
+    "La Agencia Española de Protección de Datos deba autorizar previamente cualquier tratamiento de datos personales del fallecido.",
+    "Los datos del fallecido se consideren categorías especiales de datos durante los diez años siguientes a la fecha del fallecimiento."
+   ],
+   "e": "Art. 3 LOPDGDD, salvo que el fallecido lo hubiera prohibido expresamente."
+  },
+  {
+   "q": "¿Qué título de la Ley Orgánica 3/2018 regula la garantía de los derechos digitales?",
+   "o": [
+    "El Título X.",
+    "El Título III.",
+    "El Título VIII.",
+    "El Título IX."
+   ],
+   "e": "Título X (arts. 79 a 97)."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un derecho digital reconocido en el Título X de la Ley Orgánica 3/2018?",
+   "o": [
+    "El derecho a una conexión gratuita a Internet en el domicilio.",
+    "El derecho a la neutralidad de Internet y al acceso universal.",
+    "El derecho a la desconexión digital en el ámbito laboral.",
+    "El derecho al testamento digital sobre los contenidos en línea."
+   ],
+   "e": "El art. 81 reconoce el acceso universal a Internet, pero no una conexión gratuita en el domicilio."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/2018, los trabajadores y los empleados públicos tendrán derecho a la desconexión digital a fin de garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido:",
+   "o": [
+    "El respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar.",
+    "Que no reciban ninguna comunicación de su empresa, ni siquiera en situaciones de emergencia.",
+    "Que la empresa les abone las horas de conexión fuera de la jornada como horas extraordinarias.",
+    "Que puedan desactivar los sistemas de control horario y de geolocalización de la empresa."
+   ],
+   "e": "Art. 88 LOPDGDD."
+  },
+  {
+   "q": "La autoridad de control en materia de protección de datos de ámbito estatal en España es:",
+   "o": [
+    "La Agencia Española de Protección de Datos.",
+    "El Consejo de Transparencia y Buen Gobierno.",
+    "El Centro Criptológico Nacional.",
+    "La Agencia Española de Supervisión de la Inteligencia Artificial."
+   ],
+   "e": "AEPD. Existen además autoridades autonómicas, como la catalana y la vasca."
+  },
+  {
+   "q": "El órgano de la Unión Europea que garantiza la aplicación coherente del Reglamento General de Protección de Datos y en el que se integran las autoridades de control es:",
+   "o": [
+    "El Comité Europeo de Protección de Datos.",
+    "El Supervisor Europeo de Protección de Datos.",
+    "La Agencia de la Unión Europea para la Ciberseguridad.",
+    "El Grupo de Trabajo del Artículo 29."
+   ],
+   "e": "Art. 68 RGPD. El Supervisor Europeo controla a las instituciones de la UE; el Grupo del Artículo 29 fue su predecesor."
+  },
+  {
+   "q": "Según el artículo 83 del Reglamento General de Protección de Datos, las infracciones más graves podrán sancionarse con multas de hasta:",
+   "o": [
+    "20 millones de euros o, en el caso de una empresa, el 4 % del volumen de negocio total anual global del ejercicio anterior, optándose por la de mayor cuantía.",
+    "10 millones de euros o, en el caso de una empresa, el 2 % del volumen de negocio total anual global del ejercicio anterior, optándose por la de mayor cuantía.",
+    "35 millones de euros o, en el caso de una empresa, el 7 % del volumen de negocio total anual global del ejercicio anterior, optándose por la de mayor cuantía.",
+    "20 millones de euros o, en el caso de una empresa, el 4 % de su volumen de negocio en la Unión, optándose por la de menor cuantía."
+   ],
+   "e": "Art. 83.5 RGPD. El nivel inferior es 10 M€ o el 2 % (art. 83.4); los 35 M€ o el 7 % son del Reglamento de IA."
+  },
+  {
+   "q": "Según el artículo 77 de la Ley Orgánica 3/2018, cuando las Administraciones públicas cometan infracciones en materia de protección de datos:",
+   "o": [
+    "La autoridad de protección de datos dictará resolución declarando la infracción y las medidas para corregirla, sin imponer multa.",
+    "Se les impondrá la misma multa prevista para las empresas privadas, reducida a la mitad por tratarse de entidades del sector público.",
+    "La infracción se notificará al Tribunal de Cuentas, que impondrá la sanción económica correspondiente al órgano responsable.",
+    "La infracción quedará impune, salvo que haya causado un daño económico acreditado al interesado y este reclame judicialmente."
+   ],
+   "e": "Art. 77.2 LOPDGDD."
+  },
+  {
+   "q": "Según el artículo 72 de la Ley Orgánica 3/2018, las infracciones consideradas muy graves prescribirán a los:",
+   "o": [
+    "Tres años.",
+    "Cinco años.",
+    "Dos años.",
+    "Cuatro años."
+   ],
+   "e": "Arts. 72 a 74 LOPDGDD: muy graves, tres años; graves, dos años; leves, un año."
+  },
+  {
+   "q": "Según el Reglamento General de Protección de Datos, las transferencias internacionales de datos a un tercer país podrán realizarse sin autorización específica cuando:",
+   "o": [
+    "La Comisión Europea haya decidido que el país garantiza un nivel de protección adecuado.",
+    "El responsable cuente con un delegado de protección de datos en el país de destino.",
+    "Los datos estén cifrados durante su transmisión al país de destino.",
+    "El país de destino sea miembro de la Organización Mundial del Comercio."
+   ],
+   "e": "Art. 45 RGPD. A falta de decisión de adecuación, caben garantías adecuadas (art. 46) como las cláusulas contractuales tipo o las normas corporativas vinculantes (art. 47)."
+  },
+  {
+   "q": "Según el artículo 25 del Reglamento General de Protección de Datos, el responsable aplicará medidas técnicas y organizativas apropiadas, como la seudonimización, con el fin de aplicar de forma efectiva los principios de protección de datos. Este principio se conoce como:",
+   "o": [
+    "Protección de datos desde el diseño.",
+    "Responsabilidad proactiva del responsable.",
+    "Seguridad del tratamiento.",
+    "Protección de datos por defecto."
+   ],
+   "e": "Art. 25.1 RGPD (privacy by design). El art. 25.2 recoge la protección de datos por defecto."
+  },
+  {
+   "q": "Según la disposición adicional primera de la Ley Orgánica 3/2018, las medidas de seguridad en el ámbito del sector público:",
+   "o": [
+    "Se corresponderán con las previstas en el Esquema Nacional de Seguridad.",
+    "Se corresponderán con las previstas en la norma ISO/IEC 27001.",
+    "Serán las que determine cada responsable según su propio criterio.",
+    "Serán las previstas en el antiguo Real Decreto 1720/2007."
+   ],
+   "e": "DA 1.ª LOPDGDD."
+  },
+  {
+   "q": "Según el artículo 34 de la Ley Orgánica 3/2018, ¿cuál de las siguientes entidades está obligada a designar un delegado de protección de datos?",
+   "o": [
+    "Los centros docentes y las universidades públicas y privadas.",
+    "Las comunidades de propietarios de más de veinte viviendas.",
+    "Las empresas de menos de diez trabajadores que traten datos de sus clientes.",
+    "Los profesionales autónomos que lleven la contabilidad de sus clientes."
+   ],
+   "e": "El art. 34.1 LOPDGDD amplía la lista del RGPD: colegios profesionales, centros docentes, operadores de comunicaciones, entidades financieras y aseguradoras, entre otros."
+  },
+  {
+   "q": "Según el artículo 19 de la Ley Orgánica 3/2018, se presumirá amparado en el interés legítimo el tratamiento de los datos de contacto de las personas físicas que presten servicios en una persona jurídica, siempre que:",
+   "o": [
+    "Se traten solo los datos necesarios para su localización profesional y la finalidad sea mantener relaciones con la persona jurídica.",
+    "Se cuente con el consentimiento expreso y por escrito de la persona física cuyos datos de contacto profesional se van a tratar.",
+    "La persona jurídica esté inscrita en el registro de actividades de tratamiento de la Agencia Española de Protección de Datos.",
+    "Los datos se traten exclusivamente con fines de publicidad y prospección comercial dirigida a la propia persona jurídica."
+   ],
+   "e": "Art. 19.1 LOPDGDD."
+  },
+  {
+   "q": "Según el artículo 23 de la Ley Orgánica 3/2018, los sistemas de exclusión publicitaria (listas Robinson):",
+   "o": [
+    "Permiten a los interesados oponerse a recibir comunicaciones comerciales, y quien pretenda enviarlas debe consultarlos antes.",
+    "Recogen a las empresas sancionadas por enviar publicidad no deseada a efectos de su exclusión de la contratación pública.",
+    "Son registros públicos de los responsables autorizados por la AEPD para enviar comunicaciones comerciales a particulares.",
+    "Solo son vinculantes para las Administraciones públicas que realicen campañas institucionales de publicidad y comunicación."
+   ],
+   "e": "Art. 23 LOPDGDD."
+  },
+  {
+   "q": "El Reglamento (UE) 2024/1689, por el que se establecen normas armonizadas en materia de inteligencia artificial, entró en vigor el:",
+   "o": [
+    "1 de agosto de 2024.",
+    "2 de febrero de 2025.",
+    "2 de agosto de 2026.",
+    "13 de junio de 2024."
+   ],
+   "e": "Entró en vigor el 1-8-2024. Las prohibiciones se aplican desde el 2-2-2025 y el régimen general desde el 2-8-2026."
+  },
+  {
+   "q": "El Reglamento europeo de Inteligencia Artificial sigue un enfoque basado en:",
+   "o": [
+    "El riesgo.",
+    "La tecnología empleada.",
+    "El sector de actividad.",
+    "El tamaño de la empresa proveedora."
+   ],
+   "e": "Clasifica los sistemas en riesgo inaceptable (prohibidos), alto riesgo, riesgo limitado (transparencia) y riesgo mínimo."
+  },
+  {
+   "q": "¿Cuál de las siguientes prácticas está prohibida por el artículo 5 del Reglamento europeo de Inteligencia Artificial?",
+   "o": [
+    "Los sistemas de puntuación social de personas que provoquen un trato perjudicial o desfavorable.",
+    "Los sistemas de recomendación de contenidos audiovisuales en plataformas de vídeo bajo demanda.",
+    "Los filtros de correo electrónico no deseado basados en técnicas de aprendizaje automático.",
+    "Los asistentes conversacionales que informan previamente al usuario de que es una máquina."
+   ],
+   "e": "Art. 5 RIA. Los filtros de spam o los recomendadores son, en general, de riesgo mínimo."
+  },
+  {
+   "q": "Según el Reglamento europeo de Inteligencia Artificial, las prohibiciones de prácticas de IA del artículo 5 son aplicables desde el:",
+   "o": [
+    "2 de febrero de 2025.",
+    "1 de agosto de 2024.",
+    "2 de agosto de 2025.",
+    "2 de agosto de 2027."
+   ],
+   "e": "Art. 113 RIA. Las obligaciones de los modelos de uso general se aplican desde el 2-8-2025."
+  },
+  {
+   "q": "Según el Reglamento europeo de Inteligencia Artificial, los sistemas de IA utilizados en el empleo, en la educación o para evaluar la admisibilidad a prestaciones y servicios públicos esenciales son:",
+   "o": [
+    "Sistemas de alto riesgo.",
+    "Sistemas de riesgo inaceptable.",
+    "Sistemas de riesgo limitado.",
+    "Sistemas de riesgo mínimo."
+   ],
+   "e": "Anexo III RIA."
+  },
+  {
+   "q": "Según el artículo 50 del Reglamento europeo de Inteligencia Artificial, los proveedores de sistemas de IA destinados a interactuar con personas físicas deberán:",
+   "o": [
+    "Garantizar que las personas sean informadas de que están interactuando con un sistema de IA, salvo que resulte evidente.",
+    "Obtener una autorización previa de la autoridad nacional antes de poner el sistema a disposición del público.",
+    "Registrar todas las conversaciones y conservarlas durante diez años a disposición de las autoridades.",
+    "Limitar su uso a personas mayores de dieciocho años que hayan prestado su consentimiento escrito."
+   ],
+   "e": "Art. 50.1 RIA: obligación de transparencia, también para marcar el contenido sintético."
+  },
+  {
+   "q": "Según el Reglamento europeo de Inteligencia Artificial, las infracciones relativas a las prácticas prohibidas pueden sancionarse con multas de hasta:",
+   "o": [
+    "35 millones de euros o el 7 % del volumen de negocios mundial total anual, si esta cuantía fuera superior.",
+    "20 millones de euros o el 4 % del volumen de negocios mundial total anual, si esta cuantía fuera superior.",
+    "15 millones de euros o el 3 % del volumen de negocios mundial total anual, si esta cuantía fuera superior.",
+    "50 millones de euros o el 10 % del volumen de negocios mundial total anual, si esta cuantía fuera superior."
+   ],
+   "e": "Art. 99.3 RIA. Los 20 M€ o el 4 % son del RGPD; los 15 M€ o el 3 %, del resto de obligaciones del RIA."
+  },
+  {
+   "q": "¿Qué organismo español es la autoridad de vigilancia del mercado en materia de inteligencia artificial?",
+   "o": [
+    "La Agencia Española de Supervisión de la Inteligencia Artificial.",
+    "La Agencia Española de Protección de Datos, como autoridad única.",
+    "El Instituto Nacional de Ciberseguridad, adscrito a la SEDIA.",
+    "La Agencia Estatal de Administración Digital, adscrita a la SGAD."
+   ],
+   "e": "AESIA, con sede en A Coruña, cuyo Estatuto aprobó el RD 729/2023."
+  },
+  {
+   "q": "¿Dónde tiene su sede la Agencia Española de Supervisión de la Inteligencia Artificial?",
+   "o": [
+    "En A Coruña.",
+    "En Madrid.",
+    "En Barcelona.",
+    "En León."
+   ],
+   "e": "AESIA tiene su sede en A Coruña. En León está la sede del INCIBE."
+  },
+  {
+   "q": "El Real Decreto 817/2023 estableció:",
+   "o": [
+    "Un entorno controlado de pruebas para ensayar el cumplimiento de la propuesta de Reglamento europeo de IA.",
+    "El Estatuto de la Agencia Española de Supervisión de la Inteligencia Artificial y su sede en A Coruña.",
+    "La Estrategia Nacional de Inteligencia Artificial y sus ejes estratégicos de actuación hasta el año 2030.",
+    "El régimen sancionador de las infracciones del Reglamento europeo de inteligencia artificial en España."
+   ],
+   "e": "RD 817/2023 (sandbox). El Estatuto de la AESIA es el RD 729/2023."
+  },
+  {
+   "q": "Según el Reglamento europeo de Inteligencia Artificial, los responsables del despliegue que sean organismos de Derecho público y utilicen sistemas de IA de alto riesgo deberán realizar:",
+   "o": [
+    "Una evaluación de impacto sobre los derechos fundamentales antes de su utilización.",
+    "Una auditoría anual del código fuente por parte de la autoridad nacional competente.",
+    "Una consulta pública previa a los ciudadanos afectados durante al menos treinta días.",
+    "Una certificación del sistema por el Centro Criptológico Nacional."
+   ],
+   "e": "Art. 27 RIA."
+  },
+  {
+   "q": "Según el Reglamento General de Protección de Datos, la limitación del tratamiento consiste en:",
+   "o": [
+    "El marcado de los datos conservados con el fin de limitar su tratamiento en el futuro.",
+    "La supresión de los datos que ya no sean necesarios para la finalidad del tratamiento.",
+    "La reducción de los datos tratados al mínimo necesario para la finalidad.",
+    "La prohibición de transferir los datos a terceros países sin decisión de adecuación."
+   ],
+   "e": "Art. 4.3 RGPD; el derecho a la limitación se regula en el art. 18."
+  },
+  {
+   "q": "Según el Reglamento General de Protección de Datos, la «elaboración de perfiles» es:",
+   "o": [
+    "Todo tratamiento automatizado de datos personales que los utiliza para evaluar determinados aspectos personales de una persona física.",
+    "La recopilación de los datos identificativos de los usuarios de un servicio en línea para crear y gestionar su cuenta personal de acceso.",
+    "La agrupación de los interesados por categorías a efectos de su inclusión en el registro de actividades de tratamiento del responsable.",
+    "El tratamiento de datos personales de manera que ya no puedan atribuirse a un interesado sin utilizar información adicional."
+   ],
+   "e": "Art. 4.4 RGPD. La última opción es la seudonimización (art. 4.5)."
+  },
+  {
+   "q": "Según el Reglamento General de Protección de Datos, la relación entre el responsable y el encargado del tratamiento:",
+   "o": [
+    "Se regirá por un contrato u otro acto jurídico que vincule al encargado y establezca el objeto, la duración, la naturaleza y la finalidad.",
+    "Se regirá exclusivamente por las instrucciones verbales que el responsable imparta en cada momento al encargado, sin necesidad de contrato.",
+    "Requiere la autorización previa de la autoridad de control para cada encargo de tratamiento concreto que se vaya a formalizar.",
+    "No necesita formalizarse por escrito cuando ambas partes sean Administraciones públicas o empresas pertenecientes al mismo grupo."
+   ],
+   "e": "Art. 28.3 RGPD."
+  },
+  {
+   "q": "Según el artículo 13 de la Ley Orgánica 3/2018, el ejercicio del derecho de acceso más de una vez durante el plazo de seis meses:",
+   "o": [
+    "Podrá considerarse repetitivo, salvo que exista causa legítima para ello.",
+    "Estará prohibido en todo caso, salvo autorización de la AEPD.",
+    "Obligará al interesado a pagar una tasa fijada por la autoridad de control.",
+    "Dará lugar a la limitación automática del tratamiento de sus datos."
+   ],
+   "e": "Art. 13.3 LOPDGDD."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/2018, la Presidencia de la Agencia Española de Protección de Datos:",
+   "o": [
+    "Se nombra por el Gobierno, a propuesta del Ministerio de Justicia, para un mandato de cinco años, previa comparecencia parlamentaria.",
+    "Se elige por el Congreso de los Diputados por mayoría de tres quintos para un mandato de nueve años que no podrá renovarse.",
+    "Se nombra por el Ministro de Justicia entre funcionarios de carrera por un mandato de cuatro años renovable una sola vez.",
+    "Se elige entre sus miembros por el Pleno del Consejo Consultivo de la Agencia por un mandato de tres años renovable."
+   ],
+   "e": "Art. 48 LOPDGDD."
+  },
+  {
+   "q": "Según el Reglamento europeo de Inteligencia Artificial, los proveedores de modelos de IA de uso general con riesgo sistémico deberán, entre otras obligaciones:",
+   "o": [
+    "Evaluar el modelo, incluidas pruebas adversarias, y notificar los incidentes graves a la Oficina de IA.",
+    "Obtener una licencia previa de cada autoridad nacional antes de comercializar el modelo en su territorio.",
+    "Publicar el código fuente completo y los pesos del modelo bajo una licencia libre y abierta.",
+    "Limitar el entrenamiento del modelo a datos generados dentro del territorio de la Unión Europea."
+   ],
+   "e": "Art. 55 RIA. Se presume riesgo sistémico cuando el entrenamiento supera 10^25 FLOP."
+  }
+ ]
+}

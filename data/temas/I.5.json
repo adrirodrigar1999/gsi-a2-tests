@@ -1,0 +1,925 @@
+{
+ "tema": "I.5",
+ "preguntas": [
+  {
+   "q": "Según el artículo 1 de la Ley Orgánica 3/2007, de 22 de marzo, su objeto es:",
+   "o": [
+    "Hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres.",
+    "Establecer medidas de protección integral contra la violencia ejercida sobre las mujeres.",
+    "Garantizar la igualdad de trato y la no discriminación por cualquier circunstancia personal o social.",
+    "Regular la rectificación registral de la mención relativa al sexo de las personas."
+   ],
+   "e": "Art. 1 LO 3/2007. La violencia de género es la LO 1/2004, la no discriminación general la Ley 15/2022 y la rectificación registral la Ley 4/2023."
+  },
+  {
+   "q": "Según el artículo 6 de la Ley Orgánica 3/2007, la discriminación directa por razón de sexo es:",
+   "o": [
+    "La situación en que se encuentra una persona que es, ha sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable.",
+    "La situación en que una disposición, criterio o práctica aparentemente neutros ponen a personas de un sexo en desventaja particular respecto de las del otro.",
+    "Cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito de atentar contra la dignidad de una persona.",
+    "Cualquier comportamiento realizado en función del sexo de una persona con el propósito de crear un entorno intimidatorio, degradante u ofensivo."
+   ],
+   "e": "Art. 6.1. La segunda opción es la discriminación indirecta (art. 6.2) y las dos últimas, el acoso sexual y el acoso por razón de sexo (art. 7)."
+  },
+  {
+   "q": "Según el artículo 8 de la Ley Orgánica 3/2007, todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye:",
+   "o": [
+    "Discriminación directa por razón de sexo.",
+    "Discriminación indirecta por razón de sexo.",
+    "Acoso por razón de sexo.",
+    "Una infracción administrativa leve."
+   ],
+   "e": "Art. 8 LO 3/2007."
+  },
+  {
+   "q": "Conforme al artículo 7.3 de la Ley Orgánica 3/2007, el acoso sexual y el acoso por razón de sexo:",
+   "o": [
+    "Se considerarán en todo caso discriminatorios.",
+    "Solo se considerarán discriminatorios si se producen en el ámbito laboral.",
+    "Se considerarán discriminatorios cuando sean reiterados.",
+    "Se considerarán discriminatorios solo si existe relación jerárquica entre las partes."
+   ],
+   "e": "Art. 7.3 LO 3/2007."
+  },
+  {
+   "q": "Según el artículo 10 de la Ley Orgánica 3/2007, los actos y las cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo:",
+   "o": [
+    "Se considerarán nulos y sin efecto.",
+    "Serán anulables a instancia de la persona perjudicada en el plazo de un año.",
+    "Serán válidos, aunque darán lugar a una indemnización por daños y perjuicios.",
+    "Se considerarán nulos solo cuando así lo declare la Inspección de Trabajo."
+   ],
+   "e": "Art. 10 LO 3/2007: además darán lugar a responsabilidad a través de un sistema de reparaciones o indemnizaciones reales, efectivas y proporcionadas."
+  },
+  {
+   "q": "Según el artículo 11 de la Ley Orgánica 3/2007, las acciones positivas:",
+   "o": [
+    "Son medidas específicas a favor de las mujeres para corregir desigualdades de hecho, razonables, proporcionadas y temporales.",
+    "Son medidas permanentes que establecen una reserva del cincuenta por ciento de los puestos para las mujeres en todos los ámbitos públicos.",
+    "Son medidas que solo pueden adoptar las empresas privadas de más de doscientos cincuenta trabajadores, por acuerdo con los sindicatos.",
+    "Son sanciones impuestas a las empresas que no alcanzan la composición equilibrada de sus plantillas en el plazo fijado."
+   ],
+   "e": "Art. 11.1 LO 3/2007."
+  },
+  {
+   "q": "Según el artículo 13 de la Ley Orgánica 3/2007, en los procedimientos en que la parte actora alegue actuaciones discriminatorias por razón de sexo:",
+   "o": [
+    "Corresponderá a la persona demandada probar la ausencia de discriminación y la proporcionalidad de sus medidas.",
+    "Corresponderá a la persona demandante probar plenamente la existencia de la discriminación que alega ante el órgano judicial.",
+    "Corresponderá al Ministerio Fiscal la carga de la prueba en todo caso.",
+    "Corresponderá al órgano judicial investigar de oficio los hechos alegados."
+   ],
+   "e": "Art. 13.1: inversión de la carga de la prueba. No se aplica a los procesos penales (art. 13.2)."
+  },
+  {
+   "q": "La inversión de la carga de la prueba prevista en el artículo 13 de la Ley Orgánica 3/2007 NO es de aplicación en los procesos:",
+   "o": [
+    "Penales.",
+    "Laborales.",
+    "Contencioso-administrativos.",
+    "Civiles."
+   ],
+   "e": "Art. 13.2 LO 3/2007."
+  },
+  {
+   "q": "Según la disposición adicional primera de la Ley Orgánica 3/2007, se entiende por composición equilibrada la presencia de mujeres y hombres de forma que, en el conjunto a que se refiera:",
+   "o": [
+    "Las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento.",
+    "Las personas de cada sexo no superen el setenta por ciento ni sean menos del treinta por ciento.",
+    "Haya el mismo número de mujeres que de hombres, con una diferencia máxima de una persona.",
+    "Las mujeres representen al menos el cincuenta por ciento del total."
+   ],
+   "e": "DA 1.ª LO 3/2007: regla 60/40."
+  },
+  {
+   "q": "Según el artículo 19 de la Ley Orgánica 3/2007, los proyectos de disposiciones de carácter general y los planes de especial relevancia económica, social, cultural y artística que se sometan a la aprobación del Consejo de Ministros deberán incorporar:",
+   "o": [
+    "Un informe sobre su impacto por razón de género.",
+    "Un informe de la Inspección de Trabajo sobre su aplicación.",
+    "Un dictamen preceptivo del Instituto de las Mujeres.",
+    "Un plan de igualdad específico para su ejecución."
+   ],
+   "e": "Art. 19 LO 3/2007."
+  },
+  {
+   "q": "Según el artículo 17 de la Ley Orgánica 3/2007, el Plan Estratégico de Igualdad de Oportunidades lo aprueba:",
+   "o": [
+    "El Gobierno, en las materias que sean de la competencia del Estado.",
+    "Las Cortes Generales, a propuesta del Gobierno.",
+    "La Comisión Interministerial de Igualdad entre mujeres y hombres.",
+    "El Instituto de las Mujeres, previa consulta con las Comunidades Autónomas."
+   ],
+   "e": "Art. 17 LO 3/2007: el Gobierno lo aprueba periódicamente."
+  },
+  {
+   "q": "Según el artículo 45.2 de la Ley Orgánica 3/2007, en la redacción dada por el Real Decreto-ley 6/2019, las empresas están obligadas a elaborar y aplicar un plan de igualdad cuando tengan:",
+   "o": [
+    "Cincuenta o más trabajadores.",
+    "Doscientos cincuenta o más trabajadores.",
+    "Cien o más trabajadores.",
+    "Veinticinco o más trabajadores."
+   ],
+   "e": "Art. 45.2. Antes del RD-ley 6/2019 el umbral era de 250 trabajadores."
+  },
+  {
+   "q": "Según el artículo 46 de la Ley Orgánica 3/2007, los planes de igualdad de las empresas:",
+   "o": [
+    "Son un conjunto ordenado de medidas, adoptadas tras un diagnóstico de situación, y deben inscribirse en un registro.",
+    "Son documentos voluntarios que la empresa puede comunicar a la Inspección de Trabajo cuando lo estime oportuno.",
+    "Los aprueba la autoridad laboral sin necesidad de diagnóstico previo de la situación.",
+    "Se limitan a fijar una cuota de contratación de mujeres en los puestos directivos."
+   ],
+   "e": "Art. 46.1 y 46.4 LO 3/2007."
+  },
+  {
+   "q": "El distintivo para reconocer a las empresas que destaquen por la aplicación de políticas de igualdad, previsto en el artículo 50 de la Ley Orgánica 3/2007, se denomina:",
+   "o": [
+    "Igualdad en la Empresa.",
+    "Empresa Igualitaria.",
+    "Sello de Igualdad de Oportunidades.",
+    "Certificado de Excelencia en Igualdad."
+   ],
+   "e": "Art. 50 LO 3/2007: distintivo «Igualdad en la Empresa»."
+  },
+  {
+   "q": "Según el artículo 77 de la Ley Orgánica 3/2007, en todos los Ministerios se encomendará a uno de sus órganos directivos el desarrollo de las funciones relacionadas con el principio de igualdad. Estas se denominan:",
+   "o": [
+    "Unidades de Igualdad.",
+    "Comisiones de Igualdad.",
+    "Observatorios de Igualdad.",
+    "Oficinas de Género."
+   ],
+   "e": "Art. 77 LO 3/2007."
+  },
+  {
+   "q": "Según el artículo 64 de la Ley Orgánica 3/2007, el Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado se aprobará:",
+   "o": [
+    "Al inicio de cada legislatura, por el Gobierno.",
+    "Cada cinco años, por las Cortes Generales.",
+    "Anualmente, por la Comisión Interministerial de Igualdad.",
+    "Cada dos años, por el Ministerio de Hacienda y Función Pública."
+   ],
+   "e": "Art. 64 LO 3/2007: será objeto de seguimiento anual por el Consejo de Ministros."
+  },
+  {
+   "q": "Según el artículo 28 de la Ley Orgánica 3/2007, en el ámbito de la sociedad de la información el Gobierno:",
+   "o": [
+    "Promoverá los contenidos creados por mujeres en el ámbito de la sociedad de la información.",
+    "Diseñará webs de contenido específico femenino en todas las sedes electrónicas.",
+    "Establecerá una cuota del cincuenta por ciento de mujeres en las empresas tecnológicas.",
+    "Protegerá los contenidos creados por mujeres con medidas especiales de propiedad intelectual."
+   ],
+   "e": "Art. 28.3 LO 3/2007; el art. 28.1 exige además que los programas públicos de desarrollo de la sociedad de la información incorporen la igualdad."
+  },
+  {
+   "q": "Según el artículo 53 de la Ley Orgánica 3/2007, los tribunales y órganos de selección del personal de la Administración General del Estado:",
+   "o": [
+    "Responderán al principio de presencia equilibrada, salvo por razones fundadas y objetivas debidamente motivadas.",
+    "Estarán compuestos siempre por el mismo número de mujeres que de hombres, sin excepciones.",
+    "Estarán presididos en todo caso por una mujer cuando la mayoría de los aspirantes del proceso selectivo sean mujeres.",
+    "Deberán incluir a un representante del Instituto de las Mujeres con voz y voto."
+   ],
+   "e": "Art. 53 LO 3/2007."
+  },
+  {
+   "q": "La disposición adicional segunda de la Ley Orgánica 3/2007 introdujo en la Ley Orgánica del Régimen Electoral General la exigencia de que las candidaturas electorales tengan:",
+   "o": [
+    "Una composición equilibrada, con un mínimo del cuarenta por ciento de cada sexo.",
+    "Una composición paritaria exacta, alternando mujeres y hombres en todos los puestos.",
+    "Al menos un treinta por ciento de mujeres en los cinco primeros puestos.",
+    "Una mujer como cabeza de lista en la mitad de las circunscripciones."
+   ],
+   "e": "Art. 44 bis LOREG: mínimo del 40 % de cada sexo, también en cada tramo de cinco puestos."
+  },
+  {
+   "q": "Según el artículo 1.1 de la Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género, esta ley actúa contra la violencia que se ejerce sobre las mujeres por parte de:",
+   "o": [
+    "Quienes sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.",
+    "Cualquier miembro de la unidad familiar con quien convivan de forma habitual en el mismo domicilio.",
+    "Quienes sean o hayan sido sus cónyuges o parejas de hecho inscritas, siempre que haya existido convivencia durante al menos un año.",
+    "Cualquier persona, con independencia de que exista o haya existido relación afectiva con la víctima."
+   ],
+   "e": "Art. 1.1 LO 1/2004."
+  },
+  {
+   "q": "Según el artículo 1.3 de la Ley Orgánica 1/2004, la violencia de género comprende:",
+   "o": [
+    "Todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas y las coacciones.",
+    "Únicamente los actos de violencia física que causen lesiones acreditadas mediante parte médico.",
+    "Los actos de violencia física y sexual, pero no la violencia psicológica ni las amenazas.",
+    "Los actos de violencia física y psicológica y las agresiones sexuales, salvo las amenazas y coacciones, que se rigen por el Código Penal."
+   ],
+   "e": "Art. 1.3 LO 1/2004."
+  },
+  {
+   "q": "Según la Ley Orgánica 1/2004, los órganos judiciales especializados que conocen de la instrucción de las causas por violencia de género son:",
+   "o": [
+    "Los Juzgados de Violencia sobre la Mujer.",
+    "Los Juzgados de Familia.",
+    "Los Juzgados de Vigilancia Penitenciaria.",
+    "Las Salas de lo Penal de las Audiencias Provinciales."
+   ],
+   "e": "Título V LO 1/2004, que los creó. También creó el Fiscal contra la Violencia sobre la Mujer."
+  },
+  {
+   "q": "Según el artículo 23 de la Ley Orgánica 1/2004, en la redacción del Real Decreto-ley 9/2018, ¿cuál de los siguientes NO es un medio para acreditar la situación de violencia de género?",
+   "o": [
+    "Una declaración jurada de la propia víctima sin otro documento.",
+    "Una sentencia condenatoria por un delito de violencia de género.",
+    "Una orden de protección o cualquier otra resolución judicial que acuerde una medida cautelar.",
+    "Un informe de los servicios sociales o de los servicios especializados en violencia de género."
+   ],
+   "e": "Art. 23 LO 1/2004: sentencia, orden de protección u otra resolución cautelar, informe del Ministerio Fiscal o informe de los servicios sociales, especializados o de acogida."
+  },
+  {
+   "q": "¿Cuál es el número de teléfono gratuito de información y atención a las víctimas de violencia de género?",
+   "o": [
+    "016.",
+    "012.",
+    "112.",
+    "091."
+   ],
+   "e": "El 016 no deja rastro en la factura telefónica. El 112 es el de emergencias."
+  },
+  {
+   "q": "Según el Estatuto Básico del Empleado Público, para hacer efectiva su protección, las funcionarias víctimas de violencia de género tendrán derecho a solicitar la excedencia por razón de violencia de género:",
+   "o": [
+    "Sin necesidad de haber prestado un tiempo mínimo de servicios previos ni de permanencia en la misma.",
+    "Tras haber prestado al menos un año de servicios efectivos en cualquier Administración.",
+    "Tras haber prestado al menos cinco años de servicios en la Administración en que se encuentre.",
+    "Solo si cuentan con una orden de protección dictada en los seis meses anteriores."
+   ],
+   "e": "Art. 89.5 TREBEP: durante los seis primeros meses hay derecho a la reserva del puesto, prorrogable por periodos de tres meses hasta un máximo de dieciocho."
+  },
+  {
+   "q": "Durante la excedencia por razón de violencia de género del artículo 89.5 del TREBEP, la funcionaria tendrá derecho a percibir las retribuciones íntegras y las prestaciones familiares por hijo a cargo durante:",
+   "o": [
+    "Los dos primeros meses.",
+    "Los seis primeros meses.",
+    "El primer mes.",
+    "Toda la duración de la excedencia."
+   ],
+   "e": "Art. 89.5 TREBEP."
+  },
+  {
+   "q": "¿Qué órgano de la Administración General del Estado propone la política del Gobierno contra la violencia de género y coordina e impulsa las actuaciones en esta materia?",
+   "o": [
+    "La Delegación del Gobierno contra la Violencia de Género.",
+    "El Observatorio Estatal de Violencia sobre la Mujer.",
+    "La Comisión Interministerial de Igualdad.",
+    "El Consejo General del Poder Judicial."
+   ],
+   "e": "Art. 29 LO 1/2004. El Observatorio Estatal es un órgano colegiado de asesoramiento, evaluación y elaboración de informes (art. 30)."
+  },
+  {
+   "q": "La Ley 15/2022, de 12 de julio, se denomina:",
+   "o": [
+    "Ley integral para la igualdad de trato y la no discriminación.",
+    "Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.",
+    "Ley de garantía integral de la libertad sexual.",
+    "Ley de medidas de protección integral contra la violencia de género."
+   ],
+   "e": "Ley 15/2022. La Ley 4/2023 es la de las personas trans y LGTBI, la LO 10/2022 la de libertad sexual y la LO 1/2004 la de violencia de género."
+  },
+  {
+   "q": "¿Cuál de las siguientes causas de discriminación NO figura de forma expresa en el artículo 2.1 de la Ley 15/2022?",
+   "o": [
+    "La afiliación a un partido político.",
+    "La enfermedad o condición de salud.",
+    "La situación socioeconómica.",
+    "La expresión de género de la persona."
+   ],
+   "e": "El art. 2.1 cita, entre otras, nacimiento, origen racial o étnico, sexo, religión, convicción u opinión, edad, discapacidad, orientación o identidad sexual, expresión de género, enfermedad o condición de salud, lengua y situación socioeconómica, además de cualquier otra condición o circunstancia."
+  },
+  {
+   "q": "Según la Ley 15/2022, la discriminación que se produce cuando una persona es objeto de discriminación por su relación con otra persona o grupo en quien concurra alguna de las causas protegidas se denomina:",
+   "o": [
+    "Discriminación por asociación.",
+    "Discriminación por error.",
+    "Discriminación múltiple.",
+    "Discriminación interseccional."
+   ],
+   "e": "Art. 6.2 a) Ley 15/2022. La discriminación por error se funda en una apreciación incorrecta de las características de la persona."
+  },
+  {
+   "q": "El artículo 23 de la Ley 15/2022 se refiere a la inteligencia artificial y establece que las Administraciones públicas:",
+   "o": [
+    "Favorecerán mecanismos para que los algoritmos de toma de decisiones minimicen los sesgos y sean transparentes y rindan cuentas.",
+    "Tendrán prohibido el uso de algoritmos en la toma de decisiones que afecten a los derechos de las personas.",
+    "Deberán obtener una autorización previa de la Agencia Española de Protección de Datos para usar cualquier sistema de inteligencia artificial.",
+    "Solo podrán usar algoritmos desarrollados por el Centro Criptológico Nacional y certificados por él."
+   ],
+   "e": "Art. 23 Ley 15/2022."
+  },
+  {
+   "q": "¿Qué autoridad crea la Ley 15/2022 para proteger y promover la igualdad de trato?",
+   "o": [
+    "La Autoridad Independiente para la Igualdad de Trato y la No Discriminación.",
+    "La Agencia Estatal para la Igualdad de Trato y la Diversidad.",
+    "El Consejo para la Eliminación de la Discriminación Racial o Étnica.",
+    "La Fiscalía Especial contra los Delitos de Odio."
+   ],
+   "e": "Art. 40 Ley 15/2022."
+  },
+  {
+   "q": "Según la Ley 4/2023, de 28 de febrero, pueden solicitar por sí mismas la rectificación registral de la mención relativa al sexo las personas:",
+   "o": [
+    "Mayores de dieciséis años.",
+    "Mayores de dieciocho años.",
+    "Mayores de catorce años.",
+    "Mayores de doce años."
+   ],
+   "e": "Art. 43 Ley 4/2023: de 14 a 16 años, asistidas por sus representantes legales; de 12 a 14, con autorización judicial."
+  },
+  {
+   "q": "Según la Ley 4/2023, las personas de entre doce y catorce años podrán solicitar la modificación de la mención registral del sexo:",
+   "o": [
+    "Mediante autorización judicial, a través del expediente de jurisdicción voluntaria.",
+    "Asistidas por sus representantes legales, sin necesidad de autorización judicial.",
+    "Por sí mismas, previa ratificación ante el Ministerio Fiscal.",
+    "En ningún caso, al no estar previsto para menores de catorce años."
+   ],
+   "e": "Art. 43.2 y DF 12.ª Ley 4/2023."
+  },
+  {
+   "q": "Según la Ley 4/2023, el ejercicio del derecho a la rectificación registral de la mención relativa al sexo:",
+   "o": [
+    "No estará condicionado a informe médico o psicológico ni a la modificación previa de la apariencia mediante procedimientos médicos.",
+    "Requiere un informe médico que acredite la disforia de género durante al menos dos años.",
+    "Requiere haber seguido un tratamiento hormonal durante al menos un año, acreditado mediante informe médico del Sistema Nacional de Salud.",
+    "Requiere un informe psicológico favorable emitido por un centro sanitario público."
+   ],
+   "e": "Art. 44.3 Ley 4/2023."
+  },
+  {
+   "q": "Según el artículo 44 de la Ley 4/2023, tras la comparecencia inicial para la rectificación registral, la persona solicitante deberá ratificar su solicitud en un plazo máximo de:",
+   "o": [
+    "Tres meses.",
+    "Seis meses.",
+    "Un mes.",
+    "Quince días."
+   ],
+   "e": "Art. 44.4 Ley 4/2023."
+  },
+  {
+   "q": "Según el artículo 47 de la Ley 4/2023, transcurridos seis meses desde la inscripción en el Registro Civil de la rectificación de la mención relativa al sexo:",
+   "o": [
+    "Las personas podrán recuperar la mención registral del sexo que figuraba antes, por el mismo procedimiento.",
+    "La rectificación se convierte en irreversible y no puede modificarse en ningún caso.",
+    "La rectificación debe ser confirmada por un informe médico para mantener sus efectos.",
+    "La persona solo puede solicitar una nueva rectificación con autorización judicial y previo informe del Ministerio Fiscal."
+   ],
+   "e": "Art. 47 Ley 4/2023: reversibilidad."
+  },
+  {
+   "q": "Según la Ley 4/2023, las empresas de más de cincuenta personas trabajadoras deberán contar con:",
+   "o": [
+    "Un conjunto planificado de medidas para la igualdad de las personas LGTBI, con un protocolo de actuación frente al acoso.",
+    "Un delegado LGTBI elegido por la plantilla con funciones de inspección y sanción.",
+    "Una cuota mínima del dos por ciento de personas trans en la plantilla.",
+    "Un plan de igualdad específico para las personas LGTBI, registrado cada dos años ante el ministerio competente en igualdad."
+   ],
+   "e": "Art. 15 Ley 4/2023: en el plazo de doce meses desde su entrada en vigor."
+  },
+  {
+   "q": "La Ley 4/2023 prohíbe expresamente:",
+   "o": [
+    "Las terapias de aversión, conversión o contracondicionamiento destinadas a modificar la orientación o identidad sexual.",
+    "Cualquier tratamiento hormonal o quirúrgico de afirmación de género en personas menores de dieciocho años, aunque lo autoricen sus padres.",
+    "La rectificación registral de las personas extranjeras residentes en España.",
+    "La reversión de la rectificación registral una vez inscrita."
+   ],
+   "e": "Art. 17 Ley 4/2023."
+  },
+  {
+   "q": "Según el texto refundido de la Ley General de derechos de las personas con discapacidad (Real Decreto Legislativo 1/2013), tendrán la consideración de personas con discapacidad, entre otras, aquellas a quienes se haya reconocido un grado de discapacidad:",
+   "o": [
+    "Igual o superior al treinta y tres por ciento.",
+    "Igual o superior al cincuenta por ciento.",
+    "Igual o superior al veinticinco por ciento.",
+    "Igual o superior al sesenta y cinco por ciento."
+   ],
+   "e": "Art. 4.2 RDL 1/2013. También los pensionistas de incapacidad permanente total, absoluta o gran invalidez."
+  },
+  {
+   "q": "Según el artículo 2 del Real Decreto Legislativo 1/2013, los «ajustes razonables» son:",
+   "o": [
+    "Las adaptaciones necesarias del entorno que no impongan una carga desproporcionada, cuando se requieran en un caso particular.",
+    "La actividad por la cual se conciben o proyectan desde el origen los entornos para que puedan ser utilizados por todas las personas.",
+    "La condición que deben cumplir los entornos, productos y servicios para ser comprensibles, utilizables y practicables por todas las personas.",
+    "Las medidas destinadas a prevenir o compensar las desventajas de una persona con discapacidad en el empleo público."
+   ],
+   "e": "Art. 2 m) RDL 1/2013. La segunda opción es el diseño universal y la tercera, la accesibilidad universal."
+  },
+  {
+   "q": "Según el artículo 42 del Real Decreto Legislativo 1/2013, las empresas públicas y privadas que empleen a un número de 50 o más trabajadores vendrán obligadas a que, de entre ellos, sean trabajadores con discapacidad:",
+   "o": [
+    "Al menos el dos por ciento.",
+    "Al menos el siete por ciento.",
+    "Al menos el cinco por ciento.",
+    "Al menos el tres por ciento."
+   ],
+   "e": "Art. 42.1 RDL 1/2013. El cupo del 7 % es el de las ofertas de empleo público (art. 59 TREBEP)."
+  },
+  {
+   "q": "Según el artículo 59 del TREBEP, en las ofertas de empleo público se reservará un cupo para ser cubierto entre personas con discapacidad:",
+   "o": [
+    "No inferior al siete por ciento de las vacantes, de modo que al menos el dos por ciento se reserve para personas con discapacidad intelectual.",
+    "No inferior al cinco por ciento de las vacantes, de modo que al menos el uno por ciento se reserve para personas con discapacidad intelectual.",
+    "No inferior al dos por ciento de las vacantes, sin distinción por tipo de discapacidad.",
+    "No inferior al diez por ciento de las vacantes en los cuerpos de los subgrupos C1 y C2."
+   ],
+   "e": "Art. 59.1 TREBEP."
+  },
+  {
+   "q": "La Ley 8/2021, de 2 de junio, reformó la legislación civil y procesal para el apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica, y supuso:",
+   "o": [
+    "La sustitución de la incapacitación judicial por un sistema de medidas de apoyo.",
+    "La creación del Sistema para la Autonomía y Atención a la Dependencia.",
+    "El reconocimiento de la lengua de signos española como lengua oficial.",
+    "La reforma del artículo 49 de la Constitución Española."
+   ],
+   "e": "Ley 8/2021. El SAAD lo creó la Ley 39/2006; el art. 49 CE se reformó en 2024; la lengua de signos se reconoce en la Ley 27/2007, sin carácter de lengua oficial."
+  },
+  {
+   "q": "La Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, crea:",
+   "o": [
+    "El Sistema para la Autonomía y Atención a la Dependencia (SAAD).",
+    "El Instituto de Mayores y Servicios Sociales (IMSERSO).",
+    "El Sistema Nacional de Salud y Atención Sociosanitaria.",
+    "La Autoridad Independiente para la Igualdad de Trato."
+   ],
+   "e": "Art. 1 Ley 39/2006."
+  },
+  {
+   "q": "Según el artículo 26 de la Ley 39/2006, la situación de dependencia se clasifica en los siguientes grados:",
+   "o": [
+    "Grado I, dependencia moderada; grado II, dependencia severa; y grado III, gran dependencia.",
+    "Grado I, dependencia leve; grado II, dependencia moderada; y grado III, dependencia severa.",
+    "Grado I, dependencia moderada; grado II, dependencia grave; grado III, dependencia severa; y grado IV, gran dependencia.",
+    "Grado I, gran dependencia; grado II, dependencia severa; y grado III, dependencia moderada."
+   ],
+   "e": "Art. 26 Ley 39/2006."
+  },
+  {
+   "q": "Según la Ley 39/2006, la persona necesita ayuda para realizar varias actividades básicas de la vida diaria varias veces al día y, por su pérdida total de autonomía, necesita el apoyo indispensable y continuo de otra persona. Se trata del:",
+   "o": [
+    "Grado III, gran dependencia.",
+    "Grado II, dependencia severa.",
+    "Grado I, dependencia moderada.",
+    "Grado II, dependencia grave."
+   ],
+   "e": "Art. 26.1 c) Ley 39/2006."
+  },
+  {
+   "q": "Según el artículo 7 de la Ley 39/2006, ¿cuál de los siguientes NO es un nivel de protección del Sistema para la Autonomía y Atención a la Dependencia?",
+   "o": [
+    "El nivel complementario municipal.",
+    "El nivel mínimo de protección, establecido por la Administración General del Estado.",
+    "El nivel de protección acordado entre la Administración General del Estado y cada Comunidad Autónoma.",
+    "El nivel adicional de protección que pueda establecer cada Comunidad Autónoma."
+   ],
+   "e": "Art. 7 Ley 39/2006: mínimo, acordado y adicional."
+  },
+  {
+   "q": "Según el artículo 14.2 de la Ley 39/2006, las prestaciones de atención a la dependencia:",
+   "o": [
+    "Tendrán carácter prioritario los servicios, prestados a través de la oferta pública de la Red de Servicios Sociales.",
+    "Tendrán carácter prioritario las prestaciones económicas sobre los servicios.",
+    "Consistirán exclusivamente en prestaciones económicas a la persona cuidadora.",
+    "Se prestarán solo a través de centros privados concertados con las Comunidades Autónomas y con el Instituto de Mayores y Servicios Sociales."
+   ],
+   "e": "Art. 14.2 Ley 39/2006."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un servicio del catálogo del artículo 15 de la Ley 39/2006?",
+   "o": [
+    "La prestación de asistencia personal.",
+    "El servicio de teleasistencia.",
+    "El servicio de ayuda a domicilio.",
+    "El servicio de centro de día y de noche para mayores."
+   ],
+   "e": "La asistencia personal es una prestación económica (art. 19), no un servicio del catálogo del art. 15."
+  },
+  {
+   "q": "Según la Ley 39/2006, la prestación económica para cuidados en el entorno familiar y apoyo a cuidadores no profesionales tiene carácter:",
+   "o": [
+    "Excepcional.",
+    "Prioritario.",
+    "Universal y automático.",
+    "Complementario de la asistencia personal."
+   ],
+   "e": "Art. 14.4 y 18 Ley 39/2006."
+  },
+  {
+   "q": "Según el artículo 5 de la Ley 39/2006, para ser titular de los derechos que reconoce, además de encontrarse en situación de dependencia, las personas españolas deberán:",
+   "o": [
+    "Residir en territorio español y haberlo hecho durante cinco años, dos de ellos inmediatamente anteriores a la solicitud.",
+    "Residir en territorio español y haberlo hecho durante diez años, de los cuales cinco inmediatamente anteriores a la solicitud.",
+    "Estar empadronadas en un municipio español durante al menos un año antes de la solicitud y acreditar la nacionalidad española de origen.",
+    "Tener cumplidos los sesenta y cinco años y residir legalmente en España."
+   ],
+   "e": "Art. 5.1 c) Ley 39/2006."
+  },
+  {
+   "q": "Según la Ley 39/2006, la integración en el Sistema para la Autonomía y Atención a la Dependencia de los centros y servicios que formen parte de la red del Sistema:",
+   "o": [
+    "No supondrá alteración alguna en el régimen jurídico de su titularidad, administración, gestión y dependencia.",
+    "Supondrá su conversión en centros de titularidad pública gestionados directamente por las Comunidades Autónomas.",
+    "Exigirá la transferencia de su titularidad a la Administración General del Estado.",
+    "Implicará su gestión directa por el Instituto de Mayores y Servicios Sociales."
+   ],
+   "e": "Art. 6.3 Ley 39/2006."
+  },
+  {
+   "q": "Según la Ley 39/2006, el órgano de cooperación entre la Administración General del Estado y las Comunidades Autónomas en materia de dependencia es:",
+   "o": [
+    "El Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia.",
+    "La Conferencia de Presidentes de las Comunidades Autónomas.",
+    "El Comité Consultivo del Sistema Nacional de Salud.",
+    "La Comisión Delegada del Gobierno para Política Social, con participación de las Comunidades Autónomas."
+   ],
+   "e": "Art. 8 Ley 39/2006 (en su redacción vigente)."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre la Ley 39/2006 es INCORRECTA?",
+   "o": [
+    "El reconocimiento de la situación de dependencia lo efectúa la Administración General del Estado.",
+    "La valoración de la situación de dependencia se realiza mediante la aplicación de un baremo.",
+    "El catálogo de servicios incluye la atención residencial.",
+    "Los beneficiarios participan en la financiación de las prestaciones según su capacidad económica."
+   ],
+   "e": "El reconocimiento se efectúa mediante resolución de la Administración de la Comunidad Autónoma de residencia (art. 28.3)."
+  },
+  {
+   "q": "Según el artículo 89.5 del TREBEP, en la excedencia por razón de violencia de género, el derecho a la reserva del puesto durante los seis primeros meses podrá prorrogarse por periodos de tres meses, con un máximo de:",
+   "o": [
+    "Dieciocho meses.",
+    "Doce meses.",
+    "Veinticuatro meses.",
+    "Treinta y seis meses."
+   ],
+   "e": "Art. 89.5 TREBEP: cuando las actuaciones judiciales lo exigieran."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/2007, el acoso por razón de sexo es:",
+   "o": [
+    "Cualquier comportamiento realizado en función del sexo de una persona con el propósito o el efecto de atentar contra su dignidad.",
+    "Cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona.",
+    "La situación en que una persona es tratada de manera menos favorable que otra en situación comparable por razón de su sexo.",
+    "El trato desfavorable a las mujeres relacionado con el embarazo o la maternidad en el ámbito laboral."
+   ],
+   "e": "Art. 7.2 LO 3/2007. La segunda opción es el acoso sexual (art. 7.1)."
+  },
+  {
+   "q": "Según el artículo 9 de la Ley Orgánica 3/2007, también se considerará discriminación por razón de sexo:",
+   "o": [
+    "El trato adverso que sufra una persona por presentar una queja, reclamación, denuncia o recurso destinados a impedir su discriminación.",
+    "Cualquier medida de acción positiva adoptada a favor de las mujeres en los procesos de selección.",
+    "Cualquier diferencia de trato basada en una característica relacionada con el sexo, aunque constituya un requisito profesional esencial y determinante.",
+    "La adopción de medidas de conciliación de la vida personal, familiar y laboral."
+   ],
+   "e": "Art. 9 LO 3/2007: indemnidad frente a represalias."
+  },
+  {
+   "q": "Según el artículo 60 de la Ley Orgánica 3/2007, en las convocatorias de los cursos de formación de la Administración General del Estado se reservará a las mujeres que reúnan los requisitos establecidos:",
+   "o": [
+    "Al menos el cuarenta por ciento de las plazas de los cursos para el acceso a puestos directivos.",
+    "El cincuenta por ciento de las plazas de todos los cursos de formación convocados por el Instituto Nacional de Administración Pública.",
+    "Al menos un veinte por ciento de las plazas de los cursos de idiomas.",
+    "La totalidad de las plazas de los cursos de igualdad de género."
+   ],
+   "e": "Art. 60.1 LO 3/2007."
+  },
+  {
+   "q": "La Ley Orgánica 3/2007 considera que la publicidad que comporte una conducta discriminatoria de acuerdo con ella es:",
+   "o": [
+    "Publicidad ilícita.",
+    "Publicidad engañosa.",
+    "Publicidad agresiva.",
+    "Publicidad encubierta."
+   ],
+   "e": "Art. 41 LO 3/2007."
+  },
+  {
+   "q": "Según la Ley 15/2022, ¿cuál de las siguientes conductas se considera también discriminación?",
+   "o": [
+    "Las represalias, la orden de discriminar y el incumplimiento de medidas de acción positiva obligatorias.",
+    "La adopción de medidas de acción positiva razonables y proporcionadas por las Administraciones públicas para corregir desigualdades.",
+    "Las diferencias de trato basadas en la edad que estén previstas en una ley y sean proporcionadas.",
+    "Las medidas que favorecen la contratación de personas en situación de exclusión social."
+   ],
+   "e": "Art. 6.4 a 6.6 Ley 15/2022."
+  },
+  {
+   "q": "Según la Ley 15/2022, en los procedimientos en que la parte actora alegue discriminación y aporte indicios fundados de su existencia:",
+   "o": [
+    "Corresponderá a la parte demandada justificar de forma objetiva y razonable las medidas adoptadas y su proporcionalidad.",
+    "Corresponderá a la parte actora la prueba plena de la discriminación alegada.",
+    "El órgano judicial deberá archivar el procedimiento si no hay prueba documental.",
+    "La carga de la prueba corresponderá en todo caso a la Autoridad Independiente para la Igualdad de Trato y la No Discriminación."
+   ],
+   "e": "Art. 30 Ley 15/2022. Como en la LO 3/2007, no se aplica a los procesos penales."
+  },
+  {
+   "q": "Según la Ley 4/2023, el Consejo de Participación de las Personas LGTBI es:",
+   "o": [
+    "Un órgano colegiado de participación ciudadana adscrito al ministerio competente en materia de igualdad.",
+    "Un órgano judicial especializado en delitos de odio por orientación sexual.",
+    "Un organismo autónomo con potestad sancionadora en materia LGTBI.",
+    "Un órgano de coordinación entre el Estado y las Comunidades Autónomas sin participación social."
+   ],
+   "e": "Art. 9 Ley 4/2023."
+  },
+  {
+   "q": "Según la Ley 4/2023, las infracciones muy graves prescriben a los:",
+   "o": [
+    "Tres años.",
+    "Cinco años.",
+    "Dos años.",
+    "Cuatro años."
+   ],
+   "e": "Art. 81 Ley 4/2023: muy graves, tres años; graves, dos años; leves, nueve meses."
+  },
+  {
+   "q": "Según el Real Decreto Legislativo 1/2013, la «accesibilidad universal» es:",
+   "o": [
+    "La condición que deben cumplir los entornos, bienes, productos y servicios para ser comprensibles, utilizables y practicables por todas las personas.",
+    "La actividad por la cual se conciben desde el origen los entornos y productos para que puedan ser utilizados por todas las personas sin necesidad de adaptación.",
+    "Las modificaciones y adaptaciones del ambiente físico que no impongan una carga desproporcionada en un caso particular.",
+    "El conjunto de prestaciones económicas que reciben las personas con discapacidad para adaptar su vivienda."
+   ],
+   "e": "Art. 2 k) RDL 1/2013. La segunda opción es el diseño universal (art. 2 l)."
+  },
+  {
+   "q": "¿Qué artículo de la Constitución Española se reformó en 2024 para referirse a las «personas con discapacidad»?",
+   "o": [
+    "El artículo 49.",
+    "El artículo 14.",
+    "El artículo 9.2.",
+    "El artículo 50."
+   ],
+   "e": "Reforma de 15 de febrero de 2024."
+  },
+  {
+   "q": "Según la Ley 39/2006, la valoración de la situación de dependencia de los menores de tres años se realiza:",
+   "o": [
+    "Mediante una escala de valoración específica.",
+    "Con el mismo baremo que el resto de las personas.",
+    "Solo a partir de los tres años, al no estar prevista para menores.",
+    "Mediante informe médico del pediatra sin baremo alguno."
+   ],
+   "e": "Disposición adicional decimotercera de la Ley 39/2006 y RD 174/2011, que aprueba el baremo y la escala de valoración específica (EVE) para menores de tres años."
+  },
+  {
+   "q": "Según el artículo 3 de la Ley Orgánica 3/2007, el principio de igualdad de trato entre mujeres y hombres supone:",
+   "o": [
+    "La ausencia de toda discriminación, directa o indirecta, por razón de sexo, en especial la derivada de la maternidad y las obligaciones familiares.",
+    "La obligación de que todas las empresas y Administraciones cuenten con el mismo número de trabajadoras que de trabajadores en cada categoría profesional.",
+    "La igualdad de retribución entre mujeres y hombres solo en el empleo público.",
+    "La prohibición de cualquier medida de acción positiva a favor de las mujeres."
+   ],
+   "e": "Art. 3 LO 3/2007."
+  },
+  {
+   "q": "Según el artículo 15 de la Ley Orgánica 3/2007, el principio de igualdad de trato y oportunidades entre mujeres y hombres:",
+   "o": [
+    "Informará, con carácter transversal, la actuación de todos los Poderes Públicos.",
+    "Solo vinculará a la Administración General del Estado.",
+    "Se aplicará únicamente en el ámbito del empleo privado.",
+    "Informará la actuación de los poderes públicos solo cuando así lo establezca un plan de igualdad."
+   ],
+   "e": "Art. 15: transversalidad del principio de igualdad."
+  },
+  {
+   "q": "Según el artículo 20 de la Ley Orgánica 3/2007, los poderes públicos, en la elaboración de sus estudios y estadísticas, deberán:",
+   "o": [
+    "Incluir sistemáticamente la variable de sexo en sus estadísticas, encuestas y recogida de datos.",
+    "Excluir la variable de sexo de sus estadísticas para evitar cualquier tipo de discriminación en el tratamiento de los datos.",
+    "Recoger la variable de sexo solo en las estadísticas de empleo y salud.",
+    "Publicar sus estadísticas únicamente en el Portal de la Transparencia."
+   ],
+   "e": "Art. 20 a) LO 3/2007."
+  },
+  {
+   "q": "La Ley Orgánica 1/2004 establece que las funcionarias víctimas de violencia de género tendrán derecho, en los términos que se determinen, a:",
+   "o": [
+    "La reducción o reordenación de su tiempo de trabajo, la movilidad geográfica de centro de trabajo y la excedencia.",
+    "La reserva de plazas en los procesos de promoción interna y la reducción de su tiempo de trabajo.",
+    "La excedencia por este motivo y la jubilación anticipada con el cien por cien de su pensión.",
+    "La movilidad geográfica, la reserva de plazas en la promoción interna y un complemento retributivo específico."
+   ],
+   "e": "Art. 24 LO 1/2004."
+  },
+  {
+   "q": "Según la Ley Orgánica 1/2004, las ausencias totales o parciales al trabajo motivadas por la situación física o psicológica derivada de la violencia de género sufrida por una funcionaria:",
+   "o": [
+    "Se considerarán justificadas en los términos que se determine en su legislación específica.",
+    "Se descontarán de sus vacaciones anuales retribuidas o de los días de asuntos propios.",
+    "Darán lugar en todo caso a la pérdida de la retribución correspondiente.",
+    "Solo se justificarán si existe una sentencia firme condenatoria."
+   ],
+   "e": "Art. 25 LO 1/2004."
+  },
+  {
+   "q": "El Observatorio Estatal de Violencia sobre la Mujer, según la Ley Orgánica 1/2004, es:",
+   "o": [
+    "Un órgano colegiado de asesoramiento, evaluación, elaboración de informes y propuestas de actuación en materia de violencia de género.",
+    "Un órgano judicial con competencia para instruir y enjuiciar los delitos de violencia de género en todo el territorio nacional.",
+    "Un servicio de atención telefónica gratuito y permanente para las víctimas de violencia de género.",
+    "Una unidad especializada de las Fuerzas y Cuerpos de Seguridad del Estado en la protección de víctimas."
+   ],
+   "e": "Art. 30 LO 1/2004."
+  },
+  {
+   "q": "Según el artículo 2 de la Ley 15/2022, las obligaciones que establece serán de aplicación:",
+   "o": [
+    "Al sector público y a las personas privadas, físicas o jurídicas, que residan, se encuentren o actúen en territorio español.",
+    "Exclusivamente al sector público estatal y a las empresas que contraten con él.",
+    "Al sector público y a las empresas privadas de más de cincuenta trabajadores que tengan su domicilio social en territorio español.",
+    "A las personas físicas y jurídicas de nacionalidad española, dentro o fuera del territorio nacional."
+   ],
+   "e": "Art. 2 Ley 15/2022."
+  },
+  {
+   "q": "La rectificación registral de la mención relativa al sexo regulada en la Ley 4/2023 produce efectos:",
+   "o": [
+    "Constitutivos a partir de su inscripción en el Registro Civil.",
+    "Retroactivos desde la fecha de nacimiento de la persona.",
+    "Declarativos desde la fecha de la primera comparecencia.",
+    "Solo a efectos administrativos, no civiles."
+   ],
+   "e": "Art. 46 Ley 4/2023."
+  },
+  {
+   "q": "La Ley 4/2023 derogó:",
+   "o": [
+    "La Ley 3/2007, de 15 de marzo, reguladora de la rectificación registral de la mención relativa al sexo de las personas.",
+    "La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.",
+    "La Ley 15/2022, de 12 de julio, integral para la igualdad de trato.",
+    "La Ley 13/2005, de 1 de julio, por la que se modifica el Código Civil en materia de derecho a contraer matrimonio."
+   ],
+   "e": "Disposición derogatoria única de la Ley 4/2023."
+  },
+  {
+   "q": "Según la Ley 39/2006, el servicio de teleasistencia:",
+   "o": [
+    "Facilita asistencia a los beneficiarios mediante tecnologías de la información y la comunicación, con apoyo de medios personales.",
+    "Consiste en la atención en el domicilio por un auxiliar para las necesidades de la vida diaria, durante un máximo de dos horas al día.",
+    "Ofrece una atención integral durante el periodo diurno o nocturno en un centro.",
+    "Consiste en una prestación económica para contratar a un asistente personal."
+   ],
+   "e": "Art. 22 Ley 39/2006. La segunda opción es la ayuda a domicilio (art. 23) y la tercera, el centro de día o de noche (art. 24)."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre el SAAD es correcta?",
+   "o": [
+    "Los beneficiarios participan en su financiación según el tipo y coste del servicio y su capacidad económica.",
+    "Las prestaciones del SAAD son gratuitas para todos los beneficiarios, con independencia de su renta y de su patrimonio personal.",
+    "La financiación corresponde exclusivamente a las Comunidades Autónomas.",
+    "La financiación corresponde exclusivamente a la Administración General del Estado."
+   ],
+   "e": "Art. 33 Ley 39/2006. La financiación se reparte entre la AGE y las CCAA, con aportación de los beneficiarios."
+  },
+  {
+   "q": "En la Ley Orgánica 3/2007, se entiende por «principio de presencia equilibrada» en los nombramientos de los órganos directivos de la Administración General del Estado:",
+   "o": [
+    "El que debe observar el Gobierno en el nombramiento de los titulares de los órganos directivos, considerados en su conjunto.",
+    "La obligación de nombrar a una mujer en cada Ministerio como Subsecretaria.",
+    "La obligación de que la mitad de los Ministros sean mujeres.",
+    "La designación alternativa de un hombre y una mujer en cada cargo directivo que quede vacante en la Administración General del Estado."
+   ],
+   "e": "Art. 52 LO 3/2007."
+  },
+  {
+   "q": "El protocolo de actuación frente al acoso sexual y al acoso por razón de sexo en la Administración General del Estado se prevé en el artículo:",
+   "o": [
+    "62 de la Ley Orgánica 3/2007.",
+    "45 de la Ley Orgánica 3/2007.",
+    "15 de la Ley 4/2023.",
+    "23 de la Ley Orgánica 1/2004."
+   ],
+   "e": "Art. 62 LO 3/2007: negociado con la representación legal del personal."
+  },
+  {
+   "q": "¿Cuál de las siguientes medidas NO se recoge en la Ley Orgánica 1/2004?",
+   "o": [
+    "La creación de la Autoridad Independiente para la Igualdad de Trato.",
+    "La creación de los Juzgados de Violencia sobre la Mujer.",
+    "El derecho a la asistencia social integral de las víctimas.",
+    "El derecho a la asistencia jurídica gratuita de las víctimas."
+   ],
+   "e": "La Autoridad Independiente la crea la Ley 15/2022."
+  },
+  {
+   "q": "Según la Ley 39/2006, el grado II de dependencia, dependencia severa, se da cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria:",
+   "o": [
+    "Dos o tres veces al día, pero no requiere el apoyo permanente de un cuidador.",
+    "Al menos una vez al día o tiene necesidades de apoyo intermitente o limitado para su autonomía personal.",
+    "Varias veces al día y, por su pérdida total de autonomía, necesita el apoyo indispensable y continuo de otra persona.",
+    "Una vez a la semana, con apoyo intermitente de los servicios sociales municipales."
+   ],
+   "e": "Art. 26.1 b) Ley 39/2006. La segunda opción es el grado I y la tercera, el grado III."
+  },
+  {
+   "q": "Según la Ley 15/2022, la discriminación que se produce cuando concurren o interactúan diversas causas de discriminación, generando una forma específica de discriminación, se denomina:",
+   "o": [
+    "Discriminación interseccional.",
+    "Discriminación múltiple.",
+    "Discriminación por asociación.",
+    "Discriminación indirecta."
+   ],
+   "e": "Art. 6.3 Ley 15/2022. En la múltiple, la persona es discriminada simultánea o consecutivamente por dos o más causas."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/2007, los poderes públicos procurarán atender al principio de presencia equilibrada de mujeres y hombres en:",
+   "o": [
+    "Los nombramientos y designaciones de cargos de responsabilidad que les correspondan.",
+    "La composición de las plantillas de las empresas privadas.",
+    "La composición de los órganos de gobierno de los partidos políticos y de los sindicatos más representativos.",
+    "La adjudicación de los contratos públicos de obras."
+   ],
+   "e": "Art. 16 LO 3/2007."
+  },
+  {
+   "q": "En el ámbito de la contratación pública, la Ley Orgánica 3/2007 permite a los órganos de contratación:",
+   "o": [
+    "Establecer condiciones especiales de ejecución para promover la igualdad entre mujeres y hombres en el mercado de trabajo.",
+    "Excluir de las licitaciones a las empresas cuya plantilla no sea paritaria.",
+    "Adjudicar directamente los contratos a empresas dirigidas por mujeres.",
+    "Exigir a todos los licitadores un plan de igualdad registrado, cualquiera que sea su tamaño y el importe del contrato al que concurran."
+   ],
+   "e": "Art. 33 LO 3/2007."
+  },
+  {
+   "q": "¿Cuál de las siguientes leyes reconoció la lengua de signos española y reguló los medios de apoyo a la comunicación oral de las personas sordas?",
+   "o": [
+    "La Ley 27/2007, de 23 de octubre.",
+    "La Ley 39/2006, de 14 de diciembre.",
+    "La Ley 8/2021, de 2 de junio.",
+    "El Real Decreto Legislativo 1/2013, de 29 de noviembre."
+   ],
+   "e": "Ley 27/2007."
+  },
+  {
+   "q": "Según la Ley 39/2006, el procedimiento para el reconocimiento de la situación de dependencia se inicia:",
+   "o": [
+    "A instancia de la persona que pueda estar afectada o de quien ostente su representación.",
+    "De oficio por los servicios sociales del municipio de residencia en todo caso, tras la comunicación del centro de salud.",
+    "A propuesta del médico de atención primaria del Sistema Nacional de Salud.",
+    "De oficio por el Instituto de Mayores y Servicios Sociales."
+   ],
+   "e": "Art. 28.1 Ley 39/2006."
+  },
+  {
+   "q": "Según la Ley Orgánica 3/2007, en las empresas, la elaboración y aplicación del plan de igualdad será voluntaria para:",
+   "o": [
+    "Las demás empresas, previa consulta a la representación legal de los trabajadores.",
+    "Todas las empresas, incluidas las de más de cincuenta trabajadores.",
+    "Las empresas públicas de más de doscientos cincuenta trabajadores.",
+    "Las empresas cuyo convenio colectivo establezca la obligación de elaborarlo, aunque tengan más de cincuenta trabajadores."
+   ],
+   "e": "Art. 45.5 LO 3/2007."
+  },
+  {
+   "q": "Según la Ley Orgánica 1/2004, ¿quién puede solicitar la orden de protección para las víctimas de violencia de género?",
+   "o": [
+    "La víctima, las personas de su entorno familiar o el Ministerio Fiscal, o el juez de oficio.",
+    "Exclusivamente la víctima mediante abogado y procurador.",
+    "Únicamente el Ministerio Fiscal, tras la denuncia de la víctima.",
+    "Solo las Fuerzas y Cuerpos de Seguridad del Estado que hayan intervenido en el atestado policial."
+   ],
+   "e": "La orden de protección (art. 544 ter LECrim) puede acordarse de oficio o a instancia de la víctima, de las personas de su entorno o del Ministerio Fiscal."
+  },
+  {
+   "q": "La Ley 39/2006 define la «dependencia» como:",
+   "o": [
+    "El estado de carácter permanente de quienes precisan la atención de otras personas o ayudas importantes para actividades básicas de la vida diaria.",
+    "Cualquier situación transitoria de enfermedad o accidente que impida trabajar durante más de seis meses y requiera atención de terceros.",
+    "La situación de las personas mayores de sesenta y cinco años que viven solas.",
+    "La necesidad de asistencia económica de las personas sin ingresos suficientes."
+   ],
+   "e": "Art. 2.2 Ley 39/2006."
+  },
+  {
+   "q": "La Ley 4/2023 define la «identidad sexual» como:",
+   "o": [
+    "La vivencia interna e individual del sexo tal y como cada persona la siente y autodefine.",
+    "La atracción física, sexual o afectiva hacia una persona de un sexo determinado.",
+    "La manifestación que cada persona realiza de su identidad sexual mediante su apariencia, su forma de vestir y su comportamiento.",
+    "El sexo que consta en la inscripción de nacimiento en el Registro Civil."
+   ],
+   "e": "Art. 3 h) Ley 4/2023. La segunda opción es la orientación sexual y la tercera, la expresión de género."
+  },
+  {
+   "q": "La Ley Orgánica 3/2007 entró en vigor:",
+   "o": [
+    "El día siguiente al de su publicación en el BOE.",
+    "A los veinte días de su publicación en el BOE.",
+    "A los seis meses de su publicación en el BOE.",
+    "Al año de su publicación en el BOE."
+   ],
+   "e": "Disposición final octava LO 3/2007."
+  }
+ ]
+}
