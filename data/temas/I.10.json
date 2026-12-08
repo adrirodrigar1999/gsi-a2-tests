@@ -1,0 +1,625 @@
+{
+ "tema": "I.10",
+ "preguntas": [
+  {
+   "q": "Según el artículo 12 del Esquema Nacional de Interoperabilidad, las Administraciones Públicas enlazarán sus infraestructuras y servicios con:",
+   "o": [
+    "Las infraestructuras y servicios comunes que proporcione la Administración General del Estado.",
+    "Las infraestructuras de la Unión Europea, a través de la red TESTA y del portal europeo de datos.",
+    "Los servicios de los prestadores cualificados de confianza inscritos en la lista de confianza.",
+    "Las infraestructuras de la comunidad autónoma en cuyo territorio tengan su sede principal."
+   ],
+   "e": "Art. 12 RD 4/2010, para facilitar la interoperabilidad y la relación multilateral."
+  },
+  {
+   "q": "La Agencia Estatal de Administración Digital (AEAD), que asume las funciones de la suprimida Secretaría General de Administración Digital, tiene su estatuto aprobado por:",
+   "o": [
+    "El Real Decreto 1118/2024, de 5 de noviembre.",
+    "El Real Decreto 203/2021, de 30 de marzo.",
+    "El Real Decreto 806/2014, de 19 de septiembre.",
+    "El Real Decreto 729/2023, de 22 de agosto."
+   ],
+   "e": "Se constituyó el 21 de febrero de 2025. El RD 729/2023 es el Estatuto de la AESIA y el 806/2014 regula la organización TIC de la AGE."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los instrumentos para la interoperabilidad que enumera la disposición adicional primera del Esquema Nacional de Interoperabilidad?",
+   "o": [
+    "La Plataforma de Intermediación de Datos (PID).",
+    "El Sistema de Información Administrativa (SIA).",
+    "El Centro de Transferencia de Tecnología (CTT).",
+    "El Directorio Común de Unidades Orgánicas y Oficinas (DIR3)."
+   ],
+   "e": "Los cuatro instrumentos son SIA, CISE, CTT y DIR3."
+  },
+  {
+   "q": "El Portal de Administración Electrónica (PAe), en el que se publica la documentación de los servicios comunes, está disponible en:",
+   "o": [
+    "administracionelectronica.gob.es.",
+    "administracion.gob.es.",
+    "sede.administracion.gob.es.",
+    "transformaciondigital.administracion.gob.es."
+   ],
+   "e": "administracion.gob.es es el Punto de Acceso General."
+  },
+  {
+   "q": "El Sistema de Información Administrativa (SIA) es:",
+   "o": [
+    "El inventario de procedimientos administrativos y servicios de las Administraciones participantes.",
+    "El directorio de unidades orgánicas, organismos y oficinas de todas las Administraciones.",
+    "El repositorio de modelos de datos para el intercambio de información entre Administraciones.",
+    "El directorio de aplicaciones de las Administraciones para su libre reutilización."
+   ],
+   "e": "La segunda opción es DIR3; la tercera, CISE, y la cuarta, CTT."
+  },
+  {
+   "q": "En el ámbito de la intermediación de datos y las notificaciones, las autorizaciones de consulta a la PID y los envíos de Notific@ se vinculan al procedimiento que los ampara mediante:",
+   "o": [
+    "El código SIA.",
+    "El código DIR3.",
+    "El código CSV.",
+    "El código NIF del órgano."
+   ],
+   "e": "El código SIA identifica de forma única cada procedimiento o servicio."
+  },
+  {
+   "q": "El Directorio Común de Unidades Orgánicas y Oficinas (DIR3):",
+   "o": [
+    "Proporciona una codificación unívoca de unidades orgánicas, organismos y oficinas de todas las Administraciones.",
+    "Proporciona un código único para cada procedimiento administrativo de las Administraciones participantes.",
+    "Recoge la relación de empleados públicos habilitados para la identificación y firma de los interesados.",
+    "Recoge los modelos de datos de intercambio de carácter común entre las Administraciones."
+   ],
+   "e": "Su mantenimiento es corresponsable: cada Administración da de alta y actualiza sus unidades."
+  },
+  {
+   "q": "En la facturación electrónica con el sector público a través de FACe, el órgano gestor, la oficina contable y la unidad tramitadora se identifican mediante:",
+   "o": [
+    "Códigos DIR3.",
+    "Códigos SIA.",
+    "Números de identificación fiscal.",
+    "Códigos seguros de verificación."
+   ],
+   "e": "El DIR3 identifica también el origen y el destino de los asientos en el SIR."
+  },
+  {
+   "q": "El Sistema de Interconexión de Registros (SIR) permite:",
+   "o": [
+    "El intercambio de asientos electrónicos de registro entre las Administraciones.",
+    "La notificación electrónica de los actos administrativos a los interesados.",
+    "La consulta de datos de los ciudadanos que obran en poder de otras Administraciones.",
+    "La validación de certificados y firmas electrónicas de distintos prestadores."
+   ],
+   "e": "La notificación corresponde a Notific@ y DEHú; la consulta de datos, a la PID; la validación, a @firma."
+  },
+  {
+   "q": "Los intercambios de asientos a través del Sistema de Interconexión de Registros siguen la Norma Técnica de Interoperabilidad:",
+   "o": [
+    "SICRES 4.0.",
+    "SCSP 3.0.",
+    "Facturae 3.2.",
+    "e-EMGDE 3.1."
+   ],
+   "e": "SICRES 4.0 (Resolución de 22 de julio de 2021) sustituyó a SICRES 3.0."
+  },
+  {
+   "q": "La oficina de registro virtual que la AGE ofrece en la nube, orientada a entidades locales y comunidades autónomas, para integrarse en el SIR es:",
+   "o": [
+    "ORVE.",
+    "GEISER.",
+    "INSIDE.",
+    "ARCHIVE."
+   ],
+   "e": "GEISER es la aplicación integral de gestión de registro para organismos de cualquier nivel."
+  },
+  {
+   "q": "La aplicación integral de gestión de registro que la AGE ofrece en la nube para organismos de cualquier nivel administrativo es:",
+   "o": [
+    "GEISER.",
+    "ORVE.",
+    "Notific@.",
+    "DIR3."
+   ],
+   "e": "La adhesión de CCAA y EELL a GEISER/ORVE se regula en la Resolución de 3 de mayo de 2017."
+  },
+  {
+   "q": "¿Qué modalidad de Cl@ve permite identificarse sin contraseñas, confirmando la petición en la aplicación móvil o escaneando un código QR?",
+   "o": [
+    "Cl@ve Móvil.",
+    "Cl@ve PIN.",
+    "Cl@ve Permanente.",
+    "Cl@ve Firma."
+   ],
+   "e": "Cl@ve PIN usa una clave de un solo uso y validez limitada; Cl@ve Permanente, usuario y contraseña duraderos."
+  },
+  {
+   "q": "La modalidad de Cl@ve basada en una clave de un solo uso y de validez limitada en el tiempo, pensada para accesos esporádicos, es:",
+   "o": [
+    "Cl@ve PIN.",
+    "Cl@ve Permanente.",
+    "Cl@ve Móvil.",
+    "Cl@ve Firma."
+   ],
+   "e": "Cl@ve Permanente se refuerza con códigos SMS para servicios de mayor nivel de seguridad."
+  },
+  {
+   "q": "Para utilizar Cl@ve como sistema de identificación, el ciudadano debe:",
+   "o": [
+    "Registrarse previamente, en una oficina de registro Cl@ve o por internet.",
+    "Disponer de un certificado electrónico cualificado instalado en su equipo.",
+    "Activar el DNI electrónico en un punto de actualización de la Policía Nacional.",
+    "Solicitar una dirección electrónica habilitada en la sede de la AEAT."
+   ],
+   "e": "Cl@ve es un sistema de claves concertadas con registro previo como usuario."
+  },
+  {
+   "q": "Según el artículo 28.2 de la Ley 39/2015, la Administración actuante podrá consultar o recabar los documentos elaborados por otras Administraciones:",
+   "o": [
+    "Salvo oposición del interesado, que no cabe en el ejercicio de potestades sancionadoras o de inspección.",
+    "Solo con el consentimiento expreso y por escrito del interesado, en todos los procedimientos administrativos.",
+    "Solo cuando el interesado no los aporte en el plazo de diez días desde el requerimiento de subsanación.",
+    "Solo en los procedimientos iniciados de oficio y previa autorización expresa del órgano cedente de los datos."
+   ],
+   "e": "Art. 28.2 Ley 39/2015."
+  },
+  {
+   "q": "Según la NTI de Protocolos de intermediación de datos, el organismo que presta funcionalidades comunes de intercambio de información, en el que cedentes y cesionarios pueden delegar sus tareas técnicas, es el:",
+   "o": [
+    "Nodo de interoperabilidad.",
+    "Emisor de los datos cedidos.",
+    "Requirente técnico.",
+    "Cedente de los datos."
+   ],
+   "e": "La PID es el nodo de interoperabilidad de la AGE."
+  },
+  {
+   "q": "Según la NTI de Protocolos de intermediación de datos, el cesionario es:",
+   "o": [
+    "La organización autorizada a consultar ciertos datos en un procedimiento, conforme a las condiciones del cedente.",
+    "La organización que posee los datos del ciudadano, es responsable de ellos y establece las condiciones de acceso.",
+    "Quien facilita la cesión de los datos desde el punto de vista tecnológico, manteniendo la traza de las peticiones.",
+    "El organismo que presta los servicios comunes de intercambio entre todas las Administraciones participantes."
+   ],
+   "e": "La segunda opción es el cedente; la tercera, el emisor; la cuarta, el nodo de interoperabilidad."
+  },
+  {
+   "q": "La Plataforma de Intermediación de Datos (PID), en relación con la información personal derivada de los intercambios:",
+   "o": [
+    "No almacena información personal de ningún ciudadano.",
+    "Almacena toda la información intercambiada durante cinco años.",
+    "Almacena la información solo cuando lo autoriza el cedente.",
+    "Almacena la información en la Carpeta Ciudadana del interesado."
+   ],
+   "e": "Asegura además la confidencialidad e integridad de la información intercambiada."
+  },
+  {
+   "q": "Los servicios de verificación y consulta de datos (SVD) de la Plataforma de Intermediación funcionan técnicamente mediante servicios web conformes al protocolo:",
+   "o": [
+    "SCSP.",
+    "SICRES.",
+    "OAIS.",
+    "CMIS."
+   ],
+   "e": "SCSP: Sustitución de Certificados en Soporte Papel."
+  },
+  {
+   "q": "En un procedimiento municipal, para verificar los datos de identidad de los solicitantes a través de la Plataforma de Intermediación, el cedente de los datos es:",
+   "o": [
+    "La Dirección General de la Policía.",
+    "El Instituto Nacional de Estadística.",
+    "La Agencia Estatal de Administración Tributaria.",
+    "La Tesorería General de la Seguridad Social."
+   ],
+   "e": "La AEAT cede los datos de nivel de renta y el SEPE los de prestaciones por desempleo."
+  },
+  {
+   "q": "En un procedimiento municipal de ayudas, el volante de empadronamiento del solicitante:",
+   "o": [
+    "Se consulta internamente, ya que el padrón es del propio ayuntamiento.",
+    "Se consulta a través de la PID, siendo cedente el Instituto Nacional de Estadística.",
+    "Debe aportarlo siempre el interesado, al no estar disponible por intermediación.",
+    "Se consulta a través de la PID, siendo cedente la comunidad autónoma."
+   ],
+   "e": "Es un documento en poder de la propia Administración actuante."
+  },
+  {
+   "q": "Según el artículo 43.2 de la Ley 39/2015, las notificaciones por medios electrónicos se entenderán rechazadas cuando hayan transcurrido sin que se acceda a su contenido:",
+   "o": [
+    "Diez días naturales desde su puesta a disposición.",
+    "Diez días hábiles desde su puesta a disposición.",
+    "Quince días naturales desde su puesta a disposición.",
+    "Un mes desde su puesta a disposición."
+   ],
+   "e": "Art. 43.2 Ley 39/2015."
+  },
+  {
+   "q": "La Dirección Electrónica Habilitada única (DEHú), en cuanto a su acceso por los ciudadanos:",
+   "o": [
+    "Permite acceder con certificado electrónico, DNIe o Cl@ve, sin necesidad de registro previo.",
+    "Exige una suscripción previa a cada uno de los procedimientos de los organismos emisores.",
+    "Solo admite el acceso con certificado electrónico cualificado de firma.",
+    "Exige el alta previa del ciudadano en la sede electrónica de la AEAT."
+   ],
+   "e": "Sustituye a la antigua Dirección Electrónica Habilitada (DEH), que sí requería suscripción."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, cuando una notificación se pone a disposición tanto en la DEHú como en la sede electrónica del emisor, el plazo se computa:",
+   "o": [
+    "Desde el primer acceso o rechazo, sincronizándose automáticamente el estado entre ambos sistemas.",
+    "Desde el acceso en la sede electrónica del emisor, que prevalece sobre la DEHú en todo caso.",
+    "Desde el acceso en la DEHú, que prevalece sobre la sede electrónica del emisor en todo caso.",
+    "Desde el último acceso realizado por el interesado en cualquiera de los dos sistemas."
+   ],
+   "e": "Arts. 44.6 y 45.2 RD 203/2021."
+  },
+  {
+   "q": "La plataforma compartida de la AGE que recibe los envíos de notificaciones de los organismos emisores, gestiona su puesta a disposición y recoge las evidencias de entrega es:",
+   "o": [
+    "Notific@.",
+    "DEHú.",
+    "INSIDE.",
+    "SIR (Red SARA)."
+   ],
+   "e": "Notific@ pone a disposición en la DEHú y en la Carpeta Ciudadana, y envía el papel a través del Centro de Impresión y Ensobrado."
+  },
+  {
+   "q": "Para las notificaciones en papel, Notific@ realiza la impresión y el envío postal a través de:",
+   "o": [
+    "El Centro de Impresión y Ensobrado (CIE).",
+    "La Fábrica Nacional de Moneda y Timbre.",
+    "Las oficinas de asistencia en materia de registros.",
+    "El Boletín Oficial del Estado."
+   ],
+   "e": "Notific@ está disponible también para comunidades autónomas y entidades locales."
+  },
+  {
+   "q": "El sistema de la AGE de gestión de documentos y expedientes electrónicos conforme a las NTI, que permite su remisión a los órganos judiciales, es:",
+   "o": [
+    "INSIDE.",
+    "ARCHIVE.",
+    "GEISER.",
+    "Notific@."
+   ],
+   "e": "INSIDE es la gestión documental «viva» previa al archivo definitivo."
+  },
+  {
+   "q": "INSIDE permite almacenar los documentos y expedientes electrónicos en cualquier gestor documental compatible con el estándar:",
+   "o": [
+    "CMIS.",
+    "OAIS.",
+    "SCSP.",
+    "SICRES."
+   ],
+   "e": "Content Management Interoperability Services."
+  },
+  {
+   "q": "La aplicación de la AGE de archivo definitivo de expedientes y documentos electrónicos de procedimientos finalizados es:",
+   "o": [
+    "ARCHIVE.",
+    "Notific@ (archivo).",
+    "ORVE.",
+    "GEISER."
+   ],
+   "e": "Da soporte al archivo electrónico único del art. 17 de la Ley 39/2015."
+  },
+  {
+   "q": "La aplicación ARCHIVE de la AGE sigue el modelo de referencia de gestión de archivos:",
+   "o": [
+    "OAIS.",
+    "CMIS.",
+    "MoReq.",
+    "EAD."
+   ],
+   "e": "OAIS (Open Archival Information System, ISO 14721)."
+  },
+  {
+   "q": "¿Qué significan las siglas de la Red SARA?",
+   "o": [
+    "Sistema de Aplicaciones y Redes para las Administraciones.",
+    "Servicio de Acceso y Registro de las Administraciones.",
+    "Sistema Avanzado de Redes Administrativas.",
+    "Servicio de Aplicaciones Remotas de la Administración."
+   ],
+   "e": "Red privada que interconecta las Administraciones españolas entre sí y con las instituciones europeas."
+  },
+  {
+   "q": "Según el artículo 13 del Esquema Nacional de Interoperabilidad, para comunicarse entre sí las Administraciones Públicas utilizarán:",
+   "o": [
+    "Preferentemente la red de comunicaciones de las Administraciones públicas españolas.",
+    "Exclusivamente la red de comunicaciones de las Administraciones públicas españolas.",
+    "Preferentemente redes privadas virtuales sobre internet, cifradas con IPsec.",
+    "Las redes que cada Administración determine, sin preferencia por ninguna."
+   ],
+   "e": "La Red SARA presta dicha red de comunicaciones."
+  },
+  {
+   "q": "Los requisitos de conexión a la Red SARA los establece:",
+   "o": [
+    "La NTI de Requisitos de conexión a la red de comunicaciones de las Administraciones Públicas españolas.",
+    "La NTI de Protocolos de intermediación de datos, aprobada por Resolución de 28 de junio de 2012.",
+    "La guía CCN-STIC 836, sobre seguridad en redes privadas virtuales.",
+    "El Reglamento de ejecución de la Ley General de Telecomunicaciones."
+   ],
+   "e": "Resolución de 19 de julio de 2011."
+  },
+  {
+   "q": "En la Red SARA, las ubicaciones con conexión directa a la red sin organismos intermedios se denominan:",
+   "o": [
+    "Puntos de presencia.",
+    "Nodos de interoperabilidad.",
+    "Puntos neutros.",
+    "Áreas de conexión."
+   ],
+   "e": "La Resolución de 4 de julio de 2017 fija las condiciones para que los proveedores en la nube obtengan esa consideración."
+  },
+  {
+   "q": "Las comunidades autónomas extienden la conexión a la Red SARA a sus entidades locales:",
+   "o": [
+    "A través de sus propias redes territoriales.",
+    "Mediante conexiones directas de cada ayuntamiento a la red troncal.",
+    "A través de la red europea TESTA.",
+    "Mediante la Red IRIS de RedIRIS."
+   ],
+   "e": "Conecta la AGE, las CCAA, universidades y otros organismos públicos."
+  },
+  {
+   "q": "La infraestructura de nube híbrida del Estado, gestionada por la AEAD, que aloja a organismos sin centro de proceso de datos propio es:",
+   "o": [
+    "nubeSARA.",
+    "GEISER.",
+    "TESTA-ng.",
+    "CTT Cloud."
+   ],
+   "e": "Ofrece un catálogo de servicios de infraestructura en expansión."
+  },
+  {
+   "q": "La red privada IP de la Unión Europea para el intercambio seguro de información entre las administraciones de los Estados miembros y las instituciones europeas es:",
+   "o": [
+    "TESTA.",
+    "GÉANT.",
+    "SARA.",
+    "EuroIX."
+   ],
+   "e": "Trans European Services for Telematics between Administrations; la generación en servicio es TESTA-ng."
+  },
+  {
+   "q": "La red europea TESTA nació en el marco del programa:",
+   "o": [
+    "IDA, en 1996.",
+    "ISA², en 2016.",
+    "Europa Digital, en 2021.",
+    "eTEN, en 2005."
+   ],
+   "e": "Su versión segura sTESTA la sustituyó y hoy está en servicio TESTA-ng."
+  },
+  {
+   "q": "La plataforma de la AGE que ofrece servicios de validación multi-PKI de certificados y firmas electrónicas a las aplicaciones de las Administraciones es:",
+   "o": [
+    "@firma.",
+    "Cl@ve.",
+    "Notific@.",
+    "FACe."
+   ],
+   "e": "Art. 20 ENI: plataformas de validación de certificados y de firma electrónica."
+  },
+  {
+   "q": "Según el artículo 20 del Esquema Nacional de Interoperabilidad, las plataformas de validación de certificados y firma electrónica ofrecen los elementos de interoperabilidad necesarios para validar certificados y firmas de dominios administrativos distintos:",
+   "o": [
+    "En un único punto de llamada.",
+    "A través de la sede de cada prestador.",
+    "Mediante consultas a cada autoridad de registro.",
+    "Por medio de la red europea TESTA."
+   ],
+   "e": "Incorporan las listas de confianza de certificados interoperables nacionales y europeos."
+  },
+  {
+   "q": "La autoridad de sellado de tiempo de la Administración General del Estado se denomina:",
+   "o": [
+    "TS@.",
+    "TSL.",
+    "@firma.",
+    "VALIDe."
+   ],
+   "e": "TSL es la lista de confianza de prestadores cualificados."
+  },
+  {
+   "q": "¿Qué componente de la AGE facilita a las aplicaciones la integración de la firma electrónica, tanto con certificados locales como con certificados centralizados en la nube?",
+   "o": [
+    "FIRe.",
+    "INSIDE.",
+    "SIA.",
+    "DIR3."
+   ],
+   "e": "FIRe integra AutoFirma y Cl@ve Firma."
+  },
+  {
+   "q": "Según el artículo 155 de la Ley 40/2015, cada Administración deberá facilitar el acceso de las restantes Administraciones Públicas a:",
+   "o": [
+    "Los datos relativos a los interesados que obren en su poder, especificando las condiciones y protocolos de acceso.",
+    "El código fuente de todas las aplicaciones de su titularidad, aunque contengan información sensible de seguridad.",
+    "Sus sedes electrónicas, para la tramitación conjunta de todos los procedimientos administrativos comunes.",
+    "Sus centros de proceso de datos, para la ubicación compartida de los sistemas de información de ambas."
+   ],
+   "e": "Art. 155.1 Ley 40/2015, con las garantías de protección de datos."
+  },
+  {
+   "q": "Según el artículo 157 de la Ley 40/2015, las Administraciones pondrán a disposición de cualquiera de ellas que lo solicite las aplicaciones de su titularidad:",
+   "o": [
+    "Salvo que la información a la que estén asociadas sea objeto de especial protección por una norma.",
+    "Solo cuando la Administración solicitante abone el coste de desarrollo de la aplicación.",
+    "Solo cuando ambas Administraciones hayan suscrito un convenio de colaboración previo.",
+    "Solo si las aplicaciones se han desarrollado con software de fuentes abiertas."
+   ],
+   "e": "Art. 157.1 Ley 40/2015."
+  },
+  {
+   "q": "Según el artículo 158 de la Ley 40/2015, la Administración General del Estado mantendrá un directorio general de aplicaciones para su libre reutilización, que se gestiona a través de:",
+   "o": [
+    "El Centro de Transferencia de Tecnología (CTT).",
+    "El Centro de Interoperabilidad Semántica (CISE).",
+    "El Portal de Datos Abiertos (datos.gob.es).",
+    "La Plataforma de Contratación del Sector Público."
+   ],
+   "e": "Art. 158 Ley 40/2015 y art. 17 del ENI."
+  },
+  {
+   "q": "Según el artículo 156 de la Ley 40/2015, el Esquema Nacional de Interoperabilidad comprende:",
+   "o": [
+    "El conjunto de criterios y recomendaciones sobre seguridad, conservación y normalización de la información, formatos y aplicaciones.",
+    "Los principios básicos y requisitos mínimos para una protección adecuada de la información tratada y de los servicios prestados.",
+    "El conjunto de infraestructuras y servicios comunes que la Administración General del Estado pone a disposición de las demás.",
+    "Las normas de organización de las unidades TIC de las Administraciones Públicas y de sus órganos colegiados de coordinación."
+   ],
+   "e": "La segunda opción describe el Esquema Nacional de Seguridad (art. 156.2)."
+  },
+  {
+   "q": "Según la disposición adicional novena de la Ley 39/2015, el órgano técnico de cooperación de la AGE, las comunidades autónomas y las entidades locales en materia de administración electrónica es:",
+   "o": [
+    "El Comité Sectorial de Administración Electrónica.",
+    "La Comisión de Estrategia TIC.",
+    "El Consejo Superior de Administración Electrónica.",
+    "La Comisión Ministerial de Administración Digital."
+   ],
+   "e": "Depende de la Conferencia Sectorial de Administración Pública."
+  },
+  {
+   "q": "Según el Real Decreto 806/2014, el órgano colegiado encargado de la definición y supervisión de la aplicación de la estrategia sobre tecnologías de la información y las comunicaciones en la AGE es:",
+   "o": [
+    "La Comisión de Estrategia TIC.",
+    "El Comité Sectorial de Administración Electrónica.",
+    "La Conferencia Sectorial de Administración Pública.",
+    "El Comité de Dirección de las TIC."
+   ],
+   "e": "El RD 806/2014 regula la organización e instrumentos operativos TIC en la AGE."
+  },
+  {
+   "q": "Según el Real Decreto 806/2014, en cada ministerio existirá un órgano colegiado para el impulso y la coordinación interna de la administración digital, denominado:",
+   "o": [
+    "Comisión Ministerial de Administración Digital.",
+    "Comité Sectorial de Administración Electrónica.",
+    "Comisión de Estrategia TIC del departamento.",
+    "Unidad de Transformación Digital."
+   ],
+   "e": "CMAD. Su informe es preceptivo, entre otros, para crear portales en el ámbito estatal."
+  },
+  {
+   "q": "La Ley 25/2013, de 27 de diciembre, regula:",
+   "o": [
+    "El impulso de la factura electrónica y la creación del registro contable de facturas en el sector público.",
+    "La obligación de expedir factura electrónica en todas las relaciones comerciales entre empresarios.",
+    "Los requisitos de los sistemas informáticos de facturación con fines de control tributario.",
+    "La morosidad en las operaciones comerciales entre empresas y con las Administraciones."
+   ],
+   "e": "La factura B2B la extendió la Ley 18/2022; los sistemas antifraude (VERI*FACTU), el RD 1007/2023."
+  },
+  {
+   "q": "Según el artículo 4 de la Ley 25/2013, ¿cuál de los siguientes proveedores NO está obligado a expedir factura electrónica y presentarla a través del punto general de entrada?",
+   "o": [
+    "Las personas físicas sin forma societaria.",
+    "Las sociedades anónimas.",
+    "Las sociedades de responsabilidad limitada.",
+    "Las uniones temporales de empresas."
+   ],
+   "e": "Reglamentariamente pueden excluirse las facturas de hasta 5.000 euros."
+  },
+  {
+   "q": "Según la Ley 25/2013, las facturas electrónicas que se remitan a las Administraciones Públicas tendrán un formato estructurado y estarán firmadas con:",
+   "o": [
+    "Firma electrónica avanzada basada en un certificado reconocido.",
+    "Firma electrónica cualificada creada con un dispositivo cualificado.",
+    "Código seguro de verificación del proveedor emisor.",
+    "Firma manuscrita digitalizada del representante legal."
+   ],
+   "e": "Art. 5 Ley 25/2013; se admite también el sello electrónico avanzado."
+  },
+  {
+   "q": "El formato de factura electrónica estructurado en XML, gestionado por la Administración General del Estado, que se utiliza para facturar al sector público es:",
+   "o": [
+    "Facturae.",
+    "UBL 2.1.",
+    "EDIFACT.",
+    "UN/CEFACT CII."
+   ],
+   "e": "Versión 3.2, con firma XAdES."
+  },
+  {
+   "q": "El punto general de entrada de facturas electrónicas de la Administración General del Estado es:",
+   "o": [
+    "FACe.",
+    "FACeB2B.",
+    "VERI*FACTU.",
+    "SII."
+   ],
+   "e": "FACeB2B es la plataforma para facturas entre empresas, como contratistas y subcontratistas."
+  },
+  {
+   "q": "Según el artículo 3 de la Ley 25/2013, el proveedor deberá presentar la factura ante un registro administrativo en el plazo de:",
+   "o": [
+    "Treinta días desde la entrega efectiva de las mercancías o la prestación del servicio.",
+    "Quince días desde la entrega efectiva de las mercancías o la prestación del servicio.",
+    "Un mes desde la firma del contrato administrativo con la Administración.",
+    "Tres meses desde la entrega efectiva de las mercancías o la prestación del servicio."
+   ],
+   "e": "Art. 3.1 Ley 25/2013."
+  },
+  {
+   "q": "Según la Ley 25/2013, el registro contable de facturas de cada Administración estará gestionado por:",
+   "o": [
+    "El órgano o unidad que tenga atribuida la función de contabilidad.",
+    "La oficina de asistencia en materia de registros de la Administración.",
+    "El órgano de control interno, como la Intervención General.",
+    "La unidad responsable de la sede electrónica de la Administración."
+   ],
+   "e": "Art. 8 Ley 25/2013. El órgano de control interno realiza una auditoría de sistemas anual del registro."
+  },
+  {
+   "q": "La plataforma pública que permite el intercambio de facturas electrónicas entre empresas, por ejemplo entre contratistas y subcontratistas de la Administración, es:",
+   "o": [
+    "FACeB2B.",
+    "FACe.",
+    "Facturae.",
+    "Notific@."
+   ],
+   "e": "Complementaria de FACe."
+  },
+  {
+   "q": "La norma europea que establece el modelo semántico de la factura electrónica, cuya aceptación es obligatoria para las Administraciones en la contratación pública, es la:",
+   "o": [
+    "EN 16931.",
+    "EN 301 549.",
+    "ISO 20022.",
+    "ISO 9735."
+   ],
+   "e": "Directiva 2014/55/UE. La EN 301 549 trata la accesibilidad; ISO 20022 los mensajes financieros; ISO 9735 la sintaxis EDIFACT."
+  },
+  {
+   "q": "La Ley 18/2022, de creación y crecimiento de empresas («Crea y Crece»), en materia de facturación:",
+   "o": [
+    "Extiende la obligación de expedir y recibir factura electrónica a las relaciones entre empresarios y profesionales.",
+    "Obliga a todas las personas físicas a recibir facturas electrónicas de sus proveedores de suministros básicos.",
+    "Suprime la obligación de facturar electrónicamente a las Administraciones Públicas por debajo de 5.000 euros.",
+    "Crea el punto general de entrada de facturas electrónicas de la Administración General del Estado (FACe)."
+   ],
+   "e": "Modificó el art. 2 bis de la Ley 56/2007, desarrollado por el RD 238/2026."
+  },
+  {
+   "q": "En la segunda Directiva de servicios de pago (PSD2), la autenticación reforzada de clientes exige la combinación de dos o más elementos de las categorías de:",
+   "o": [
+    "Conocimiento, posesión e inherencia.",
+    "Identidad, ubicación y tiempo.",
+    "Contraseña, firma y certificado.",
+    "Conocimiento, autorización y auditoría."
+   ],
+   "e": "Algo que se sabe, algo que se tiene y algo que se es."
+  },
+  {
+   "q": "El estándar de seguridad exigible contractualmente a todo el que almacena, procesa o transmite datos de tarjetas de pago es:",
+   "o": [
+    "PCI DSS.",
+    "EMV 3-D Secure.",
+    "ISO/IEC 27701.",
+    "SEPA SCT Inst."
+   ],
+   "e": "Versión vigente 4.0.1, de junio de 2024: 12 requisitos en 6 objetivos de control."
+  }
+ ]
+}

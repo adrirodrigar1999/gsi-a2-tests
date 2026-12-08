@@ -68,7 +68,7 @@ Es un script distinto del de OposTIC: guarda en la carpeta *Oposiciones GSI - co
 
 | Bloque | Temas con banco | Preguntas |
 |---|---|---|
-| I | I.1 – I.7 | 491 |
+| I | I.1 – I.10 | 756 |
 | II | – | – |
 | III | – | – |
 | IV | – | – |

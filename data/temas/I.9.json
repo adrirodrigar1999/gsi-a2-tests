@@ -1,0 +1,945 @@
+{
+ "tema": "I.9",
+ "preguntas": [
+  {
+   "q": "El Reglamento de actuación y funcionamiento del sector público por medios electrónicos fue aprobado por:",
+   "o": [
+    "El Real Decreto 203/2021, de 30 de marzo.",
+    "El Real Decreto 1671/2009, de 6 de noviembre.",
+    "El Real Decreto 311/2022, de 3 de mayo.",
+    "El Real Decreto 4/2010, de 8 de enero."
+   ],
+   "e": "El RD 203/2021 derogó el RD 1671/2009. El 311/2022 es el ENS y el 4/2010, el ENI."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un principio general de la actuación electrónica del sector público según el artículo 2 del Real Decreto 203/2021?",
+   "o": [
+    "Exclusividad del canal electrónico.",
+    "Neutralidad tecnológica y adaptabilidad al progreso de las tecnologías.",
+    "Personalización y proactividad.",
+    "Facilidad de uso."
+   ],
+   "e": "Art. 2: neutralidad tecnológica, accesibilidad, facilidad de uso, interoperabilidad, proporcionalidad y personalización y proactividad."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, el principio de personalización y proactividad se refiere a:",
+   "o": [
+    "La capacidad de ofrecer servicios precumplimentados y anticiparse a las necesidades.",
+    "La obligación de crear una sede electrónica distinta para cada colectivo de interesados.",
+    "La posibilidad de que cada interesado elija en todo momento el canal por el que se relaciona.",
+    "La adaptación de los portales a las personas con discapacidad y a las personas mayores."
+   ],
+   "e": "Art. 2 f) RD 203/2021. La última opción corresponde al principio de accesibilidad."
+  },
+  {
+   "q": "Según el artículo 3 del Real Decreto 203/2021, cuando una persona física no obligada comunique su decisión de relacionarse electrónicamente con la Administración, sus efectos se producirán:",
+   "o": [
+    "A partir del quinto día hábil siguiente a aquel en que el órgano haya tenido constancia.",
+    "Desde el mismo día en que la comunicación tenga entrada en el registro del órgano.",
+    "A partir del décimo día natural siguiente a la presentación de la comunicación.",
+    "Desde el primer día del mes siguiente a aquel en que se presente la comunicación."
+   ],
+   "e": "Art. 3.2 RD 203/2021."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, la creación de portales de internet en el ámbito estatal exige el informe favorable de la Comisión Ministerial de Administración Digital y el uso del dominio de segundo nivel:",
+   "o": [
+    "«.gob.es».",
+    "«.es».",
+    "«.gov.es».",
+    "«.age.es»."
+   ],
+   "e": "Art. 6 RD 203/2021."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, el área personalizada del interesado en sus relaciones con el sector público estatal, accesible desde la sede del Punto de Acceso General electrónico de la AGE, es:",
+   "o": [
+    "La Carpeta Ciudadana.",
+    "La Dirección Electrónica Habilitada única.",
+    "El Registro Electrónico de Apoderamientos.",
+    "El Sistema de Información Administrativa."
+   ],
+   "e": "Art. 8 RD 203/2021: seguimiento de expedientes, acceso a notificaciones y a los datos que obran en poder del sector público estatal."
+  },
+  {
+   "q": "Según el artículo 38 de la Ley 40/2015, la sede electrónica es aquella dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a:",
+   "o": [
+    "Una Administración Pública, o a uno o varios organismos o entidades de Derecho Público en el ejercicio de sus competencias.",
+    "Cualquier entidad pública o privada que preste servicios públicos por cuenta de una Administración Pública.",
+    "La Administración General del Estado, que la pone a disposición de las demás Administraciones mediante convenio.",
+    "Un prestador cualificado de servicios de confianza que actúa por cuenta de una o varias Administraciones Públicas."
+   ],
+   "e": "Art. 38.1 Ley 40/2015."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, las sedes electrónicas se identifican mediante:",
+   "o": [
+    "Certificados cualificados de autenticación de sitio web o medio equivalente.",
+    "Certificados cualificados de sello electrónico del órgano titular de la sede.",
+    "Certificados de empleado público del responsable de la sede.",
+    "Códigos seguros de verificación asociados al dominio de la sede."
+   ],
+   "e": "Art. 18 RD 203/2021."
+  },
+  {
+   "q": "Según el artículo 11 del Real Decreto 203/2021, ¿cuál de los siguientes contenidos debe incluir como mínimo la sede electrónica?",
+   "o": [
+    "La relación actualizada de las actuaciones administrativas automatizadas, con su diseño y funcionamiento.",
+    "El código fuente de todas las aplicaciones informáticas utilizadas para la tramitación de los procedimientos.",
+    "La relación nominal de los empleados públicos que tramitan cada procedimiento y sus datos de contacto.",
+    "Las estadísticas de uso de la sede y de los trámites realizados por los interesados en el último ejercicio."
+   ],
+   "e": "Art. 11.1 i) RD 203/2021, junto con los mecanismos de rendición de cuentas y los datos utilizados en su configuración y aprendizaje."
+  },
+  {
+   "q": "Según el artículo 14 del Real Decreto 203/2021, si un interesado obligado a relacionarse electrónicamente presenta su solicitud en papel, se le requerirá la subsanación, advirtiéndole de que, de no atenderla, se le tendrá por desistido en el plazo de:",
+   "o": [
+    "Diez días.",
+    "Cinco días.",
+    "Quince días.",
+    "Un mes."
+   ],
+   "e": "Art. 14 RD 203/2021. La fecha de la subsanación se considera la fecha de presentación."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, el uso de sistemas de clave concertada para la identificación de los interesados en el ámbito estatal requiere la autorización de:",
+   "o": [
+    "La Secretaría General de Administración Digital.",
+    "El Centro Criptológico Nacional.",
+    "La Agencia Española de Protección de Datos.",
+    "La Dirección General de la Policía."
+   ],
+   "e": "Art. 26 RD 203/2021: solo puede denegarse por motivos de seguridad pública, previo informe vinculante de la Secretaría de Estado de Seguridad."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, el Registro Electrónico de Apoderamientos de la Administración General del Estado:",
+   "o": [
+    "No tiene carácter público, de modo que solo pueden acceder a él el poderdante y el apoderado.",
+    "Es un registro público al que puede acceder cualquier persona que acredite un interés legítimo.",
+    "Es un registro público de acceso libre para todas las Administraciones y los ciudadanos.",
+    "Solo inscribe los poderes otorgados ante notario y los certificados de representante."
+   ],
+   "e": "Art. 33 RD 203/2021."
+  },
+  {
+   "q": "Según el artículo 40 del Real Decreto 203/2021, las oficinas de asistencia en materia de registros tienen la naturaleza de:",
+   "o": [
+    "Órgano administrativo.",
+    "Unidad administrativa sin funciones con efectos jurídicos.",
+    "Organismo público con personalidad jurídica propia.",
+    "Servicio externo prestado mediante contrato."
+   ],
+   "e": "Art. 40.1 RD 203/2021."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, las interconexiones entre los registros de las distintas Administraciones Públicas deberán realizarse a través de:",
+   "o": [
+    "El Sistema de Interconexión de Registros (SIR).",
+    "La Plataforma de Intermediación de Datos (PID).",
+    "El Directorio Común de Unidades Orgánicas y Oficinas (DIR3).",
+    "La Dirección Electrónica Habilitada única (DEHú)."
+   ],
+   "e": "Art. 60 RD 203/2021."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, la Dirección Electrónica Habilitada única (DEHú) es:",
+   "o": [
+    "El sistema de información para la notificación electrónica, alojado en la sede del Punto de Acceso General electrónico de la AGE.",
+    "El registro en el que se inscriben las direcciones de correo electrónico de los interesados para recibir avisos de notificaciones.",
+    "La dirección de correo electrónico que cada Administración asigna a los interesados obligados a relacionarse electrónicamente.",
+    "El sistema de intercambio de asientos registrales entre las oficinas de asistencia en materia de registros."
+   ],
+   "e": "Art. 44 RD 203/2021."
+  },
+  {
+   "q": "Según el artículo 43 del Real Decreto 203/2021, la falta de práctica del aviso de puesta a disposición de una notificación:",
+   "o": [
+    "No impedirá que la notificación sea considerada plenamente válida.",
+    "Determinará la nulidad de la notificación practicada.",
+    "Obligará a repetir la notificación por medios no electrónicos.",
+    "Suspenderá el cómputo del plazo de diez días para acceder a la notificación."
+   ],
+   "e": "El aviso es de carácter meramente informativo."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, cuando el interesado presente documentos en papel en una oficina de asistencia en materia de registros, una vez digitalizados conforme a las normas técnicas de interoperabilidad tendrán la consideración de:",
+   "o": [
+    "Copia electrónica auténtica, devolviéndose los originales al interesado.",
+    "Documento original electrónico, destruyéndose los originales en papel.",
+    "Copia simple, sin valor probatorio hasta su cotejo con el original.",
+    "Copia electrónica auténtica, quedando los originales en custodia de la oficina."
+   ],
+   "e": "Art. 39 RD 203/2021."
+  },
+  {
+   "q": "Según el artículo 50 del Real Decreto 203/2021, la referencia temporal de los documentos administrativos electrónicos podrá ser, según lo que determinen las normas reguladoras del procedimiento:",
+   "o": [
+    "Una marca de tiempo o un sello electrónico cualificado de tiempo.",
+    "Una firma electrónica avanzada o una firma electrónica cualificada.",
+    "Un código seguro de verificación o un sello electrónico de órgano.",
+    "La fecha de registro de entrada o la fecha de notificación."
+   ],
+   "e": "La marca de tiempo es la regla general; el sello cualificado de tiempo exige un prestador cualificado."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, los documentos en papel presentados por los interesados que no hayan sido devueltos en el momento de la presentación se conservarán a su disposición, tras su digitalización, durante:",
+   "o": [
+    "Seis meses.",
+    "Un mes.",
+    "Un año.",
+    "Tres meses."
+   ],
+   "e": "Art. 53 RD 203/2021."
+  },
+  {
+   "q": "Según el artículo 61 del Real Decreto 203/2021, las transmisiones de datos realizadas mediante consulta a las plataformas de intermediación tienen la consideración de:",
+   "o": [
+    "Certificados administrativos.",
+    "Copias simples sin valor probatorio.",
+    "Declaraciones responsables del interesado.",
+    "Documentos privados con efectos administrativos."
+   ],
+   "e": "Art. 61 RD 203/2021, materialización del derecho a no aportar documentos (art. 28 Ley 39/2015)."
+  },
+  {
+   "q": "Según el artículo 64 del Real Decreto 203/2021, antes de adquirir, desarrollar o mantener una aplicación, las Administraciones deberán consultar:",
+   "o": [
+    "El Directorio general de aplicaciones de la AGE, para comprobar si existen soluciones reutilizables.",
+    "Al Centro Criptológico Nacional, para obtener la certificación de seguridad de la aplicación.",
+    "A la Agencia Española de Protección de Datos, mediante una consulta previa preceptiva.",
+    "Al Consejo de Transparencia y Buen Gobierno, para valorar su impacto en la publicidad activa."
+   ],
+   "e": "La no reutilización de soluciones existentes debe justificarse en términos de eficiencia."
+  },
+  {
+   "q": "En el ámbito estatal, el uso del código seguro de verificación (CSV) como sistema de firma para la actuación administrativa automatizada requiere resolución de la Subsecretaría, previo informe del Centro Criptológico Nacional y de la SGAD, y debe garantizar la posibilidad de verificación durante al menos:",
+   "o": [
+    "Cinco años.",
+    "Diez años.",
+    "Dos años.",
+    "Quince años."
+   ],
+   "e": "Art. 21 RD 203/2021."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, en el ámbito estatal la determinación de una actuación administrativa como automatizada se autorizará por:",
+   "o": [
+    "Resolución del titular del órgano competente por razón de la materia, que se publicará en la sede electrónica.",
+    "Real Decreto acordado en Consejo de Ministros, a propuesta del Ministerio competente en transformación digital.",
+    "Orden del Ministro competente en materia de función pública, publicada en el Boletín Oficial del Estado.",
+    "Resolución de la Agencia Española de Supervisión de la Inteligencia Artificial, previo informe técnico."
+   ],
+   "e": "Art. 13 RD 203/2021."
+  },
+  {
+   "q": "¿Qué metodología, desarrollada en los Países Bajos y adoptada por la Unión Europea, se emplea para medir las cargas administrativas derivadas de las obligaciones de información?",
+   "o": [
+    "El Modelo de Costes Estándar.",
+    "El Método de Análisis de Valor Ganado.",
+    "El Cuadro de Mando Integral.",
+    "El Modelo de Excelencia EFQM."
+   ],
+   "e": "El Standard Cost Model multiplica el coste unitario de cada actividad por su frecuencia y la población afectada."
+  },
+  {
+   "q": "Según el artículo 26 de la Ley 39/2015, ¿cuál de los siguientes NO es un requisito de validez de los documentos administrativos electrónicos?",
+   "o": [
+    "Estar firmados en todo caso con firma electrónica cualificada.",
+    "Incorporar una referencia temporal del momento en que han sido emitidos.",
+    "Incorporar los metadatos mínimos exigidos.",
+    "Disponer de los datos de identificación que permitan su individualización."
+   ],
+   "e": "Art. 26.2: deben incorporar las firmas electrónicas que correspondan según la normativa aplicable, no necesariamente cualificadas."
+  },
+  {
+   "q": "Según la Norma Técnica de Interoperabilidad de Documento electrónico, los componentes de un documento electrónico son:",
+   "o": [
+    "El contenido, la firma electrónica, en su caso, y los metadatos.",
+    "El contenido, el índice electrónico y la firma del índice.",
+    "La imagen electrónica, el código seguro de verificación y la referencia temporal.",
+    "El contenido, el sello de tiempo y el identificador del expediente."
+   ],
+   "e": "El índice electrónico y su firma son componentes del expediente electrónico."
+  },
+  {
+   "q": "Según la NTI de Documento electrónico, ¿cuál de los siguientes NO es un metadato mínimo obligatorio del documento electrónico?",
+   "o": [
+    "Interesado.",
+    "Órgano.",
+    "Fecha de captura.",
+    "Tipo documental."
+   ],
+   "e": "«Interesado» es un metadato mínimo obligatorio del expediente electrónico, no del documento."
+  },
+  {
+   "q": "En el metadato «Origen» del documento electrónico según la NTI, el valor 0 indica que el documento procede de:",
+   "o": [
+    "Un ciudadano.",
+    "Una Administración.",
+    "Un prestador de servicios de confianza.",
+    "Un órgano jurisdiccional."
+   ],
+   "e": "Origen: 0 = ciudadano; 1 = administración."
+  },
+  {
+   "q": "Según la NTI de Expediente electrónico, ¿cuál de los siguientes es un valor válido del metadato «Estado» del expediente?",
+   "o": [
+    "E03, índice para remisión cerrado.",
+    "E03, expediente en tramitación urgente.",
+    "E01, expediente archivado definitivamente.",
+    "E02, expediente pendiente de firma del índice."
+   ],
+   "e": "E01 abierto, E02 cerrado y E03 índice para remisión cerrado."
+  },
+  {
+   "q": "Según la NTI de Expediente electrónico, el metadato «Clasificación» del expediente recoge:",
+   "o": [
+    "El código SIA del procedimiento.",
+    "El código DIR3 del órgano.",
+    "El nivel de seguridad según el ENS.",
+    "El calendario de conservación."
+   ],
+   "e": "El órgano se identifica con el código DIR3 y la clasificación con el código SIA."
+  },
+  {
+   "q": "Según la NTI de Digitalización de documentos, el nivel de resolución mínimo para las imágenes electrónicas es de:",
+   "o": [
+    "200 píxeles por pulgada, tanto en blanco y negro como en color o escala de grises.",
+    "300 píxeles por pulgada en color y 150 píxeles por pulgada en blanco y negro.",
+    "150 píxeles por pulgada, tanto en blanco y negro como en color o escala de grises.",
+    "600 píxeles por pulgada para las imágenes en color y en escala de grises."
+   ],
+   "e": "Imagen fiel: respeta la geometría del documento origen y no contiene caracteres o gráficos que no figurasen en él."
+  },
+  {
+   "q": "Según el artículo 70 de la Ley 39/2015, el expediente administrativo electrónico se remitirá:",
+   "o": [
+    "Completo, foliado, autentificado y acompañado de un índice, asimismo autentificado.",
+    "Completo y foliado, sin necesidad de índice cuando se remita a otra Administración.",
+    "Solo con los documentos esenciales y un resumen firmado por el instructor.",
+    "Completo y firmado documento a documento por el titular del órgano que lo remite."
+   ],
+   "e": "Art. 70.3 Ley 39/2015."
+  },
+  {
+   "q": "Según el Real Decreto 203/2021, el foliado del expediente electrónico se realizará mediante:",
+   "o": [
+    "Un índice electrónico autenticado que garantice su integridad y permita su recuperación.",
+    "La numeración correlativa de cada documento mediante un sello de tiempo cualificado.",
+    "La firma electrónica de cada documento por el titular del órgano que conforma el expediente.",
+    "La asignación de un código seguro de verificación único a todo el expediente."
+   ],
+   "e": "Art. 51 RD 203/2021."
+  },
+  {
+   "q": "¿Cuál es la versión vigente del Esquema de Metadatos para la Gestión del Documento Electrónico (e-EMGDE)?",
+   "o": [
+    "La 3.1, de junio de 2025.",
+    "La 2.0, de 2016.",
+    "La 3.0, de diciembre de 2023.",
+    "La 1.0, de 2012."
+   ],
+   "e": "1.ª versión 2012, 2.0 en 2016, 3.0 en diciembre de 2023 y 3.1 en junio de 2025."
+  },
+  {
+   "q": "El modelo conceptual multientidad del e-EMGDE distingue cinco tipos de entidad: Documento, Agente, Actividad, Relación y:",
+   "o": [
+    "Regulación.",
+    "Expediente.",
+    "Serie documental.",
+    "Procedimiento."
+   ],
+   "e": "Documento, Agente, Actividad, Regulación y Relación."
+  },
+  {
+   "q": "La Directiva (UE) 2019/1024, relativa a los datos abiertos y la reutilización de la información del sector público, se transpuso en España modificando:",
+   "o": [
+    "La Ley 37/2007, de reutilización de la información del sector público.",
+    "La Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno.",
+    "La Ley 18/2015, por la que se modifica la Ley de reutilización.",
+    "La Ley 34/2002, de servicios de la sociedad de la información."
+   ],
+   "e": "Mediante el Real Decreto-ley 24/2021."
+  },
+  {
+   "q": "Según el artículo 7 de la Ley 37/2007, la reutilización de documentos del sector público:",
+   "o": [
+    "Será gratuita como regla general, aunque podrán repercutirse los costes marginales de reproducción y difusión.",
+    "Estará sujeta en todo caso a una tasa fijada por la Ley de Presupuestos Generales del Estado de cada ejercicio.",
+    "Será gratuita solo para las personas físicas y los fines no comerciales, debiendo pagar las empresas una tarifa.",
+    "Estará sujeta a un precio público, calculado según el coste total de producción y conservación de los documentos."
+   ],
+   "e": "Los datos de alto valor y los de investigación son siempre gratuitos, salvo excepciones transitorias."
+  },
+  {
+   "q": "Según el artículo 10 de la Ley 37/2007, en el procedimiento de reutilización previa solicitud, el plazo máximo para resolver es de:",
+   "o": [
+    "Veinte días, ampliable otros veinte por el volumen o la complejidad de la información.",
+    "Un mes, ampliable otro mes por el volumen o la complejidad de la información.",
+    "Diez días, sin posibilidad de ampliación en ningún caso.",
+    "Tres meses, conforme al plazo general de la Ley 39/2015."
+   ],
+   "e": "Art. 10 Ley 37/2007: el silencio es desestimatorio."
+  },
+  {
+   "q": "Según el artículo 8 de la Ley 37/2007, ¿cuál de las siguientes NO es una condición general que puede imponerse a la reutilización?",
+   "o": [
+    "Que se pague una tasa por cada consulta realizada.",
+    "Que el contenido y sus metadatos no sean alterados.",
+    "Que no se desnaturalice el sentido de la información.",
+    "Que se cite la fuente y la fecha de la última actualización."
+   ],
+   "e": "Art. 8 Ley 37/2007."
+  },
+  {
+   "q": "Según el artículo 11 de la Ley 37/2007, la infracción consistente en no citar la fuente de los documentos reutilizados se considera:",
+   "o": [
+    "Leve.",
+    "Grave.",
+    "Muy grave.",
+    "No constituye infracción."
+   ],
+   "e": "Leves: no citar la fuente o no mencionar la fecha de la última actualización. Multa de 1.000 a 10.000 euros."
+  },
+  {
+   "q": "Según el modelo de cinco estrellas de Tim Berners-Lee para los datos abiertos, publicar datos estructurados en un formato no propietario, como CSV, corresponde a:",
+   "o": [
+    "Tres estrellas.",
+    "Dos estrellas.",
+    "Cuatro estrellas.",
+    "Una estrella."
+   ],
+   "e": "1: en la web con licencia abierta (PDF); 2: estructurados (Excel); 3: no propietario (CSV); 4: URI y estándares W3C (RDF); 5: datos enlazados."
+  },
+  {
+   "q": "En el modelo de cinco estrellas de los datos abiertos, la quinta estrella exige que los datos:",
+   "o": [
+    "Estén enlazados con otros datos para proporcionar contexto.",
+    "Se publiquen en un formato no propietario y estructurado.",
+    "Se identifiquen mediante URI y estándares del W3C.",
+    "Se publiquen con una licencia abierta en la web."
+   ],
+   "e": "Linked data, nivel 5."
+  },
+  {
+   "q": "¿Cuál es el lenguaje de consulta sobre grafos RDF utilizado en la web semántica?",
+   "o": [
+    "SPARQL.",
+    "OWL.",
+    "DCAT.",
+    "XQuery."
+   ],
+   "e": "OWL define ontologías y DCAT es un vocabulario de catalogación."
+  },
+  {
+   "q": "El vocabulario del W3C para describir catálogos de datos, cuyo perfil de aplicación europeo es DCAT-AP, es:",
+   "o": [
+    "DCAT.",
+    "SKOS.",
+    "Dublin Core.",
+    "SPARQL."
+   ],
+   "e": "En España, el perfil DCAT-AP-ES actualiza el modelo de la NTI de Reutilización de recursos de información."
+  },
+  {
+   "q": "El portal del catálogo nacional de datos abiertos de España, vinculado a la Iniciativa Aporta, es:",
+   "o": [
+    "datos.gob.es.",
+    "administracion.gob.es.",
+    "data.europa.eu.",
+    "transparencia.gob.es."
+   ],
+   "e": "Gestionado por Red.es y la Secretaría de Estado de Digitalización e Inteligencia Artificial."
+  },
+  {
+   "q": "Según el Reglamento de Ejecución (UE) 2023/138, ¿cuál de las siguientes NO es una de las seis categorías temáticas de conjuntos de datos de alto valor?",
+   "o": [
+    "Sanidad.",
+    "Meteorología.",
+    "Movilidad.",
+    "Sociedades y propiedad de sociedades."
+   ],
+   "e": "Geoespacial, observación de la Tierra y medio ambiente, meteorología, estadística, sociedades y propiedad de sociedades, y movilidad."
+  },
+  {
+   "q": "Según el Reglamento de Ejecución (UE) 2023/138, los conjuntos de datos de alto valor deben ponerse a disposición:",
+   "o": [
+    "Gratuitamente, en formato legible por máquina, mediante API y, cuando proceda, por descarga masiva.",
+    "Mediante una tarifa que cubra los costes marginales de reproducción y difusión de los datos.",
+    "Solo previa solicitud del reutilizador y con licencia-tipo sujeta a condiciones específicas.",
+    "En formato PDF firmado electrónicamente para garantizar su integridad y autenticidad."
+   ],
+   "e": "Con la dedicación al dominio público CC0 o la licencia CC BY 4.0, o equivalente menos restrictiva."
+  },
+  {
+   "q": "El Reglamento (UE) 2022/868, que regula la reutilización de categorías protegidas de datos del sector público, los servicios de intermediación de datos y el altruismo de datos, se conoce como:",
+   "o": [
+    "Reglamento de Gobernanza de Datos (Data Governance Act).",
+    "Reglamento de Datos (Data Act).",
+    "Reglamento de Servicios Digitales (Digital Services Act).",
+    "Reglamento sobre la Europa Interoperable."
+   ],
+   "e": "DGA, aplicable desde el 24 de septiembre de 2023. La Data Act es el Reglamento 2023/2854."
+  },
+  {
+   "q": "El Esquema Nacional de Seguridad vigente está regulado por:",
+   "o": [
+    "El Real Decreto 311/2022, de 3 de mayo.",
+    "El Real Decreto 3/2010, de 8 de enero.",
+    "El Real Decreto 4/2010, de 8 de enero.",
+    "El Real Decreto 43/2021, de 26 de enero."
+   ],
+   "e": "El RD 3/2010 fue el ENS anterior; el 4/2010 es el ENI y el 43/2021 desarrolla la normativa NIS."
+  },
+  {
+   "q": "¿Cuántos principios básicos recoge el Esquema Nacional de Seguridad (RD 311/2022)?",
+   "o": [
+    "Siete.",
+    "Quince.",
+    "Cinco.",
+    "Doce."
+   ],
+   "e": "Art. 5: siete principios básicos. Quince son los requisitos mínimos del art. 12."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un principio básico del Esquema Nacional de Seguridad?",
+   "o": [
+    "Mínimo privilegio.",
+    "Vigilancia continua.",
+    "Existencia de líneas de defensa.",
+    "Diferenciación de responsabilidades."
+   ],
+   "e": "El mínimo privilegio es un requisito mínimo (art. 12). Los principios son: proceso integral, gestión basada en riesgos, prevención/detección/respuesta/conservación, líneas de defensa, vigilancia continua, reevaluación periódica y diferenciación de responsabilidades."
+  },
+  {
+   "q": "¿Cuál de los siguientes principios básicos fue introducido como novedad por el Real Decreto 311/2022 respecto del ENS de 2010?",
+   "o": [
+    "La vigilancia continua.",
+    "La seguridad como proceso integral.",
+    "La reevaluación periódica.",
+    "La existencia de líneas de defensa."
+   ],
+   "e": "Además de los perfiles de cumplimiento específicos y un Anexo II renovado."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un requisito mínimo de seguridad del artículo 12 del ENS?",
+   "o": [
+    "Continuidad de la actividad.",
+    "Seguridad como proceso integral.",
+    "Reevaluación periódica.",
+    "Existencia de líneas de defensa."
+   ],
+   "e": "Las otras tres opciones son principios básicos."
+  },
+  {
+   "q": "Según el Esquema Nacional de Seguridad, el responsable de la seguridad:",
+   "o": [
+    "Será distinto del responsable del sistema, sin dependencia jerárquica entre ambos.",
+    "Será siempre la misma persona que el responsable del sistema, para garantizar la coordinación.",
+    "Dependerá jerárquicamente del responsable del sistema en todo caso.",
+    "Será designado por el Centro Criptológico Nacional para cada organización."
+   ],
+   "e": "Art. 13.3: solo excepcionalmente pueden coincidir, por falta justificada de recursos y con medidas compensatorias."
+  },
+  {
+   "q": "Según el Esquema Nacional de Seguridad, ¿qué rol determina los requisitos de la información tratada?",
+   "o": [
+    "El responsable de la información.",
+    "El responsable del servicio.",
+    "El responsable de la seguridad.",
+    "El responsable del sistema."
+   ],
+   "e": "El del servicio determina los requisitos de los servicios; el de seguridad toma las decisiones para satisfacerlos; el del sistema implementa y opera."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una dimensión de seguridad considerada en el Esquema Nacional de Seguridad para la categorización de los sistemas?",
+   "o": [
+    "Fiabilidad.",
+    "Trazabilidad.",
+    "Autenticidad.",
+    "Disponibilidad."
+   ],
+   "e": "Dimensiones: confidencialidad, integridad, trazabilidad, autenticidad y disponibilidad."
+  },
+  {
+   "q": "Según el Anexo I del Esquema Nacional de Seguridad, un sistema de información será de categoría MEDIA si:",
+   "o": [
+    "Alguna de sus dimensiones alcanza el nivel MEDIO y ninguna alcanza un nivel superior.",
+    "La mayoría de sus dimensiones de seguridad alcanzan el nivel MEDIO o un nivel superior.",
+    "Todas sus dimensiones de seguridad alcanzan al menos el nivel MEDIO, sin excepción.",
+    "La media aritmética de los niveles de sus dimensiones corresponde al nivel MEDIO."
+   ],
+   "e": "ALTA si alguna alcanza el nivel ALTO; MEDIA si alguna alcanza el MEDIO y ninguna uno superior; BÁSICA en el resto."
+  },
+  {
+   "q": "¿Cuántas medidas de seguridad recoge el Anexo II del Esquema Nacional de Seguridad (RD 311/2022)?",
+   "o": [
+    "73.",
+    "75.",
+    "114.",
+    "93."
+   ],
+   "e": "4 del marco organizativo, 33 del marco operacional y 36 de medidas de protección. 93 son los controles del Anexo A de la ISO 27001:2022."
+  },
+  {
+   "q": "Las medidas de seguridad del Anexo II del Esquema Nacional de Seguridad se agrupan en:",
+   "o": [
+    "Marco organizativo, marco operacional y medidas de protección.",
+    "Medidas preventivas, medidas detectivas y medidas correctivas.",
+    "Medidas físicas, medidas lógicas y medidas organizativas.",
+    "Marco normativo, marco técnico y medidas de continuidad."
+   ],
+   "e": "[org], [op] y [mp]."
+  },
+  {
+   "q": "En el Anexo II del Esquema Nacional de Seguridad, el grupo de medidas «op.nub» se refiere a:",
+   "o": [
+    "Los servicios en la nube.",
+    "La continuidad del servicio.",
+    "La monitorización del sistema.",
+    "Los recursos externos."
+   ],
+   "e": "op.cont es continuidad, op.mon monitorización y op.ext recursos externos."
+  },
+  {
+   "q": "En el Anexo II del Esquema Nacional de Seguridad, ¿a qué grupo pertenece la medida de protección de los soportes de información?",
+   "o": [
+    "mp.si.",
+    "mp.info.",
+    "op.exp.",
+    "mp.eq."
+   ],
+   "e": "mp.si (soportes de información); mp.info (protección de la información); mp.eq (equipos); op.exp (explotación)."
+  },
+  {
+   "q": "Según el Esquema Nacional de Seguridad, el documento que formaliza la relación de medidas de seguridad seleccionadas para un sistema se denomina:",
+   "o": [
+    "Declaración de Aplicabilidad.",
+    "Política de Seguridad.",
+    "Plan de Adecuación al ENS.",
+    "Informe de Auditoría."
+   ],
+   "e": "La firma el responsable de la seguridad."
+  },
+  {
+   "q": "Según el artículo 31 del Esquema Nacional de Seguridad, los sistemas de categoría MEDIA o ALTA serán objeto de una auditoría regular ordinaria:",
+   "o": [
+    "Al menos cada dos años.",
+    "Al menos cada año.",
+    "Al menos cada tres años.",
+    "Al menos cada cuatro años."
+   ],
+   "e": "También con carácter extraordinario ante modificaciones sustanciales, lo que reinicia el cómputo."
+  },
+  {
+   "q": "Según el Esquema Nacional de Seguridad, los sistemas de categoría BÁSICA:",
+   "o": [
+    "No necesitan auditoría, bastando una autoevaluación que da lugar a una Declaración de Conformidad.",
+    "Deben superar una auditoría de certificación cada dos años realizada por una entidad acreditada.",
+    "Deben superar una auditoría anual realizada por el Centro Criptológico Nacional.",
+    "Están excluidos del ámbito de aplicación del Esquema Nacional de Seguridad."
+   ],
+   "e": "Pueden optar voluntariamente por la certificación."
+  },
+  {
+   "q": "Según el Esquema Nacional de Seguridad, las entidades del sector público notificarán los incidentes de seguridad con impacto significativo a:",
+   "o": [
+    "El Centro Criptológico Nacional, a través del CCN-CERT.",
+    "La Agencia Española de Protección de Datos.",
+    "El Instituto Nacional de Ciberseguridad, a través del INCIBE-CERT.",
+    "El Mando Conjunto del Ciberespacio."
+   ],
+   "e": "Art. 33 ENS. Las entidades privadas que prestan servicios a la Administración notifican al INCIBE-CERT, que lo traslada al CCN-CERT."
+  },
+  {
+   "q": "La plataforma del Centro Criptológico Nacional para elaborar el informe del estado de la seguridad de los sistemas del sector público es:",
+   "o": [
+    "INES.",
+    "LUCÍA.",
+    "PILAR.",
+    "CLARA."
+   ],
+   "e": "Informe Nacional del Estado de Seguridad. LUCÍA gestiona ciberincidentes, PILAR analiza riesgos y CLARA audita el cumplimiento en Windows."
+  },
+  {
+   "q": "Según la disposición transitoria del Real Decreto 311/2022, los sistemas existentes disponían para adecuarse al nuevo ENS de un plazo de:",
+   "o": [
+    "Veinticuatro meses desde su entrada en vigor.",
+    "Doce meses desde su entrada en vigor.",
+    "Treinta y seis meses desde su entrada en vigor.",
+    "Seis meses desde su entrada en vigor."
+   ],
+   "e": "Hasta el 5 de mayo de 2024."
+  },
+  {
+   "q": "Según el artículo 30 del Esquema Nacional de Seguridad, los perfiles de cumplimiento específicos son:",
+   "o": [
+    "Conjuntos de medidas de seguridad idóneos para determinadas entidades o sectores de actividad concretos.",
+    "Listas de productos de seguridad cualificados que deben utilizarse en los sistemas de categoría ALTA.",
+    "Informes anuales que cada organización remite al CCN sobre el estado de su seguridad.",
+    "Roles de seguridad que deben designarse en cada organización del sector público."
+   ],
+   "e": "Los aprueba el CCN."
+  },
+  {
+   "q": "La metodología de análisis y gestión de riesgos de los sistemas de información elaborada por el Consejo Superior de Administración Electrónica es:",
+   "o": [
+    "MAGERIT.",
+    "OCTAVE.",
+    "ISO/IEC 31000.",
+    "EBIOS."
+   ],
+   "e": "MAGERIT es la metodología española; PILAR es la herramienta que la implementa. OCTAVE y EBIOS son metodologías de otros países; ISO 31000 es una norma general de gestión del riesgo."
+  },
+  {
+   "q": "El catálogo del Centro Criptológico Nacional que recoge los productos y servicios de seguridad cualificados para su uso en sistemas del ENS es el:",
+   "o": [
+    "CPSTIC.",
+    "CTT.",
+    "CISE.",
+    "STIC-PRO."
+   ],
+   "e": "Catálogo de Productos y Servicios de Seguridad de las TIC. CTT y CISE son instrumentos del ENI."
+  },
+  {
+   "q": "¿Qué guía CCN-STIC de la serie 800 trata la valoración de los sistemas en el Esquema Nacional de Seguridad?",
+   "o": [
+    "CCN-STIC 803.",
+    "CCN-STIC 801.",
+    "CCN-STIC 817.",
+    "CCN-STIC 823."
+   ],
+   "e": "801: responsabilidades y funciones; 817: gestión de ciberincidentes; 823: servicios en la nube."
+  },
+  {
+   "q": "¿Qué guía CCN-STIC de la serie 800 contiene las medidas de implantación del Esquema Nacional de Seguridad?",
+   "o": [
+    "CCN-STIC 804.",
+    "CCN-STIC 802.",
+    "CCN-STIC 808.",
+    "CCN-STIC 818."
+   ],
+   "e": "802: auditoría; 808: verificación del cumplimiento; 818: herramientas de seguridad."
+  },
+  {
+   "q": "¿Qué guía CCN-STIC de la serie 800 trata la gestión de ciberincidentes?",
+   "o": [
+    "CCN-STIC 817.",
+    "CCN-STIC 803.",
+    "CCN-STIC 805.",
+    "CCN-STIC 836."
+   ],
+   "e": "805: política de seguridad; 836: seguridad en redes privadas virtuales."
+  },
+  {
+   "q": "¿Qué guía CCN-STIC de la serie 800 trata la utilización de servicios en la nube?",
+   "o": [
+    "CCN-STIC 823.",
+    "CCN-STIC 804.",
+    "CCN-STIC 801.",
+    "CCN-STIC 815."
+   ],
+   "e": "815: métricas e indicadores."
+  },
+  {
+   "q": "La guía CCN-STIC 801 del Esquema Nacional de Seguridad está dedicada a:",
+   "o": [
+    "Las responsabilidades y funciones.",
+    "La auditoría de la seguridad del ENS.",
+    "Las herramientas de seguridad.",
+    "La valoración de los sistemas."
+   ],
+   "e": "Roles de seguridad: responsables de la información, del servicio, de la seguridad y del sistema."
+  },
+  {
+   "q": "El Esquema Nacional de Interoperabilidad está regulado por:",
+   "o": [
+    "El Real Decreto 4/2010, de 8 de enero.",
+    "El Real Decreto 3/2010, de 8 de enero.",
+    "El Real Decreto 311/2022, de 3 de mayo.",
+    "El Real Decreto 1495/2011, de 24 de octubre."
+   ],
+   "e": "El RD 1495/2011 desarrolla la Ley 37/2007 en el ámbito estatal y añadió la NTI de reutilización."
+  },
+  {
+   "q": "Según el artículo 4 del Esquema Nacional de Interoperabilidad, ¿cuál de los siguientes NO es uno de sus principios específicos?",
+   "o": [
+    "La interoperabilidad como servicio externalizado.",
+    "La interoperabilidad como cualidad integral.",
+    "El carácter multidimensional de la interoperabilidad.",
+    "El enfoque de soluciones multilaterales."
+   ],
+   "e": "Arts. 5 a 7 del ENI."
+  },
+  {
+   "q": "Según el artículo 6 del Esquema Nacional de Interoperabilidad, las dimensiones de la interoperabilidad son:",
+   "o": [
+    "Organizativa, semántica y técnica, sin olvidar la dimensión temporal.",
+    "Jurídica, organizativa y técnica, sin olvidar la dimensión económica.",
+    "Física, lógica y semántica, sin olvidar la dimensión de seguridad.",
+    "Técnica, funcional y legal, sin olvidar la dimensión temporal."
+   ],
+   "e": "El Marco Europeo de Interoperabilidad añade el nivel jurídico."
+  },
+  {
+   "q": "Según el artículo 9 del Esquema Nacional de Interoperabilidad, la relación de procedimientos administrativos y servicios de cada Administración estará conectada electrónicamente con:",
+   "o": [
+    "El Sistema de Información Administrativa (SIA).",
+    "El Directorio Común de Unidades Orgánicas y Oficinas (DIR3).",
+    "El Centro de Transferencia de Tecnología (CTT).",
+    "El Centro de Interoperabilidad Semántica (CISE)."
+   ],
+   "e": "La relación de órganos y oficinas está conectada con el DIR3."
+  },
+  {
+   "q": "Según el Esquema Nacional de Interoperabilidad, los modelos de datos de intercambio se publican a través de:",
+   "o": [
+    "El Centro de Interoperabilidad Semántica de la Administración.",
+    "El Centro de Transferencia de Tecnología de la AGE.",
+    "El Sistema de Información Administrativa (SIA).",
+    "La Plataforma de Intermediación de Datos de la AGE."
+   ],
+   "e": "Art. 10 ENI."
+  },
+  {
+   "q": "Según el artículo 11 del Esquema Nacional de Interoperabilidad, las Administraciones Públicas usarán:",
+   "o": [
+    "Estándares abiertos y, de forma complementaria, estándares que sean de uso generalizado por los ciudadanos.",
+    "Exclusivamente estándares abiertos, sin que puedan utilizarse en ningún caso estándares no abiertos.",
+    "Los estándares que fije cada Administración, siempre que estén homologados por el Centro Criptológico Nacional.",
+    "Estándares de uso generalizado y, de forma complementaria, estándares abiertos cuando estén disponibles."
+   ],
+   "e": "El uso exclusivo de un estándar no abierto solo cabe cuando no exista uno abierto que satisfaga la funcionalidad."
+  },
+  {
+   "q": "Según el artículo 13 del Esquema Nacional de Interoperabilidad, la red de comunicaciones de las Administraciones públicas españolas es prestada por:",
+   "o": [
+    "La Red SARA.",
+    "La Red IRIS.",
+    "La Red TESTA.",
+    "La Red 112."
+   ],
+   "e": "TESTA (sTESTA) es la red de las instituciones europeas, a la que se conecta SARA."
+  },
+  {
+   "q": "Según el artículo 15 del Esquema Nacional de Interoperabilidad, los sistemas implicados en servicios públicos electrónicos se sincronizarán con la hora oficial del:",
+   "o": [
+    "Real Instituto y Observatorio de la Armada.",
+    "Instituto Geográfico Nacional (IGN).",
+    "Centro Español de Metrología (CEM).",
+    "Observatorio Astronómico Nacional."
+   ],
+   "e": "El ROA es depositario del patrón nacional de tiempo (RD 1308/1992)."
+  },
+  {
+   "q": "Según el Esquema Nacional de Interoperabilidad, el directorio general de aplicaciones para su libre reutilización de la AGE se mantiene a través de:",
+   "o": [
+    "El Centro de Transferencia de Tecnología (CTT).",
+    "El Centro de Interoperabilidad Semántica (CISE).",
+    "El Sistema de Información Administrativa (SIA).",
+    "El Punto de Acceso General electrónico (PAGe)."
+   ],
+   "e": "Art. 17 ENI y art. 158 Ley 40/2015."
+  },
+  {
+   "q": "Según el artículo 16 del Esquema Nacional de Interoperabilidad, para las aplicaciones declaradas de fuentes abiertas se procurará aplicar la licencia:",
+   "o": [
+    "EUPL (Licencia Pública de la Unión Europea).",
+    "GPL v3 (Licencia Pública General de GNU).",
+    "Apache 2.0, de la Apache Software Foundation.",
+    "Creative Commons BY-SA 4.0."
+   ],
+   "e": "Licencias que garanticen las cuatro libertades del software libre."
+  },
+  {
+   "q": "Según la disposición adicional primera del Esquema Nacional de Interoperabilidad, las Normas Técnicas de Interoperabilidad:",
+   "o": [
+    "Son de obligado cumplimiento por parte de las Administraciones Públicas.",
+    "Son recomendaciones de aplicación voluntaria por las Administraciones Públicas.",
+    "Solo son obligatorias para la Administración General del Estado y sus organismos.",
+    "Solo son obligatorias para las entidades locales con más de 50.000 habitantes."
+   ],
+   "e": "La redacción vigente prevé 22 NTI, de las que hay 12 aprobadas."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una Norma Técnica de Interoperabilidad aprobada?",
+   "o": [
+    "NTI de Análisis y gestión de riesgos.",
+    "NTI de Protocolos de intermediación de datos.",
+    "NTI de Catálogo de estándares.",
+    "NTI de Relación de modelos de datos."
+   ],
+   "e": "El análisis de riesgos corresponde al ENS (MAGERIT)."
+  },
+  {
+   "q": "La Norma Técnica de Interoperabilidad que establece el modelo de datos para el intercambio de asientos entre entidades registrales es:",
+   "o": [
+    "SICRES 4.0.",
+    "SCSP 3.0.",
+    "e-EMGDE 3.1.",
+    "DCAT-AP-ES."
+   ],
+   "e": "Resolución de 22 de julio de 2021, que sustituye a SICRES 3.0."
+  },
+  {
+   "q": "Según la NTI de Protocolos de intermediación de datos, la organización que posee los datos de los ciudadanos, es responsable de ellos y los ofrece a través de un emisor es el:",
+   "o": [
+    "Cedente.",
+    "Cesionario.",
+    "Requirente.",
+    "Intermediario."
+   ],
+   "e": "El cesionario está autorizado a consultar los datos y el requirente facilita la consulta tecnológicamente."
+  },
+  {
+   "q": "Según la NTI de Protocolos de intermediación de datos, en los servicios de intercambio entre Administraciones se utilizará con carácter general la versión 3.0 del protocolo:",
+   "o": [
+    "SCSP.",
+    "SICRES.",
+    "SOAP.",
+    "SAML."
+   ],
+   "e": "SCSP: Sustitución de Certificados en Soporte Papel."
+  },
+  {
+   "q": "En el intercambio intermediado de datos mediante el protocolo SCSP, la Plataforma de Intermediación de Datos:",
+   "o": [
+    "No almacena el contenido de los intercambios, aunque emisores y requirentes conservan su traza.",
+    "Almacena el contenido íntegro de todos los intercambios durante un plazo mínimo de cinco años.",
+    "Almacena el contenido de los intercambios solo cuando afecten a categorías especiales de datos.",
+    "No registra ningún dato de los intercambios para garantizar la protección de los datos personales."
+   ],
+   "e": "A cada petición se asocia un identificador único de transacción."
+  },
+  {
+   "q": "El Marco Europeo de Interoperabilidad (EIF) de 2017 distingue cuatro niveles de interoperabilidad:",
+   "o": [
+    "Jurídica, organizativa, semántica y técnica.",
+    "Política, económica, semántica y técnica.",
+    "Jurídica, financiera, organizativa y técnica.",
+    "Organizativa, semántica, técnica y temporal."
+   ],
+   "e": "Con la gobernanza de la interoperabilidad como elemento transversal."
+  },
+  {
+   "q": "El Reglamento (UE) 2024/903, que establece medidas para garantizar un alto nivel de interoperabilidad del sector público en toda la Unión, se conoce como:",
+   "o": [
+    "Reglamento sobre la Europa Interoperable.",
+    "Reglamento de Gobernanza de Datos.",
+    "Reglamento de Ciberresiliencia.",
+    "Reglamento de la Pasarela Digital Única."
+   ],
+   "e": "Directamente aplicable desde el 12 de julio de 2024."
+  },
+  {
+   "q": "Según el Reglamento sobre la Europa Interoperable (UE) 2024/903, la evaluación de la interoperabilidad es obligatoria:",
+   "o": [
+    "Antes de adoptar requisitos vinculantes nuevos o modificados que afecten a servicios públicos digitales transeuropeos.",
+    "Cada dos años para todos los sistemas de información de las Administraciones Públicas de los Estados miembros.",
+    "Antes de contratar cualquier aplicación informática por un importe superior al umbral comunitario.",
+    "Solo cuando lo solicite expresamente la Comisión Europea a un Estado miembro determinado."
+   ],
+   "e": "Art. 3 del Reglamento 2024/903."
+  }
+ ]
+}
