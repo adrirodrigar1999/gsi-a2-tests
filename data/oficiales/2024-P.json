@@ -1,0 +1,1276 @@
+{
+ "id": "2024-P",
+ "nombre": "Convocatoria 2024 · Promoción interna",
+ "variante": "",
+ "penalizacion": 0.25,
+ "minutos": 90,
+ "partes": [
+  {
+   "nombre": "Única",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "Conforme al artículo 3.16 del Reglamento (UE) No 910/2014 del Parlamento Europeo y del Consejo de 23 de julio de 2014 relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior y por la que se deroga la Directiva 1999/93/CE, ¿cuál de los siguientes NO es un servicio electrónico de confianza?",
+     "o": [
+      "La creación, verificación y validación de certificados para la autenticación de dispositivos optoelectrónicos.",
+      "La creación, verificación y validación de firmas electrónicas, sellos electrónicos o sellos de tiempo electrónicos, servicios de entrega electrónica certificada y certificados relativos a estos servicios.",
+      "La creación, verificación y validación de certificados para la autenticación de sitios web.",
+      "La preservación de firmas, sellos o certificados electrónicos relativos a estos servicios."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:1"
+    },
+    {
+     "n": 2,
+     "q": "¿Qué artículo de la Constitución Española de 1978 protege el derecho fundamental a la protección de datos personales?",
+     "o": [
+      "Artículo 14",
+      "Artículo 18.4",
+      "Artículo 20",
+      "Artículo 31"
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:2"
+    },
+    {
+     "n": 3,
+     "q": "¿Cuál de los siguientes es un derecho digital de los contemplados en el Título X de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales?",
+     "o": [
+      "Derecho al olvido.",
+      "Derecho a la desconexión analógica en el ámbito laboral.",
+      "Derecho a la desconexión digital en todos los ámbitos.",
+      "Derecho a la intimidad y uso de dispositivos digitales en el ámbito laboral."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:3"
+    },
+    {
+     "n": 4,
+     "q": "La guía desarrollada por el Centro Criptológico Nacional para la ‘Declaración, Certificación y Aprobación Provisional de conformidad con el ENS y Distintivos de cumplimiento’ es:",
+     "o": [
+      "CCN-STIC-809",
+      "CCN-STIC-825",
+      "CCN-STIC-817",
+      "CCN-STIC-801"
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:4"
+    },
+    {
+     "n": 5,
+     "q": "Conforme al artículo 5.1 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, ¿cuál de las siguientes opciones NO constituye uno de los principios generales de la publicidad activa al amparo de lo recogido en la mencionada ley?",
+     "o": [
+      "Los sujetos enumerados en el ámbito subjetivo de aplicación de esta ley publicarán de forma periódica y actualizada la información cuyo conocimiento sea relevante para garantizar la transparencia de su actividad relacionada con el funcionamiento y control de la actuación pública.",
+      "El cumplimiento de las obligaciones de transparencia contenidas en este capítulo eximen del acatamiento de cualquier otra prescripción emanada de la normativa autonómica correspondiente o de cualquier otra disposición específica, aunque prevea un régimen más amplio en materia de publicidad.",
+      "La información sujeta a las obligaciones de transparencia será publicada en las correspondientes sedes electrónicas o páginas web y de una manera clara, estructurada y entendible para los interesados y, preferiblemente, en formatos reutilizables.",
+      "Toda la información será comprensible, de acceso fácil y gratuito y estará a disposición de las personas con discapacidad en una modalidad suministrada por medios o en formatos adecuados de manera que resulten accesibles y comprensibles, conforme al principio de accesibilidad universal y diseño para todos."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:5"
+    },
+    {
+     "n": 6,
+     "q": "¿Cómo contribuye la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno a la implementación de los Objetivos de Desarrollo Sostenible (ODS) de la Agenda 2030?",
+     "o": [
+      "Promoviendo la transparencia y la rendición de cuentas en la gestión pública.",
+      "Limitando el acceso a la información sólo a los funcionarios públicos.",
+      "Impidiendo la publicación de información sobre políticas públicas.",
+      "Reforzando el secretismo en la administración pública."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:6"
+    },
+    {
+     "n": 7,
+     "q": "En virtud del artículo 20 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, seleccione la opción INCORRECTA:",
+     "o": [
+      "Las administraciones educativas competentes y las universidades impulsarán la introducción, en los planes de estudio conducentes a la obtención de los títulos universitarios y de formación profesional oficiales que habilitan para el ejercicio de profesiones docentes, sanitarias y jurídicas, de contenidos dirigidos a la capacitación necesaria para abordar la diversidad sexual, de género y familiar.",
+      "El Gobierno, en el ejercicio de sus potestades y sin necesidad de consulta previa a las comunidades autónomas, podrá incluir contenidos relativos al tratamiento de la diversidad sexual, de género y familiar de las personas LGTBI como uno de los aspectos que podrá ser tratado de manera específica en las pruebas que se realicen en los procedimientos selectivos de ingreso, acceso y adquisición de nuevas especialidades correspondientes a los cuerpos docentes establecidos en la normativa vigente.",
+      "Las administraciones educativas competentes y las universidades promoverán la formación, docencia e investigación en diversidad sexual, de género y familiar, y promoverán grupos de investigación especializados en la realidad del colectivo LGTBI y sobre las necesidades específicas de las personas con VIH.",
+      "El Gobierno incluirá entre los aspectos básicos del currículo de las distintas etapas educativas, el principio de igualdad de trato y no discriminación por las causas previstas en esta ley y el conocimiento y respeto de la diversidad sexual, de género y familiar de las personas LGTBI."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:7"
+    },
+    {
+     "n": 8,
+     "q": "¿Cuál de las siguientes opciones NO es uno de los Ejes de Actuación recogidos en el Pacto de Estado contra la Violencia de Género?",
+     "o": [
+      "El impulso de la formación de los distintos agentes para garantizar la mejor respuesta asistencial.",
+      "La mejora de las oportunidades de empleo en las zonas rurales, disminuyendo la exclusión social, incrementando la igualdad entre mujeres y hombres y las oportunidades para jóvenes, consolidando la resiliencia comunitaria.",
+      "La mejora de la respuesta institucional a través de la coordinación y el trabajo en red.",
+      "La visualización y atención de otras formas de violencia contra las mujeres, prestando especial atención a la violencia sexual, a la trata de mujeres y niñas con fines de explotación sexual, a la mutilación genital femenina y a los matrimonios forzados."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:8"
+    },
+    {
+     "n": 9,
+     "q": "¿Cuál de los siguientes es un servicio declarado como servicio compartido por la Comisión de Estrategia TIC?",
+     "o": [
+      "Servicio de intercambio de información entre las administración públicas.",
+      "Servicio Integrado de Gestión de Personal (SIGP), para gestión de todos los procedimientos relacionados con Recursos Humanos de la Administración.",
+      "Servicio de gestión de sedes electrónicas para implementar la tramitación de expedientes administrativos para todo el Sector Público Administrativo.",
+      "Servicio de traducción automática para la integración con los portales web de las Administraciones Públicas."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:9"
+    },
+    {
+     "n": 10,
+     "q": "¿Cuáles de los siguientes corresponden a utilidades para portales y servicios públicos ofrecidos en el Catálogo de Servicios de Administración Digital de la Secretaría General de Administración Digital (SGAD)?",
+     "o": [
+      "PLATA, EGEO, OAG.",
+      "PLATA, EGEO, OAW.",
+      "FORMA, EGEO, OAW.",
+      "PLATA, FORMA, OAW."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:10"
+    },
+    {
+     "n": 11,
+     "q": "¿Qué clase de escalabilidad aplicamos cuando ampliamos memoria en el disco duro de un ordenador sobremesa?",
+     "o": [
+      "Escalabilidad horizontal.",
+      "Escalabilidad en carga.",
+      "Escalabilidad vertical.",
+      "Escalabilidad de redundancia."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:11"
+    },
+    {
+     "n": 12,
+     "q": "El National Institute of Standards and Technology (NIST) establece una definición de computación en la nube (cloud computing) que está formada por cinco características esenciales, tres modelos de servicio y cuatro modelos de implementación. Los tres modelos de servicio son:",
+     "o": [
+      "MaaS (Modelling as a Service); SaaS (Software as a Service) y PasS (Platform as a Service).",
+      "IaaS (Infrastructure as a Service); SaaS (Software as a Service) y PaaS (Platform as a Service).",
+      "KaaS (Kernel as a Service); MaaS (Modelling as a Service) e IaaS (Infrastructure as a Service.",
+      "SaaS (Software as a Service; MaaS (Modelling as a Service) y KaaS (Kernel as a Service)."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:12"
+    },
+    {
+     "n": 13,
+     "q": "En relación con SaaS (Software as a Service), seleccione la respuesta INCORRECTA:",
+     "o": [
+      "Una modalidad en la que se ofrece todo lo necesario para soportar la puesta en producción de aplicaciones y servicios web, así como el ciclo de vida completo de su desarrollo, construcción, ensayo y preproducción.",
+      "Una modalidad de distribución y contratación de software donde un proveedor proporciona la operación, soporte y mantenimiento de una aplicación software que usará el cliente durante el tiempo que haya contratado el servicio.",
+      "Un servicio situado en la capa más alta de la Pirámide de la Nube. Permite abstraer al usuario de todos los niveles de infraestructura inferiores.",
+      "Un servicio software en el que el cliente se encarga de manejar dicho software independientemente de los recursos que se necesiten. Es un método de distribución de software accesible por la red."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:13"
+    },
+    {
+     "n": 14,
+     "q": "En la administración de servidores Windows, ¿qué son las directivas de seguridad?",
+     "o": [
+      "Herramientas de gestión de los privilegios de seguridad a nivel de dominio, de controlador de dominio y local.",
+      "Herramientas de resolución de nombres Windows, también llamadas DNS.",
+      "Herramientas que sirven para configurar el acceso a los recursos compartidos, también llamadas DFS, sistemas distribuidos de seguridad.",
+      "Herramientas de administración de seguridad de Internet, también llamadas IIS."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:14"
+    },
+    {
+     "n": 15,
+     "q": "Linux es un sistema operativo de código libre basado en Unix. Sus diferentes versiones se denominan:",
+     "o": [
+      "Instalaciones.",
+      "Distribuciones.",
+      "Licencias adaptadas.",
+      "Variaciones permitidas."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:15"
+    },
+    {
+     "n": 16,
+     "q": "En el ámbito de los lenguajes de programación, ¿a qué se llama recolección de basura (garbage collector) y en qué paradigma se utiliza?",
+     "o": [
+      "En el paradigma orientado a objetos. La recolección de basura es la técnica por la cual el ambiente de objetos se encarga de destruir automáticamente y, por tanto, desasignar de la memoria a los que hayan quedado sin ninguna referencia a ellos.",
+      "En la programación reactiva. La recolección de basura es la técnica por la cual el ambiente de grafos se encarga de destruir automáticamente y, por tanto, desasignar de la memoria a los que hayan quedado sin ninguna referencia a ellos.",
+      "En la programación funcional. La recolección de basura es la técnica por la cual las funciones se encargan de destruir automáticamente y, por tanto, desasignar de la memoria a las que hayan quedado sin ninguna referencia a ellas.",
+      "En el paradigma imperativo. La recolección de basura es la técnica por la cual los procedimientos se encargan de destruir automáticamente y, por tanto, desasignar de la memoria a los que hayan quedado sin ninguna referencia a ellos."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:16"
+    },
+    {
+     "n": 17,
+     "q": "Refiriéndonos a una constante en un programa en lenguaje C, podemos afirmar que:",
+     "o": [
+      "También es conocida como conversión o casting.",
+      "Es una entidad cuyo valor no puede ser modificado por el programa.",
+      "Pueden ser locales, globales, estáticas y externas.",
+      "Se dividen en conversiones y ámbitos."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:17"
+    },
+    {
+     "n": 18,
+     "q": "Las funciones de la capa de transporte son:",
+     "o": [
+      "Cifrado y compresión de datos.",
+      "Segmentación, confirmación y multiplexación.",
+      "Control del dialogo y recuperación de errores.",
+      "Direccionamiento, encaminamiento y control de tráfico."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:18"
+    },
+    {
+     "n": 19,
+     "q": "En el modelo OSI la capa que se encarga, entre otras funciones, del control del diálogo (full-duplex o half-duplex) y de la recuperación ante errores es:",
+     "o": [
+      "Sesión.",
+      "Enlace a datos.",
+      "Transporte.",
+      "Presentación."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:19"
+    },
+    {
+     "n": 20,
+     "q": "De los siguientes, ¿qué dispositivo trabaja en la capa dos del modelo OSI?",
+     "o": [
+      "Firewall.",
+      "Concentradores.",
+      "Puentes.",
+      "Repetidores."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:20"
+    },
+    {
+     "n": 21,
+     "q": "De acuerdo con la guía BP/27 del CCN-CERT \"Recomendaciones de seguridad en Kubernetes\", ¿qué es un ETCD?",
+     "o": [
+      "Es una clase de almacenamiento de datos no volátil, donde se almacena toda la información relevante a la configuración del clúster de Kubernetes.",
+      "Se encarga de la interacción con los distintos usuarios del sistema a través de una interfaz de control de sistema, gestionando las peticiones al clúster de Kubernetes.",
+      "Es donde se ordenan y planifican las prioridades en la gestión del clúster mediante el uso de APIs desde la línea de comandos.",
+      "El encargado de realizar la revisión de los procesos independientes de los componentes del ecosistema de Kubernetes."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:21"
+    },
+    {
+     "n": 22,
+     "q": "En un contexto de contenedores, ¿cuál de las siguientes herramientas es una plataforma de mensajería?",
+     "o": [
+      "Podman.",
+      "Rabbit MQ.",
+      "Openshift.",
+      "Kong."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:22"
+    },
+    {
+     "n": 23,
+     "q": "¿Qué protocolo se usa en las herramientas de monitorización para hacer consultas del estado de los activos?",
+     "o": [
+      "NDMP (Network Data Management Protocol).",
+      "SNMP (Simple Network Management Protocol).",
+      "NMS (Network Management System).",
+      "ONTP (Open Network Transaction Protocol)."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:23"
+    },
+    {
+     "n": 24,
+     "q": "¿Cuál de las siguientes afirmaciones con respecto al modelo de ciclo de vida “Code and Fix” es correcta?",
+     "o": [
+      "Es un modelo básico compuesto por 3 fases, primero realizar el análisis y diseño del sistema, a continuación, codificar y, por último, resolver los problemas del código.",
+      "Supone grandes costes de mantenimiento a largo plazo.",
+      "Se realiza una toma de requisitos completa al comienzo del proyecto.",
+      "Se realiza documentación de cada una de sus fases."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:24"
+    },
+    {
+     "n": 25,
+     "q": "¿Cuál es el orden de las fases definidas para el modelo de ciclo de vida en espiral?",
+     "o": [
+      "Planificación, Evaluación, Análisis de riesgos e Ingeniería.",
+      "Análisis de riesgos, Planificación, Ingeniería y Evaluación.",
+      "Planificación, Análisis de riesgos, Ingeniería y Evaluación.",
+      "Ingeniería, Planificación, Análisis de riesgos y Evaluación."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:25"
+    },
+    {
+     "n": 26,
+     "q": "En el modelo de ciclo de vida en cascada pura, ¿qué sucede si la revisión del paso a la siguiente etapa del proyecto NO es satisfactoria?",
+     "o": [
+      "Se continua con la etapa siguiente.",
+      "Se retrocede a la etapa anterior.",
+      "Se permanece en la etapa actual hasta que esté preparada.",
+      "Se comienza otra vez con la primera etapa."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:26"
+    },
+    {
+     "n": 27,
+     "q": "Indique cuál de las siguientes NO es una metodología ágil:",
+     "o": [
+      "Scrum.",
+      "Extreme Programing (XP).",
+      "Métrica v3.",
+      "Lean."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:27"
+    },
+    {
+     "n": 28,
+     "q": "En la metodología Métrica v3, ¿qué tipos de pruebas se ejecutan durante el proceso de Construcción del Sistema de Información (CSI)?",
+     "o": [
+      "Unitarias, de integración y de aceptación.",
+      "Unitarias, de integración y de implantación.",
+      "Unitarias, de integracion y del sistema.",
+      "Unitarias, de integración y de regresión."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:28"
+    },
+    {
+     "n": 29,
+     "q": "Indique cuál de estos enunciados es verdadero, referido a un Diagrama de Clases:",
+     "o": [
+      "Las relaciones entre clases de tipo generalización/especialización se conocen como \"asociación\".",
+      "Una relación de composición se representa con una línea discontinua con una flecha apuntando a la clase cuya instancia contiene las instancias de la otra clase.",
+      "Es un diagrama que representa el comportamiento temporal de las clases.",
+      "El diagrama puede incluir paquetes, donde cada uno de ellos agrupa un conjunto de clases."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:29"
+    },
+    {
+     "n": 30,
+     "q": "Indique cuál de las siguientes NO es una técnica usada para recopilar información sobre el negocio del cliente o sobre los requerimientos funcionales del sistema a desarrollar:",
+     "o": [
+      "Observación \"in situ\".",
+      "Pruebas unitarias.",
+      "Estudio de documentación.",
+      "Entrevistas."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:30"
+    },
+    {
+     "n": 31,
+     "q": "En una base de datos relacional, al conjunto de atributos que identifican unívoca y mínimamente cada tupla, en una relación, se le denomina:",
+     "o": [
+      "Clave inherente.",
+      "Clave candidata.",
+      "Clave semántica.",
+      "Clave obligatoria."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:31"
+    },
+    {
+     "n": 32,
+     "q": "¿Cuándo NO se recomiendan las técnicas de bases de datos relacionales?",
+     "o": [
+      "Cuando se quiere flexibilidad de adaptación a cada problema.",
+      "Cuando se quiere controlar la integridad de los datos.",
+      "Cuando la información recogida se almacena como grafos o claves-valor.",
+      "Cuando se quiere garantizar la consistencia de la información."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:32"
+    },
+    {
+     "n": 33,
+     "q": "¿Cuál de los siguientes NO es un tipo abstracto de datos?",
+     "o": [
+      "Listas.",
+      "Pilas.",
+      "Colas.",
+      "Bucles."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:33"
+    },
+    {
+     "n": 34,
+     "q": "¿Cuál de las siguientes NO es una herramienta para pruebas de software?",
+     "o": [
+      "Cucumber.",
+      "Jmeter.",
+      "Juniper.",
+      "Selenium."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:34"
+    },
+    {
+     "n": 35,
+     "q": "Los estándares de documentación de software son un conjunto de directrices y mejores prácticas para crear y mantener documentación clara, coherente y útil para proyectos de software. ¿Cuál de los siguientes estándares forma parte de dicha categoría?",
+     "o": [
+      "JavaNET.",
+      "ISO 14000.",
+      "StanDoc.",
+      "Doxygen."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:35"
+    },
+    {
+     "n": 36,
+     "q": "¿Cuál de las siguientes opciones NO corresponde a una prueba de software de caja negra?",
+     "o": [
+      "Pruebas de transición de estado.",
+      "Análisis de valores límite.",
+      "Pruebas de casos de uso.",
+      "Cobertura de rutas."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:36"
+    },
+    {
+     "n": 37,
+     "q": "¿Qué es JUnit?",
+     "o": [
+      "Un entorno para pruebas en la JVM.",
+      "Un framewok para el desarrollo de aplicaciones en JScript.",
+      "Un IDE para desarrollo de aplicaciones Java.",
+      "Un servidor de aplicaciones que cumple la especificación Java EE."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:37"
+    },
+    {
+     "n": 38,
+     "q": "Conforme a Métrica v3, indique quiénes son los participantes en la realización de las pruebas de aceptación:",
+     "o": [
+      "El jefe de proyecto.",
+      "Los usuarios expertos.",
+      "El responsable de la implantación.",
+      "Los directores de los usuarios."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:38"
+    },
+    {
+     "n": 39,
+     "q": "¿Cuál de las siguientes NO es una modalidad de migración de aplicaciones?",
+     "o": [
+      "Refronting.",
+      "Replacement.",
+      "Reconsidering.",
+      "Rehosting."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:39"
+    },
+    {
+     "n": 40,
+     "q": "¿Cuál de los siguientes grupos NO está contemplado como participante en las actividades del proceso Mantenimiento de Sistemas de Información (MSI), conforme a Métrica v3?",
+     "o": [
+      "El equipo de mantenimiento.",
+      "El jefe de proyecto.",
+      "El equipo de análisis.",
+      "El responsable de mantenimiento."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:40"
+    },
+    {
+     "n": 41,
+     "q": "¿Cuál de las siguientes relaciones NO se utilizan en el modelado del diagrama de clases de UML 2.5.1?",
+     "o": [
+      "Asociación.",
+      "Inclusión.",
+      "Generalización.",
+      "Agregación."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:41"
+    },
+    {
+     "n": 42,
+     "q": "¿Cuál de las siguientes opciones NO es una característica del diseño orientado a objetos?",
+     "o": [
+      "Reusabilidad.",
+      "Herencia.",
+      "Cohesión débil.",
+      "Polimorfismo."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:42"
+    },
+    {
+     "n": 43,
+     "q": "¿Cuál de las siguientes opciones NO es una herramienta utilizada para modelar diagramas UML?",
+     "o": [
+      "Microsoft Visio.",
+      "ModelDraw.",
+      "Lucidchart.",
+      "Gliffy."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:43"
+    },
+    {
+     "n": 44,
+     "q": "¿Cuál de las siguientes afirmaciones con respecto a la tecnología \"servlet\" es INCORRECTA?",
+     "o": [
+      "Permite el uso de sesiones web aunque se desactive el mecanismo de cookies.",
+      "Proporciona HTML dinámico mediante el uso de páginas interpretadas.",
+      "Ofrece una API para la programación del modelo de petición/respuesta de la web.",
+      "Para cada clase servlet se instancia, por defecto, un único objeto y las peticiones web que se reciben se ejecutan en hilos diferenciados."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:44"
+    },
+    {
+     "n": 45,
+     "q": "¿Cuál de los siguientes es un servidor de aplicaciones Java Enterprise Edition (JEE)?",
+     "o": [
+      "Apache Tomcat.",
+      "IBM WebSphere.",
+      "Oracle Jdeveloper.",
+      "Oracle Exadata."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:45"
+    },
+    {
+     "n": 46,
+     "q": "¿Cuál de los siguientes marcos de trabajo del entorno de .NET está concebido para el desarrollo de aplicaciones nativas en la nube?",
+     "o": [
+      ".NET MAUI",
+      ".NET Aspire",
+      ".NET Flow",
+      ".NET Azure"
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:46"
+    },
+    {
+     "n": 47,
+     "q": "¿Qué versión del lenguaje de programación C# incluye como predeterminada la plataforma .NET en su versión 9.x?",
+     "o": [
+      "C# 13",
+      "C# 12",
+      "C# 11",
+      "C# 10"
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:47"
+    },
+    {
+     "n": 48,
+     "q": "¿Qué es Razor en ASP.NET Core?",
+     "o": [
+      "Es un servicio de administración de datos que te permite catalogar, descubrir, compartir y gestionar los datos almacenados en Azure, fuentes locales y de terceros de forma más rápida y sencilla.",
+      "Es una sintaxis de marcado para insertar código basado en .NET en páginas web.",
+      "Es un servicio que puede ejecutar código sin aprovisionar ni administrar servidores.",
+      "Es un servicio para entrenar e implementar modelos de machine learning (ML) para cualquier caso de uso con infraestructura, herrmientas y flujos de trabajo completamente administrados."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:48"
+    },
+    {
+     "n": 49,
+     "q": "¿Cuál de las siguientes especificaciones se utiliza para describir la interfaz de servicios web a través del lenguaje XML?",
+     "o": [
+      "UDDI.",
+      "HTML.",
+      "SOAP.",
+      "WSDL."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:49"
+    },
+    {
+     "n": 50,
+     "q": "¿Cuál de los siguientes es el token de seguridad definido en las especificaciones Web Services Security (WS-Security) para el uso de certificados X.509?",
+     "o": [
+      "Username Token.",
+      "Binary Security Token.",
+      "Certificate Token.",
+      "X.509 Certificate Token."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:50"
+    },
+    {
+     "n": 51,
+     "q": "Respecto a la validación de datos de entrada mediante lenguajes de scripting en el navegador del usuario, ¿cuál de las siguientes afirmaciones es correcta?",
+     "o": [
+      "Aumenta el número de llamadas necesarias al servidor.",
+      "Garantiza un mayor nivel de seguridad al implementar las validaciones de datos exclusivamente en el navegador del usuario.",
+      "No impide ataques de tipo Cross-Site Scripting (XSS).",
+      "No es posible implementarla con código JavaScript en formularios HTML."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:51"
+    },
+    {
+     "n": 52,
+     "q": "¿Cuál de las siguientes opciones NO es una de las divisiones de la norma ISO/IEC 25000 del marco de trabajo común para evaluar la calidad del producto software?",
+     "o": [
+      "División de Medición de Calidad.",
+      "División de Mejora de Calidad.",
+      "División de Gestión de Calidad.",
+      "División de Evaluación de Calidad."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:52"
+    },
+    {
+     "n": 53,
+     "q": "¿Qué miden los puntos de función en un sistema de software?",
+     "o": [
+      "El tamaño del sistema.",
+      "El rendimiento del sistema.",
+      "La seguridad del sistema.",
+      "La fiabilidad del sistema."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:53"
+    },
+    {
+     "n": 54,
+     "q": "La capacidad de un sitio web para ser utilizado por todas las personas, independientemente de sus habilidades o discapacidades, se denomina:",
+     "o": [
+      "Accesibilidad.",
+      "Usabilidad.",
+      "Navegación intuitiva.",
+      "Compatibilidad."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:54"
+    },
+    {
+     "n": 55,
+     "q": "¿Cuál de los siguientes elementos es fundamental para una buena experiencia de usuario (UX) en un sitio web?",
+     "o": [
+      "Ofrecer una navegación clara e intuitiva.",
+      "Utilizar animaciones complejas en todas las páginas.",
+      "Diseño centrado en las tendencias actuales, sin considerar la funcionalidad.",
+      "En los formularios, evitar el uso de mensajes de error para no confundir al usuario."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:55"
+    },
+    {
+     "n": 56,
+     "q": "¿Qué técnica de minería de datos se utiliza para predecir valores futuros cuyo resultado es un valor numérico o continuo?",
+     "o": [
+      "Visualización.",
+      "Clustering.",
+      "Asociación.",
+      "Regresión."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:56"
+    },
+    {
+     "n": 57,
+     "q": "¿Qué operación OLAP (OnLine Analytical Processing) permite reducir las dimensiones de un cubo?",
+     "o": [
+      "Roll-up.",
+      "Drill-down.",
+      "Slice.",
+      "Dice."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:57"
+    },
+    {
+     "n": 58,
+     "q": "¿Qué hace un JobTracker en Hadoop?",
+     "o": [
+      "Ejecuta tareas individuales de MapReduce asignadas por el TaskTracker.",
+      "Almacena los metadatos, como el árbol de directorios del sistema de ficheros (Espacio de Nombres), y sabe en qué nodo del cluster está cada bloque de información (Mapa de Bloques).",
+      "Asigna trabajos de MapReduce a nodos específicos.",
+      "Organiza todos los resultados parciales obtenidos por los mappers en cada instancia o nodo y los reduce al agrupar y sumar todas las ocurrencias de una aparición en concreto."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:58"
+    },
+    {
+     "n": 59,
+     "q": "Si en el acceso a memoria de un sistema operativo se da un problema de paginación, el algoritmo que elige que la siguiente página a cargar sea la accedida con menor frecuencia es:",
+     "o": [
+      "NRU.",
+      "LTU.",
+      "NFU.",
+      "LFU."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:59"
+    },
+    {
+     "n": 60,
+     "q": "En el sentido más fundamental, cuando una aplicación necesita leer datos en un dispositivo llama a una función que le ofrece el sistema operativo, y el sistema operativo llama a una función implementada en el:",
+     "o": [
+      "Microkernel.",
+      "Módulo SVC.",
+      "Controlador del bus.",
+      "Controlador o driver."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:60"
+    },
+    {
+     "n": 61,
+     "q": "¿Qué es una clave foránea (foreign key) en una base de datos?",
+     "o": [
+      "Un campo que almacena valores que no coinciden con los valores de la clave primaria de la tabla referenciada.",
+      "Un campo que identifica de manera única cada registro en una tabla.",
+      "Un campo que crea una relación entre dos tablas.",
+      "Es un identificador único (normalmente una cadena alfanumérica) que señala la ubicación física de una fila en una tabla de una base de datos."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:61"
+    },
+    {
+     "n": 62,
+     "q": "¿Qué es un \"deadlock\" en el contexto de bases de datos?",
+     "o": [
+      "La capacidad de una transacción para ejecutarse de manera independiente de otras transacciones.",
+      "Un mecanismo para asegurar que múltiples transacciones se ejecuten de manera segura y sin conflictos.",
+      "Una situación en la que dos o más transacciones se bloquean mutuamente esperando recursos.",
+      "Un nivel de aislamiento que asegura que las transacciones se ejecuten de manera secuencial sin interferencias."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:62"
+    },
+    {
+     "n": 63,
+     "q": "¿Qué función tiene el archivo TNSNAMES.ORA en una base de datos Oracle?",
+     "o": [
+      "Define los servicios de base de datos que el listener puede gestionar, permitiendo que los clientes se conecten a estos servicios.",
+      "Permite a los clientes Oracle resolver el nombre del servicio a una dirección de red y otros parámetros necesarios para establecer una conexión con la base de datos.",
+      "Define una serie de parámetros que controlan el comportamiento de la base de datos, como el tamaño de la memoria, los límites de procesos y sesiones, y las ubicaciones de los archivos de datos.",
+      "Permite a los administradores personalizar el entorno de la base de datos según las necesidades específicas de la aplicación y el hardware."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:63"
+    },
+    {
+     "n": 64,
+     "q": "Según Metrica v3, ¿cuál es el tipo de mantenimiento que se realiza después de la entrega del software para corregir errores que no fueron detectados durante el desarrollo?",
+     "o": [
+      "Correctivo.",
+      "Adaptativo.",
+      "Perfectivo.",
+      "Preventivo."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:64"
+    },
+    {
+     "n": 65,
+     "q": "¿Qué tipo de backup se realiza primero en un esquema de backup sintético completo?",
+     "o": [
+      "Backup diferencial.",
+      "Backup incremental.",
+      "Backup completo tradicional.",
+      "Backup incremental y de todos los diferenciales."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:65"
+    },
+    {
+     "n": 66,
+     "q": "¿Qué técnica se utiliza para priorizar las incidencias en función de su impacto y urgencia?",
+     "o": [
+      "Análisis PESTEL.",
+      "Matriz de prioridades.",
+      "Método Pomodoro.",
+      "Diagrama de Ishikawa."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:66"
+    },
+    {
+     "n": 67,
+     "q": "El llamado conflicto de fusión (merge conflict) está relacionado con:",
+     "o": [
+      "Un problema de compatibilidad entre diferentes versiones de un sistema operativo.",
+      "Un problema de recuperación de una copia de seguridad, por la imposibilidad de fusionar al backup completo los backup diferenciales o incrementales.",
+      "El control de versiones en el desarrollo software.",
+      "Un problema de sincronización entre diferentes bases de datos."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:67"
+    },
+    {
+     "n": 68,
+     "q": "¿Qué es el “jitter” en la monitorización del rendimiento de redes?",
+     "o": [
+      "La variación en el tiempo de llegada de paquetes de datos.",
+      "La cantidad de datos que puede transmitir un sistema.",
+      "El tiempo que tarda un sistema en responder a una solicitud.",
+      "El porcentaje de uso de la CPU."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:68"
+    },
+    {
+     "n": 69,
+     "q": "¿Qué es un “branch” en un sistema de control de versiones?",
+     "o": [
+      "Una copia exacta del repositorio principal.",
+      "Una línea de desarrollo independiente.",
+      "Un archivo de configuración.",
+      "Una zona intermedia donde se colocan los cambios antes de hacer un commit."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:69"
+    },
+    {
+     "n": 70,
+     "q": "Un sistema RAID-5 formado por 5 discos:",
+     "o": [
+      "Muestra una tolerancia de fallo de 1 disco.",
+      "Muestra una tolerancia de fallo de 2 discos.",
+      "Muestra una tolerancia de fallo de 3 discos.",
+      "La tolerancia de fallo dependerá de la casuística y de cómo se distribuyan los bloques de paridad."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:70"
+    },
+    {
+     "n": 71,
+     "q": "En relación con los protocolos de almacenamiento de datos DAS, SAN y NAS, señale la opción correcta:",
+     "o": [
+      "Son términos comerciales para referirnos a un SDS (Software Defined Storage).",
+      "NAS se refiere a un protocolo de acceso a datos almacenados en equipos remotos, mientras SAN se refiere a una arquitectura completa de almacenamiento, definida desde la propia capa física.",
+      "SAN, descrito en el RFC3723, es una extensión del protocolo NAS, descrito en el RFC2881.",
+      "DAS y SAN son protocolos de acceso a datos almacenados en equipos remotos, mientras NAS se refiere a una arquitectura completa de almacenamiento, definida desde la propia capa física."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:71"
+    },
+    {
+     "n": 72,
+     "q": "Acorde al IETF RFC 3720, el formato de un identificador IQN (iSCSI Qualified Name), siendo “aaaa-mm” el año y el mes de adquisición del dominio, es:",
+     "o": [
+      "iqn.aaaa-mm.naming-authority:nombre-único",
+      "eui.aaaa-mm.naming-authority:nombre-único",
+      "iqn.naming-authority.aaaa-mm:nombre-único",
+      "eui.naming-authority.aaaa-mm:nombre-único"
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:72"
+    },
+    {
+     "n": 73,
+     "q": "El protocolo LACP (Link Aggregation Control Protocol – IEEE 802.3ad):",
+     "o": [
+      "Permite el establecimiento de redes lógicas Ethernet en infraestructuras Ethernet nativas para mantener dinámicamente la topología entre nodos.",
+      "Se desarrolló para minimizar la posición dominante de las tarjetas de red de Cisco y compatibilizarlas con las de sus entonces rivales: Alcatel-Lucent, Aruba, IBM,...",
+      "Permite combinar varias conexiones de red físicas en una sola conexión lógica para aumentar el rendimiento y proporcionar redundancia.",
+      "Proporciona conmutación modo activo/pasivo en las conexiones de red físicas para ofertar alta disponibilidad."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:73"
+    },
+    {
+     "n": 74,
+     "q": "Cuando decimos que un sistema tiene alta disponibilidad (HA), esto significa que:",
+     "o": [
+      "Ha superado los test de accesibilidad, de manera que su usabilidad se ha comprobado válida para todos los tipos de usuario definidos.",
+      "Son sistemas críticos a los que se les exige una replicación de sus centros de datos en diferentes lugares del mundo para asegurar un acceso rápido a los datos.",
+      "Son sistemas críticos a los que se les exige una alta tasa de operatividad, determinada en su SLA (Service Level Agreement) y, por ello, disponen de las necesarias operaciones de mantenimiento y gestión para asegurar su disponibilidad.",
+      "Son sistemas críticos que se encuentran siempre en un entorno cloud para estar permanentemente conectados a una red de comunicaciones."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:74"
+    },
+    {
+     "n": 75,
+     "q": "¿Cómo NO conseguiríamos atenuar una diafonía (crosstalk) en una transmisión por pares de cable?",
+     "o": [
+      "Aumentando la torsión de los cables.",
+      "Aumentando la frecuencia de la transmisión.",
+      "Aumentando el blindaje de los cables.",
+      "Aumentando la distancia entre pares."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:75"
+    },
+    {
+     "n": 76,
+     "q": "¿Cuál es el estándar de Wi-Fi 6?",
+     "o": [
+      "IEEE 800.11g",
+      "IEEE 802.11ac",
+      "IEEE 802.11at",
+      "IEEE 802.11ax"
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:76"
+    },
+    {
+     "n": 77,
+     "q": "En relación al ámbito de la seguridad de la red de una organización, podríamos afirmar que:",
+     "o": [
+      "IDS (Intrusion Detection System) es un servidor en la red que bloquea los accesos no autorizados.",
+      "IPS (Intrusion Prevention System) es un software que se utiliza para un análisis forense de los ataques y accesos no autorizados.",
+      "SIEM (Security Information and Event Management) es un software que engloba la gestión de información de seguridad y la gestión de eventos.",
+      "IGS (Intrusion Gateway System) combina las tareas de un IDS y un IPS, proporcionando un análisis en tiempo real de las alertas de seguridad generadas por los distintos dispositivos hardware y software de la red."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:77"
+    },
+    {
+     "n": 78,
+     "q": "Si tenemos una dirección IP, en formato CIDR, que es 128.100.15.10/22, podemos afirmar que tenemos:",
+     "o": [
+      "512 direcciones y una máscara 255.255.254.0",
+      "1024 direcciones y una máscara 255.255.252.0",
+      "2048 direcciones y una máscara 255.255.248.0",
+      "4096 direcciones y una máscara 255.255.240.0"
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:78"
+    },
+    {
+     "n": 79,
+     "q": "El protocolo HSRP (Hot Standby Router Protocol):",
+     "o": [
+      "Es propietario de Alcatel-Lucent.",
+      "Es propietario de Cisco.",
+      "Es propietario de IBM.",
+      "Es un estándar abierto."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:79"
+    },
+    {
+     "n": 80,
+     "q": "¿Cuál NO es un tipo de mensaje SNMP?",
+     "o": [
+      "GET",
+      "SET",
+      "ACK",
+      "TRAP"
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:80"
+    },
+    {
+     "n": 81,
+     "q": "LDIF es:",
+     "o": [
+      "Un estándar para la representación del dato independientemente del sistema.",
+      "Un estándar para el intercambio de información de un directorio LDAP.",
+      "Una petición AJAX para actualizar los datos cargados en el servidor.",
+      "Una función SQL para comparar dos valores de tipo fecha."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:81"
+    },
+    {
+     "n": 82,
+     "q": "Las BER (Basic Encoding Rules):",
+     "o": [
+      "Están definidas en el estándar ITU-T X.660",
+      "Están definidas en el estándar ITU-T X.690",
+      "Están definidas en el estándar ITU-T X.960",
+      "Están definidas en el estándar ITU-T X.990"
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:82"
+    },
+    {
+     "n": 83,
+     "q": "En cuanto al protocolo de enrutamiento RIPv2, ¿cuál es el número de saltos para que una ruta a una red se considere inalcanzable?",
+     "o": [
+      "15 saltos.",
+      "7 saltos.",
+      "16 saltos.",
+      "8 saltos."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:83"
+    },
+    {
+     "n": 84,
+     "q": "En una red MPLS (Multiprotocol Label Switching), ¿qué función realiza el elemento LDP (Label Distribution Protocol)?",
+     "o": [
+      "Es el elemento que conmuta etiquetas.",
+      "Es el elemento que inicia o termina el túnel (extrae e introduce cabeceras).",
+      "Es el elemento que distribuye etiquetas entre los diferentes equipos de la red.",
+      "Es el elemento que encamina el tráfico en función de las etiquetas."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:84"
+    },
+    {
+     "n": 85,
+     "q": "Con respecto a la seguridad en las redes inalámbricas, ¿cuál de las siguientes afirmaciones es correcta?",
+     "o": [
+      "En el protocolo WPA se pueden utilizar mecanismos de autenticación AES.",
+      "TKIP es una técnica de autenticación segura contra servidores en WI-FI.",
+      "EAP es uno de los algoritmos de encriptación que se pueden utilizar en el protocolo WPA2.",
+      "El protocolo WPA2-Empresarial se basa en 802.5x y servidor de autenticación."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:85"
+    },
+    {
+     "n": 86,
+     "q": "¿Cuál de las siguientes afirmaciones sobre el protocolo 802.11 es correcta?",
+     "o": [
+      "En DS (Distribution System), cada AP (Access Point) tendrá su propio dominio de difusión.",
+      "El sistema WDS (Wireless Distribution System) no permite crear una red de distribución inalámbrica.",
+      "En un ESS (Extended Service Set), los AP (Access Point) pueden utilizar diferentes canales para comunicarse entre sí.",
+      "Un AP (Access Point) que utiliza el protocolo 802.11ac puede permitir tráfico del protocolo 802.11b."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:86"
+    },
+    {
+     "n": 87,
+     "q": "Al tipo de ataque que se caracteriza por el uso de múltiples dispositivos conectados a Internet para inundar un objetivo con tráfico de peticiones hasta comprometer la disponibilidad se le denomina:",
+     "o": [
+      "Ataque de ransomware.",
+      "Ataque DDoS.",
+      "Ataque de phishing.",
+      "Ataque de ingeniería social."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:87"
+    },
+    {
+     "n": 88,
+     "q": "En relación a la seguridad informática, ¿qué es un \"honeypot\"?",
+     "o": [
+      "Un tipo de firewall NGFW que incorpora IDS/IPS.",
+      "Un señuelo para atraer y analizar ataques.",
+      "Un sistema contra ataques ransomware.",
+      "Una clase de protocolos de encriptación."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:88"
+    },
+    {
+     "n": 89,
+     "q": "En criptografía, ¿qué es el \"hashing\"?",
+     "o": [
+      "Un proceso para convertir datos en una cadena de longitud fija.",
+      "Un método para encriptar datos.",
+      "Un protocolo de comunicación seguro.",
+      "Un tipo de ataque de red."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:89"
+    },
+    {
+     "n": 90,
+     "q": "El conjunto básico de protocolos para la transmisión adecuada de cualquier tipo de datos en Internet es:",
+     "o": [
+      "SMTP y FTP.",
+      "HTTP y SMTP.",
+      "HTTP, SMTP y FTP.",
+      "TCP/IP."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:90"
+    },
+    {
+     "n": 91,
+     "q": "En términos de direccionamiento, ¿cuál es la principal diferencia entre IPv4 e IPv6?",
+     "o": [
+      "IPv4 utiliza direcciones de 32 bits, mientras que IPv6 utiliza direcciones de 256 bits.",
+      "IPv4 utiliza direcciones de 256 bits, mientras que IPv6 utiliza direcciones de 32 bits.",
+      "IPv4 utiliza direcciones de 32 bits, mientras que IPv6 utiliza direcciones de 128 bits.",
+      "IPv4 utiliza direcciones de 32 bits, mientras que IPv6 utiliza direcciones de 64 bits."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:91"
+    },
+    {
+     "n": 92,
+     "q": "En IoT (Internet of Things), el término que se utiliza para referirse a la comunicación entre los dispositivos definidos como objetos (things), es:",
+     "o": [
+      "M2M.",
+      "P2P.",
+      "B2B.",
+      "T2T."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:92"
+    },
+    {
+     "n": 93,
+     "q": "VoIP son las siglas de una tecnología que significa:",
+     "o": [
+      "Voice over IP, permite realizar conversaciones de voz a traves de redes IP.",
+      "Video over IP, permite transmitir vídeo a traves de redes IP.",
+      "Virtual over IP, permite la virtualizazion sobre redes IP.",
+      "Visual over IP, permite visualizar vídeo a traves de redes IP."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:93"
+    },
+    {
+     "n": 94,
+     "q": "En una red H.323 un \"gatekeeper\" es el elemento que realiza, principalmente, la siguiente función:",
+     "o": [
+      "Controlar el acceso a la red.",
+      "Interoperar con otras redes.",
+      "Proporcionar servicios de vídeo a la red.",
+      "Gestionar la seguridad de la red."
+     ],
+     "a": 0,
+     "id": "o:2024-P:U:94"
+    },
+    {
+     "n": 95,
+     "q": "La característica distintiva de la tecnología 4G de redes móviles frente a generaciones anteriores es:",
+     "o": [
+      "Uso de señales analógicas.",
+      "Introducción de SMS.",
+      "Uso de GSM.",
+      "Basada completamente en el protocolo IP."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:95"
+    },
+    {
+     "n": 96,
+     "q": "La generación de tecnología móvil que introdujo el concepto de \"banda ancha móvil\" es:",
+     "o": [
+      "1G.",
+      "2G.",
+      "3G.",
+      "4G."
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:96"
+    },
+    {
+     "n": 97,
+     "q": "La característica de la tecnología 5G que permite la implementación de redes privadas y la segmentación de red (network slicing) es:",
+     "o": [
+      "El uso de frecuencias más altas.",
+      "Una arquitectura basada en software y virtualización.",
+      "Un mayor ancho de banda.",
+      "La compatibilidad con tecnologías anteriores."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:97"
+    },
+    {
+     "n": 98,
+     "q": "¿Cuál es el principal beneficio del uso de QoS (Quality of Service) en videoconferencias?",
+     "o": [
+      "Aumentar la velocidad de la red.",
+      "Garantizar la calidad en la transmisión de audio y vídeo.",
+      "Garantizar la calidad del servicio de mantenimiento reduciendo así el coste de la infraestructura.",
+      "Facilitar la calidad en la instalación de equipos."
+     ],
+     "a": 1,
+     "id": "o:2024-P:U:98"
+    },
+    {
+     "n": 99,
+     "q": "El estándar de ITU-T que se utiliza para videoconferencia sobre redes IP es:",
+     "o": [
+      "H.320",
+      "H.261",
+      "H.323",
+      "H.264"
+     ],
+     "a": 2,
+     "id": "o:2024-P:U:99"
+    },
+    {
+     "n": 100,
+     "q": "El protocolo que permite a un terminal ubicado tras un NAT averiguar cuál es su dirección IP pública y el puerto público asociado con su puerto local es:",
+     "o": [
+      "ICE.",
+      "UPnP.",
+      "NAT-PMP.",
+      "STUN."
+     ],
+     "a": 3,
+     "id": "o:2024-P:U:100"
+    }
+   ]
+  }
+ ],
+ "reserva": [
+  {
+   "n": 1,
+   "q": "De los siguientes valores, el más cercano al ideal de eficiencia energética en un Centro de Datos será:",
+   "o": [
+    "PUE de 0,6",
+    "DCiE de 0,6",
+    "PUE de 70 %",
+    "DCiE de 70 %"
+   ],
+   "a": 3,
+   "id": "o:2024-P:R:1"
+  },
+  {
+   "n": 2,
+   "q": "En virtud del artículo 9.3 del Reglamento de Ejecución (UE) 2015/1501 de la Comisión, de 8 de septiembre de 2015, sobre el marco de interoperabilidad de conformidad con el artículo 12, apartado 8, del Reglamento (UE) nº 910/2014 del Parlamento Europeo y del Consejo, relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior, los operadores de los nodos eIDAS para el el reconocimiento mutuo de identidades electrónicas en Europa deberán almacenar los datos que, en caso de accidente, permitan la reconstrucción de la secuencia del intercambio de mensajes para establecer el lugar y la naturaleza del incidente. Estos datos constarán como mínimo de los siguientes elementos:",
+   "o": [
+    "Identificación del nodo; identificación de los mensajes; fecha y hora de los mensajes.",
+    "Identificación del nodo; identificación de los interlocutores; fecha y hora de los mensajes.",
+    "Identificación del nodo; identificación de los mensajes; identificación de los interlocutores; fecha y hora de los mensajes.",
+    "Identificación del nodo; identificación de los mensajes; identificación de los interlocutores."
+   ],
+   "a": 0,
+   "id": "o:2024-P:R:2"
+  },
+  {
+   "n": 3,
+   "q": "¿Cuál de las siguientes opciones se incluye en el ámbito subjetivo de aplicación de la Ley 37/2007, de 16 de noviembre, sobre reutilización de la información del sector público?",
+   "o": [
+    "Las sociedades mercantiles pertenecientes al sector privado que actúen como operadores de servicio público.",
+    "Los organismos y entidades del sector público institucional creados para satisfacer necesidades de interés general, que tengan carácter industrial o mercantil.",
+    "Las sociedades mercantiles pertenecientes al sector público institucional que actúen como armadores comunitarios que cumplen obligaciones de servicio público.",
+    "Los organismos y entidades del sector público institucional creados para satisfacer necesidades de interés particular, que no tengan carácter industrial o mercantil."
+   ],
+   "a": 2,
+   "id": "o:2024-P:R:3"
+  },
+  {
+   "n": 4,
+   "q": "De acuerdo con la guía BP/27 del CCN-CERT \"Recomendaciones de seguridad en Kubernetes\", los “espacios de nombres” son la forma que se tiene de delimitar los recursos de Kubernetes, ¿cuál NO es uno de los espacios de nombres predeterminados?",
+   "o": [
+    "Default. Son recursos de usuario.",
+    "Kube-public. Empleado para etiquetar los recursos públicos.",
+    "Kube-net. Tiene la competencia de verificar la ejecución de los pods, comunicándolo al plano de control.",
+    "Kube-system. Usado para los componentes de Kubernetes."
+   ],
+   "a": 2,
+   "id": "o:2024-P:R:4"
+  },
+  {
+   "n": 5,
+   "q": "El aprendizaje profundo (deep learning) es una rama del aprendizaje automático que modela a alto nivel el mundo real mediante redes neuronales, aprendiendo de manera continua e iterativa de los resultados obtenidos en la aplicación de modelos de aprendizaje automático sin la necesidad de intervención humana. ¿Cuál de las siguientes NO es una biblioteca usada para operar con redes neuronales?",
+   "o": [
+    "Keras.",
+    "AutomaticDL.",
+    "TensorFlow.",
+    "PyTorch."
+   ],
+   "a": 1,
+   "id": "o:2024-P:R:5"
+  }
+ ]
+}

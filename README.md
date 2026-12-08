@@ -1,0 +1,75 @@
+# GSI Tests · app Android
+
+Tests para el primer ejercicio del Cuerpo de **Gestión de Sistemas e Informática de la Administración del Estado** (GSI). Sigue el programa de 58 temas.
+
+Funciona igual que la app de tests del A1 de Madrid (OposTIC): es una app web dentro de una app Android. Guarda cada respuesta, permite pausar y continuar los tests y puede hacer copia en Google Drive.
+
+## Qué trae
+
+| Pestaña | Tests |
+|---|---|
+| **Temas** | Test A, B y C de 30 preguntas por tema, sin preguntas repetidas entre ellos, más un test aleatorio |
+| **Grupos** | 22 grupos de temas afines y 4 áreas transversales (seguridad, bases de datos, redes y sistemas). Cada uno tiene 2 tests de 40 preguntas más un aleatorio |
+| **Bloques** | 20 tests numerados de 50 preguntas por bloque, más uno aleatorio |
+| **Exámenes** | 20 simulacros con el reparto del examen real (100 + 5 de reserva, 90 min, −1/3) y los exámenes oficiales de 2011, 2013, 2019, 2022, 2024 y 2025 con su plantilla |
+| **A tu medida** | Test de falladas, test personalizado y preguntas marcadas (ver abajo) |
+
+**A tu medida:**
+- **Test de falladas:** se puede filtrar por bloque o por tema. Una pregunta sale de la lista al acertarla dos veces seguidas.
+- **Test personalizado:** eliges temas, número de preguntas, penalización, tiempo y si quieres solo preguntas no vistas. Puede incluir preguntas de los exámenes oficiales.
+- **Marcadas:** las preguntas que marcas con la estrella durante un test.
+
+**Cómo se generan los tests:**
+- Los tests numerados se generan con semilla, así que siempre tienen las mismas preguntas y la nota es comparable entre intentos.
+- "Repetir el test" mantiene las preguntas y baraja las opciones. "Nuevo aleatorio" saca otra combinación del banco.
+
+## Estructura
+
+```
+data/temario.json          bloques, 58 temas, grupos, áreas transversales y tamaños de los tests
+data/temas/<tema>.json     banco de preguntas de cada tema (la opción correcta va siempre la primera)
+data/oficiales/<id>.json   exámenes oficiales con la respuesta de la plantilla y las anuladas
+web/app.html               la app (pantallas, estilos y lógica)
+tools/build.py             une web/app.html con data/ y genera app/src/main/assets/index.html
+tools/extraer_oficiales.py script usado para sacar las preguntas de los PDF de los exámenes
+app/                       envoltorio Android (WebView) con firma fija
+Code.gs                    script de Google para la copia en Drive
+```
+
+### Formato de una pregunta de tema
+
+```json
+{"q": "Enunciado…", "o": ["Correcta", "Incorrecta 1", "Incorrecta 2", "Incorrecta 3"], "e": "Explicación con la referencia (artículo, norma…)"}
+```
+
+La app baraja las opciones en cada intento. Los ids de las preguntas son el tema más su posición (`I.1:001`). Por eso, para no mezclar el historial, las preguntas nuevas se añaden siempre **al final** del archivo del tema.
+
+## Sacar el APK
+
+Cada vez que se sube un cambio a `main`, GitHub Actions hace lo siguiente:
+1. Ejecuta `tools/build.py`.
+2. Compila el APK.
+3. Lo publica en **Releases** como `GSI-Tests.apk`.
+
+Para instalarlo, ábrelo desde el móvil. Se instala encima de la versión anterior sin perder nada, porque la firma es siempre la misma (`app/gsitests.keystore`).
+
+En local: `python3 tools/build.py` y después Android Studio (Build → Build APK) o `gradle assembleRelease`.
+
+## Copia en Google Drive
+
+Pega `Code.gs` en un proyecto nuevo de script.google.com, despliégalo como aplicación web y pega la URL en la app (botón de la nube). Los pasos detallados también están en la app.
+
+Es un script distinto del de OposTIC: guarda en la carpeta *Oposiciones GSI - copias*.
+
+## Estado del banco
+
+| Bloque | Temas con banco | Preguntas |
+|---|---|---|
+| I | I.1 | 98 |
+| II | – | – |
+| III | – | – |
+| IV | – | – |
+
+Exámenes oficiales: 1.047 preguntas.
+
+Objetivo: 60 preguntas por tema y 90 en los temas grandes (≈ 3.840 en total). Los tests de bloque y los simulacros se activan solos cuando hay preguntas suficientes.

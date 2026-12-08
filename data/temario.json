@@ -1,0 +1,653 @@
+{
+ "bloques": [
+  {
+   "id": "I",
+   "nombre": "Organización del Estado y Administración electrónica"
+  },
+  {
+   "id": "II",
+   "nombre": "Tecnología básica"
+  },
+  {
+   "id": "III",
+   "nombre": "Desarrollo de sistemas"
+  },
+  {
+   "id": "IV",
+   "nombre": "Sistemas y comunicaciones"
+  }
+ ],
+ "temas": [
+  {
+   "id": "I.1",
+   "bloque": "I",
+   "titulo": "La Constitución Española de 1978. Derechos y deberes fundamentales. Su garantía y suspensión. La Corona: funciones constitucionales del Rey.",
+   "objetivo": 90
+  },
+  {
+   "id": "I.2",
+   "bloque": "I",
+   "titulo": "Las Cortes Generales: atribuciones del Congreso de los Diputados y del Senado. El Tribunal Constitucional: composición y atribuciones. El Defensor del Pueblo.",
+   "objetivo": 60
+  },
+  {
+   "id": "I.3",
+   "bloque": "I",
+   "titulo": "El Gobierno: composición, nombramiento y cese. Las funciones del Gobierno. Relaciones entre el Gobierno y las Cortes Generales.",
+   "objetivo": 60
+  },
+  {
+   "id": "I.4",
+   "bloque": "I",
+   "titulo": "La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. La Agenda 2030 y los Objetivos de Desarrollo Sostenible.",
+   "objetivo": 60
+  },
+  {
+   "id": "I.5",
+   "bloque": "I",
+   "titulo": "Políticas de igualdad y contra la violencia de género. Políticas de igualdad de trato y no discriminación de las personas LGTBI. Discapacidad y dependencia: régimen jurídico.",
+   "objetivo": 90
+  },
+  {
+   "id": "I.6",
+   "bloque": "I",
+   "titulo": "La sociedad de la información. La Agenda Digital para España. Identidad y firma electrónica: régimen jurídico. Reglamento eIDAS. El DNI electrónico.",
+   "objetivo": 60
+  },
+  {
+   "id": "I.7",
+   "bloque": "I",
+   "titulo": "La protección de datos personales y su régimen jurídico: principios, derechos, responsable y encargado del tratamiento, delegado y autoridades de protección de datos. Derechos digitales. Reglamento europeo de Inteligencia Artificial y adaptación del ordenamiento jurídico español al mismo.",
+   "objetivo": 60
+  },
+  {
+   "id": "I.8",
+   "bloque": "I",
+   "titulo": "Las leyes de Procedimiento Administrativo Común de las Administraciones Públicas y de Régimen Jurídico del Sector Público. El texto refundido del Estatuto Básico del Empleado Público.",
+   "objetivo": 90
+  },
+  {
+   "id": "I.9",
+   "bloque": "I",
+   "titulo": "Instrumentos para el acceso electrónico a las Administraciones públicas: sedes electrónicas, canales y punto de acceso, identificación y autenticación. Datos abiertos. Normativa vigente de reutilización de la información del sector público. La gestión electrónica de los procedimientos administrativos. Esquema Nacional de Seguridad (ENS). Esquema Nacional de Interoperabilidad (ENI). Normas técnicas de interoperabilidad. Guías CCN-STIC serie 800.",
+   "objetivo": 90
+  },
+  {
+   "id": "I.10",
+   "bloque": "I",
+   "titulo": "Instrumentos y órganos para la cooperación entre Administraciones públicas en materia de Administración electrónica. Infraestructuras y servicios comunes. Plataformas de validación e interconexión de redes.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.1",
+   "bloque": "II",
+   "titulo": "Tecnologías actuales de ordenadores: de los dispositivos móviles a los superordenadores y arquitecturas escalables y de altas prestaciones. Computación en la nube. Base tecnológica. Componentes, funcionalidades y capacidades.",
+   "objetivo": 90
+  },
+  {
+   "id": "II.2",
+   "bloque": "II",
+   "titulo": "Conceptos y fundamentos de los sistemas operativos. Características técnicas, funcionales y de administración: Windows, Linux, Unix y otros. Sistemas operativos para dispositivos móviles.",
+   "objetivo": 90
+  },
+  {
+   "id": "II.3",
+   "bloque": "II",
+   "titulo": "Características técnicas de los lenguajes y paradigmas actuales de programación.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.4",
+   "bloque": "II",
+   "titulo": "Inteligencia de negocios: cuadros de mando integral, sistemas de soporte a las decisiones, sistemas de información ejecutiva y almacenes de datos. OLTP y OLAP.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.5",
+   "bloque": "II",
+   "titulo": "La arquitectura ANSI/SPARC. Sistemas de gestión de bases de datos relacionales. El lenguaje SQL. Normas y estándares para la interoperabilidad entre gestores de bases de datos relacionales.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.6",
+   "bloque": "II",
+   "titulo": "Arquitectura de sistemas cliente-servidor, multicapas y multidispositivo: tipología. Componentes. Interoperabilidad de componentes. Ventajas e inconvenientes. Arquitectura de servicios web.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.7",
+   "bloque": "II",
+   "titulo": "Modelo de desarrollo de aplicaciones basado en contenedores y microservicios. Arquitectura y soluciones. Despliegue, monitorización y escalado.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.8",
+   "bloque": "II",
+   "titulo": "El modelo TCP/IP y el modelo de referencia de interconexión de sistemas abiertos (OSI) de ISO: arquitectura, capas, interfaces, protocolos, direccionamiento y encaminamiento.",
+   "objetivo": 90
+  },
+  {
+   "id": "II.9",
+   "bloque": "II",
+   "titulo": "Lenguajes de marca o etiqueta. Características y funcionalidades. SGML, HTML, XML y sus derivaciones. Lenguajes de script.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.10",
+   "bloque": "II",
+   "titulo": "Análisis y gestión de riesgos de los sistemas de información. Herramientas.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.11",
+   "bloque": "II",
+   "titulo": "Auditoría Informática: objetivos, alcance y metodología. Técnicas y herramientas. Normas y estándares. Auditoría del ENS y de protección de datos. Auditoría de seguridad física.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.12",
+   "bloque": "II",
+   "titulo": "Gestión de la atención a clientes y usuarios: centros de contacto, CRM. Arquitectura multicanal. Sistemas de respuesta de voz interactiva (IVR). Voice XML.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.13",
+   "bloque": "II",
+   "titulo": "Seguridad física y lógica de un sistema de información. Herramientas en ciberseguridad. Gestión de incidentes. Informática forense.",
+   "objetivo": 90
+  },
+  {
+   "id": "II.14",
+   "bloque": "II",
+   "titulo": "Software libre y software propietario. Características y tipos de licencias. La protección jurídica de los programas de ordenador. Tecnologías de protección de derechos digitales.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.15",
+   "bloque": "II",
+   "titulo": "Técnicas de evaluación de alternativas y análisis de viabilidad. Planificación, presupuestación y control de costes de un proyecto informático.",
+   "objetivo": 60
+  },
+  {
+   "id": "II.16",
+   "bloque": "II",
+   "titulo": "Sistemas de gestión documental y de contenidos. Sindicación de contenido. Sistemas de gestión de flujos de trabajo. Búsqueda de información: robots, spiders, otros. Posicionamiento y buscadores (SEO). Herramientas de trabajo colaborativo y redes sociales.",
+   "objetivo": 90
+  },
+  {
+   "id": "II.17",
+   "bloque": "II",
+   "titulo": "Fundamentos de Inteligencia Artificial, tecnologías asociadas y áreas de aplicación.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.1",
+   "bloque": "III",
+   "titulo": "Concepto del ciclo de vida de los sistemas y fases. Modelos de ciclo de vida.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.2",
+   "bloque": "III",
+   "titulo": "Gestión y planificación del proceso de desarrollo. Técnicas y prácticas de gestión y planificación de proyectos. Metodologías de desarrollo.",
+   "objetivo": 90
+  },
+  {
+   "id": "III.3",
+   "bloque": "III",
+   "titulo": "Estrategias de determinación de requerimientos: entrevistas, derivación de sistemas existentes, análisis y prototipos. La especificación de requisitos de software.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.4",
+   "bloque": "III",
+   "titulo": "Modelado de datos y metodologías. Diseño de bases de datos. El modelo lógico relacional. Normalización. Diseño lógico y físico. Problemas de concurrencia de acceso. Mecanismos de resolución de conflictos.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.5",
+   "bloque": "III",
+   "titulo": "Tipos abstractos de datos y estructuras de datos. Organizaciones de ficheros. Estrategias de diseño de algoritmos. Tipos de algoritmos: ordenación y búsqueda.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.6",
+   "bloque": "III",
+   "titulo": "Construcción del sistema. Entornos de construcción y generación de código. Despliegue de aplicaciones e integración continua. Dev-Ops. Estándares de documentación. Manuales de usuario y manuales técnicos. Formación de usuarios y personal técnico: métodos y materiales.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.7",
+   "bloque": "III",
+   "titulo": "Pruebas. Planificación y documentación. Utilización de datos de prueba. Pruebas de software, hardware, procedimientos y datos.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.8",
+   "bloque": "III",
+   "titulo": "Instalación y cambio. Estrategias de sustitución. Recepción e instalación. Evaluación post-implementación. Mantenimiento.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.9",
+   "bloque": "III",
+   "titulo": "Análisis y diseño orientado a objetos. Elementos. El proceso unificado de software. El lenguaje de modelado unificado (UML). Patrones de diseño.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.10",
+   "bloque": "III",
+   "titulo": "La arquitectura Java EE/Jakarta EE. Características de funcionamiento. Elementos constitutivos. Productos y herramientas. Persistencia. Seguridad.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.11",
+   "bloque": "III",
+   "titulo": "La plataforma .NET. Modelo de programación. Servicios. Herramientas. Persistencia. Seguridad.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.12",
+   "bloque": "III",
+   "titulo": "Aplicaciones web. Diseño web multiplataforma/multidispositivo. Desarrollo web front-end y en servidor. Componentes de tecnologías de programación. Servicios web: estándares, protocolos asociados, interoperabilidad y seguridad. Internacionalización y localización.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.13",
+   "bloque": "III",
+   "titulo": "La calidad del software y su medida. Modelos, métricas, normas y estándares.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.14",
+   "bloque": "III",
+   "titulo": "Accesibilidad, diseño universal y usabilidad. Accesibilidad y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información. Experiencia de Usuario o UX. La Guía de comunicación digital de la Administración del Estado.",
+   "objetivo": 60
+  },
+  {
+   "id": "III.15",
+   "bloque": "III",
+   "titulo": "Minería de datos. Aplicación a la resolución de problemas de gestión. Tecnología y algoritmos. Procesamiento analítico en línea (OLAP). Big data. Entornos Hadoop o similares. Bases de datos NoSQL.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.1",
+   "bloque": "IV",
+   "titulo": "Administración del sistema operativo y software de base.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.2",
+   "bloque": "IV",
+   "titulo": "Administración de sistemas de gestión de bases de datos.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.3",
+   "bloque": "IV",
+   "titulo": "Mantenimiento de equipos e instalaciones. Tipos de mantenimiento. Gestión de incidencias. Procedimientos de backup y recuperación.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.4",
+   "bloque": "IV",
+   "titulo": "Gestión de la configuración. Control de cambios y de versiones. Técnicas y herramientas de operación automática. Evaluación y monitorización del rendimiento de sistemas, infraestructuras y servicios. Gestión de la capacidad. Herramientas y técnicas utilizables.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.5",
+   "bloque": "IV",
+   "titulo": "Almacenamiento de datos: arquitectura, tipos, componentes, protocolos, gestión y administración. Virtualización del almacenamiento.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.6",
+   "bloque": "IV",
+   "titulo": "Planificación física y dimensionamiento de un centro de procesamiento de datos. Virtualización y consolidación de servidores y recursos. Vulnerabilidades, riesgo y protección. Sistemas de alta disponibilidad y balanceo de carga. Recuperación ante desastres.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.7",
+   "bloque": "IV",
+   "titulo": "Medios de transmisión guiados y no guiados (inalámbricos): tipos y parámetros significativos. Elementos de cableado estructurado.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.8",
+   "bloque": "IV",
+   "titulo": "Redes locales. Tipología, protocolos y técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión. Seguridad. Normativa Reguladora.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.9",
+   "bloque": "IV",
+   "titulo": "Administración de redes locales. Gestión de usuarios y dispositivos. Monitorización y control de tráfico. Gestión SNMP.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.10",
+   "bloque": "IV",
+   "titulo": "Redes de área extensa. Tecnologías WDM y MPLS SD-WAN. Protocolos de encaminamiento.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.11",
+   "bloque": "IV",
+   "titulo": "Redes inalámbricas. Protocolos. Características funcionales y técnicas. Sistemas de expansión del espectro. Sistemas de acceso. Modos de operación. Seguridad. Normativa reguladora.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.12",
+   "bloque": "IV",
+   "titulo": "La seguridad en redes. Seguridad perimetral. Control de accesos. Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Redes privadas virtuales. Seguridad en el puesto del usuario.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.13",
+   "bloque": "IV",
+   "titulo": "La red Internet: arquitectura de red. Principios de funcionamiento. Servicios: evolución, estado actual y perspectivas de futuro. Internet de las Cosas (IoT).",
+   "objetivo": 90
+  },
+  {
+   "id": "IV.14",
+   "bloque": "IV",
+   "titulo": "Redes de nueva generación y servicios convergentes (NGN/IMS). VoIP, ToIP y comunicaciones unificadas. Convergencia telefonía fija-telefonía móvil.",
+   "objetivo": 60
+  },
+  {
+   "id": "IV.15",
+   "bloque": "IV",
+   "titulo": "Sistemas de comunicaciones móviles. Generaciones de tecnologías de telefonía móvil. Soluciones de gestión de dispositivos móviles (MDM, EMM, UEM).",
+   "objetivo": 90
+  },
+  {
+   "id": "IV.16",
+   "bloque": "IV",
+   "titulo": "Sistemas de videoconferencia. Protocolos. Dimensionamiento y calidad de servicio en las comunicaciones y acondicionamiento de salas y equipos.",
+   "objetivo": 60
+  }
+ ],
+ "grupos": [
+  {
+   "id": "g01",
+   "bloque": "I",
+   "nombre": "Constitución, Cortes y Gobierno",
+   "temas": [
+    "I.1",
+    "I.2",
+    "I.3"
+   ]
+  },
+  {
+   "id": "g02",
+   "bloque": "I",
+   "nombre": "Transparencia e igualdad",
+   "temas": [
+    "I.4",
+    "I.5"
+   ]
+  },
+  {
+   "id": "g03",
+   "bloque": "I",
+   "nombre": "Sociedad de la información y protección de datos",
+   "temas": [
+    "I.6",
+    "I.7"
+   ]
+  },
+  {
+   "id": "g04",
+   "bloque": "I",
+   "nombre": "Procedimiento y administración electrónica",
+   "temas": [
+    "I.8",
+    "I.9",
+    "I.10"
+   ]
+  },
+  {
+   "id": "g05",
+   "bloque": "II",
+   "nombre": "Ordenadores y sistemas operativos",
+   "temas": [
+    "II.1",
+    "II.2"
+   ]
+  },
+  {
+   "id": "g06",
+   "bloque": "II",
+   "nombre": "Programación y lenguajes de marca",
+   "temas": [
+    "II.3",
+    "II.9"
+   ]
+  },
+  {
+   "id": "g07",
+   "bloque": "II",
+   "nombre": "Datos e inteligencia artificial",
+   "temas": [
+    "II.4",
+    "II.5",
+    "II.17"
+   ]
+  },
+  {
+   "id": "g08",
+   "bloque": "II",
+   "nombre": "Arquitecturas y redes",
+   "temas": [
+    "II.6",
+    "II.7",
+    "II.8"
+   ]
+  },
+  {
+   "id": "g09",
+   "bloque": "II",
+   "nombre": "Seguridad, riesgos y auditoría",
+   "temas": [
+    "II.10",
+    "II.11",
+    "II.13"
+   ]
+  },
+  {
+   "id": "g10",
+   "bloque": "II",
+   "nombre": "Atención a usuarios y contenidos",
+   "temas": [
+    "II.12",
+    "II.16"
+   ]
+  },
+  {
+   "id": "g11",
+   "bloque": "II",
+   "nombre": "Licencias y viabilidad",
+   "temas": [
+    "II.14",
+    "II.15"
+   ]
+  },
+  {
+   "id": "g12",
+   "bloque": "III",
+   "nombre": "Ciclo de vida y gestión del desarrollo",
+   "temas": [
+    "III.1",
+    "III.2",
+    "III.3"
+   ]
+  },
+  {
+   "id": "g13",
+   "bloque": "III",
+   "nombre": "Datos y algoritmos",
+   "temas": [
+    "III.4",
+    "III.5",
+    "III.15"
+   ]
+  },
+  {
+   "id": "g14",
+   "bloque": "III",
+   "nombre": "Construcción, pruebas e implantación",
+   "temas": [
+    "III.6",
+    "III.7",
+    "III.8"
+   ]
+  },
+  {
+   "id": "g15",
+   "bloque": "III",
+   "nombre": "Orientación a objetos y plataformas",
+   "temas": [
+    "III.9",
+    "III.10",
+    "III.11",
+    "III.12"
+   ]
+  },
+  {
+   "id": "g16",
+   "bloque": "III",
+   "nombre": "Calidad y accesibilidad",
+   "temas": [
+    "III.13",
+    "III.14"
+   ]
+  },
+  {
+   "id": "g17",
+   "bloque": "IV",
+   "nombre": "Administración de sistemas",
+   "temas": [
+    "IV.1",
+    "IV.2",
+    "IV.3",
+    "IV.4"
+   ]
+  },
+  {
+   "id": "g18",
+   "bloque": "IV",
+   "nombre": "CPD y almacenamiento",
+   "temas": [
+    "IV.5",
+    "IV.6"
+   ]
+  },
+  {
+   "id": "g19",
+   "bloque": "IV",
+   "nombre": "Redes locales",
+   "temas": [
+    "IV.7",
+    "IV.8",
+    "IV.9"
+   ]
+  },
+  {
+   "id": "g20",
+   "bloque": "IV",
+   "nombre": "WAN y redes inalámbricas",
+   "temas": [
+    "IV.10",
+    "IV.11"
+   ]
+  },
+  {
+   "id": "g21",
+   "bloque": "IV",
+   "nombre": "Seguridad en redes e Internet",
+   "temas": [
+    "IV.12",
+    "IV.13"
+   ]
+  },
+  {
+   "id": "g22",
+   "bloque": "IV",
+   "nombre": "Comunicaciones",
+   "temas": [
+    "IV.14",
+    "IV.15",
+    "IV.16"
+   ]
+  }
+ ],
+ "transversales": [
+  {
+   "id": "tSeg",
+   "nombre": "Seguridad",
+   "temas": [
+    "II.10",
+    "II.11",
+    "II.13",
+    "IV.12"
+   ]
+  },
+  {
+   "id": "tBD",
+   "nombre": "Bases de datos",
+   "temas": [
+    "II.4",
+    "II.5",
+    "III.4",
+    "III.15",
+    "IV.2"
+   ]
+  },
+  {
+   "id": "tRed",
+   "nombre": "Redes",
+   "temas": [
+    "II.8",
+    "IV.7",
+    "IV.8",
+    "IV.9",
+    "IV.10",
+    "IV.11",
+    "IV.12",
+    "IV.13"
+   ]
+  },
+  {
+   "id": "tSis",
+   "nombre": "Sistemas",
+   "temas": [
+    "II.1",
+    "II.2",
+    "II.7",
+    "IV.1",
+    "IV.5",
+    "IV.6"
+   ]
+  }
+ ],
+ "simulacro": {
+  "reparto": {
+   "I": 18,
+   "II": 25,
+   "III": 27,
+   "IV": 30
+  },
+  "reserva": 5,
+  "minutos": 90,
+  "penalizacion": 0.3333333333333333,
+  "numero": 20
+ },
+ "tamanos": {
+  "tema": 30,
+  "grupo": 40,
+  "transversal": 40,
+  "bloque": 50,
+  "testsBloque": 20,
+  "testsGrupo": 2
+ }
+}

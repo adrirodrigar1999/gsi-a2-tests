@@ -1,0 +1,1260 @@
+{
+ "id": "2013-L-III",
+ "nombre": "Convocatoria 2013 · Ingreso libre",
+ "variante": "Bloques I y II + bloque III",
+ "penalizacion": 0.3333333333333333,
+ "minutos": 90,
+ "partes": [
+  {
+   "nombre": "Bloques I y II",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "Las dos Cámaras que configuran las Cortes Generales:",
+     "o": [
+      "Se reúnen en dos periodos ordinarios: de septiembre a diciembre, y de febrero a julio.",
+      "Se reúnen en dos periodos ordinarios: de septiembre a noviembre, y de febrero a junio.",
+      "Pueden reunirse en sesiones extraordinarias, a petición de la Diputación Permanente.",
+      "Pueden reunirse en sesiones extraordinarias, a petición de la mayoría simple de los miembros de cualquiera de las Cámaras."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:1"
+    },
+    {
+     "n": 2,
+     "q": "A través de la moción de censura se exige la responsabilidad política del Gobierno:",
+     "o": [
+      "A propuesta de la décima parte de los Diputados y los Senadores representados en las cámaras, en la que incluirán un candidato a Presidente del Gobierno.",
+      "Mediante su adopción por mayoría absoluta de las Cortes Generales.",
+      "A propuesta de la décima parte de los Diputados, que incluirá un candidato a presidente del Gobierno. No podrá ser votada hasta que transcurran cinco días desde su presentación y se adoptará por mayoría absoluta del Congreso de los Diputados.",
+      "A propuesta de la décima parte de los Diputados, que incluirá un candidato a Presidente del Gobierno. Su adopción requiere mayoría absoluta en una primera votación y mayoría simple en una segunda votación."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:2"
+    },
+    {
+     "n": 3,
+     "q": "Según la Constitución Española, es competencia del Rey:",
+     "o": [
+      "Refrendar los actos del Presidente de Gobierno.",
+      "Previa autorización del Presidente de Gobierno, declarar la guerra y hacer la paz.",
+      "El Alto Patronazgo de las Reales Academias.",
+      "Sancionar y publicar las leyes."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:3"
+    },
+    {
+     "n": 4,
+     "q": "¿En qué artículo de la Constitución de 1978 se hace referencia a la regulación de la institución del Defensor del Pueblo?",
+     "o": [
+      "Artículo 70.",
+      "Artículo 54.",
+      "Articulo 62.",
+      "Articulo 55."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:4"
+    },
+    {
+     "n": 5,
+     "q": "La Constitución Española, en el artículo 9 del Título Preliminar, garantiza el principio de:",
+     "o": [
+      "Retroactividad de las disposiciones sancionadoras no favorables de derechos individuales.",
+      "Publicidad de las normas.",
+      "Defensa jurídica ante los tribunales.",
+      "Coordinación normativa."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:5"
+    },
+    {
+     "n": 6,
+     "q": "A partir de lo dispuesto en la Constitución Española ¿cómo se denominan las Leyes en las que las Cortes atribuyen a las Comunidades Autónomas facultades para dictar normas legislativas en materias de competencia estatal, fijando los principios, bases y directrices para ello?",
+     "o": [
+      "Leyes de Transferencia.",
+      "Leyes Marco.",
+      "Leyes de Bases.",
+      "Leyes Básicas."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:6"
+    },
+    {
+     "n": 7,
+     "q": "Según se establece en la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, todo trato desfavorable a las mujeres relacionado con el embarazo o maternidad, constituye discriminación por razón de sexo del tipo:",
+     "o": [
+      "Indirecta.",
+      "Directa.",
+      "Directa, si concurre violencia física, e indirecta en el resto de casos.",
+      "Directa o indirecta, según decisión judicial, considerando las circunstancias que concurran."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:7"
+    },
+    {
+     "n": 8,
+     "q": "¿Qué tres derechos específicos incorpora la Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género, para las funcionarias víctimas de violencia de género?",
+     "o": [
+      "La reducción o reordenación de su tiempo de trabajo, la movilidad geográfica de centro de trabajo y la excedencia por este motivo.",
+      "La movilidad geográfica de centro de trabajo, la excedencia por este motivo y la reserva de plazas en los procesos de promoción interna de grupo administrativo.",
+      "La reserva de plazas en los procesos de promoción interna de grupo administrativo, la reducción o reordenación de su tiempo de trabajo y la excedencia por este motivo.",
+      "La excedencia por este motivo, la movilidad geográfica de centro de trabajo y la reserva de plazas en los procesos de promoción interna."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:8"
+    },
+    {
+     "n": 9,
+     "q": "El uso conjunto de los certificados ubicados en el DNI electrónico proporcionan las siguientes garantías:",
+     "o": [
+      "Disponibilidad, autenticidad de origen, confidencialidad y no repudio de origen.",
+      "Disponibilidad, integridad, autenticidad de origen.",
+      "Integridad, autenticidad de origen y no repudio de origen.",
+      "Integridad, confidencialidad, autenticidad de origen y no repudio de destino."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:9"
+    },
+    {
+     "n": 10,
+     "q": "¿Cuáles son áreas de actuación dentro de la Estrategia 2011-2015 del Plan Avanza 2?",
+     "o": [
+      "Ciudadanía Digital, Economía Digital, Educación y Servicios Públicos Digitales, Publicación Digital.",
+      "Infraestructura, Gobernanza, Confianza y Seguridad, Espacio único de información.",
+      "Administración sin papeles, Infraestructuras, Uso y confianza en Internet, Impulso de la industria TIC española.",
+      "Administración en línea, Comercio electrónico, Salud y Educación en línea, Banda Ancha."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:10"
+    },
+    {
+     "n": 11,
+     "q": "En la Ley 59/2003, de firma electrónica, se indica que la prestación de servicios de certificación:",
+     "o": [
+      "Está sujeta a autorización previa por parte del Ministro de Hacienda.",
+      "Está sujeta a autorización previa por parte del Consejo de Ministros.",
+      "No está sujeta a autorización previa.",
+      "Es una competencia autonómica."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:11"
+    },
+    {
+     "n": 12,
+     "q": "Según la Ley 59/2003 de Firma electrónica, los prestadores de servicios de certificación que expidan certificados reconocidos deberán conservar registrada por cualquier medio seguro toda la información y documentación relativa a un certificado reconocido al menos durante:",
+     "o": [
+      "5 años.",
+      "10 años.",
+      "Permanentemente.",
+      "15 años."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:12"
+    },
+    {
+     "n": 13,
+     "q": "Según la Ley Orgánica 15/1999 de protección de datos, cuando se trata de ficheros de titularidad pública, el plazo para comunicar a la Agencia Española de Protección de Datos la inscripción de ficheros en el Registro General (RGPD) es:",
+     "o": [
+      "No hace falta dicha comunicación al tratarse de ficheros de titularidad pública.",
+      "De 10 días desde que se publica su norma o acuerdo de creación en el diario oficial correspondiente.",
+      "De 3 meses desde que se publica su norma o acuerdo de creación en el diario oficial correspondiente.",
+      "De 30 días desde que se publica su norma o acuerdo de creación en el diario oficial correspondiente."
+     ],
+     "anulada": true,
+     "a": -1,
+     "id": "o:2013-L:I-II:13"
+    },
+    {
+     "n": 14,
+     "q": "¿Cuál es el ámbito del Registro Electrónico Común?",
+     "o": [
+      "Todas las Administraciones Públicas.",
+      "La Administración General del Estado y la Administración Autonómica.",
+      "La Administración General del Estado y los Organismos Públicos adscritos o dependientes de la misma.",
+      "La Secretaria de Estado de Administraciones Públicas, como responsable de su gestión."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:14"
+    },
+    {
+     "n": 15,
+     "q": "¿Cuál de las siguientes medidas de seguridad NO pertenece al grupo \"Medidas de protección [mp]\" según el RD 3/2010 (Esquema Nacional de Seguridad)?",
+     "o": [
+      "Detección de intrusión.",
+      "Formación.",
+      "Desarrollo.",
+      "Energía eléctrica."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:15"
+    },
+    {
+     "n": 16,
+     "q": "Indique la opción INCORRECTA en relación con el Esquema Nacional de Seguridad (ENS):",
+     "o": [
+      "Los sistemas de información a los que se refiere el ENS serán objeto de una auditoría regular ordinaria, al menos cada dos años, que verifique el cumplimiento de los requerimientos expuestos en el ENS.",
+      "Gestión de riesgos, función diferenciada y reevaluación periódica son 3 de los principios básicos que deberán tenerse en cuenta en las decisiones en materia de seguridad.",
+      "El Instituto Nacional de las Tecnologías de la Información (INTECO), en el ejercicio de sus competencias, elaborará y difundirá las correspondientes guías de la seguridad de las tecnologías de la información y las comunicaciones.",
+      "Si a los 12 meses de la entrada en vigor del ENS hubiera circunstancias que impidan la plena aplicación de lo exigido en el mismo, se dispondrá de un plan de adecuación que marque los plazos de ejecución, los cuales, en ningún caso, serán superiores a 48 meses desde la entrada en vigor."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:16"
+    },
+    {
+     "n": 17,
+     "q": "En el supuesto de documentos emitidos originalmente en soporte papel de los que se hayan efectuado copias electrónicas, de acuerdo a lo dispuesto en el art 30 de la ley 11/2007, se podrá:",
+     "o": [
+      "Destruir los originales en los términos y condiciones que por cada Administración Pública se establezcan.",
+      "Destruir los originales, en cualquier caso, al cabo de cinco años de su presentación.",
+      "Nunca se podrán destruir, con carácter general para todo el Estado.",
+      "Destruir los originales, previo consentimiento del interesado."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:17"
+    },
+    {
+     "n": 18,
+     "q": "De las siguientes opciones señalar cuál forma parte del contenido mínimo que debe contener la norma que crea una sede electrónica, de acuerdo con el Real Decreto 1671/2009, de 6 de noviembre:",
+     "o": [
+      "Relación de los servicios disponibles en la sede.",
+      "Medios disponibles para la formulación de sugerencias y quejas.",
+      "Mapa de navegación de la sede electrónica.",
+      "Carta de servicios electrónicos."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:18"
+    },
+    {
+     "n": 19,
+     "q": "Según el Real Decreto 1671/2009, la obligatoriedad de comunicarse por medios electrónicos con los órganos de la Administración General del Estado o sus organismos públicos vinculados o dependientes, en los supuestos previstos en la Ley 11/2007, podrá establecerse mediante:",
+     "o": [
+      "Ley ordinaria.",
+      "Orden Ministerial.",
+      "Ley orgánica.",
+      "Comunicación en la sede electrónica."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:19"
+    },
+    {
+     "n": 20,
+     "q": "Señalar el nombre de la aplicación de generación de copia auténtica en papel de documentos con firma electrónica y de justificantes de firma electrónica, que el Ministerio de Hacienda y AAPP ofrece en modelo federado:",
+     "o": [
+      "STORK",
+      "eDocument",
+      "eSign",
+      "eVisor"
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:20"
+    },
+    {
+     "n": 21,
+     "q": "Según Métrica v3, en el contexto del modelo entidad-relación extendido, señale la opción INCORRECTA:",
+     "o": [
+      "La cardinalidad representa la participación en la relación de cada una de las entidades afectadas.",
+      "Un tipo de entidad describe el esquema o intensión para un conjunto de entidades que poseen la misma estructura.",
+      "Cuando las ocurrencias de una entidad no pueden existir si desaparece el ejemplar del tipo de entidad regular del cual depende, se dice que existe una dependencia en existencia.",
+      "La agregación, consiste en relacionar dos tipos de entidades que normalmente son de dominios independientes, pero coyunturalmente se asocian."
+     ],
+     "anulada": true,
+     "a": -1,
+     "id": "o:2013-L:I-II:21"
+    },
+    {
+     "n": 22,
+     "q": "¿Cuál de las siguientes unidades de magnitud en relación al almacenamiento de información es mayor?",
+     "o": [
+      "Pettabyte (PB)",
+      "Terabyte (TB)",
+      "Yottabyte (YB)",
+      "Zettabyte (ZB)"
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:22"
+    },
+    {
+     "n": 23,
+     "q": "La velocidad del estándar USB 3.0 es:",
+     "o": [
+      "Similar a la del USB 2.0.",
+      "10 veces superior a la del USB 2.0.",
+      "480 Mbps.",
+      "15 veces superior a la del USB 2.0."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:23"
+    },
+    {
+     "n": 24,
+     "q": "¿Cuál de los siguientes nombres NO se corresponde con una versión del sistema operativo Android?",
+     "o": [
+      "Kit Kat.",
+      "Ice Cream Sandwich.",
+      "Donut.",
+      "Candy Marzipan."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:24"
+    },
+    {
+     "n": 25,
+     "q": "La técnica que permite solapar instrucciones mediante la división de su ejecución en etapas se denomina:",
+     "o": [
+      "Parametrización",
+      "Segmentación",
+      "Multiplexación",
+      "Paginación"
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:25"
+    },
+    {
+     "n": 26,
+     "q": "Indique cuál de los siguientes sistemas de archivos se corresponde con el nuevo desarrollado por Microsoft y que fue presentado junto a Windows Server 2012:",
+     "o": [
+      "ReFS",
+      "NTFS",
+      "HPFS",
+      "CSFS"
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:26"
+    },
+    {
+     "n": 27,
+     "q": "Podremos almacenar un fichero de 6 GB en un dispositivo, si el sistema de ficheros con el que está formateado es:",
+     "o": [
+      "FAT32.",
+      "NTFS.",
+      "HPFS.",
+      "ISO 9660:1988 Level 2."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:27"
+    },
+    {
+     "n": 28,
+     "q": "TinyOS, cuyo diseño está orientado a sistemas embebidos inalámbricos de baja potencia, está escrito en el lenguaje:",
+     "o": [
+      "Java",
+      "Python",
+      ".Net",
+      "nesC"
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:28"
+    },
+    {
+     "n": 29,
+     "q": "En el sistema operativo Linux, ¿cuál de las siguientes opciones busca la palabra \"libro\" dentro de ficheros?",
+     "o": [
+      "find -type f | xwygs grep \"libro\"",
+      "find -type f | xaygs grep \"libro\"",
+      "find -type f | xargs grep \"libro\"",
+      "find -type f | xargp grep \"libro\""
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:29"
+    },
+    {
+     "n": 30,
+     "q": "Para entornos Unix, indica cómo se asigna el sticky bit a un directorio:",
+     "o": [
+      "chmod u+s /directorio/fichero",
+      "chmog g+s /directorio",
+      "chmod 177 /directorio",
+      "chmod +t /directorio"
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:30"
+    },
+    {
+     "n": 31,
+     "q": "¿Cuál de los siguientes NO es un gestor de ventanas de Linux?",
+     "o": [
+      "Metacity de GNOME.",
+      "KWIN de KDE.",
+      "GTK de CDE.",
+      "Enlightenment de GNOME."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:31"
+    },
+    {
+     "n": 32,
+     "q": "¿Con qué directiva se declara una página maestra en ASP.Net?",
+     "o": [
+      "Master",
+      "MasterPage",
+      "Master.Page",
+      "Page"
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:32"
+    },
+    {
+     "n": 33,
+     "q": "CODASYL, modelo de Sistemas Gestores de Bases de datos en red, es acrónimo de:",
+     "o": [
+      "Conference on Data Systems Languages.",
+      "Concurrent Database Systems Languages.",
+      "Coherent Data Symmetric Location.",
+      "CODe And Systematic Language."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:33"
+    },
+    {
+     "n": 34,
+     "q": "¿Cuál de las siguientes herramientas utiliza un SGBD (sistema de gestión de bases de datos) para asegurar la atomicidad y persistencia de las transacciones?",
+     "o": [
+      "Módulo de comprobación de la integridad.",
+      "El esquema conceptual.",
+      "Fichero diario.",
+      "Triggers."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:34"
+    },
+    {
+     "n": 35,
+     "q": "Señale la afirmación es correcta respecto a firmar digitalmente mediante XML Signature al usar WS-Security:",
+     "o": [
+      "WS-Security no contempla el uso de XML Signature por no adaptarse bien al modelo petición respuesta de Web Services.",
+      "WS-Security contemplaba el uso de XML Signature en la versión 1.0 pero se abandonó en favor de XML DynaSign.",
+      "WS-Security contempla el uso de XML Signature con algunas limitaciones, como recomendar el no usar Enveloped Signature Transform.",
+      "WS-Security contempla el uso de XML Signature, sin establecer limitaciones ni extensiones especiales."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:35"
+    },
+    {
+     "n": 36,
+     "q": "Señale cuál de las siguientes opciones está basada en el protocolo ICMP:",
+     "o": [
+      "SMTP",
+      "SNMP",
+      "PING",
+      "DNS"
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:36"
+    },
+    {
+     "n": 37,
+     "q": "El lenguaje de marcado PMML (Predictive Model Markup Language) es un lenguaje relacionado con las técnicas relativas a:",
+     "o": [
+      "Virtualización de escritorio.",
+      "Virtualización de servidores.",
+      "Sistemas SAN.",
+      "Minería de datos."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:37"
+    },
+    {
+     "n": 38,
+     "q": "En un documento XML los valores de un atributo:",
+     "o": [
+      "Deben ir siempre entre comillas.",
+      "Deben ir entre comillas si no son números o fechas.",
+      "No deben ir entre comillas.",
+      "Deben ir entre comillas si son números o fechas."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:38"
+    },
+    {
+     "n": 39,
+     "q": "Según Magerit v2, quien NO es un participante en un proyecto de análisis y gestión de riesgos:",
+     "o": [
+      "Comité de Gestión.",
+      "Grupos de Interlocutores.",
+      "Comité de Seguimiento.",
+      "Equipo de Proyecto."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:39"
+    },
+    {
+     "n": 40,
+     "q": "Según Magerit v2 cuál de las siguientes tareas NO forma parte de la actividad de caracterización de los activos en el Análisis de Riesgos:",
+     "o": [
+      "Identificación de los activos.",
+      "Dependencias entre activos.",
+      "Auditoría de los activos.",
+      "Valoración de los activos."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:40"
+    },
+    {
+     "n": 41,
+     "q": "Cual de los siguientes NO es un elemento VoiceXML 2.0:",
+     "o": [
+      "<input>",
+      "<transfer>",
+      "<object>",
+      "<log>"
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:41"
+    },
+    {
+     "n": 42,
+     "q": "PLS es un estándar relacionado con VoiceXML, ¿para qué se utiliza en concreto?",
+     "o": [
+      "\"Decora\" las locuciones de forma que se generen de la mejor forma posible; por ejemplo, indicando el tono de una determinada locución (más alto o más bajo).",
+      "Realiza el control de la llamada con VoiceXML.",
+      "Define la forma en la que las palabras son pronunciadas.",
+      "Define la estructura de las gramáticas usadas en el reconocimiento del habla."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:42"
+    },
+    {
+     "n": 43,
+     "q": "La norma ISO/IEC 27002 es un conjunto de controles de seguridad para sistemas de información genéricos. Esta norma está relacionada con el Esquema Nacional de Seguridad (ENS). Señale la opción INCORRECTA:",
+     "o": [
+      "Numerosas medidas de seguridad del ENS coinciden con controles de ISO/IEC 27002.",
+      "El ENS es más preciso que la norma ISO/IEC 27002 y establece un sistema de protección proporcionado a la información y servicios a proteger para racionalizar la implantación de medidas de seguridad y reducir la discrecionalidad.",
+      "La norma ISO/IEC 27002 carece de la proporcionalidad del ENS, quedando a la mejor opinión del auditor que certifica la conformidad con ISO/IEC 27001. La certificación de la conformidad con ISO/IEC 27001 no es obligatoria en el ENS.",
+      "Tanto la norma ISO/IEC 27002 como el ENS contemplan diversos aspectos relativos a la firma o la autenticación electrónica."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:43"
+    },
+    {
+     "n": 44,
+     "q": "¿Cuál es el objetivo principal perseguido por un keylogger?",
+     "o": [
+      "\"Intercepción\" y captura de datos.",
+      "Suplantación de identidad.",
+      "Denegación de servicio.",
+      "Manipulación de un recurso."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:44"
+    },
+    {
+     "n": 45,
+     "q": "En el contexto de la seguridad, el shoulder surfing consiste en:",
+     "o": [
+      "Espiar a los usuarios modificando los navegadores web para obtener sus claves de acceso.",
+      "Uso de aplicaciones intermedias llamadas shoulders para la obtención de los datos de navegación.",
+      "Espiar físicamente a los usuarios, para obtener generalmente claves de acceso al sistema.",
+      "Es un sinónimo del ataque man in the middle"
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:45"
+    },
+    {
+     "n": 46,
+     "q": "Respecto a las licencias de software libre y su compatibilidad con la GPL, señale la sentencia correcta:",
+     "o": [
+      "Todas las versiones de la Apache license son incompatibles con las versiones de GPL (v1, v2 y v3).",
+      "Las versiones de Apache License anteriores a la v2.0 son incompatibles con GPLv3.",
+      "La GPLv2 no es compatible con la Apache License v2 porque tiene algunos requisitos que no están en esa versión de la Apache License, por ejemplo ciertas disposiciones sobre las indemnizaciones y la terminación por patentes.",
+      "Si uso una librería bajo la GPLv3 en un proyecto GPLv2, se puede publicar ese proyecto bajo GPLv2 únicamente, ya que solo interactúa con esa librería mediante mecanismos típicos, no copia su código en el proyecto."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:46"
+    },
+    {
+     "n": 47,
+     "q": "¿Cuál de entre los siguientes es un software de gestión documental?",
+     "o": [
+      "Steam",
+      "OpenKM",
+      "Avast",
+      "Lucene"
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:47"
+    },
+    {
+     "n": 48,
+     "q": "El Lenguaje de Ontologías Web (OWL) proporciona tres sublenguajes, cada uno con nivel de expresividad mayor que el anterior. Señale el que NO es correcto:",
+     "o": [
+      "OWL Lite.",
+      "OWL DL.",
+      "OWL Extension.",
+      "OWL Full."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:48"
+    },
+    {
+     "n": 49,
+     "q": "Señale de los siguientes el que NO es un lector de feeds RSS:",
+     "o": [
+      "Digg",
+      "Feedly",
+      "Mephisto",
+      "Netvibes"
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:49"
+    },
+    {
+     "n": 50,
+     "q": "Indique la respuesta FALSA en relación a MoReq:",
+     "o": [
+      "Es una especificación de requisitos para la gestión de registros.",
+      "Tiene una versión posterior denominada MoReq2.",
+      "Fue desarrollado para el programa IDA.",
+      "No es gratuito."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:50"
+    }
+   ]
+  },
+  {
+   "nombre": "Bloque III",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "En relación a los participantes de la metodología Métrica v3, aquellos cuya función es asesorar en las cuestiones en las que tienen un conocimiento especializado se denominan:",
+     "o": [
+      "Consultores.",
+      "Expertos.",
+      "Analistas.",
+      "Jefes de Proyecto."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:1"
+    },
+    {
+     "n": 2,
+     "q": "Los puntos de fijación (anchor points) son característicos en el modelo de desarrollo:",
+     "o": [
+      "En cascada.",
+      "Basado en prototipos.",
+      "En espiral WINWIN.",
+      "RAD."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:2"
+    },
+    {
+     "n": 3,
+     "q": "Señale la respuesta correcta relativa al modelo de ciclo de vida en espiral:",
+     "o": [
+      "La dimensión radial mide el grado de avance del proyecto en cada fase y la dimensión angular el coste.",
+      "Cada ciclo consta de 5 actividades: Determinar objetivos, análisis del riesgo, estimar, planificar y desarrollo-pruebas.",
+      "Fue propuesto inicialmente por Rutherford.",
+      "En sistemas pequeños es un modelo poco operativo y se desaconseja su uso. Exige de gran experiencia en análisis y resolución de riesgos."
+     ],
+     "a": 3,
+     "id": "o:2013-L:III:3"
+    },
+    {
+     "n": 4,
+     "q": "Según Métrica v3, los flujos que interconectan actividades en la técnica SADT (Structured Analysis and Design Technique) se pueden clasificar en 4 tipos, señale cuál de los siguientes flujos NO es correcto:",
+     "o": [
+      "Control.",
+      "Transacción.",
+      "Mecanismo.",
+      "Entrada."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:4"
+    },
+    {
+     "n": 5,
+     "q": "La finalidad principal de la Gestión de Proyectos según Métrica v3 es la planificación, el seguimiento y control de:",
+     "o": [
+      "Las actividades y de los recursos humanos que intervienen en el desarrollo de un Sistema de Información (S.I).",
+      "Las actividades que intervienen en el desarrollo de un S.I.",
+      "Las actividades y de los recursos humanos y materiales que intervienen en el desarrollo de un S.I.",
+      "Los recursos humanos y materiales que intervienen en el desarrollo de un S.I."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:5"
+    },
+    {
+     "n": 6,
+     "q": "En el modelo CMM (Capability Maturity Model) un grado mayor de madurez al nivel Repetible es:",
+     "o": [
+      "Optimizado",
+      "Definido",
+      "Gestionado",
+      "Inicial"
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:6"
+    },
+    {
+     "n": 7,
+     "q": "De las siguientes cuatro opciones, tres son tareas incluidas en la actividad \"GPI 2\" del interfaz de Gestión de Proyectos de Métrica v3, indique cuál es la INCORRECTA:",
+     "o": [
+      "Selección de la Estrategia de Desarrollo.",
+      "Establecimiento del Calendario de Hitos y Entregas.",
+      "Planificación Detallada de Actividades y Recursos Necesarios.",
+      "Cálculo del Esfuerzo."
+     ],
+     "a": 3,
+     "id": "o:2013-L:III:7"
+    },
+    {
+     "n": 8,
+     "q": "En Métrica v3 existe una interfaz de \"Aseguramiento de la Calidad\". Indique la afirmación correcta sobre dicho interfaz:",
+     "o": [
+      "Para cada uno de los procesos que se definen en el interfaz se establecen un conjunto de tareas que se desarrollan mediante la ejecución de diversas actividades.",
+      "El Grupo de Aseguramiento de la Calidad no participa en todos los procesos que se describen en el interfaz.",
+      "La \"Constitución del equipo de aseguramiento de la calidad\" se realiza dentro del proceso de Estudio de Viabilidad del Sistema del interfaz.",
+      "La aplicación de dicho interfaz es de obligado cumplimiento para los organismos dependientes de la AGE, según la Ley 28/2006, de 18 de julio, por la que se crea la Agencia Estatal de Evaluación de las Políticas Públicas y la Calidad de los Servicios."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:8"
+    },
+    {
+     "n": 9,
+     "q": "Entre los aspectos fundamentales de la Programación Extrema NO se encuentra:",
+     "o": [
+      "Desarrollo iterativo e incremental.",
+      "Basada en la planificación previa.",
+      "El cliente está integrado en el proyecto.",
+      "Simplicidad en el diseño para agilizar el desarrollo y facilitar el mantenimiento."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:9"
+    },
+    {
+     "n": 10,
+     "q": "¿Cuál de los siguientes productos Java dispone de un motor de workflow?",
+     "o": [
+      "Hibernate.",
+      "Easy BPM.",
+      "Spring.",
+      "jBPM."
+     ],
+     "a": 3,
+     "id": "o:2013-L:III:10"
+    },
+    {
+     "n": 11,
+     "q": "Señale cuál de las siguientes es una técnica de desarrollo según Métrica v3:",
+     "o": [
+      "Técnicas Matriciales.",
+      "Método Albrecht.",
+      "Análisis de Impacto.",
+      "Caminos de Acceso."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:11"
+    },
+    {
+     "n": 12,
+     "q": "¿Cuál de los siguientes contradice un principio de las metodologías ágiles de desarrollo software (principios del Manifiesto Ágil)?",
+     "o": [
+      "Son bienvenidos los requisitos cambiantes, incluso si llegan en las etapas tardías del desarrollo.",
+      "Los responsables de negocio y los desarrolladores trabajan juntos de forma cotidiana durante todo el proyecto.",
+      "El software, en su fase de diseño, es la medida principal de progreso.",
+      "La simplicidad, o el arte de maximizar la cantidad de trabajo no realizado, es esencial."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:12"
+    },
+    {
+     "n": 13,
+     "q": "El proceso mediante el cual los usuarios descubren, revelan, organizan y comprenden los requisitos que desean se denomina:",
+     "o": [
+      "Validación de los requisitos.",
+      "Entrevista de especificación de requisitos.",
+      "Estudio de viabilidad de requisitos.",
+      "Elicitación de requisitos."
+     ],
+     "a": 3,
+     "id": "o:2013-L:III:13"
+    },
+    {
+     "n": 14,
+     "q": "La relación entre los requisitos, sus fuentes y el diseño del sistema se denomina:",
+     "o": [
+      "Evaluación de requisitos.",
+      "Trazabilidad.",
+      "Integridad de requisitos.",
+      "Gestión de requisitos."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:14"
+    },
+    {
+     "n": 15,
+     "q": "Escoja la ordenación correcta de las siguientes técnicas para la realización de prototipos de menor a mayor grado de fidelidad con el sistema final:",
+     "o": [
+      "Mockup, Sketch y WireFrame.",
+      "Sketch, Mockup y WireFrame.",
+      "Sketch, WireFrame y Mockup.",
+      "Mockup, Wireframe y Sketch."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:15"
+    },
+    {
+     "n": 16,
+     "q": "Señale la opción INCORRECTA en relación con los DFD (Diagrama de Flujos de Datos) y los DE (Diagramas de Estructura), según Métrica v3:",
+     "o": [
+      "El objetivo del DFD es la obtención de un modelo lógico de procesos que represente el sistema, con independencia de las restricciones físicas del entorno.",
+      "En un DFD, los flujos de control representan movimientos de datos con valores síncronos entre procesos de control.",
+      "Existen dos estrategias para obtener el DE a partir de un DFD, análisis: de transacción y de transformación. El uso de una de las dos dependerá de los procesos del DFD.",
+      "El análisis de transacción se aplica cuando en un DFD existe un proceso que en función del flujo de llegada, determina la elección de uno o más flujos de información."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:16"
+    },
+    {
+     "n": 17,
+     "q": "Señale cuál de las siguientes NO es un tipo de conexión válida entre un proceso y un almacén de datos de un DFD (diagrama de flujo de datos), según Métrica v3:",
+     "o": [
+      "Flujo de consulta.",
+      "Flujo de actualización.",
+      "Flujo de diálogo.",
+      "Flujo de sincronización."
+     ],
+     "a": 3,
+     "id": "o:2013-L:III:17"
+    },
+    {
+     "n": 18,
+     "q": "Según Métrica v3 ¿es posible definir un evento (o interrupción) en un diagrama de flujo de datos?",
+     "o": [
+      "Sí, mediante un flujo de datos.",
+      "Sí, mediante un flujo de control.",
+      "Si, mediante un proceso iterativo.",
+      "No, no es posible. Los DFD únicamente representan como se transforma la información."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:18"
+    },
+    {
+     "n": 19,
+     "q": "En el modelo entidad-relación extendido, tal y como se describe en el documento de Técnicas y Prácticas de Métrica v3, un atributo es:",
+     "o": [
+      "La dependencia de existencia de un tipo de entidad débil respecto de uno fuerte.",
+      "Una propiedad o característica de un tipo de entidad.",
+      "El elemento que es a la vez un tipo de entidad y una relación con otro tipo de entidad.",
+      "El número máximo de ocurrencias de cada tipo de entidad en una ocurrencia de la relación."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:19"
+    },
+    {
+     "n": 20,
+     "q": "Dentro del diseño conceptual de datos, en una jerarquía de generalización se dice que un subconjunto (caso particular de generalización con una sola entidad como subentidad) siempre es una jerarquía:",
+     "o": [
+      "Total y exclusiva.",
+      "Parcial y superpuesta.",
+      "Parcial y exclusiva.",
+      "Total y superpuesta."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:20"
+    },
+    {
+     "n": 21,
+     "q": "¿Cuál de los siguientes es un Sistema Gestor de Bases de Datos Orientado a Objetos?",
+     "o": [
+      "Microsoft SQL Server.",
+      "Versant.",
+      "MariaDB.",
+      "MySQL."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:21"
+    },
+    {
+     "n": 22,
+     "q": "En Métrica v3, en relación al modelo entidad/relación extendido, dentro de las relaciones débiles, ¿qué dos divisiones se distinguen?",
+     "o": [
+      "Dependencia en existencia y dependencia en identificación.",
+      "Dependencia en composición y dependencia en identificación.",
+      "Dependencia en existencia y dependencia en discriminación.",
+      "Dependencia en composición y dependencia en discriminación."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:22"
+    },
+    {
+     "n": 23,
+     "q": "Sean dos transacciones (T1 y T2), T1 con estampa de tiempo igual a 8 y T2 con estampa de tiempo igual a 10 (T1 es más antiguo que T2). Suponiendo que T2 tiene un bloqueo en un elemento y T1 pide bloqueo para ese mismo elemento, si aplicamos el enfoque WOUND-WAIT para resolución del conflicto:",
+     "o": [
+      "T1 esperará hasta que T2 se completa y libera su bloqueo.",
+      "T1 se apropia del elemento que tenía bloqueo T2. T2 se aborta y se reinicia usando la misma estampa de tiempo.",
+      "T1 se reinicia con la misma estampa de tiempo y T2 se reprograma usando la misma estampa de tiempo.",
+      "T1 se apropia del elemento que tenía bloqueo T2. T2 se reinicia usando distinta estampa de tiempo."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:23"
+    },
+    {
+     "n": 24,
+     "q": "En una transacción en un Sistema de Gestión de Bases de Datos (SGBD), ¿qué se entiende por el punto de integridad?",
+     "o": [
+      "El momento después en el que se inicia la transacción.",
+      "El estado de la base de datos en el momento en que se inicia la transacción.",
+      "Hacer un rollback en el caso de que haya un problema antes de completar la transacción.",
+      "El retorno con la confirmación de que la transacción se ha completado con éxito."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:24"
+    },
+    {
+     "n": 25,
+     "q": "En una base de datos relacional en la que se tiene información guardada en una tabla de provincias y además se dispone de una tabla de municipios donde parte de la clave es la provincia, ¿se puede borrar un elemento de la tabla de provincias manteniendo la integridad del sistema?",
+     "o": [
+      "Si, una vez que los municipios ya existen no hay ningún problema.",
+      "Si, aunque no podría dar de alta nuevos municipios de esa provincia.",
+      "Sólo si no hay ninguna población perteneciente a esa provincia.",
+      "No, la tabla de provincias no puede cambiar ya que son un elemento estable."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:25"
+    },
+    {
+     "n": 26,
+     "q": "ANSI/ISO SQL define ciertos niveles de aislamiento en transacciones en función de qué fenómenos puede que ocurran. Indique la respuesta correcta respecto al fenómeno \"lectura fantasma\":",
+     "o": [
+      "Se permite en read uncommitted, read committed y repeatable read, pero no se permite en serializable.",
+      "Se permite en read uncommitted y read committed, pero no se permite en repeatable read ni en serializable.",
+      "Se permite en read uncommitted y repeatable read, pero no se permite en read committed ni en serializable.",
+      "Se permite en read uncommitted, pero no se permite en read committed, repeatable read ni en serializable."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:26"
+    },
+    {
+     "n": 27,
+     "q": "Señale cuál de los siguientes NO es un modelo de disciplina de cola en teoría de colas:",
+     "o": [
+      "FIFO",
+      "LIFO",
+      "RSS",
+      "PIPE"
+     ],
+     "a": 3,
+     "id": "o:2013-L:III:27"
+    },
+    {
+     "n": 28,
+     "q": "En el peor de los casos, el algoritmo de ordenación rápida (quicksort) posee una complejidad:",
+     "o": [
+      "O(n3)",
+      "O(n)",
+      "O(n)n",
+      "O(n2)"
+     ],
+     "anulada": true,
+     "a": -1,
+     "id": "o:2013-L:III:28"
+    },
+    {
+     "n": 29,
+     "q": "Señale la opción INCORRECTA:",
+     "o": [
+      "En diseño de programas, GRASP significa \"patrones generales de software para asignar responsabilidades\", y describen los principios fundamentales de la asignación de responsabilidades a objetos.",
+      "La cohesión se define como el grado de interdependencia existente entre los módulos de un sistema.",
+      "En la programación modular lo más conveniente es que un módulo sea altamente cohesivo y con bajo acoplamiento.",
+      "AOSD (Desarrollo Software Orientado a Aspectos) es una aproximación al diseño de la arquitectura del sistema. Se caracteriza porque ofrece mecanismos para resolver problemas de código disperso o enmarañado gracias a los aspectos."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:29"
+    },
+    {
+     "n": 30,
+     "q": "Señale de entre las siguientes, la norma que establece los requisitos para el diseño y desarrollo de la documentación del software de usuario como parte de los procesos del ciclo de vida:",
+     "o": [
+      "ISO/IEC 26514.",
+      "ISO 7816.",
+      "ISO/IEC 12207.",
+      "ISO 8859."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:30"
+    },
+    {
+     "n": 31,
+     "q": "Señale de entre las siguientes la técnica de integración NO incremental para pruebas de integración:",
+     "o": [
+      "Top-down.",
+      "Sandwich.",
+      "Big-Bang.",
+      "Bottom-up."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:31"
+    },
+    {
+     "n": 32,
+     "q": "Según el Real Decreto 1720/2007, ¿cuál de las siguientes declaraciones es correcta respecto a pruebas en sistemas con datos de carácter personal?",
+     "o": [
+      "Queda terminantemente prohibida la realización de pruebas en los sistemas de información que traten datos reales en ficheros con datos de carácter personal.",
+      "No existen limitaciones para usar datos reales en ficheros de carácter personal si se utilizan para las pruebas anteriores a la implantación o modificación de los sistemas de información.",
+      "Las pruebas anteriores a la implantación o modificación de los sistemas de información que traten ficheros con datos de carácter personal no se realizarán con datos reales, salvo que se asegure el nivel de seguridad correspondiente al tratamiento realizado y se anote su realización en el documento de seguridad.",
+      "Si para la validación de un sistema de información, es necesario realizar pruebas que traten ficheros con datos de carácter personal reales, se procederá posteriormente al borrado de dichos ficheros para cumplir la normativa legal vigente."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:32"
+    },
+    {
+     "n": 33,
+     "q": "Si un equipo tiene una avería ¿cuál de los siguientes indicadores nos da información sobre el tiempo medio requerido para reparar dicha avería?",
+     "o": [
+      "MTBF",
+      "MTBR",
+      "MTTR",
+      "MTTF"
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:33"
+    },
+    {
+     "n": 34,
+     "q": "Indique la sentencia correcta respecto al análisis del factor dolor (Pain Value Analysis), es una técnica:",
+     "o": [
+      "Para ayudar a identificar el impacto en el negocio de uno o más problemas.",
+      "Para calcular el límite máximo de usuarios que el sistema es capaz de gestionar, teniendo en cuenta la capacidad del hardware y el número de peticiones de cada usuario.",
+      "Para la asignación de prioridades a diferentes actividades, dice que el 80% del valor de una actividad es generado por el 20% del esfuerzo.",
+      "Acuñada en los años 80, cuya finalidad era calcular la capacidad física de los usuarios del sistema informático."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:34"
+    },
+    {
+     "n": 35,
+     "q": "Existen dos especificaciones complementarias que constituyen la especificación completa del lenguaje de modelado UML 2.4.1. Estas especificaciones se denominan:",
+     "o": [
+      "Intrastructure e Hiperstructure.",
+      "Basic y Complex.",
+      "Infrastructure y Superstructure.",
+      "Infrastructure y Substructure."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:35"
+    },
+    {
+     "n": 36,
+     "q": "¿Cuál de los siguientes NO es un concepto clave asociado con casos de uso según la definición de UML 2.4.1?",
+     "o": [
+      "Actors.",
+      "Use cases.",
+      "Subject.",
+      "Scenario."
+     ],
+     "a": 3,
+     "id": "o:2013-L:III:36"
+    },
+    {
+     "n": 37,
+     "q": "En un despliegue de una aplicación Java EE sobre WebSphere, fijar el mode del class loader como \"PARENT_LAST\" tiene el efecto de que busca las clases a cargar primero:",
+     "o": [
+      "En el módulo web, si no las encuentra busca en la aplicación, y si no las encuentra, en las librerías del sistema.",
+      "En las librerías del sistema, si no las encuentra busca en la aplicación, y si no las encuentra, en el módulo web.",
+      "En la aplicación, y si no las encuentra busca en el módulo web, y si no las encuentra, en las librerías del sistema.",
+      "En las librerías del sistema, si no las encuentra busca en el módulo web, y si no las encuentra en la aplicación."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:37"
+    },
+    {
+     "n": 38,
+     "q": "¿Qué significa CDI en el contexto de Java EE 7?",
+     "o": [
+      "Contexts and Dependency Injection.",
+      "Common Display Interface.",
+      "Context-Dependent Interface.",
+      "Case-Driven Implementation."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:38"
+    },
+    {
+     "n": 39,
+     "q": "Con respecto al Entity Framework ¿Cuál de las siguientes afirmaciones es correcta?",
+     "o": [
+      "Para usar Entity framework se requiere una versión del framework de .Net de 2.0, o superior.",
+      "Entity framework es la implementación del Modelo Vista Controlador (MVC) en .NET.",
+      "El contexto en el Entity Framework es el punto de arranque dentro del espacio de nombres.",
+      "Entity es una clase u objeto que representa los datos de la aplicación."
+     ],
+     "a": 3,
+     "id": "o:2013-L:III:39"
+    },
+    {
+     "n": 40,
+     "q": "Señale, entre los siguientes, cuál es un cliente WebDAV de línea de comandos para entornos Unix:",
+     "o": [
+      "cadaver",
+      "audacity",
+      "mahout",
+      "CalDAV"
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:40"
+    },
+    {
+     "n": 41,
+     "q": "¿Qué significan las siglas MVC en el contexto de ASP.NET?",
+     "o": [
+      "Model View Controller.",
+      "Multiple Views Canvas.",
+      "Mobile Video Compatible.",
+      "Mobile View Connector."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:41"
+    },
+    {
+     "n": 42,
+     "q": "¿Qué es el Marco Común de Evaluación (CAF) 2013?",
+     "o": [
+      "CAF ofrece dos sistemas de puntuación, el clásico y el refinado, sólo el primero de ellos está fundamentado sobre el Ciclo de Deming.",
+      "Es uno del los ejes del modelo EFQM.",
+      "Es una herramienta de gestión de la calidad total, desarrollada por y para el sector público.",
+      "Es una autoevaluación que debe realizar una organización conforme a lo que dicta la norma ISO 9000."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:42"
+    },
+    {
+     "n": 43,
+     "q": "COCOMO II está formado por tres modelos o submodelos. ¿Cuál de los siguientes NO es un modelo de COCOMO II?",
+     "o": [
+      "Modelo de Composición de Aplicación.",
+      "Modelo de Reutilización de Objetos.",
+      "Modelo de Diseño Preliminar.",
+      "Modelo Post-Arquitectura."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:43"
+    },
+    {
+     "n": 44,
+     "q": "Indique en qué consiste el método QSOS:",
+     "o": [
+      "Está destinado a representar la interacción entre los componentes de un sistema.",
+      "Permite calificar, seleccionar y comparar software Open Source de una manera objetiva.",
+      "Permite representar a través de objetos la información que contiene una base de datos.",
+      "Es un modelo matemático que permite calcular las futuras desviaciones en un proyecto software."
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:44"
+    },
+    {
+     "n": 45,
+     "q": "¿Cuál de las siguientes pautas está asociada al principio \"comprensible\" de la WCAG 2.0?",
+     "o": [
+      "Alternativas textuales.",
+      "Distinguible.",
+      "Predecible.",
+      "Compatible."
+     ],
+     "a": 2,
+     "id": "o:2013-L:III:45"
+    },
+    {
+     "n": 46,
+     "q": "¿En qué ley se exige que se establezcan las medidas necesarias para incentivar el acceso a las telecomunicaciones en lengua de signos española?",
+     "o": [
+      "Ley 30/92",
+      "Ley 27/2007",
+      "Ley 11/2007",
+      "Ley 34/2002"
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:46"
+    },
+    {
+     "n": 47,
+     "q": "¿Cuál de las siguientes respuestas se corresponde con una base de datos no SQL destinada a almacenar enormes cantidades de datos?",
+     "o": [
+      "Citrix",
+      "Oracle",
+      "MySql Extend",
+      "Cassandra"
+     ],
+     "a": 3,
+     "id": "o:2013-L:III:47"
+    },
+    {
+     "n": 48,
+     "q": "¿Cuál de las siguientes NO es una palabra reservada de MDX (MultiDimensional eXpressions) en SQL Server 2012?",
+     "o": [
+      "SELECT",
+      "DRILL",
+      "CUBE",
+      "MEMBER"
+     ],
+     "a": 1,
+     "id": "o:2013-L:III:48"
+    },
+    {
+     "n": 49,
+     "q": "Existen distintos tipos de algoritmos que se aplican en DataMining. ¿A qué categoría pertenece el algoritmo de Bayes Naive?",
+     "o": [
+      "Algoritmos de clasificación.",
+      "Algoritmos de regresión.",
+      "Algoritmos de segmentación.",
+      "Algoritmos de asociación."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:49"
+    },
+    {
+     "n": 50,
+     "q": "¿Qué es el \"Data staging area\" en el contexto de los Data Warehouses?",
+     "o": [
+      "Es un almacén previo de datos y sus procesos asociados, en el que se extraen los datos de las fuentes, se transforman y se adaptan antes de ser cargados en el almacén de datos.",
+      "Durante la fase de diseño de un almacén de datos, es la base de datos no permanente usada para ensayar, demostrar y estudiar el rendimiento de los diseños propuestos.",
+      "Es el área del almacén (conceptual o físicamente separada en otra base de datos) donde se cachean las consultas preparadas, cuando éstas no pueden ejecutarse en tiempo real.",
+      "Es una copia idéntica de las bases de datos originales, cuando en ellas existe mucha carga y no es posible bloquearlas para asegurar la integridad referencial al copiar los datos."
+     ],
+     "a": 0,
+     "id": "o:2013-L:III:50"
+    }
+   ]
+  }
+ ],
+ "reserva": [
+  {
+   "n": 1,
+   "q": "¿En qué proceso de Métrica Versión 3 se lleva a cabo la elaboración de la documentación de usuario, tanto de usuario final como de explotación?",
+   "o": [
+    "Análisis del sistema de información (ASI).",
+    "Diseño del sistema de información (DSI).",
+    "Construcción del sistema de información (CSI).",
+    "Implantación y aceptación del sistema (IAS)."
+   ],
+   "a": 2,
+   "id": "o:2013-L:R-III:1"
+  },
+  {
+   "n": 2,
+   "q": "Indique cuál de las siguientes extensiones se corresponde con el estándar de documentos abiertos para aplicaciones ofimáticas (OpenDocument) para documentos de texto (cuyo tipo MIME es application/vnd.oasis.opendocument.text):",
+   "o": [
+    ".ods",
+    ".doc",
+    ".txt",
+    ".odt"
+   ],
+   "a": 3,
+   "id": "o:2013-L:R-III:2"
+  },
+  {
+   "n": 3,
+   "q": "Las Pruebas de caja blanca NO dan cobertura de:",
+   "o": [
+    "Segmentos y ramas.",
+    "Condición / decisión.",
+    "Bucles.",
+    "Texto."
+   ],
+   "a": 3,
+   "id": "o:2013-L:R-III:3"
+  }
+ ]
+}

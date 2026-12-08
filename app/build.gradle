@@ -1,0 +1,38 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'es.adrian.gsitests'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'es.adrian.gsitests'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    // Firma fija: así las versiones nuevas se instalan encima sin perder nada.
+    signingConfigs {
+        release {
+            storeFile file('gsitests.keystore')
+            storePassword 'gsitests2026'
+            keyAlias 'gsitests'
+            keyPassword 'gsitests2026'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

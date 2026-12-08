@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1F3A5F">
+<title>GSI · Tests</title>
+<style>
+:root{
+  --bg:#F3F5F8; --card:#FFFFFF; --ink:#1C2128; --muted:#5D6672; --line:#D6DDE5; --soft:#EDF1F5;
+  --navy:#1F3A5F; --accent:#2B7A87; --accent-ink:#FFFFFF;
+  --ok:#2E8447; --okbg:#EAF6EE; --ko:#C0432C; --kobg:#FCEFEB; --bl:#8C6A00; --blbg:#FFF6DB; --sel:#DDE9F5; --selb:#2F6EA8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#11151B; --card:#1A2028; --ink:#E5E9EF; --muted:#98A3B1; --line:#2C3541; --soft:#212934;
+    --navy:#A9C6E2; --accent:#5DB4C2; --accent-ink:#0D1A1D;
+    --ok:#6FCB88; --okbg:#173022; --ko:#F08B75; --kobg:#3A1E18; --bl:#E6C35C; --blbg:#332B12; --sel:#233448; --selb:#79A9D9;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px 64px}
+h1{font-size:1.4rem;margin:0;color:var(--navy);letter-spacing:-.01em}
+h2{font-size:1.05rem;margin:26px 0 10px;color:var(--navy)}
+h3.bl{font-size:.95rem;margin:18px 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.sub{color:var(--muted);font-size:.92rem;margin:2px 0 0;font-weight:400}
+.hidden{display:none!important}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card + .card{margin-top:14px}
+.btn{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px;border-radius:9px;cursor:pointer}
+.btn:hover{background:var(--soft)}
+.btn.primary{background:var(--navy);border-color:var(--navy);color:var(--card)}
+.btn.primary:hover{filter:brightness(1.08);background:var(--navy)}
+.btn.sm{padding:5px 10px;font-size:.85rem;border-radius:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.btn:focus-visible,.opt:focus-visible,.tcard:focus-visible,.navq:focus-visible{outline:2px solid var(--selb);outline-offset:2px}
+select,input.num{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+input.num{width:90px}
+
+/* barra superior */
+.topbar{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 0 10px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;flex-wrap:wrap}
+.seg button{font:inherit;border:0;background:var(--card);color:var(--muted);padding:7px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--navy);color:var(--card)}
+.seg.gt button{font-weight:600;font-size:.92rem}
+.cloud{display:inline-flex;align-items:center;gap:7px;padding:7px 12px}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;background:var(--line)}
+.dot.ok{background:var(--ok)} .dot.warn{background:var(--bl)} .dot.err{background:var(--ko)}
+
+/* menú */
+.settings{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:14px}
+label.chk{display:flex;gap:7px;align-items:center;color:var(--muted);font-size:.93rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.grid.small{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+.tcard{text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.tcard:hover:not(:disabled){border-color:var(--selb);background:var(--soft)}
+.tcard:disabled{opacity:.5;cursor:default}
+.tcard .k{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);font-weight:700}
+.tcard .n{font-weight:650}
+.tcard .m{font-size:.82rem;color:var(--muted)}
+.tcard .last{font-size:.8rem;color:var(--muted);margin-top:4px}
+.tcard .last b{color:var(--ink)}
+.note{color:var(--muted);font-size:.82rem;margin-top:10px}
+.prog{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 10px}
+.prog .box b{color:var(--navy)}
+.prog .box.ko b{color:var(--ko)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+details summary{cursor:pointer;color:var(--muted);font-size:.9rem;margin-top:8px}
+.resume{border-color:var(--selb);background:var(--sel);margin-top:14px}
+.tema{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;margin-bottom:10px}
+.tema .tt{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.tema .id{font-weight:700;color:var(--accent);margin-right:6px}
+.tema .ti{font-weight:600}
+.tema .st{font-size:.8rem;color:var(--muted);white-space:nowrap}
+.tema .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tema .acts .btn small{color:var(--muted);font-size:.75rem;margin-left:4px}
+.tema.empty .ti{color:var(--muted)}
+details.blq{margin-bottom:10px}
+details.blq > summary{font-size:1rem;color:var(--navy);font-weight:650;padding:8px 0;list-style-position:inside}
+.pill{display:inline-block;font-size:.75rem;border-radius:999px;padding:1px 8px;margin-right:6px;background:var(--soft);color:var(--muted)}
+.pill.ko{background:var(--kobg);color:var(--ko)} .pill.bl{background:var(--blbg);color:var(--bl)} .pill.ok{background:var(--okbg);color:var(--ok)}
+.temas-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 14px;margin:6px 0 4px}
+.temas-pick label{display:flex;gap:7px;align-items:flex-start;font-size:.88rem;color:var(--ink)}
+.temas-pick label.off{color:var(--muted)}
+.form-row{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:12px}
+.form-row .f{display:flex;flex-direction:column;gap:4px}
+.form-row .f > span{font-size:.82rem;color:var(--muted)}
+
+/* marcador */
+.score{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 8px;text-align:center}
+.box b{display:block;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.box span{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+.box.ok b{color:var(--ok)} .box.ko b{color:var(--ko)} .box.bl b{color:var(--bl)} .box.net b,.box.nota b{color:var(--accent)}
+.box.warn b{color:var(--ko)}
+
+/* pregunta */
+.meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin-bottom:8px}
+.tag{background:var(--soft);border-radius:999px;padding:2px 10px}
+.tag.res{background:var(--blbg);color:var(--bl)}
+.q{font-weight:600;font-size:1.04rem;margin:2px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;font:inherit;line-height:1.45;color:var(--ink);
+  background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 12px;cursor:pointer}
+.opt:hover:not(:disabled){background:var(--soft)}
+.opt .L{font-weight:700;color:var(--accent);min-width:1.4em}
+.opt.sel{border-color:var(--selb);background:var(--sel)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--ko);background:var(--kobg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:14px;border-radius:10px;padding:12px 14px;border-left:4px solid}
+.fb.ok{background:var(--okbg);border-color:var(--ok)} .fb.ko{background:var(--kobg);border-color:var(--ko)} .fb.bl{background:var(--blbg);border-color:var(--bl)} .fb.an{background:var(--soft);border-color:var(--muted)}
+.fb h3{margin:0 0 4px;font-size:1rem} .fb p{margin:4px 0 0}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.nav .r{display:flex;gap:8px;flex-wrap:wrap}
+.bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:var(--accent)}
+.navgrid{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
+.navq{font:inherit;font-size:.78rem;width:34px;height:30px;border-radius:7px;border:1px solid var(--line);background:var(--card);color:var(--muted);cursor:pointer;font-variant-numeric:tabular-nums}
+.navq.cur{border-color:var(--selb);color:var(--ink);font-weight:700}
+.navq.ans{background:var(--sel);color:var(--ink)}
+.navq.ok{background:var(--okbg);color:var(--ok);border-color:var(--ok)}
+.navq.ko{background:var(--kobg);color:var(--ko);border-color:var(--ko)}
+.navq.bl{background:var(--blbg);color:var(--bl);border-color:var(--bl)}
+.navq.res{border-style:dashed}
+.hint{color:var(--muted);font-size:.8rem;margin-top:10px}
+.mark{font:inherit;border:0;background:none;color:var(--muted);cursor:pointer;padding:0 4px;font-size:.85rem}
+.mark[aria-pressed="true"]{color:var(--bl);font-weight:700}
+
+/* resultado */
+.big{font-size:2.3rem;font-weight:800;color:var(--accent);margin:0;font-variant-numeric:tabular-nums}
+.verd{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.85rem;font-weight:600;margin-left:8px;vertical-align:middle}
+.verd.ok{background:var(--okbg);color:var(--ok)} .verd.ko{background:var(--kobg);color:var(--ko)}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.9rem}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.review .item{border-top:1px solid var(--line);padding:12px 0}
+.review .qq{display:block;font-weight:600;margin:4px 0}
+.review .yo{color:var(--ko)}
+.review .ex{color:var(--muted);font-size:.92rem}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+
+/* copia */
+.field{display:block;margin:12px 0 4px;font-size:.88rem;color:var(--muted)}
+input.txt{font:inherit;width:100%;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.status{margin:6px 0 2px;font-size:.93rem}
+.status.err{color:var(--ko)} .status.ok{color:var(--ok)} .status.warn{color:var(--bl)}
+ol.steps{padding-left:20px;margin:8px 0;font-size:.9rem;color:var(--muted)} ol.steps li{margin:5px 0} ol.steps b{color:var(--ink)}
+code{background:var(--soft);border-radius:5px;padding:1px 5px;font-size:.85em}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--navy);color:var(--card);padding:10px 16px;border-radius:10px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90%;z-index:20;font-size:.93rem}
+.toast.on{opacity:1}
+@media (max-width:620px){ .score{grid-template-columns:repeat(3,1fr)} .big{font-size:1.9rem} .prog{grid-template-columns:repeat(2,1fr)} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="seg gt" role="group" aria-label="Sección" id="gTabs"></div>
+    <button class="btn cloud" id="bCloud" type="button"><span class="dot" id="cloudDot"></span><span id="cloudTxt">Copia</span></button>
+  </div>
+
+  <header>
+    <h1 id="hTitle">Tests GSI</h1>
+    <p class="sub">Gestión de Sistemas e Informática del Estado · 4 opciones · acierto +1 · fallo −1/3 · en blanco 0</p>
+  </header>
+
+  <!-- MENÚ -->
+  <section id="menu">
+    <div class="card resume hidden" id="resume">
+      <p id="resTxt" style="margin:0 0 10px"></p>
+      <div class="row">
+        <button class="btn primary" id="bResume" type="button">Continuar</button>
+        <button class="btn" id="bDiscard" type="button">Descartar</button>
+      </div>
+    </div>
+
+    <div class="settings">
+      <div>
+        <div class="sub" style="margin-bottom:4px">Corrección</div>
+        <div class="seg" role="group" aria-label="Modo de corrección">
+          <button type="button" id="mInst" aria-pressed="true">Al momento</button>
+          <button type="button" id="mFin" aria-pressed="false">Al final (simulacro)</button>
+        </div>
+      </div>
+      <label class="chk"><input type="checkbox" id="fShuffle"> Preguntas en orden aleatorio</label>
+    </div>
+    <p class="note" id="modeNote"></p>
+
+    <h2>Tu progreso</h2>
+    <div class="card">
+      <div class="prog">
+        <div class="box"><b id="pSeen">0</b><span>Preguntas vistas</span></div>
+        <div class="box"><b id="pAcc">–</b><span>Acierto</span></div>
+        <div class="box ko"><b id="pPend">0</b><span>Falladas por repasar</span></div>
+        <div class="box"><b id="pTests">0</b><span>Tests hechos</span></div>
+      </div>
+      <div class="row">
+        <button class="btn primary" id="bFallos" type="button">Test de mis falladas</button>
+      </div>
+      <p class="note">Una pregunta fallada o en blanco sale de la lista cuando la aciertas <b>dos veces seguidas</b>. Cuentan todas las respuestas de todos los tests, también las de los oficiales.</p>
+      <details><summary>Detalle por tema</summary><div class="tablewrap"><table id="pTable"></table></div></details>
+    </div>
+
+    <!-- pestaña TEMAS -->
+    <div id="vTemas" class="tabv">
+      <h2>Tests por tema <span class="sub">(30 preguntas · A, B y C no se repiten entre sí)</span></h2>
+      <div id="lTemas"></div>
+    </div>
+
+    <!-- pestaña GRUPOS -->
+    <div id="vGrupos" class="tabv">
+      <h2>Grupos de temas afines <span class="sub">(40 preguntas · los tests 1 y 2 no se repiten entre sí)</span></h2>
+      <div id="lGrupos"></div>
+      <h2>Áreas transversales <span class="sub">(40 preguntas · materia que se pregunta desde varios bloques)</span></h2>
+      <div class="grid" id="lTrans"></div>
+    </div>
+
+    <!-- pestaña BLOQUES -->
+    <div id="vBloques" class="tabv">
+      <h2>Tests por bloque <span class="sub">(50 preguntas repartidas entre los temas del bloque)</span></h2>
+      <div id="lBloques"></div>
+    </div>
+
+    <!-- pestaña EXÁMENES -->
+    <div id="vExamen" class="tabv">
+      <h2>Simulacros <span class="sub">(100 preguntas + 5 de reserva · 90 minutos · reparto del examen real)</span></h2>
+      <p class="note" id="simNote" style="margin-top:0"></p>
+      <div class="grid small" id="lSim"></div>
+      <h2>Exámenes oficiales <span class="sub">(tal como salieron, con la plantilla oficial)</span></h2>
+      <div class="grid" id="lOfi"></div>
+      <p class="note">Las preguntas anuladas no puntúan y las sustituyen las de reserva, en orden, como en el examen. Las plantillas de 2019 a 2025 son las provisionales.</p>
+    </div>
+
+    <!-- pestaña A TU MEDIDA -->
+    <div id="vMedida" class="tabv">
+      <h2>Test de falladas</h2>
+      <div class="card">
+        <div class="form-row" style="margin-top:0">
+          <div class="f"><span>De qué parte</span><select id="fFallosAmb"></select></div>
+          <div class="f"><span>Número de preguntas</span><select id="fFallosN"><option value="0">Todas</option><option>20</option><option>30</option><option>50</option></select></div>
+          <button class="btn primary" id="bFallos2" type="button">Empezar</button>
+        </div>
+        <p class="note" id="fallosNote"></p>
+      </div>
+
+      <h2>Test personalizado</h2>
+      <div class="card">
+        <div class="row"><button class="btn sm" id="pAll" type="button">Marcar todos</button><button class="btn sm" id="pNone" type="button">Quitar todos</button></div>
+        <div id="pTemas"></div>
+        <label class="chk" style="margin-top:10px"><input type="checkbox" id="pOfi"> Incluir preguntas de los exámenes oficiales</label>
+        <div class="form-row">
+          <div class="f"><span>Número de preguntas</span><input class="num" id="pN" type="number" min="5" max="200" value="30"></div>
+          <div class="f"><span>Penalización por fallo</span>
+            <select id="pPen"><option value="3">−1/3 (libre)</option><option value="4">−1/4</option><option value="0">Sin penalización</option></select></div>
+          <div class="f"><span>Qué preguntas</span>
+            <select id="pSel"><option value="all">Cualquiera</option><option value="new">Solo las que no he visto</option><option value="weak">Primero las falladas y las no vistas</option></select></div>
+        </div>
+        <label class="chk" style="margin-top:12px"><input type="checkbox" id="pTime"> Con tiempo (ritmo de examen: 90 minutos por cada 105 preguntas)</label>
+        <div class="row" style="margin-top:14px"><button class="btn primary" id="bCustom" type="button">Generar test</button></div>
+        <p class="note" id="pInfo"></p>
+      </div>
+
+      <h2>Marcadas para repasar</h2>
+      <div class="card">
+        <div class="row"><button class="btn primary" id="bMarked" type="button">Test de marcadas</button></div>
+        <p class="note">Durante un test puedes marcar cualquier pregunta con la estrella (☆) para volver a ella aquí.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEST -->
+  <section id="quiz" class="hidden">
+    <div class="score" aria-live="polite">
+      <div class="box ok"><b id="sOk">0</b><span>Aciertos</span></div>
+      <div class="box ko"><b id="sKo">0</b><span>Fallos</span></div>
+      <div class="box bl"><b id="sBl">0</b><span>En blanco</span></div>
+      <div class="box net"><b id="sNet">0,00</b><span>Netos</span></div>
+      <div class="box nota"><b id="sNota">0,00</b><span id="sNotaL">Nota /10</span></div>
+      <div class="box" id="sTimeBox"><b id="sTime">0:00</b><span id="sTimeL">Tiempo</span></div>
+    </div>
+    <div class="card">
+      <div class="meta"><span id="qPos"></span><span><button class="mark" id="bMark" type="button" aria-pressed="false" title="Marcar para repasar">☆</button><span class="tag" id="qTema"></span></span></div>
+      <div class="q" id="qText"></div>
+      <div class="opts" id="qOpts"></div>
+      <div id="qFb"></div>
+      <div class="nav">
+        <div class="r">
+          <button class="btn" id="bPrev" type="button">← Anterior</button>
+          <button class="btn" id="bBlank" type="button">Dejar en blanco</button>
+        </div>
+        <div class="r">
+          <button class="btn" id="bPause" type="button">Pausar</button>
+          <button class="btn" id="bEnd" type="button">Terminar</button>
+          <button class="btn primary" id="bNext" type="button">Siguiente →</button>
+        </div>
+      </div>
+      <div class="bar"><i id="bar"></i></div>
+      <div class="navgrid" id="navgrid" aria-label="Ir a la pregunta"></div>
+      <p class="hint">"Pausar" guarda el test tal cual y lo puedes continuar luego desde el menú.</p>
+    </div>
+  </section>
+
+  <!-- RESULTADO -->
+  <section id="result" class="hidden">
+    <div class="card">
+      <p class="big"><span id="rNota"></span><span class="verd" id="rVerd"></span></p>
+      <p id="rText"></p>
+      <div class="tablewrap"><table id="rTable"></table></div>
+      <div class="filters">
+        <button class="btn primary" id="bRetry" type="button">Repetir fallos y blancos</button>
+        <button class="btn" id="bAgain" type="button">Repetir el test</button>
+        <button class="btn" id="bNew" type="button">Nuevo aleatorio</button>
+        <button class="btn" id="bMenu" type="button">Volver al menú</button>
+      </div>
+      <div class="review" id="rReview"></div>
+    </div>
+  </section>
+
+  <!-- COPIA DE SEGURIDAD -->
+  <section id="backup" class="hidden">
+    <div class="card">
+      <h2 style="margin-top:0">Copia automática en Google Drive</h2>
+      <p class="status" id="syncStatus"></p>
+      <label class="field" for="cfgUrl">URL de tu script de Google (acaba en <code>/exec</code>)</label>
+      <input class="txt" id="cfgUrl" type="url" inputmode="url" autocomplete="off" placeholder="https://script.google.com/macros/s/…/exec">
+      <label class="field" for="cfgKey">Clave (la misma que pone en el script)</label>
+      <input class="txt" id="cfgKey" type="text" autocomplete="off" spellcheck="false">
+      <label class="chk" style="margin-top:12px"><input type="checkbox" id="cfgAuto"> Subir sola la copia al terminar cada test y al abrir la app</label>
+      <div class="row" style="margin-top:14px">
+        <button class="btn primary" id="bSync" type="button">Guardar y sincronizar ahora</button>
+      </div>
+      <p class="note">Sincronizar une lo que hay en el móvil con lo que hay en Drive (no borra nada de ningún lado). Si cambias de móvil o reinstalas, pega la URL y la clave y pulsa sincronizar: recuperas todo.</p>
+      <details><summary>Cómo se activa (5 minutos, una sola vez)</summary>
+        <ol class="steps">
+          <li>Entra en <b>script.google.com</b> con tu cuenta de Google y pulsa <b>Nuevo proyecto</b>.</li>
+          <li>Borra lo que haya y pega el contenido de <code>Code.gs</code> (está en el repositorio <b>gsi-a2-tests</b>). Guarda.</li>
+          <li><b>Implementar → Nueva implementación</b>. Tipo: <b>Aplicación web</b>. Ejecutar como: <b>Yo</b>. Quién tiene acceso: <b>Cualquier usuario</b>.</li>
+          <li>Autoriza el acceso a Drive (si sale "Google no ha verificado esta aplicación": <b>Configuración avanzada → Ir a …</b>; el script es tuyo).</li>
+          <li>Copia la <b>URL de la aplicación web</b>, pégala arriba y pulsa sincronizar.</li>
+        </ol>
+        <p class="note">Las copias quedan en tu Drive, en la carpeta <b>Oposiciones GSI - copias</b>: un archivo principal y una copia por día (se guardan las 30 últimas).</p>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Copia manual en archivo</h2>
+      <p class="note" style="margin-top:0">Guarda un archivo con todo tu historial. En Android puedes elegir <b>Drive</b> como destino en la ventana de guardar. Importar un archivo lo une con lo que ya tienes.</p>
+      <div class="row">
+        <button class="btn" id="bExport" type="button">Exportar archivo</button>
+        <button class="btn" id="bImport" type="button">Importar archivo</button>
+        <input type="file" id="fImport" accept=".json,application/json,text/plain" class="hidden">
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Últimos tests</h2>
+      <div class="tablewrap"><table id="histTable"></table></div>
+    </div>
+
+    <p class="note" id="verTxt"></p>
+    <div class="filters" style="margin-top:14px"><button class="btn" id="bBack" type="button">← Volver al menú</button></div>
+  </section>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/*__DATA__*/
+</script>
+<script>
+"use strict";
+const DEFAULT_KEY = DATA.backupKey;
+const DEFAULT_URL = "";
+const CFG = DATA.cfg, Q = DATA.Q, BANK = DATA.bancos;
+const TEMA = {}; CFG.temas.forEach(t => TEMA[t.id] = t);
+const TEMAS_BLQ = {}; CFG.bloques.forEach(b => TEMAS_BLQ[b.id] = CFG.temas.filter(t => t.bloque===b.id).map(t => t.id));
+const OFI = DATA.oficiales;
+const $ = id => document.getElementById(id);
+const fmt = n => n.toFixed(2).replace(".", ",");
+const L = "abcd";
+function shuffle(a, rnd){ rnd = rnd || Math.random; for(let i=a.length-1;i>0;i--){ const j=Math.floor(rnd()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function esc(s){ const d=document.createElement("div"); d.textContent=s==null?"":String(s); return d.innerHTML; }
+let toastT=null;
+function toast(msg){ const t=$("toast"); t.textContent=msg; t.classList.add("on"); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove("on"),3200); }
+function fdate(ts){ const d=new Date(ts); return d.toLocaleDateString("es-ES",{day:"2-digit",month:"2-digit",year:"2-digit"})+" "+d.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"}); }
+// Aleatorio con semilla: los tests numerados salen siempre iguales
+function hashStr(s){ let h=1779033703^s.length; for(let i=0;i<s.length;i++){ h=Math.imul(h^s.charCodeAt(i),3432918353); h=h<<13|h>>>19; } return h>>>0; }
+function seeded(seed){ let a=hashStr(seed); return function(){ a|=0; a=a+0x6D2B79F5|0; let t=Math.imul(a^a>>>15,1|a); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
+
+// ================= ALMACENAMIENTO =================
+const NATIVE = window.AndroidApp || null;
+const K_DB = "gsi-db", K_CUR = "gsi-cur";
+function rawGet(k){
+  let v = null;
+  if(NATIVE){ try{ v = NATIVE.load(k); }catch(e){} }
+  if(!v){ try{ v = localStorage.getItem(k); }catch(e){} }
+  if(!v) return null;
+  try{ return JSON.parse(v); }catch(e){ return null; }
+}
+function rawSet(k,obj){
+  const s = JSON.stringify(obj);
+  try{ localStorage.setItem(k,s); }catch(e){}
+  if(NATIVE){ try{ NATIVE.save(k,s); }catch(e){} }
+}
+function rawDel(k){
+  try{ localStorage.removeItem(k); }catch(e){}
+  if(NATIVE){ try{ NATIVE.save(k,""); }catch(e){} }
+}
+const TABS = [["temas","Temas"],["grupos","Grupos"],["bloques","Bloques"],["examen","Exámenes"],["medida","A tu medida"]];
+let DB = rawGet(K_DB);
+if(!DB || !Array.isArray(DB.hist)) DB = { v:1, hist:[] };
+DB.dev   = DB.dev || ("d" + Math.random().toString(36).slice(2,8));
+DB.modo  = DB.modo === "fin" ? "fin" : "inst";
+DB.tab   = TABS.some(t => t[0]===DB.tab) ? DB.tab : "temas";
+DB.marks = DB.marks && typeof DB.marks==="object" ? DB.marks : {};
+DB.cfg   = Object.assign({ url:DEFAULT_URL, key:DEFAULT_KEY, auto:true }, DB.cfg || {});
+if(!DB.cfg.key) DB.cfg.key = DEFAULT_KEY;
+DB.sync  = Object.assign({ last:0, pending:false, err:"" }, DB.sync || {});
+function saveDB(){ rawSet(K_DB, DB); }
+saveDB();
+
+function mergeHist(a, b){
+  const m = new Map();
+  (a||[]).forEach(h => { if(h && h.u) m.set(h.u, h); });
+  (b||[]).forEach(h => { if(h && h.u && !m.has(h.u)) m.set(h.u, h); });
+  return [...m.values()].sort((x,y) => x.ts - y.ts);
+}
+
+// ================= ESTADÍSTICAS =================
+// códigos guardados: 1 acierto · 2 fallo · 0 en blanco
+let QS_CACHE = null;
+function qStats(){
+  if(QS_CACHE) return QS_CACHE;
+  const m = {};
+  DB.hist.slice().sort((a,b)=>a.ts-b.ts).forEach(h => {
+    (h.a||[]).forEach(([qi,c]) => {
+      if(!Q[qi]) return;
+      const s = m[qi] || (m[qi] = { ok:0, ko:0, bl:0, seq:[] });
+      if(c===1) s.ok++; else if(c===2) s.ko++; else s.bl++;
+      s.seq.push(c);
+    });
+  });
+  // pendiente: alguna vez fallada o en blanco, y sin dos aciertos seguidos desde el último fallo
+  Object.values(m).forEach(s => {
+    let streak=0; for(let i=s.seq.length-1;i>=0 && s.seq[i]===1;i--) streak++;
+    s.pend = (s.ko+s.bl)>0 && streak<2;
+  });
+  return (QS_CACHE = m);
+}
+function invalidate(){ QS_CACHE = null; }
+function lastRes(id){
+  let last=null, best=null, n=0;
+  for(const h of DB.hist){
+    if(h.id!==id) continue;
+    n++; if(!last || h.ts>last.ts) last=h; if(best===null || h.nota>best) best=h.nota;
+  }
+  return n ? { nota:last.nota, best, n } : null;
+}
+function lastTxt(id, short){
+  const r = lastRes(id);
+  if(!r) return short ? "–" : "Sin hacer";
+  if(short) return fmt(r.nota);
+  return "Último: <b>"+fmt(r.nota)+"</b> · mejor: <b>"+fmt(r.best)+"</b> · "+r.n+(r.n===1?" vez":" veces");
+}
+const temaOf = qid => Q[qid] ? Q[qid].t : null;
+const bankOf = t => BANK[t] || [];
+const bankSize = ts => ts.reduce((s,t)=>s+bankOf(t).length,0);
+
+// ================= GENERACIÓN DE TESTS =================
+// Reparte n preguntas entre varios temas en proporción a su banco, sin repetir las de "ex"
+function pick(temas, n, rnd, ex, pool){
+  ex = ex || new Set();
+  const avail = {};
+  temas.forEach(t => { avail[t] = shuffle((pool ? pool(t) : bankOf(t)).filter(q => !ex.has(q)), rnd); });
+  const tot = temas.reduce((s,t)=>s+avail[t].length,0);
+  n = Math.min(n, tot);
+  if(!n) return [];
+  const want = {}; let given = 0;
+  const rem = [];
+  temas.forEach(t => { const x = avail[t].length/tot*n; want[t]=Math.floor(x); given+=want[t]; rem.push([x-want[t], rnd(), t]); });
+  rem.sort((a,b)=> b[0]-a[0] || b[1]-a[1]);
+  for(let i=0; given<n && i<rem.length*3; i++){ const t=rem[i%rem.length][2]; if(want[t]<avail[t].length){ want[t]++; given++; } }
+  // intercala los temas para que no salgan en bloque
+  const out=[];
+  temas.forEach(t => avail[t].slice(0,want[t]).forEach((q,i)=>out.push([ (i+rnd())/want[t], q ])));
+  out.sort((a,b)=>a[0]-b[0]);
+  return out.map(x=>x[1]);
+}
+function temaTests(t){
+  const b = bankOf(t), n = CFG.tamanos.tema, out=[];
+  for(let i=0; (i+1)*n<=b.length && i<3; i++) out.push({ id:"T:"+t+":"+L[i].toUpperCase(), nombre:"Tema "+t+" · Test "+L[i].toUpperCase(), ids:b.slice(i*n,(i+1)*n) });
+  return out;
+}
+function seqTests(prefix, nombre, temas, n, count){
+  // tests numerados disjuntos mientras el banco dé de sí
+  const out=[], used=new Set(), tot=bankSize(temas);
+  for(let k=1;k<=count;k++){
+    const rnd = seeded(prefix+":"+k);
+    if(used.size + n > tot) used.clear();
+    const ids = pick(temas, n, rnd, used);
+    if(ids.length < n) break;
+    ids.forEach(q=>used.add(q));
+    out.push({ id:prefix+":"+k, nombre:nombre+" · Test "+k, ids });
+  }
+  return out;
+}
+function bloqueTest(b, k){
+  const n=CFG.tamanos.bloque, temas=TEMAS_BLQ[b];
+  if(bankSize(temas) < n) return null;
+  return { id:"B:"+b+":"+k, nombre:"Bloque "+b+" · Test "+k, ids: pick(temas, n, seeded("B:"+b+":"+k)) };
+}
+function simulacro(k){
+  const R = CFG.simulacro.reparto, rnd = seeded("S:"+k), ids=[], used=new Set();
+  for(const b of Object.keys(R)){
+    const p = pick(TEMAS_BLQ[b], R[b], rnd, used);
+    if(p.length < R[b]) return null;
+    p.forEach(q=>{ ids.push(q); used.add(q); });
+  }
+  const all = CFG.bloques.map(b=>b.id).flatMap(b=>TEMAS_BLQ[b]);
+  const res = pick(all, CFG.simulacro.reserva, rnd, used);
+  return { id:"S:"+k, nombre:"Simulacro "+k, ids: ids.concat(res), nres: res.length, pen: CFG.simulacro.penalizacion, limit: CFG.simulacro.minutos*60, exam:true };
+}
+function simReady(){ return Object.entries(CFG.simulacro.reparto).every(([b,n]) => bankSize(TEMAS_BLQ[b]) >= n); }
+
+// ================= MENÚ =================
+let MODE = DB.modo;
+let S = null;
+
+function renderTabs(){
+  const box = $("gTabs"); box.innerHTML = "";
+  TABS.forEach(([id,nm]) => {
+    const b = document.createElement("button"); b.type="button"; b.textContent=nm;
+    b.setAttribute("aria-pressed", id===DB.tab);
+    b.onclick = () => { DB.tab=id; saveDB(); if(!$("quiz").classList.contains("hidden") && S && !S.done) pauseQuiz(true); showView("menu"); };
+    box.appendChild(b);
+  });
+  const map = {temas:"vTemas",grupos:"vGrupos",bloques:"vBloques",examen:"vExamen",medida:"vMedida"};
+  document.querySelectorAll(".tabv").forEach(v => v.classList.toggle("hidden", v.id!==map[DB.tab]));
+}
+function card(k, n, m, last, onclick, disabled){
+  const b = document.createElement("button"); b.className="tcard"; b.type="button";
+  b.innerHTML = '<span class="k">'+esc(k)+'</span><span class="n">'+esc(n)+'</span>'+(m?'<span class="m">'+m+'</span>':"")+(last?'<span class="last">'+last+'</span>':"");
+  if(disabled) b.disabled = true; else b.onclick = onclick;
+  return b;
+}
+function temaProg(t, qs){
+  let seen=0, ok=0, ans=0, pend=0;
+  bankOf(t).forEach(q => { const s=qs[q]; if(!s) return; seen++; ok+=s.ok; ans+=s.ok+s.ko+s.bl; if(s.pend) pend++; });
+  return { seen, acc: ans? Math.round(ok/ans*100) : null, pend };
+}
+function renderTemas(){
+  const box=$("lTemas"); box.innerHTML=""; const qs=qStats();
+  CFG.bloques.forEach(b => {
+    const d=document.createElement("details"); d.className="blq"; d.open = (DB.openBlq||"I")===b.id;
+    const nb = bankSize(TEMAS_BLQ[b.id]);
+    d.innerHTML = "<summary>Bloque "+b.id+" · "+esc(b.nombre)+" <span class='sub'>("+nb+" preguntas)</span></summary>";
+    d.addEventListener("toggle", () => { if(d.open){ DB.openBlq=b.id; saveDB(); } });
+    TEMAS_BLQ[b.id].forEach(t => {
+      const T=TEMA[t], bk=bankOf(t), div=document.createElement("div");
+      div.className="tema"+(bk.length?"":" empty");
+      const p = temaProg(t, qs);
+      div.innerHTML = '<div class="tt"><div><span class="id">'+t+'</span><span class="ti">'+esc(T.titulo)+'</span></div>'+
+        '<span class="st">'+(bk.length ? p.seen+"/"+bk.length+" vistas"+(p.acc!==null?" · "+p.acc+" %":"")+(p.pend?" · "+p.pend+" por repasar":"") : "Banco en preparación")+'</span></div>';
+      if(bk.length){
+        const acts=document.createElement("div"); acts.className="acts";
+        temaTests(t).forEach(x => {
+          const btn=document.createElement("button"); btn.className="btn sm"; btn.type="button";
+          btn.innerHTML = esc(x.nombre.split("· ")[1])+"<small>"+lastTxt(x.id,true)+"</small>";
+          btn.onclick = () => startTest(x.id, x.nombre, x.ids.slice(), "tema");
+          acts.appendChild(btn);
+        });
+        const r=document.createElement("button"); r.className="btn sm"; r.type="button"; r.textContent="Aleatorio";
+        r.onclick = () => startRandom({ kind:"tema", temas:[t], n:CFG.tamanos.tema, nombre:"Tema "+t+" · aleatorio" });
+        acts.appendChild(r);
+        div.appendChild(acts);
+      }
+      d.appendChild(div);
+    });
+    box.appendChild(d);
+  });
+}
+function renderGrupos(){
+  const box=$("lGrupos"); box.innerHTML="";
+  CFG.bloques.forEach(b => {
+    const h=document.createElement("h3"); h.className="bl"; h.textContent="Bloque "+b.id; box.appendChild(h);
+    const g=document.createElement("div"); g.className="grid"; box.appendChild(g);
+    CFG.grupos.filter(x=>x.bloque===b.id).forEach(gr => groupCards(g, gr, "G", CFG.tamanos.grupo));
+  });
+  const tb=$("lTrans"); tb.innerHTML="";
+  CFG.transversales.forEach(gr => groupCards(tb, gr, "X", CFG.tamanos.transversal));
+}
+function groupCards(container, gr, pfx, n){
+  const tot = bankSize(gr.temas), con = gr.temas.filter(t=>bankOf(t).length).length;
+  const tests = seqTests(pfx+":"+gr.id, gr.nombre, gr.temas, n, CFG.tamanos.testsGrupo);
+  const temasTxt = gr.temas.join(", ")+" · "+con+"/"+gr.temas.length+" temas con preguntas";
+  if(!tests.length){
+    container.appendChild(card(gr.temas.join(" · "), gr.nombre, temasTxt, "Faltan preguntas ("+tot+" de "+n+")", null, true));
+    return;
+  }
+  tests.forEach(x => container.appendChild(card(gr.temas.join(" · "), x.nombre, temasTxt+" · "+n+" preguntas", lastTxt(x.id), () => startTest(x.id, x.nombre, x.ids.slice(), "grupo"))));
+  container.appendChild(card(gr.temas.join(" · "), gr.nombre+" · Aleatorio", "Otra combinación cada vez · "+n+" preguntas", "", () => startRandom({ kind:"grupo", temas:gr.temas, n, nombre:gr.nombre+" · aleatorio" })));
+}
+function renderBloques(){
+  const box=$("lBloques"); box.innerHTML="";
+  CFG.bloques.forEach(b => {
+    const h=document.createElement("h3"); h.className="bl"; const tot=bankSize(TEMAS_BLQ[b.id]);
+    h.textContent="Bloque "+b.id+" · "+b.nombre+" ("+tot+" preguntas)"; box.appendChild(h);
+    const g=document.createElement("div"); g.className="grid small"; box.appendChild(g);
+    if(tot < CFG.tamanos.bloque){ const p=document.createElement("p"); p.className="note"; p.style.marginTop="0"; p.textContent="Disponible cuando el bloque tenga al menos "+CFG.tamanos.bloque+" preguntas."; g.replaceWith(p); return; }
+    for(let k=1;k<=CFG.tamanos.testsBloque;k++){
+      const id="B:"+b.id+":"+k;
+      g.appendChild(card("Bloque "+b.id, "Test "+k, "", lastTxt(id,true)==="–"?"Sin hacer":"Nota: <b>"+lastTxt(id,true)+"</b>", () => { const x=bloqueTest(b.id,k); startTest(x.id,x.nombre,x.ids,"bloque"); }));
+    }
+    g.appendChild(card("Bloque "+b.id, "Aleatorio", "Otra combinación", "", () => startRandom({ kind:"bloque", temas:TEMAS_BLQ[b.id], n:CFG.tamanos.bloque, nombre:"Bloque "+b.id+" · aleatorio" })));
+  });
+}
+function renderExamen(){
+  const ls=$("lSim"); ls.innerHTML="";
+  const ready = simReady();
+  $("simNote").textContent = ready ? "Penalización −1/3. Las 5 de reserva aparecen al final y no puntúan." :
+    "Se activan cuando los cuatro bloques tengan preguntas suficientes para el reparto del examen ("+Object.entries(CFG.simulacro.reparto).map(([b,n])=>b+": "+bankSize(TEMAS_BLQ[b])+"/"+n).join(" · ")+").";
+  for(let k=1;k<=CFG.simulacro.numero;k++){
+    const id="S:"+k;
+    ls.appendChild(card("Simulacro", "Nº "+k, "", ready ? (lastTxt(id,true)==="–"?"Sin hacer":"Nota: <b>"+lastTxt(id,true)+"</b>") : "", () => startExam(simulacro(k)), !ready));
+  }
+  const lo=$("lOfi"); lo.innerHTML="";
+  OFI.forEach(e => {
+    lo.appendChild(card(e.nombre.replace("Convocatoria ",""), e.variante || "Examen completo",
+      e.ids.length+" preguntas + "+e.reserva.length+" de reserva · fallo −1/"+Math.round(1/e.pen),
+      lastTxt("O:"+e.id), () => startExam({ id:"O:"+e.id, nombre:e.nombre+(e.variante?" · "+e.variante:""), ids:e.ids.concat(e.reserva), nres:e.reserva.length, pen:e.pen, limit:e.minutos*60, exam:true, official:true })));
+  });
+}
+function renderMedida(){
+  const qs=qStats();
+  // falladas: ámbito
+  const sel=$("fFallosAmb"), prev=sel.value; sel.innerHTML="";
+  const pendAll = Object.keys(qs).filter(q=>qs[q].pend);
+  const optAdd = (v,txt) => { const o=document.createElement("option"); o.value=v; o.textContent=txt; sel.appendChild(o); };
+  optAdd("all", "Todo ("+pendAll.length+")");
+  CFG.bloques.forEach(b => { const n=pendAll.filter(q=>TEMA[temaOf(q)] && TEMA[temaOf(q)].bloque===b.id).length; if(n) optAdd("B:"+b.id, "Bloque "+b.id+" ("+n+")"); });
+  CFG.temas.forEach(t => { const n=pendAll.filter(q=>temaOf(q)===t.id).length; if(n) optAdd("T:"+t.id, "Tema "+t.id+" ("+n+")"); });
+  const no = pendAll.filter(q=>!temaOf(q)).length; if(no) optAdd("O", "De exámenes oficiales ("+no+")");
+  if([...sel.options].some(o=>o.value===prev)) sel.value=prev;
+  $("bFallos2").disabled = pendAll.length===0;
+  $("fallosNote").textContent = pendAll.length ? "Se mezclan en orden aleatorio. Las que aciertes dos veces seguidas dejan de salir." : "No tienes preguntas falladas pendientes.";
+  // personalizado
+  const box=$("pTemas"); if(!box.dataset.built){ buildPick(); box.dataset.built="1"; }
+  updPickInfo();
+  const nm = Object.keys(DB.marks).filter(q=>Q[q]).length;
+  $("bMarked").disabled = nm===0; $("bMarked").textContent = "Test de marcadas ("+nm+")";
+}
+function buildPick(){
+  const box=$("pTemas"); box.innerHTML="";
+  const chosen = new Set(DB.pick || CFG.temas.filter(t=>bankOf(t.id).length).map(t=>t.id));
+  CFG.bloques.forEach(b => {
+    const d=document.createElement("details"); d.className="blq";
+    d.innerHTML='<summary><label class="chk" style="color:inherit;display:inline-flex" onclick="event.stopPropagation()"><input type="checkbox" data-blq="'+b.id+'"> Bloque '+b.id+' · '+esc(b.nombre)+'</label> <span class="sub" data-cnt="'+b.id+'"></span></summary>';
+    box.appendChild(d);
+    const g=document.createElement("div"); g.className="temas-pick";
+    TEMAS_BLQ[b.id].forEach(t => {
+      const n=bankOf(t).length, l=document.createElement("label"); if(!n) l.className="off";
+      l.innerHTML='<input type="checkbox" data-tema="'+t+'"'+(n?"":" disabled")+(n&&chosen.has(t)?" checked":"")+'> <span>'+t+' · '+esc(TEMA[t].titulo.split(".")[0])+' <span class="sub">('+n+')</span></span>';
+      g.appendChild(l);
+    });
+    d.appendChild(g);
+  });
+  box.querySelectorAll("input[data-blq]").forEach(c => c.onchange = () => {
+    box.querySelectorAll("input[data-tema]").forEach(x => { if(!x.disabled && TEMA[x.dataset.tema].bloque===c.dataset.blq) x.checked=c.checked; });
+    savePick();
+  });
+  box.querySelectorAll("input[data-tema]").forEach(c => c.onchange = savePick);
+  syncBlqChecks();
+}
+function syncBlqChecks(){
+  $("pTemas").querySelectorAll("input[data-blq]").forEach(c => {
+    const xs=[...$("pTemas").querySelectorAll("input[data-tema]")].filter(x=>!x.disabled && TEMA[x.dataset.tema].bloque===c.dataset.blq);
+    c.checked = xs.length>0 && xs.every(x=>x.checked); c.disabled = xs.length===0;
+    const cnt=$("pTemas").querySelector('[data-cnt="'+c.dataset.blq+'"]');
+    if(cnt) cnt.textContent = "("+xs.filter(x=>x.checked).length+" de "+xs.length+" temas con preguntas)";
+  });
+}
+function pickedTemas(){ return [...$("pTemas").querySelectorAll("input[data-tema]:checked")].map(x=>x.dataset.tema); }
+function savePick(){ DB.pick = pickedTemas(); saveDB(); syncBlqChecks(); updPickInfo(); }
+function updPickInfo(){
+  const ts=pickedTemas(), n=bankSize(ts), ofi=$("pOfi").checked ? Object.keys(Q).filter(q=>!temaOf(q)).length : 0;
+  $("pInfo").textContent = ts.length+" temas elegidos · "+n+" preguntas disponibles"+(ofi?" + "+ofi+" de exámenes oficiales":"")+". Las preguntas se reparten entre los temas en proporción a su banco.";
+}
+$("pAll").onclick = () => { $("pTemas").querySelectorAll("input[data-tema]").forEach(x=>{ if(!x.disabled) x.checked=true; }); savePick(); };
+$("pNone").onclick = () => { $("pTemas").querySelectorAll("input[data-tema]").forEach(x=>x.checked=false); savePick(); };
+$("pOfi").onchange = updPickInfo;
+
+function renderMenu(){
+  renderTabs();
+  $("hTitle").textContent = "Tests GSI · "+TABS.find(t=>t[0]===DB.tab)[1];
+  setMode(MODE);
+  renderProgress();
+  renderResume();
+  ({temas:renderTemas, grupos:renderGrupos, bloques:renderBloques, examen:renderExamen, medida:renderMedida})[DB.tab]();
+  paintCloud();
+}
+function renderProgress(){
+  const qs = qStats();
+  let seen=0, ok=0, ans=0, pend=0;
+  Object.values(qs).forEach(s => { seen++; ok+=s.ok; ans+=s.ok+s.ko+s.bl; if(s.pend) pend++; });
+  $("pSeen").textContent = seen+" / "+Object.keys(Q).length;
+  $("pAcc").textContent = ans ? Math.round(ok/ans*100)+" %" : "–";
+  $("pPend").textContent = pend;
+  $("pTests").textContent = DB.hist.length;
+  const bf = $("bFallos");
+  bf.disabled = pend===0;
+  bf.textContent = pend ? "Test de mis falladas ("+pend+")" : "Test de mis falladas";
+  let h = "<tr><th>Tema</th><th class='n'>Vistas</th><th class='n'>Acierto</th><th class='n'>Por repasar</th></tr>";
+  CFG.temas.forEach(T => { if(!bankOf(T.id).length) return; const p=temaProg(T.id, qs);
+    h += "<tr><td>"+T.id+" · "+esc(T.titulo.split(".")[0])+"</td><td class='n'>"+p.seen+"/"+bankOf(T.id).length+"</td><td class='n'>"+(p.acc!==null? p.acc+" %" : "–")+"</td><td class='n'>"+p.pend+"</td></tr>"; });
+  const ofs = Object.keys(qs).filter(q=>!temaOf(q));
+  if(ofs.length){ let o=0,a=0,p=0; ofs.forEach(q=>{ const s=qs[q]; o+=s.ok; a+=s.ok+s.ko+s.bl; if(s.pend)p++; });
+    h += "<tr><td>Exámenes oficiales</td><td class='n'>"+ofs.length+"</td><td class='n'>"+(a?Math.round(o/a*100)+" %":"–")+"</td><td class='n'>"+p+"</td></tr>"; }
+  $("pTable").innerHTML = h;
+}
+function renderResume(){
+  const c = rawGet(K_CUR), box = $("resume");
+  if(!c || !c.ids || !c.ids.every(q=>Q[q])){ box.classList.add("hidden"); return; }
+  box.classList.remove("hidden");
+  const answered = c.ans.filter(a => a!==null).length;
+  $("resTxt").innerHTML = "Tienes un test a medias: <b>"+esc(c.nombre)+"</b> · "+answered+" de "+c.ids.length+" respondidas.";
+}
+function setMode(m){
+  MODE=m; DB.modo=m; saveDB();
+  $("mInst").setAttribute("aria-pressed", m==="inst"); $("mFin").setAttribute("aria-pressed", m==="fin");
+  $("modeNote").textContent = m==="inst"
+    ? "Al momento: cada respuesta se corrige en el acto y se explica por qué. Las opciones se barajan en cada intento (salvo en los exámenes oficiales)."
+    : "Al final (simulacro): respondes todo, puedes cambiar respuestas, y se corrige al entregar. Los simulacros y exámenes oficiales llevan cuenta atrás de 90 minutos.";
+}
+$("mInst").onclick = () => setMode("inst");
+$("mFin").onclick  = () => setMode("fin");
+
+function pendingIds(scope){
+  const qs=qStats();
+  return Object.keys(qs).filter(q => qs[q].pend && (
+    scope==="all" || (scope==="O" && !temaOf(q)) ||
+    (scope.startsWith("B:") && TEMA[temaOf(q)] && TEMA[temaOf(q)].bloque===scope.slice(2)) ||
+    (scope.startsWith("T:") && temaOf(q)===scope.slice(2))));
+}
+function startFallos(scope, n){
+  let ids = shuffle(pendingIds(scope));
+  if(n) ids = ids.slice(0, n);
+  if(!ids.length){ toast("No tienes falladas pendientes ahí."); return; }
+  startTest("F", "Repaso · mis falladas", ids, "fallos");
+}
+$("bFallos").onclick = () => startFallos("all", 0);
+$("bFallos2").onclick = () => startFallos($("fFallosAmb").value, +$("fFallosN").value);
+$("bMarked").onclick = () => { const ids=shuffle(Object.keys(DB.marks).filter(q=>Q[q])); if(ids.length) startTest("M", "Repaso · marcadas", ids, "marcadas"); };
+$("bCustom").onclick = () => {
+  const temas = pickedTemas(), n = Math.max(5, Math.min(200, parseInt($("pN").value,10) || 30));
+  const ofi = $("pOfi").checked, pen = +$("pPen").value, sel = $("pSel").value;
+  if(!temas.length && !ofi){ toast("Elige al menos un tema."); return; }
+  startRandom({ kind:"custom", temas, n, ofi, sel, pen: pen? 1/pen : 0, timed: $("pTime").checked, nombre:"Test personalizado" });
+};
+
+// Test aleatorio (se puede pedir otro igual con "Nuevo aleatorio")
+function startRandom(spec){
+  const qs = qStats();
+  let pool = null;
+  if(spec.sel==="new") pool = t => (t==="__O" ? OFI_IDS : bankOf(t)).filter(q=>!qs[q]);
+  let temas = spec.temas.slice();
+  if(spec.ofi) temas.push("__O");
+  const base = t => t==="__O" ? OFI_IDS : bankOf(t);
+  let ids;
+  if(spec.sel==="weak"){
+    const weak = temas.flatMap(base).filter(q => !qs[q] || qs[q].pend);
+    shuffle(weak);
+    ids = weak.slice(0, spec.n);
+    if(ids.length < spec.n){ const used=new Set(ids); ids = ids.concat(pick(temas, spec.n-ids.length, Math.random, used, base)); }
+    shuffle(ids);
+  } else ids = pick(temas, spec.n, Math.random, null, pool || base);
+  if(!ids.length){ toast(spec.sel==="new" ? "Ya has visto todas las preguntas de esos temas." : "No hay preguntas disponibles."); return; }
+  if(ids.length < spec.n) toast("Solo hay "+ids.length+" preguntas disponibles.");
+  const limit = spec.timed ? Math.round(ids.length*CFG.simulacro.minutos*60/105) : 0;
+  startTest("R:"+spec.kind+":"+Date.now(), spec.nombre, ids, spec.kind, { pen: spec.pen===undefined ? 1/3 : spec.pen, limit, spec });
+}
+const OFI_IDS = []; OFI.forEach(e => e.ids.concat(e.reserva).forEach(q => { if(!OFI_IDS.includes(q) && Q[q].a>=0) OFI_IDS.push(q); }));
+
+$("bResume").onclick = () => {
+  const c = rawGet(K_CUR); if(!c) return;
+  S = c; S.done = false; S.t0 = Date.now() - (c.elapsed||0);
+  openQuiz();
+};
+$("bDiscard").onclick = () => { if(confirm("¿Descartar el test a medias? Las respuestas de ese test no se guardarán.")){ rawDel(K_CUR); renderResume(); } };
+
+function showView(v){
+  ["menu","quiz","result","backup"].forEach(id => $(id).classList.toggle("hidden", id!==v));
+  document.querySelector("header").classList.toggle("hidden", v==="backup");
+  if(v==="menu") renderMenu();
+  if(v==="backup") renderBackup();
+  window.scrollTo(0,0);
+}
+
+// ================= TEST =================
+function startExam(x){ if(!x){ toast("Todavía no hay preguntas suficientes."); return; } startTest(x.id, x.nombre, x.ids, x.official?"oficial":"simulacro", x); }
+function startTest(id, nombre, ids, kind, opt){
+  opt = opt || {};
+  const c = rawGet(K_CUR);
+  if(c && c.ans && c.ans.some(a => a!==null) &&
+     !confirm("Tienes un test a medias ("+c.nombre+"). Si empiezas otro, se descartará. ¿Seguir?")) return;
+  const official = !!opt.official, nres = opt.nres || 0;
+  if($("fShuffle").checked && !opt.exam) shuffle(ids);
+  S = { id, nombre, kind:kind||"test", ids, pos:0, mode:MODE, t0:Date.now(), elapsed:0, done:false,
+        pen: opt.pen===undefined ? 1/3 : opt.pen, nres, official, limit: opt.limit||0, spec: opt.spec || null,
+        perm: ids.map(()=> official ? [0,1,2,3] : shuffle([0,1,2,3])), ans: ids.map(()=>null), locked: ids.map(()=>false) };
+  openQuiz();
+}
+function openQuiz(){ showView("quiz"); buildNav(); show(); tick(); }
+function saveCur(){
+  if(!S || S.done) return;
+  S.elapsed = Date.now() - S.t0;
+  rawSet(K_CUR, S);
+}
+function pauseQuiz(silent){
+  saveCur(); clearInterval(timer);
+  if(!silent) toast("Test guardado. Lo puedes continuar desde el menú.");
+}
+let timer=null;
+function mmss(s){ return Math.floor(s/60)+":"+String(s%60).padStart(2,"0"); }
+function tick(){
+  clearInterval(timer);
+  const upd = () => {
+    if(!S || S.done) return;
+    const s=Math.floor((Date.now()-S.t0)/1000);
+    const countdown = S.limit && S.mode==="fin";
+    if(countdown){
+      const left = Math.max(0, S.limit - s);
+      $("sTime").textContent = mmss(left); $("sTimeL").textContent = "Quedan";
+      $("sTimeBox").classList.toggle("warn", left < 300);
+      if(left===0){ clearInterval(timer); toast("Se acabó el tiempo: test entregado."); window.__noConfirm=true; finish(); window.__noConfirm=false; }
+    } else {
+      $("sTime").textContent = mmss(s); $("sTimeL").textContent = "Tiempo"; $("sTimeBox").classList.remove("warn");
+    }
+  };
+  upd(); timer=setInterval(upd,1000);
+}
+const QQ = i => Q[S.ids[i]];
+const isRes = i => i >= S.ids.length - S.nres;
+function correctPos(i){ const q=QQ(i); return q.a<0 ? -1 : S.perm[i].indexOf(q.a); }
+// Qué preguntas puntúan: las no anuladas y, en su lugar, las primeras de reserva
+function scoring(){
+  const main = S.ids.length - S.nres, idx=[];
+  let anul=0;
+  for(let i=0;i<main;i++){ if(QQ(i).a<0) anul++; else idx.push(i); }
+  for(let i=main;i<S.ids.length && anul>0;i++){ if(QQ(i).a>=0){ idx.push(i); anul--; } }
+  return new Set(idx);
+}
+function status(i){
+  const a=S.ans[i];
+  if(S.mode==="fin" && !S.done) return null;
+  if(QQ(i).a<0) return "an";
+  if(a===null) return S.locked[i] ? "bl" : null;
+  if(a===-1) return "bl";
+  return a===correctPos(i) ? "ok" : "ko";
+}
+function stats(final){
+  let ok=0,ko=0,bl=0; const sc=scoring();
+  sc.forEach(i=>{ const st = final ? (status(i)||"bl") : status(i); if(st==="ok")ok++; else if(st==="ko")ko++; else if(st==="bl")bl++; });
+  const net=ok-ko*S.pen, base= final ? sc.size : (ok+ko+bl);
+  return {ok,ko,bl,net,n:sc.size,nota: base? Math.max(0,net)/base*10 : 0};
+}
+function paint(){
+  const s=stats(S.done);
+  if(S.mode==="fin" && !S.done){
+    const resp=S.ans.filter(a=>a!==null && a!==-1).length, bl=S.ans.filter(a=>a===-1).length;
+    $("sOk").textContent="–"; $("sKo").textContent="–"; $("sBl").textContent=bl;
+    $("sNet").textContent=resp+"/"+S.ids.length; $("sNota").textContent="–"; $("sNotaL").textContent="Respondidas · nota al final";
+  } else {
+    $("sOk").textContent=s.ok; $("sKo").textContent=s.ko; $("sBl").textContent=s.bl;
+    $("sNet").textContent=fmt(s.net); $("sNota").textContent=fmt(s.nota); $("sNotaL").textContent= S.done ? "Nota /10" : "Nota /10 (vistas)";
+  }
+}
+function buildNav(){
+  const g=$("navgrid"); g.innerHTML="";
+  S.ids.forEach((_,i)=>{ const b=document.createElement("button"); b.type="button"; b.className="navq"; b.textContent= isRes(i) ? "R"+(i-(S.ids.length-S.nres)+1) : i+1;
+    b.onclick=()=>{ S.pos=i; show(); }; g.appendChild(b); });
+}
+function paintNav(){
+  [...$("navgrid").children].forEach((b,i)=>{
+    b.className="navq"+(i===S.pos?" cur":"")+(isRes(i)?" res":"");
+    const st=status(i);
+    if(st && st!=="an") b.classList.add(st);
+    else if(S.ans[i]!==null && S.ans[i]!==-1) b.classList.add("ans");
+    else if(S.ans[i]===-1) b.classList.add("bl");
+  });
+}
+function tagOf(q){
+  if(q.t) return "Tema "+q.t+" · "+TEMA[q.t].titulo.split(".")[0];
+  return q.x || "Examen oficial";
+}
+function show(){
+  const i=S.pos, q=QQ(i), perm=S.perm[i];
+  const main = S.ids.length - S.nres;
+  $("qPos").textContent = isRes(i) ? "Reserva "+(i-main+1)+" de "+S.nres+" · "+S.nombre : "Pregunta "+(i+1)+" de "+main+" · "+S.nombre;
+  $("qTema").textContent = tagOf(q); $("qTema").className = "tag"+(isRes(i)?" res":"");
+  $("bMark").setAttribute("aria-pressed", !!DB.marks[S.ids[i]]); $("bMark").textContent = DB.marks[S.ids[i]] ? "★" : "☆";
+  $("qText").textContent=q.q;
+  const box=$("qOpts"); box.innerHTML="";
+  perm.forEach((src,k)=>{
+    const b=document.createElement("button"); b.type="button"; b.className="opt";
+    b.innerHTML='<span class="L">'+L[k]+')</span><span></span>'; b.lastChild.textContent=q.o[src];
+    b.onclick=()=>answer(k); box.appendChild(b);
+  });
+  paintAnswer();
+  $("bPrev").disabled = i===0;
+  $("bPause").classList.toggle("hidden", S.done);
+  $("bNext").textContent = i===S.ids.length-1 ? (S.mode==="fin" && !S.done ? "Entregar" : "Ver resultado") : "Siguiente →";
+  $("bar").style.width = ((S.ans.filter(a=>a!==null).length)/S.ids.length*100)+"%";
+  paint(); paintNav();
+  saveCur();
+}
+function expl(q){ return q.e ? esc(q.e) : (q.x ? "Respuesta según la plantilla oficial ("+esc(q.x)+")." : ""); }
+function paintAnswer(){
+  const i=S.pos, q=QQ(i), a=S.ans[i], btns=[...document.querySelectorAll(".opt")], ok=correctPos(i);
+  btns.forEach(b=>{ b.classList.remove("sel","correct","wrong"); b.disabled=false; });
+  $("qFb").innerHTML="";
+  const reveal = (S.mode==="inst" && S.locked[i]) || S.done;
+  $("bBlank").disabled = reveal;
+  if(!reveal){ if(a!==null && a>=0) btns[a].classList.add("sel"); return; }
+  btns.forEach(b=>b.disabled=true);
+  if(ok<0){ if(a!==null && a>=0) btns[a].classList.add("sel"); $("qFb").innerHTML='<div class="fb an"><h3>Pregunta anulada</h3><p>No puntúa: la sustituye la primera de reserva que quede.</p></div>'; return; }
+  btns[ok].classList.add("correct");
+  const res = isRes(i) && !scoring().has(i) ? " <span class='pill bl'>reserva · no puntúa</span>" : "";
+  const penTxt = S.pen ? "−"+fmt(S.pen) : "0";
+  if(a===null || a===-1){
+    $("qFb").innerHTML='<div class="fb bl"><h3>En blanco (0)'+res+'</h3><p>La respuesta correcta es la <b>'+L[ok]+')</b>. '+expl(q)+'</p></div>';
+  } else if(a===ok){
+    $("qFb").innerHTML='<div class="fb ok"><h3>✔ Correcto (+1)'+res+'</h3><p>'+expl(q)+'</p></div>';
+  } else {
+    btns[a].classList.add("wrong");
+    $("qFb").innerHTML='<div class="fb ko"><h3>✘ Incorrecto ('+penTxt+')'+res+'</h3><p>Has marcado la <b>'+L[a]+')</b> y la correcta es la <b>'+L[ok]+')</b>. '+expl(q)+'</p></div>';
+  }
+}
+function answer(k){
+  const i=S.pos;
+  if(S.done || (S.mode==="inst" && S.locked[i])) return;
+  S.ans[i]=k;
+  if(S.mode==="inst") S.locked[i]=true;
+  show();
+}
+function blank(){
+  const i=S.pos;
+  if(S.done || (S.mode==="inst" && S.locked[i])) return;
+  S.ans[i]=-1; if(S.mode==="inst") S.locked[i]=true;
+  show();
+  if(S.mode==="fin") next();
+}
+function next(){ if(S.pos<S.ids.length-1){ S.pos++; show(); window.scrollTo(0,0); } else finish(); }
+function prev(){ if(S.pos>0){ S.pos--; show(); } }
+function finish(){
+  if(S.done){ showResult(); return; }
+  if(S.mode==="fin"){
+    const pend=S.ans.filter(a=>a===null).length;
+    if(pend>0 && !window.__noConfirm && !confirm("Quedan "+pend+" preguntas sin responder, que contarán en blanco. ¿Entregar?")) return;
+  }
+  const a=[];
+  S.ids.forEach((qi,i)=>{
+    const v=S.ans[i]; if(v===null || Q[qi].a<0) return;
+    a.push([qi, v===-1 ? 0 : (v===correctPos(i) ? 1 : 2)]);
+  });
+  S.done=true; S.ans=S.ans.map(x=>x===null?-1:x);
+  clearInterval(timer);
+  const s=stats(true), secs=Math.floor((Date.now()-S.t0)/1000);
+  S.secs=secs;
+  rawDel(K_CUR);
+  if(a.length){
+    const ts=Date.now();
+    DB.hist.push({ u:DB.dev+"-"+ts, id:S.id, nm:S.nombre, k:S.kind, ts, m:S.mode, n:s.n,
+                   ok:s.ok, ko:s.ko, bl:s.bl, nota:Math.round(s.nota*100)/100, s:secs, a });
+    saveDB(); invalidate();
+    autoSync();
+  }
+  showResult();
+}
+function showResult(){
+  const s=stats(true), secs=S.secs||0;
+  showView("result");
+  $("rNota").textContent=fmt(s.nota)+" / 10";
+  const v=$("rVerd"); v.textContent = s.nota>=5 ? "Aprobado" : "Por debajo del 5"; v.className="verd "+(s.nota>=5?"ok":"ko");
+  const penTxt = S.pen ? "aciertos − fallos×"+(Math.round(1/S.pen)===3?"1/3":Math.round(1/S.pen)===4?"1/4":fmt(S.pen)) : "sin penalización";
+  $("rText").innerHTML="<b>"+esc(S.nombre)+"</b>: "+s.ok+" aciertos, "+s.ko+" fallos y "+s.bl+" en blanco de "+s.n+
+    ". Netos: <b>"+fmt(s.net)+"</b> ("+penTxt+"). Tiempo: "+Math.floor(secs/60)+" min "+(secs%60)+" s.";
+  const per={}, sc=scoring();
+  S.ids.forEach((qid,i)=>{ if(!sc.has(i)) return; const q=Q[qid], k=q.t || "Oficial"; per[k]=per[k]||{n:0,ok:0,ko:0,bl:0}; per[k].n++; per[k][status(i)]++; });
+  let h="<tr><th>Tema</th><th class='n'>Preg.</th><th class='n'>Aciertos</th><th class='n'>Fallos</th><th class='n'>Blanco</th><th class='n'>Nota</th></tr>";
+  Object.keys(per).sort((a,b)=>CFG.temas.findIndex(t=>t.id===a)-CFG.temas.findIndex(t=>t.id===b)).forEach(t=>{ const p=per[t]; const n=Math.max(0,p.ok-p.ko*S.pen)/p.n*10;
+    h+="<tr><td>"+(TEMA[t] ? t+" · "+esc(TEMA[t].titulo.split(".")[0]) : "Examen oficial")+"</td><td class='n'>"+p.n+"</td><td class='n'>"+p.ok+"</td><td class='n'>"+p.ko+"</td><td class='n'>"+p.bl+"</td><td class='n'>"+fmt(n)+"</td></tr>"; });
+  $("rTable").innerHTML=h;
+  const bad=S.ids.map((qid,i)=>i).filter(i=>sc.has(i) && status(i)!=="ok");
+  $("bRetry").disabled = bad.length===0;
+  $("bNew").classList.toggle("hidden", !S.spec);
+  $("rReview").innerHTML = bad.length ? "<h2>Repaso de fallos y blancos ("+bad.length+")</h2>"+bad.map(i=>{
+    const q=QQ(i), st=status(i), a=S.ans[i];
+    const yo = st==="ko" ? '<div class="yo">Tu respuesta: '+esc(q.o[S.perm[i][a]])+'</div>' : "";
+    return '<div class="item"><span class="pill '+st+'">'+(st==="ko"?"Fallo":"En blanco")+'</span><span class="sub">'+(isRes(i)?"Reserva":"Pregunta "+(i+1))+' · '+esc(tagOf(q))+'</span>'+
+      '<span class="qq">'+esc(q.q)+'</span>'+yo+'<div>Correcta: <b>'+esc(q.o[q.a])+'</b></div><div class="ex">'+expl(q)+'</div></div>';
+  }).join("") : "<p>Sin fallos ni blancos. ¡Perfecto!</p>";
+}
+
+$("bNext").onclick=next; $("bPrev").onclick=prev; $("bBlank").onclick=blank;
+$("bEnd").onclick=()=>{ if(S.done) return; finish(); };
+$("bPause").onclick=()=>{ pauseQuiz(); showView("menu"); };
+$("bMark").onclick=()=>{ const q=S.ids[S.pos]; if(DB.marks[q]) delete DB.marks[q]; else DB.marks[q]=Date.now(); saveDB(); show(); };
+$("bRetry").onclick=()=>{ const sc=scoring(); const bad=S.ids.filter((qid,i)=>sc.has(i) && status(i)!=="ok"); startTest("retry:"+S.id, S.nombre+" · fallos", bad, "retry", { pen:S.pen }); };
+$("bAgain").onclick=()=>{ startTest(S.id, S.nombre, S.ids.slice(), S.kind, { pen:S.pen, nres:S.nres, official:S.official, limit:S.limit, exam:S.nres>0 || S.official, spec:S.spec }); };
+$("bNew").onclick=()=>{ if(S.spec) startRandom(S.spec); };
+$("bMenu").onclick=()=>showView("menu");
+document.addEventListener("keydown",e=>{
+  if($("quiz").classList.contains("hidden") || !S) return;
+  if(e.target.tagName==="SELECT" || e.target.tagName==="INPUT") return;
+  const k=e.key.toLowerCase();
+  if(L.includes(k) && k.length===1){ answer(L.indexOf(k)); e.preventDefault(); }
+  else if(k===" "){ blank(); e.preventDefault(); }
+  else if(k==="enter" || k==="arrowright"){ next(); e.preventDefault(); }
+  else if(k==="arrowleft"){ prev(); e.preventDefault(); }
+});
+document.addEventListener("visibilitychange",()=>{ if(document.hidden) saveCur(); });
+window.addEventListener("pagehide", saveCur);
+
+window.appBack = function(){
+  if(!$("quiz").classList.contains("hidden")){ if(S && !S.done) pauseQuiz(); showView("menu"); return true; }
+  if(!$("result").classList.contains("hidden") || !$("backup").classList.contains("hidden")){ showView("menu"); return true; }
+  return false;
+};
+window.appPause = saveCur;
+
+// ================= COPIA DE SEGURIDAD =================
+const netCbs = {}; let netSeq = 0;
+window.__netCb = function(id, ok, txt){ const c=netCbs[id]; if(!c) return; delete netCbs[id]; ok ? c.res(txt) : c.rej(new Error(txt)); };
+function httpPost(url, body){
+  if(NATIVE && NATIVE.post){
+    return new Promise((res,rej) => { const id="n"+(++netSeq); netCbs[id]={res,rej}; NATIVE.post(url, body, id); });
+  }
+  return fetch(url, { method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" }, body, redirect:"follow" })
+    .then(r => { if(!r.ok) throw new Error("HTTP "+r.status); return r.text(); });
+}
+let syncing = false;
+async function syncNow(manual){
+  if(!DB.cfg.url){ if(manual) toast("Pega primero la URL de tu script de Google."); paintCloud(); return false; }
+  if(syncing) return false;
+  syncing = true; paintCloud();
+  try{
+    const body = JSON.stringify({ action:"sync", key:DB.cfg.key, data:{ v:1, hist:DB.hist, marks:DB.marks } });
+    const txt = await httpPost(DB.cfg.url, body);
+    let r;
+    try{ r = JSON.parse(txt); }catch(e){ throw new Error("Google no ha devuelto una respuesta válida. Revisa que la URL acabe en /exec y que el acceso sea \"Cualquier usuario\"."); }
+    if(!r.ok) throw new Error(r.error || "Error desconocido en el script");
+    const before = DB.hist.length;
+    DB.hist = mergeHist(DB.hist, (r.data && r.data.hist) || []);
+    if(r.data && r.data.marks) DB.marks = Object.assign({}, r.data.marks, DB.marks);
+    DB.sync = { last:Date.now(), pending:false, err:"" };
+    saveDB(); invalidate();
+    const nuevos = DB.hist.length - before;
+    if(manual) toast(nuevos>0 ? "Sincronizado · recuperados "+nuevos+" tests de Drive" : "Copia en Drive al día");
+    if(!$("menu").classList.contains("hidden")) renderMenu();
+    return true;
+  }catch(e){
+    DB.sync.pending = true; DB.sync.err = String((e && e.message) || e); saveDB();
+    if(manual) toast("No se pudo sincronizar: "+DB.sync.err);
+    return false;
+  }finally{
+    syncing = false; paintCloud();
+    if(!$("backup").classList.contains("hidden")) renderBackup();
+  }
+}
+function autoSync(){ if(DB.cfg.url && DB.cfg.auto) syncNow(false); }
+function syncInfo(){
+  if(syncing) return { cls:"warn", txt:"Sincronizando con Google Drive…", short:"Sincronizando" };
+  if(!DB.cfg.url) return { cls:"", txt:"Copia en Drive sin configurar: tu progreso solo está guardado en este dispositivo.", short:"Sin copia" };
+  if(DB.sync.pending) return { cls:"err", txt:"Hay cambios sin subir a Drive"+(DB.sync.err? " ("+DB.sync.err+")" : "")+". Se reintentará solo.", short:"Pendiente" };
+  if(DB.sync.last) return { cls:"ok", txt:"Copia en Drive al día · última sincronización "+fdate(DB.sync.last)+" · "+DB.hist.length+" tests guardados.", short:"Drive ✓" };
+  return { cls:"warn", txt:"Configurado, todavía sin sincronizar.", short:"Copia" };
+}
+function paintCloud(){
+  const i = syncInfo();
+  $("cloudDot").className = "dot "+i.cls;
+  $("cloudTxt").textContent = i.short;
+}
+function renderBackup(){
+  const i = syncInfo();
+  const st = $("syncStatus"); st.textContent = i.txt; st.className = "status "+i.cls;
+  $("cfgUrl").value = DB.cfg.url; $("cfgKey").value = DB.cfg.key; $("cfgAuto").checked = !!DB.cfg.auto;
+  const rows = DB.hist.slice(-40).reverse();
+  $("histTable").innerHTML = rows.length
+    ? "<tr><th>Fecha</th><th>Test</th><th class='n'>Nota</th></tr>" + rows.map(h =>
+        "<tr><td>"+fdate(h.ts)+"</td><td>"+esc(h.nm||h.id)+"</td><td class='n'>"+fmt(h.nota||0)+"</td></tr>").join("")
+    : "<tr><td>Todavía no has terminado ningún test.</td></tr>";
+  $("verTxt").textContent = "Versión "+DATA.version+" · "+Object.keys(Q).length+" preguntas ("+Object.values(BANK).reduce((s,b)=>s+b.length,0)+" del banco por temas y "+Object.values(Q).filter(q=>!q.t).length+" de exámenes oficiales).";
+}
+$("bCloud").onclick = () => { if(!$("quiz").classList.contains("hidden") && S && !S.done) pauseQuiz(true); showView("backup"); };
+$("bBack").onclick = () => showView("menu");
+$("bSync").onclick = () => {
+  const url = $("cfgUrl").value.trim(), key = $("cfgKey").value.trim();
+  if(url && !/^https:\/\/script\.google(usercontent)?\.com\//.test(url)){ toast("La URL debe ser la de script.google.com (acaba en /exec)."); return; }
+  DB.cfg.url = url; DB.cfg.key = key || DEFAULT_KEY; DB.cfg.auto = $("cfgAuto").checked; saveDB();
+  syncNow(true); renderBackup();
+};
+$("cfgAuto").onchange = () => { DB.cfg.auto = $("cfgAuto").checked; saveDB(); };
+
+function exportFile(){
+  const payload = JSON.stringify({ app:"gsi-tests", v:1, exported:new Date().toISOString(), hist:DB.hist, marks:DB.marks });
+  const name = "gsi-tests-copia-"+new Date().toISOString().slice(0,10)+".json";
+  if(NATIVE && NATIVE.saveFile){ NATIVE.saveFile(name, payload); return; }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([payload], { type:"application/json" }));
+  a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  toast("Archivo de copia descargado");
+}
+window.__fileSaved = function(ok, msg){ toast(ok ? "Copia guardada en el archivo" : "No se pudo guardar: "+(msg||"")); };
+function importText(txt){
+  let d; try{ d = JSON.parse(txt); }catch(e){ toast("El archivo no es una copia válida."); return; }
+  const hist = Array.isArray(d) ? d : d && d.hist;
+  if(!Array.isArray(hist)){ toast("El archivo no es una copia válida."); return; }
+  const before = DB.hist.length;
+  DB.hist = mergeHist(DB.hist, hist.filter(h => h && h.u && Array.isArray(h.a)));
+  if(d.marks) DB.marks = Object.assign({}, d.marks, DB.marks);
+  saveDB(); invalidate();
+  toast("Importado: "+(DB.hist.length-before)+" tests nuevos");
+  renderBackup(); autoSync();
+}
+$("bExport").onclick = exportFile;
+$("bImport").onclick = () => $("fImport").click();
+$("fImport").onchange = e => {
+  const f = e.target.files && e.target.files[0]; if(!f) return;
+  const r = new FileReader(); r.onload = () => importText(String(r.result)); r.readAsText(f);
+  e.target.value = "";
+};
+window.addEventListener("online", () => { if(DB.sync.pending) autoSync(); });
+
+// ================= ARRANQUE =================
+showView("menu");
+setTimeout(autoSync, 1500);
+</script>
+</body>
+</html>

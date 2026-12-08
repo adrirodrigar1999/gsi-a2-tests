@@ -1,0 +1,1276 @@
+{
+ "id": "2019-P",
+ "nombre": "Convocatoria 2019 · Promoción interna",
+ "variante": "",
+ "penalizacion": 0.25,
+ "minutos": 90,
+ "partes": [
+  {
+   "nombre": "Única",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "Según el artículo 4 de la Ley 6/2020, reguladora de determinados aspectos de los servicios electrónicos de confianza, el período de vigencia de los certificados electrónicos cualificados no será superior a:",
+     "o": [
+      "Dos años.",
+      "Tres años.",
+      "Cinco años.",
+      "Diez años."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:1"
+    },
+    {
+     "n": 2,
+     "q": "Para el año 2025, el Plan España Digital 2025 establece entre sus metas:",
+     "o": [
+      "Una cobertura del 100% de la población con más de 200 Mbps.",
+      "El 100% del espectro radioeléctrico preparado para la tecnología 5G.",
+      "El 80% de los servicios públicos disponibles en app móvil.",
+      "Un 57% de las personas con competencias digitales básicas."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:2"
+    },
+    {
+     "n": 3,
+     "q": "Respecto al bloqueo de datos regulado en el artículo 32, de la Ley 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, se establece que:",
+     "o": [
+      "El responsable del tratamiento estará obligado a bloquear los datos cuando proceda a su rectificación o supresión.",
+      "El encargado del tratamiento estará obligado a bloquear los datos cuando proceda a su rectificación o supresión.",
+      "El delegado de protección de datos estará obligado a bloquear los datos cuando proceda a su rectificación o supresión.",
+      "La Agencia Española de Protección de Datos (AEPD) estudiará la pertinencia del bloqueo de datos cuando proceda a su oposición, rectificación o supresión."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:3"
+    },
+    {
+     "n": 4,
+     "q": "Según el artículo 5 del Reglamento (UE) 2016/679, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos, ¿cuáles de los siguientes son principios relativos al tratamiento?",
+     "o": [
+      "Limitación de la finalidad, minimización de datos y exactitud.",
+      "Licitud, limitación del plazo de conservación y anonimización de datos.",
+      "Integridad y confidencialidad, responsabilidad reactiva y pertinencia.",
+      "Pertinencia, limitación de la finalidad y publicidad."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:4"
+    },
+    {
+     "n": 5,
+     "q": "Conforme al artículo 30 de Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, siempre que por Ley o en el Derecho de la Unión Europea no se exprese otro cómputo, cuando los plazos se señalen por días, se entiende que éstos son:",
+     "o": [
+      "Hábiles, excluyéndose del cómputo los sábados, los domingos y los declarados festivos.",
+      "Naturales, excluyéndose del cómputo los domingos y los declarados festivos nacionales.",
+      "Naturales, incluyendo en el cómputo los sábados, los domingos y los declarados festivos.",
+      "Hábiles, incluyendo en el cómputo los sábados y los declarados festivos locales."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:5"
+    },
+    {
+     "n": 6,
+     "q": "¿Qué establece la serie CCN-STIC-800?",
+     "o": [
+      "Establece las configuraciones mínimas de seguridad de los diferentes elementos basados en la tecnología Windows.",
+      "Establece las políticas y procedimientos adecuados para la implementación de las medidas contempladas en el Esquema Nacional de Seguridad.",
+      "Establece el marco común de actuación en los procesos de acreditación, certificación TEMPEST, gestión de material de cifra y de cualquier otro campo que se considere.",
+      "Establece las configuraciones mínimas de seguridad de un grupo de tecnologías concretas (HP-UX, SUN-SOLARIS, LINUX, equipos de comunicaciones...)."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:6"
+    },
+    {
+     "n": 7,
+     "q": "Según el artículo 20 del Real Decreto 203/2021, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, ¿qué sistema de firma electrónica puede utilizar una Administración Pública en la actuación administrativa automatizada?",
+     "o": [
+      "Firma electrónica basada en certificado electrónico cualificado de empleado público.",
+      "Firma electrónica avanzada basada en certificado electrónico de empleado público.",
+      "Firma electrónica basada en certificado electrónico cualificado de servidor.",
+      "Sello electrónico de Administración Pública basado en certificado electrónico cualificado."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:7"
+    },
+    {
+     "n": 8,
+     "q": "La Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, en su artículo 36 indica que en la composición de la Comisión de Transparencia y Buen Gobierno se incluye:",
+     "o": [
+      "Un representante de la Abogacía del Estado.",
+      "Un representante de la Intervención General de la Administración del Estado.",
+      "Un representante de la Autoridad Independiente de Responsabilidad Fiscal.",
+      "Un representante de la Secretaría de Estado de Políticas Públicas."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:8"
+    },
+    {
+     "n": 9,
+     "q": "Indique cuál de las siguientes opciones NO se corresponde con uno de los objetivos incluidos dentro del IV Plan de Gobierno Abierto 2020-2024:",
+     "o": [
+      "Integridad.",
+      "Datos abiertos.",
+      "Transparencia y rendición de cuentas.",
+      "Participación."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:9"
+    },
+    {
+     "n": 10,
+     "q": "Señale cómo es evaluado el Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado, previsto en la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres:",
+     "o": [
+      "Anualmente por el Consejo de Ministros.",
+      "Anualmente por la Agencia de Evaluación de Políticas Públicas y Calidad de los Servicios.",
+      "Al final de cada legislatura por el Consejo de Ministros.",
+      "Al final de cada legislatura por la Agencia de Evaluación de Políticas Públicas y Calidad de los Servicios."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:10"
+    },
+    {
+     "n": 11,
+     "q": "¿Qué marco normativo regula actualmente los derechos de las personas con discapacidad y de su inclusión social?",
+     "o": [
+      "Real Decreto Legislativo 1/2013.",
+      "Real Decreto Legislativo 2/2010.",
+      "Real Decreto Legislativo 1/2015.",
+      "Real Decreto Legislativo 3/2011."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:11"
+    },
+    {
+     "n": 12,
+     "q": "El portal que se presenta como punto de encuentro entre las administraciones, las empresas y los ciudadanos que forman parte del ecosistema de los datos abiertos en España es:",
+     "o": [
+      "datos.gob.es",
+      "aporta.gob.es",
+      "datosabiertos.gob.es",
+      "opendata.gob.es"
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:12"
+    },
+    {
+     "n": 13,
+     "q": "En referencia a la utilización del sistema Cl@ve, señale la afirmación FALSA con respecto a las entidades encargadas del sistema:",
+     "o": [
+      "La Agencia Estatal de Administración Tributaria actuará como organismo principal responsable del sistema de acceso basado en Cl@ve ocasional (Cl@ve PIN).",
+      "La Gerencia de Informática de la Seguridad Social actuará como organismo responsable del funcionamiento del sistema de acceso basado en Cl@ve permanente.",
+      "La entidad encargada de realizar las funciones de almacenamiento y gestión de certificados electrónicos centralizados de usuarios para el sistema Cl@ve será la Dirección General de la Policía.",
+      "La Dirección General de la Policía actuará como organismo principal responsable del sistema de Registro de usuarios de Cl@ve."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:13"
+    },
+    {
+     "n": 14,
+     "q": "De las siguientes soluciones de administración electrónica puestas a disposición de las administraciones públicas españolas, ¿cuál NO se ofrece en modo cloud?",
+     "o": [
+      "FACe – Punto General de Entrada de Facturas de la Administración General del Estado.",
+      "ORVE – Oficina de Registro Virtual.",
+      "Portafirmas de la Administración General del Estado.",
+      "DIR3 – Directorio Común de Unidades Orgánicas y Oficinas."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:14"
+    },
+    {
+     "n": 15,
+     "q": "¿Cómo se integra un nodo eIDAS en las Administraciones Públicas?",
+     "o": [
+      "Para las Administraciones Públicas, la integración con el nodo eIDAS español se realiza a través del sistema Comprueb@.",
+      "Para las Administraciones Públicas, la integración con el nodo eIDAS español se realiza a través del sistema @Firma.",
+      "Para las Administraciones Públicas, la integración con el nodo eIDAS español se realiza a través del sistema V@lide.",
+      "Para las Administraciones Públicas, la integración con el nodo eIDAS español se realiza a través del sistema Cl@ve."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:15"
+    },
+    {
+     "n": 16,
+     "q": "El overcloking hace referencia a:",
+     "o": [
+      "Técnica utilizada para aumentar la vida útil de una memoria DRAM.",
+      "Técnica utilizada para aumentar la frecuencia de reloj de un componente electrónico.",
+      "Técnica utilizada para aumentar la permanencia en caché de contenido estático en los balanceadores web.",
+      "Técnica utilizada para aumentar la velocidad de giro del ventilador del procesador."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:16"
+    },
+    {
+     "n": 17,
+     "q": "Indique cuál de los siguientes es un tipo de acceso a los sistemas de archivos en sistemas operativos.",
+     "o": [
+      "Acceso Directo.",
+      "Acceso Indirecto.",
+      "Acceso Centralizado.",
+      "Acceso Distribuido."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:17"
+    },
+    {
+     "n": 18,
+     "q": "GNU es un sistema operativo de tipo:",
+     "o": [
+      "Unix",
+      "MacOS",
+      "Windows",
+      "ReactOS"
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:18"
+    },
+    {
+     "n": 19,
+     "q": "Indique cuál de las siguientes NO es una herramienta de trabajo colaborativo:",
+     "o": [
+      "Trello",
+      "Centreon",
+      "Asana",
+      "Slack"
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:19"
+    },
+    {
+     "n": 20,
+     "q": "¿Qué es Kotlin?",
+     "o": [
+      "Una aplicación del entorno Linux KDE para edición de textos.",
+      "Un lenguaje de órdenes y shell de Unix.",
+      "Un lenguaje de programación compatible con el ecosistema Java.",
+      "Un sistema gestor de base de datos no relacional."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:20"
+    },
+    {
+     "n": 21,
+     "q": "Con relación a la tecnología Thunderbolt 4, determine la respuesta INCORRECTA:",
+     "o": [
+      "Tiene un ancho de banda bidireccional de 30 Gbps.",
+      "Permite la conexión de hasta 5 dispositivos Thunderbolt en un solo puerto.",
+      "Es compatible con las tecnologías DisplayPort y PCIe.",
+      "Puede ofrecer alimentación a otros dispositivos que sean compatibles."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:21"
+    },
+    {
+     "n": 22,
+     "q": "El protocolo IP es un protocolo:",
+     "o": [
+      "No orientado a conexión, Fiable.",
+      "No orientado a conexión, No fiable.",
+      "Orientado a conexión, Fiable.",
+      "Orientado a conexión, No fiable."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:22"
+    },
+    {
+     "n": 23,
+     "q": "¿En qué capa del modelo OSI se localizan los procesos de compresión de datos o la aplicación de protocolos criptográficos?",
+     "o": [
+      "Capa de transporte.",
+      "Capa de presentación.",
+      "Capa de sesión.",
+      "Capa de enlace."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:23"
+    },
+    {
+     "n": 24,
+     "q": "En IPv4 una red de clase C tiene una dirección de broadcast:",
+     "o": [
+      "x.x.x.255",
+      "x.x.255.255",
+      "255.255.255.0",
+      "x.255.255.255"
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:24"
+    },
+    {
+     "n": 25,
+     "q": "¿Cuál es la longitud de la cabecera de un paquete IPv6?",
+     "o": [
+      "64 bytes",
+      "128 bits",
+      "40 bytes",
+      "256 bits"
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:25"
+    },
+    {
+     "n": 26,
+     "q": "En relación con la arquitectura software basada en contenedores y microservicios, seleccione la opción INCORRECTA:",
+     "o": [
+      "Es una arquitectura que trabaja la fragmentación de la aplicación en componentes menores llamados microservicios.",
+      "Los contenedores permiten que los procesos se ejecuten de forma aislada, lo que permite que partes del software sean administrados por diferentes equipos o, incluso, lenguajes.",
+      "Se trata de una arquitectura orientada a servicios, los cuales deben tener un alto nivel de acoplamiento e interdependencia para facilitar el mantenimiento.",
+      "OpenShift es una plataforma de contenedores de Kubernetes empresarial con operaciones automatizadas integrales."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:26"
+    },
+    {
+     "n": 27,
+     "q": "¿Qué empresa desarrolló y diseñó la plataforma kubernetes?",
+     "o": [
+      "RedHat",
+      "IBM",
+      "Google",
+      "Microsoft"
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:27"
+    },
+    {
+     "n": 28,
+     "q": "Según Ken Schwaber, uno de sus creadores, el ciclo de vida de SCRUM es:",
+     "o": [
+      "Una mejora del ciclo de vida en espiral.",
+      "Una mejora del ciclo de vida basado en prototipos.",
+      "Una mejora del ciclo de vida incremental e iterativo.",
+      "Una mejora del ciclo de vida en V."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:28"
+    },
+    {
+     "n": 29,
+     "q": "Según Métrica v3, en un diagrama de Gantt los hitos son un tipo de actividad que:",
+     "o": [
+      "No representa trabajo ni tiene recursos asociados.",
+      "Representa trabajo pero no tiene recursos asociados.",
+      "No representa trabajo pero tiene recursos asociados.",
+      "Representa trabajo y tiene recursos asociados."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:29"
+    },
+    {
+     "n": 30,
+     "q": "Respecto al método Kanban:",
+     "o": [
+      "Fue creado exclusivamente para potenciar la eficiencia de los desarrollos de software y reducir el número de errores.",
+      "Permite visualizar el flujo de trabajo mediante un tablero organizado en un número de columnas variable según el proyecto.",
+      "Permite visualizar el flujo de trabajo mediante un tablero organizado en un número de columnas fijas, que vienen definidas por el propio método.",
+      "Proporciona funciones algorítmicas para la estimación del equipo de trabajo necesario en un proyecto, así como para la duración de sus fases y tareas."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:30"
+    },
+    {
+     "n": 31,
+     "q": "¿Cuál de los siguientes NO está considerado como un método vinculado con la metodología ágil de desarrollo software?",
+     "o": [
+      "Scrum.",
+      "Programación Extrema (XP).",
+      "Desarrollo de software Lean.",
+      "Modelo en V."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:31"
+    },
+    {
+     "n": 32,
+     "q": "Señale cuál de las siguientes es una de las prácticas incluidas en la metodología Métrica v3:",
+     "o": [
+      "Pruebas de aceptación.",
+      "Diagrama E/R extendido.",
+      "Diagrama de componentes.",
+      "Diagrama de Gantt."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:32"
+    },
+    {
+     "n": 33,
+     "q": "De acuerdo con la IEEE STD 830-1998 (IEEE Recommended Practice for Software Requirements Specifications) la definición de requisitos debe ser:",
+     "o": [
+      "Completa, consistente, inequívoca, extrapolable, identificable, priorizable, flexible y verificable.",
+      "Completa, consistente, inequívoca, extrapolable, identificable, priorizable, inmutable y verificable.",
+      "Completa, consistente, inequívoca, correcta, identificable, priorizable, inmutable y verificable.",
+      "Completa, consistente, inequívoca, correcta, identificable, priorizable, modificable y verificable."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:33"
+    },
+    {
+     "n": 34,
+     "q": "En el ciclo de vida de desarrollo de software, el documento ERS (Especificación de Requisitos Software) se elabora en la fase de:",
+     "o": [
+      "Análisis del Sistema.",
+      "Mantenimiento del Sistema.",
+      "Pruebas del Sistema.",
+      "Construcción del Sistema."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:34"
+    },
+    {
+     "n": 35,
+     "q": "Según Métrica v3, en el modelo Entidad/Relación extendido, ¿cuál de las siguientes afirmaciones es cierta?",
+     "o": [
+      "Se trata de una técnica de representación de datos muy ligada a la tecnología existente.",
+      "Una relación débil es aquélla cuya existencia depende de la existencia de otra relación.",
+      "Se centra en los datos y en el procesamiento que los transforma teniendo en cuenta que éste sea eficiente.",
+      "Se pueden definir restricciones sobre los atributos, según las cuales un atributo puede ser univaluado o/y obligatorio."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:35"
+    },
+    {
+     "n": 36,
+     "q": "Según Métrica v3, relativo al modelo Entidad/Relación extendido, ¿cuál de las siguientes NO es una regla que deban cumplir las entidades?",
+     "o": [
+      "Todas las ocurrencias de un tipo de entidad deben tener los mismos atributos.",
+      "Tienen que tener existencia propia.",
+      "Deben tener atributos disjuntos.",
+      "Cada ocurrencia de un tipo de entidad debe poder distinguirse de las demás."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:36"
+    },
+    {
+     "n": 37,
+     "q": "Una relación está en Tercera Forma Normal:",
+     "o": [
+      "Si está en 2FN y todos sus atributos principales dependen directamente de la clave primaria.",
+      "Si está en 2FN y no contenga grupos repetitivos.",
+      "Si está en 2FN y todos sus atributos no principales dependen directamente de la clave primaria.",
+      "Si está en 2FN y no contiene dependencias multivaluadas a no ser que sean triviales."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:37"
+    },
+    {
+     "n": 38,
+     "q": "El modelo ACID es un conjunto de principios de diseño de bases de datos para garantizar la fiabilidad y validez de los datos. Las siglas corresponden a:",
+     "o": [
+      "A: Authentication, C: Consistency, I: Isolation, D: Durability.",
+      "A: Atomicity, C: Consistency, I: Integrity, D: Durability.",
+      "A: Atomicity, C: Consistency, I: Isolation, D: Durability.",
+      "A: Availability, C: Consistency, I: Isolation, D: Durability."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:38"
+    },
+    {
+     "n": 39,
+     "q": "Los algoritmos de radix y shell son algoritmos de:",
+     "o": [
+      "Ordenación",
+      "Búsqueda",
+      "Negocio",
+      "Inserción"
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:39"
+    },
+    {
+     "n": 40,
+     "q": "En los grafos, a la hora de clasificarlos y realizar mediciones sobre ellos, ¿cuál es la métrica que mide el nivel de agrupamiento de los nodos?",
+     "o": [
+      "Camino característico.",
+      "Densidad.",
+      "Coeficiente de agrupamiento.",
+      "Grado medio."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:40"
+    },
+    {
+     "n": 41,
+     "q": "¿Cuál de los siguientes es un elemento de un diagrama de flujo de datos (DFD)?",
+     "o": [
+      "Almacén de clases.",
+      "Flujo de diálogo.",
+      "Entidades Internas.",
+      "Flujo de Objetos."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:41"
+    },
+    {
+     "n": 42,
+     "q": "El objetivo de un diseño de software con una buena calidad estructural será:",
+     "o": [
+      "Maximizar cohesión y minimizar acoplamiento.",
+      "Maximizar cohesión y maximizar acoplamiento.",
+      "Minimizar cohesión y minimizar acoplamiento.",
+      "Minimizar cohesión y maximizar acoplamiento."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:42"
+    },
+    {
+     "n": 43,
+     "q": "Por la forma de almacenar los ficheros, ¿qué tipos de Sistemas de Control de Versiones (CVS) existen?",
+     "o": [
+      "Transaccionales y No Transaccionales.",
+      "Centralizados y Distribuidos.",
+      "Jerárquicos y Relacionales.",
+      "Dinámicos y Estáticos."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:43"
+    },
+    {
+     "n": 44,
+     "q": "De entre las siguientes, ¿cuál NO es un repositorio de artefactos?",
+     "o": [
+      "Jfrog Artifactory",
+      "Apache Archiva",
+      "Nexus Repository",
+      "Blue Prism"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:44"
+    },
+    {
+     "n": 45,
+     "q": "De acuerdo con Métrica v3, ¿cuál de las siguientes NO se considera un tipo de prueba a las que debe someterse un Sistema de Información para verificar su calidad?",
+     "o": [
+      "Pruebas de Componente.",
+      "Pruebas de Sistema.",
+      "Pruebas de Integración.",
+      "Pruebas de Regresión."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:45"
+    },
+    {
+     "n": 46,
+     "q": "De las siguientes, ¿cuál es la práctica de programación en la que se diseñan las pruebas antes que el código fuente que realiza la función?",
+     "o": [
+      "TDD-Test-Driven Development (Desarrollo guiado por pruebas).",
+      "SDD-Stress-Driven Development (Desarrollo guiado por estrés).",
+      "ATD-Advanced-Test Development (Desarrollo de pruebas avanzado).",
+      "BUD-Bottom-Up Development (Desarrollo de abajo a arriba)."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:46"
+    },
+    {
+     "n": 47,
+     "q": "El mantenimiento del software que se aborda cuando existen modificaciones que afectan a los entornos en los que el sistema opera, se denomina:",
+     "o": [
+      "Mantenimiento correctivo.",
+      "Mantenimiento preventivo.",
+      "Mantenimiento adaptativo.",
+      "Mantenimiento perfectivo."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:47"
+    },
+    {
+     "n": 48,
+     "q": "En relación al Lenguaje de Modelado Unificado (UML) versión 2.5.1, señale la opción INCORRECTA:",
+     "o": [
+      "Está respaldado por el OMG (Object Management Group).",
+      "Es un lenguaje gráfico para visualizar, especificar, construir y documentar un sistema.",
+      "Entre sus tipos de diagramas se encuentra el Diagrama de Historias de Usuario.",
+      "El Diagrama de Despliegue modela la arquitectura en tiempo de ejecución de un sistema, mostrando los elementos hardware."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:48"
+    },
+    {
+     "n": 49,
+     "q": "Los patrones de comportamiento definidos por el \"Gang of Four\" posibilitan:",
+     "o": [
+      "Tratar la manera en que los objetos se conectan con otros objetos, los combinan y forman estructuras mayores, asegurando estabilidad en las conexiones.",
+      "Tratar a los objetos que manejan tipos particulares de acciones y llamadas entre los diferentes objetos dentro de un programa.",
+      "Definir cómo puede crearse un objeto aislando los detalles de la creación del objeto.",
+      "Proveer de interfaces unificadas para hacer de intermediarios entre un cliente y una interfaz."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:49"
+    },
+    {
+     "n": 50,
+     "q": "Según la clasificación de los patrones de diseño GoF (Gang of Four), ¿cuál sería la afirmación correcta?",
+     "o": [
+      "Prototype es un patrón de comportamiento.",
+      "Singleton es un patrón de comportamiento.",
+      "Composite es un patrón de creación.",
+      "Proxy es un patrón de estructura."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:50"
+    },
+    {
+     "n": 51,
+     "q": "En relación a la arquitectura Java EE/Jakarta EE, ¿qué servicio está relacionado con la autenticación y autorización?",
+     "o": [
+      "JAXP",
+      "JASS",
+      "JAAS",
+      "JavaSSL"
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:51"
+    },
+    {
+     "n": 52,
+     "q": "En la arquitectura de capas de Java EE/Jakarta EE, un servlet se sitúa en:",
+     "o": [
+      "La capa web.",
+      "La capa cliente.",
+      "La capa de negocio.",
+      "La capa de datos."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:52"
+    },
+    {
+     "n": 53,
+     "q": "¿Cuál de las siguientes es una plataforma de código abierto para compilar aplicaciones para iOS, Android y Windows con .NET?",
+     "o": [
+      "Xamarin",
+      "CLRNeT",
+      "JDK",
+      "EclipseNET"
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:53"
+    },
+    {
+     "n": 54,
+     "q": "Son marcos para crear aplicaciones web en ASP.NET:",
+     "o": [
+      "Formularios Web Forms, ASP.NET MVC y ASP.NET Web Pages.",
+      "ASP.NET MVC, Formularios Web Forms y Application Server Pages.",
+      "Formularios Web Forms, HTML5 y ASP.NET MVC.",
+      "ASP.NET Web Pages, ASP.NET MVC y ASP.NET Templates."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:54"
+    },
+    {
+     "n": 55,
+     "q": "¿Qué lenguaje derivado de XML se usa para describir Servicios Web, proporcionando información al cliente sobre cómo utilizar dichos servicios?",
+     "o": [
+      "SOAP",
+      "WSDL",
+      "UDDI",
+      "JAXP"
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:55"
+    },
+    {
+     "n": 56,
+     "q": "En .NET, para liberar memoria se utiliza el recolector de basura o garbage collector. En relación a lo anterior, señale la sentencia correcta.",
+     "o": [
+      "Para que el garbage collector comience a ejecutarse es necesario realizar una llamada al método GC.Collect.",
+      "Para que el garbage collector comience a ejecutarse es necesario realizar una llamada a la función VirtualAlloc de Windows.",
+      "Para que el garbage collector comience a ejecutarse es necesario realizar una llamada al método Object.Finalize.",
+      "En la mayoría de los casos no es necesario llamar a ningún método, dado que el garbage collector se ejecuta continuamente."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:56"
+    },
+    {
+     "n": 57,
+     "q": "En relación con el desarrollo en JavaScript, ¿a qué hace referencia el acrónimo MEAN?",
+     "o": [
+      "M es MySQL, E es Eclipse, A es Apache y N es Node.Js",
+      "M es MariaDB, E es Eclipse, A es ActiveX y N es Node.Js",
+      "M es MongoDB, E es Express, A es AngularJs y N es Node.Js",
+      "M es Microsoft, E es Entity Framework, A es ActiveX y N es .NET"
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:57"
+    },
+    {
+     "n": 58,
+     "q": "Según el modelo de calidad de McCall, ¿qué factor mide el esfuerzo requerido para modificar un producto software en funcionamiento?",
+     "o": [
+      "Portabilidad",
+      "Reusabilidad",
+      "Interoperabilidad",
+      "Flexibilidad"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:58"
+    },
+    {
+     "n": 59,
+     "q": "La herramienta SonarQube cubre código escrito en diversos lenguajes, entre los que se encuentra:",
+     "o": [
+      "Groovy",
+      "Shell script",
+      "PL/SQL",
+      "Eiffel"
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:59"
+    },
+    {
+     "n": 60,
+     "q": "El artículo 3.1 del Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indica como ámbito objetivo de aplicación:",
+     "o": [
+      "Sitios web, independientemente del dispositivo empleado para acceder a ellos, y las aplicaciones para dispositivos móviles de los organismos del sector público y otros obligados.",
+      "Sitios web, únicamente cuando se accede a ellos desde dispositivos móviles, y las aplicaciones para dispositivos móviles del sector público y otros obligados.",
+      "Solo a sitios web para dispositivos móviles del sector público y otros obligados.",
+      "Solo a las aplicaciones para dispositivos móviles del sector público y otros obligados."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:60"
+    },
+    {
+     "n": 61,
+     "q": "¿Cuál de las siguientes características de una web NO se ajusta a los principios de accesibilidad del consorcio W3C?",
+     "o": [
+      "Toda la funcionalidad que está disponible con ratón también está disponible con teclado.",
+      "Contiene breves descripciones del contenido no textual, como archivos de audio y vídeo.",
+      "Sólo hay un camino para encontrar las páginas relevantes en un conjunto de páginas web.",
+      "El color no se utiliza como única forma de transmitir información o identificar el contenido."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:61"
+    },
+    {
+     "n": 62,
+     "q": "¿Cuál de las siguientes Bases de Datos NoSQL es orientada a columnas?",
+     "o": [
+      "MongoDB",
+      "Redis",
+      "Hbase",
+      "Neo4J"
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:62"
+    },
+    {
+     "n": 63,
+     "q": "¿Cuáles de los siguientes son esquemas utilizados para modelar la base de datos de un Data Mart o un Data Warehouse?",
+     "o": [
+      "Estrella y copo de nieve.",
+      "Distribuido y estrella.",
+      "Copo de nieve y paralelo.",
+      "Satélite y cubo."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:63"
+    },
+    {
+     "n": 64,
+     "q": "En el sistema operativo Windows 10 existen distintos procesos de autenticación. Indique cuál NO es uno de ellos:",
+     "o": [
+      "DirectAccess",
+      "Kerberos",
+      "Windows Hello",
+      "Microsoft Passport"
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:64"
+    },
+    {
+     "n": 65,
+     "q": "En un sistema GNU/Linux, ¿qué comando indica cuánto tiempo hace que el sistema está activo?",
+     "o": [
+      "inittime",
+      "ontime",
+      "time",
+      "uptime"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:65"
+    },
+    {
+     "n": 66,
+     "q": "¿En qué sistema operativo NO podría instalar paquetes .rpm de forma nativa?",
+     "o": [
+      "openSUSE",
+      "CentOS",
+      "Tizen",
+      "Debian"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:66"
+    },
+    {
+     "n": 67,
+     "q": "Indique cuál de los siguientes es un sistema de gestión de bases de datos relacional compatible con MySQL y PostgreSQL creada para la nube:",
+     "o": [
+      "Google Cloud SQLVirtual.",
+      "Amazon Aurora.",
+      "Microsoft Azure SQLStone.",
+      "IBM Cloud CoverDB."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:67"
+    },
+    {
+     "n": 68,
+     "q": "De entre las siguientes opciones indique que par \"lenguaje - instrucción\" NO es correcto:",
+     "o": [
+      "DDL - alter",
+      "DML - delete",
+      "DDL - drop",
+      "DML - grant"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:68"
+    },
+    {
+     "n": 69,
+     "q": "Indique cuál de las siguientes es una herramienta para monitorización de instalaciones y servidores:",
+     "o": [
+      "Cherrytree",
+      "Jira",
+      "Zabbix",
+      "Asana"
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:69"
+    },
+    {
+     "n": 70,
+     "q": "En aplicación del teorema de CAP, en un sistema distribuido de almacenamiento de datos sólo pueden garantizarse al mismo tiempo dos de las siguientes características:",
+     "o": [
+      "Consistencia, Disponibilidad, Tolerancia al Particionamiento.",
+      "Consistencia, Atomicidad, Tolerancia al Particionamiento.",
+      "Consistencia, Autenticación, Tolerancia al Particionamiento.",
+      "Consistencia, Atomicidad, Durabilidad."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:70"
+    },
+    {
+     "n": 71,
+     "q": "De entre los siguientes RAID, ¿cuál de ellos NO tiene tolerancia a fallos?",
+     "o": [
+      "RAID 0",
+      "RAID 1",
+      "RAID 5",
+      "RAID 6"
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:71"
+    },
+    {
+     "n": 72,
+     "q": "Entre las herramientas de control de versiones de software se encuentra:",
+     "o": [
+      "CRS",
+      "HIT",
+      "Subcase",
+      "Mercurial"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:72"
+    },
+    {
+     "n": 73,
+     "q": "De los siguientes, ¿qué tecnología posibilita una gestión de la configuración automatizada?",
+     "o": [
+      "IBM Cloudant",
+      "AWS Command Line Interface",
+      "Microsoft Bit.Do",
+      "Red Hat Ansible"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:73"
+    },
+    {
+     "n": 74,
+     "q": "¿Qué versión de ITIL incluye como pieza clave el Sistema de Valor del Servicio (SVS)?",
+     "o": [
+      "ITIL versión 1.0",
+      "ITIL versión 2.0",
+      "ITIL versión 3.0",
+      "ITIL versión 4.0"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:74"
+    },
+    {
+     "n": 75,
+     "q": "De entre los siguientes, el sistema de almacenamiento que realiza el acceso a nivel de bloque de bits es:",
+     "o": [
+      "CRS (Cloud Remote Storage)",
+      "NAS (Network Attached Storage)",
+      "SAN (Storage Area Network)",
+      "MSN (Massive Storage Network)"
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:75"
+    },
+    {
+     "n": 76,
+     "q": "El término HBA hace referencia a:",
+     "o": [
+      "Un tipo de conmutador utilizado en la implementación de redes HVPLS.",
+      "Una tarjeta hardware utilizada para conectar sistemas de almacenamiento SAN.",
+      "Un multiplexor que permite la conversión de la transmisión de datos de paralelo a serie.",
+      "Una tarjeta de red que posibilita tecnología inalámbrica de ondas milimétricas."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:76"
+    },
+    {
+     "n": 77,
+     "q": "¿Qué tipo de fibra óptica proporciona un mayor ancho de banda?",
+     "o": [
+      "Fibra monomodo.",
+      "Fibra multimodo.",
+      "Fibra polarizada.",
+      "Fibra oscura."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:77"
+    },
+    {
+     "n": 78,
+     "q": "En relación con los sistemas de transmisión por satélite, ¿cuáles son las características de la órbita geoestacionaria u órbita GEO?",
+     "o": [
+      "Se sitúa en una franja amplia que varía entre los 160 y los 2.000 kilómetros de altura.",
+      "Se halla entre los 2.000 y 36.000 kilómetros de altura y su periodo orbital tiene un promedio de 12 horas.",
+      "Se sitúa a 35.786 kilómetros de la superficie terrestre y su periodo orbital es de 23 horas 56 minutos y 4 segundos.",
+      "Se halla a más de 36.000 kilómetros de altura y tiene un periodo orbital de más de 24 horas."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:78"
+    },
+    {
+     "n": 79,
+     "q": "De acuerdo al estándar ISO/IEC 11801, indique la respuesta correcta sobre la relación núcleo/revestimiento de las fibras multimodo OM3:",
+     "o": [
+      "Tiene una relación de 9/125 µm.",
+      "Tiene una relación 40/125 µm.",
+      "Tiene una relación 50/125 µm.",
+      "Tiene una relación 62.5/125 µm."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:79"
+    },
+    {
+     "n": 80,
+     "q": "Dentro de los algoritmos de enrutamiento, ¿cuál de los siguientes es un algoritmo de estado de enlace?",
+     "o": [
+      "OSPF (Open Short Path First).",
+      "BGP (Border Gateway Protocol).",
+      "ASIS (Asynchronous System to Intermediate System).",
+      "VIP (Vector Information Protocol)."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:80"
+    },
+    {
+     "n": 81,
+     "q": "En relación a los dispositivos de interconexión de redes locales, un bridge o puente:",
+     "o": [
+      "Recibe paquetes y selecciona la ruta óptima para reenviar el paquete a través de la red.",
+      "Permite conectar distintos segmentos de red que pueden tener igual o diferente tecnología.",
+      "Tiene un interfaz de red diferente por cada red a la que están conectados.",
+      "No entiende el formato de la trama, ni las direcciones físicas, copia cualquier señal eléctrica."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:81"
+    },
+    {
+     "n": 82,
+     "q": "La herramienta NMAP:",
+     "o": [
+      "Determina la ruta a un destino introducido mediante el envío de paquetes ICMP echo.",
+      "Enumera los mapas de red que conforman el cableado estructurado de un edificio.",
+      "Permite descubrir redes, equipos y puertos en una red y realizar auditorías de seguridad.",
+      "Muestra toda la información disponible en el adaptador o tarjeta de red empleado."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:82"
+    },
+    {
+     "n": 83,
+     "q": "Según el estándar TIA-942, señale la opción correcta respecto a la certificación TIER:",
+     "o": [
+      "Los centros de datos con TIER I deben tener una disponibilidad 99,691%.",
+      "Los centros de datos con TIER II deben tener una disponibilidad 99,841%.",
+      "Los centros de datos con TIER III deben tener una disponibilidad 99,982%.",
+      "Los centros de datos con TIER IV deben tener una disponibilidad 99,997%."
+     ],
+     "a": 2,
+     "id": "o:2019-P:U:83"
+    },
+    {
+     "n": 84,
+     "q": "En el ámbito de la calidad de servicio (QoS) en redes, la medida Jitter se refiere a:",
+     "o": [
+      "La fluctuación del retardo o variación de tiempo en la llegada de paquetes al destino.",
+      "El tiempo mínimo que el operador asegura que la red estará en funcionamiento.",
+      "El ancho de banda mínimo que el operador garantiza al usuario dentro de su red.",
+      "El valor medio del retardo de ida y vuelta de los paquetes."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:84"
+    },
+    {
+     "n": 85,
+     "q": "¿Qué es el smishing?",
+     "o": [
+      "Es una técnica de encriptación simétrica, basada en el algoritmo de Dijkstra.",
+      "Es un grupo conformado por dispositivos que operan en la misma red privada virtual (RPV).",
+      "Es un parámetro que permite medir la calidad de las comunicaciones basadas en VoIP.",
+      "Es un tipo de ciberataque basado en el envío de SMS."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:85"
+    },
+    {
+     "n": 86,
+     "q": "En relación a redes MPLS, señale la INCORRECTA:",
+     "o": [
+      "Es una tecnología de conmutación de paquetes.",
+      "Soporta envío de paquetes tanto unicast como multicast.",
+      "Tiene una cabecera de 32 bits.",
+      "Utiliza el LGP (Label Gateway Protocol) como protocolo de distribución de etiquetas."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:86"
+    },
+    {
+     "n": 87,
+     "q": "¿Qué algoritmo de cifrado se conoce también como Rijndael?",
+     "o": [
+      "AES",
+      "E0",
+      "RC4",
+      "TDES"
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:87"
+    },
+    {
+     "n": 88,
+     "q": "¿En qué estándar se basa la tecnología \"VLAN tagging\" o \"redes VLAN etiquetadas\"?",
+     "o": [
+      "IEEE 802.13",
+      "IEEE 802.1Q",
+      "IEEE 802.11ax",
+      "IEEE 802.10n"
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:88"
+    },
+    {
+     "n": 89,
+     "q": "El protocolo IPv6 define un espacio de direcciones de:",
+     "o": [
+      "64 bits",
+      "128 bits",
+      "192 bits",
+      "256 bits"
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:89"
+    },
+    {
+     "n": 90,
+     "q": "¿Cuál de los siguientes es un protocolo utilizado en entornos IoT?",
+     "o": [
+      "CAP (Control Association Protocol)",
+      "CoAP (Constrained Application Protocol)",
+      "CAP (Control Application Protocol)",
+      "CoAP (Collaborative Association Protocol)"
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:90"
+    },
+    {
+     "n": 91,
+     "q": "¿Cuál de las siguientes NO es una tecnología de acceso cableada?",
+     "o": [
+      "xDSL",
+      "xBro",
+      "HFC",
+      "FTTx"
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:91"
+    },
+    {
+     "n": 92,
+     "q": "¿Cuál es la recomendación de la ITU-T referente al estándar de comunicaciones VDSL2?",
+     "o": [
+      "ITU-T G.992.3",
+      "ITU-T G.990.3",
+      "ITU-T G.991.2",
+      "ITU-T G.993.2"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:92"
+    },
+    {
+     "n": 93,
+     "q": "De entre los siguientes, ¿cuál es el estándar ITU-T de codificación de voz para sistemas de Voz sobre Ip (VoIp)?",
+     "o": [
+      "G.729",
+      "X.509",
+      "G.800",
+      "SIP"
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:93"
+    },
+    {
+     "n": 94,
+     "q": "De las siguientes, ¿qué técnica se usa para medir la calidad de la conversación en sistemas de Voz sobre IP?",
+     "o": [
+      "Comparison of Speech Quality (CSQ).",
+      "Latency Rate Measure (LRM).",
+      "Algorithm Stream Rate (ASR).",
+      "Mean Opinion Score (MOS)."
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:94"
+    },
+    {
+     "n": 95,
+     "q": "En relación a los sistemas de comunicaciones móviles, el término DECT hace referencia a:",
+     "o": [
+      "Digital Enhanced Cordless Telecommunication (Telecomunicaciones Inalámbricas Mejoradas Digitalmente).",
+      "Digital Encode and Cryptography Transmission (Transmisión de Codificación Digital y Criptografía).",
+      "Device and Energy for Cardless Communications (Dispositivo y Energía para Comunicaciones sin Tarjeta).",
+      "Device Ensure Cryptography Transmission (Dispositivo para Transmisión Criptográfica Garantizada)."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:95"
+    },
+    {
+     "n": 96,
+     "q": "En relación con los dispositivos móviles, ¿a qué hace referencia el término MDM?",
+     "o": [
+      "A una solución tecnológica que permite la gestión de dispositivos móviles corporativos.",
+      "A un protocolo de seguridad para dispositivos móviles corporativos.",
+      "A un sistema tipo CYOD para comunicaciones móviles.",
+      "A una solución de almacenamiento en la nube para dispositivos móviles."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:96"
+    },
+    {
+     "n": 97,
+     "q": "De entre los siguientes mecanismos de seguridad en redes inalámbricas, señale el que actualmente ofrece mayor protección frente a ataques:",
+     "o": [
+      "WEP",
+      "WEP2",
+      "WPA",
+      "WPA3"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:97"
+    },
+    {
+     "n": 98,
+     "q": "Señale la afirmación INCORRECTA respecto Wi-Fi 6.",
+     "o": [
+      "Utiliza tecnología MIMO.",
+      "Reduce la sobrecarga y la latencia gracias a la incorporación de la tecnología WDM.",
+      "El tiempo de activación objetivo (TWT) mejora la eficiencia de la red.",
+      "La utilización del canal de 160 MHz aumenta el ancho de banda ofreciendo un mayor rendimiento con baja latencia."
+     ],
+     "a": 1,
+     "id": "o:2019-P:U:98"
+    },
+    {
+     "n": 99,
+     "q": "De entre los siguientes, ¿cuál es un protocolo estándar para promover la compatibilidad y señalización en transmisiones de videoconferencia sobre redes IP?",
+     "o": [
+      "H224",
+      "OSPF",
+      "ZOOM",
+      "H323"
+     ],
+     "a": 3,
+     "id": "o:2019-P:U:99"
+    },
+    {
+     "n": 100,
+     "q": "Señale la respuesta INCORRECTA respecto al protocolo SIP:",
+     "o": [
+      "Está descrito en el RFC 2327.",
+      "Es un protocolo de control de la capa de aplicación.",
+      "Se basa en un modelo de transacción de solicitud/respuesta similar al de HTTP.",
+      "Tanto la solicitud del cliente al servidor, como la respuesta del servidor al cliente se realiza mediante mensajes SIP."
+     ],
+     "a": 0,
+     "id": "o:2019-P:U:100"
+    }
+   ]
+  }
+ ],
+ "reserva": [
+  {
+   "n": 1,
+   "q": "¿Cuál es la guía del CCN-STIC de configuración segura para Azure?",
+   "o": [
+    "CCN-STIC-887A",
+    "CCN-STIC-885D",
+    "CCN-STIC-884A",
+    "CCN-STIC-885A"
+   ],
+   "a": 2,
+   "id": "o:2019-P:R:1"
+  },
+  {
+   "n": 2,
+   "q": "¿A partir de que versión del sistema operativo Android se incorporan las Notification Dots (puntos de notificación)?",
+   "o": [
+    "Desde la 7.0",
+    "Desde la 8.0",
+    "Desde la 9.0",
+    "Desde la 10.0"
+   ],
+   "a": 1,
+   "id": "o:2019-P:R:2"
+  },
+  {
+   "n": 3,
+   "q": "La RFC 3414 trata sobre el User-based Security Model (USM) en SNMP v3 y establece algunos protocolos de autenticación. ¿Cuál de los aquí expuestos es uno de ellos?",
+   "o": [
+    "HMAC-MD5-106",
+    "HMAC-MD5-54",
+    "HMAC-MD5-96",
+    "HMAC-MD5-196"
+   ],
+   "a": 2,
+   "id": "o:2019-P:R:3"
+  },
+  {
+   "n": 4,
+   "q": "¿Cuál de los siguientes es un estándar relacionado con la documentación del software?",
+   "o": [
+    "ISO/IEC/IEEE 26511:2018",
+    "ISO/TS 22003:2013",
+    "ISO 9000:2015",
+    "ISO/IEC/IEEE 41062:2019"
+   ],
+   "a": 0,
+   "id": "o:2019-P:R:4"
+  },
+  {
+   "n": 5,
+   "q": "De acuerdo con la Agenda 2030, señale la respuesta correcta en relación con los Objetivos de Desarrollo Sostenible:",
+   "o": [
+    "No son jurídicamente obligatorios. No obstante, se prevé que los países los adopten como propios y establezcan marcos nacionales para el logro de los 17 objetivos.",
+    "Son jurídicamente obligatorios para los países miembros de la Unión Europea. Anualmente deberán rendir cuentas sobre la consecución de los 17 objetivos en el seno de la Comisión Europea.",
+    "Son jurídicamente obligatorios para los países miembros de la OCDE. Anualmente deberán rendir cuentas sobre la consecución de los 17 objetivos a través del Observatorio de la OCDE.",
+    "Se establece un período de cinco años para que sean jurídicamente obligatorios. A partir de esa fecha deberán existir normativa nacional a fin de la consecución de los mismos."
+   ],
+   "a": 0,
+   "id": "o:2019-P:R:5"
+  }
+ ]
+}

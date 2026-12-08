@@ -1,0 +1,985 @@
+{
+ "tema": "I.1",
+ "preguntas": [
+  {
+   "q": "La Constitución Española de 1978 fue ratificada en referéndum por el pueblo español el día:",
+   "o": [
+    "6 de diciembre de 1978.",
+    "31 de octubre de 1978.",
+    "27 de diciembre de 1978.",
+    "29 de diciembre de 1978."
+   ],
+   "e": "Las Cortes la aprobaron el 31 de octubre, el referéndum fue el 6 de diciembre, el Rey la sancionó el 27 de diciembre y se publicó en el BOE el 29 de diciembre."
+  },
+  {
+   "q": "Según su disposición final, la Constitución Española de 1978 entró en vigor:",
+   "o": [
+    "El mismo día de la publicación de su texto oficial en el Boletín Oficial del Estado.",
+    "A los veinte días de su completa publicación en el Boletín Oficial del Estado.",
+    "El día de su sanción por el Rey ante las Cortes Generales.",
+    "Al día siguiente de su ratificación en referéndum por el pueblo español, es decir, el 7 de diciembre de 1978."
+   ],
+   "e": "Disposición final: entra en vigor el día de la publicación de su texto oficial en el BOE (29-12-1978), sin vacatio legis."
+  },
+  {
+   "q": "¿Cuántos artículos tiene la Constitución Española de 1978?",
+   "o": [
+    "169.",
+    "167.",
+    "159.",
+    "196."
+   ],
+   "e": "La CE tiene un Preámbulo, un Título Preliminar, diez títulos y 169 artículos."
+  },
+  {
+   "q": "Además de su articulado, la Constitución Española de 1978 contiene:",
+   "o": [
+    "Cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final.",
+    "Cuatro disposiciones adicionales, siete transitorias, una derogatoria y dos finales.",
+    "Nueve disposiciones adicionales, cuatro transitorias, una derogatoria y una final.",
+    "Tres disposiciones adicionales, nueve transitorias, dos derogatorias y una final."
+   ],
+   "e": "4 adicionales, 9 transitorias, 1 derogatoria y 1 final."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO ha sido una reforma de la Constitución Española de 1978?",
+   "o": [
+    "La del artículo 57 para suprimir la preferencia del varón en la sucesión a la Corona.",
+    "La del artículo 13.2 para reconocer el sufragio pasivo de los extranjeros en las elecciones municipales.",
+    "La del artículo 135 para consagrar el principio de estabilidad presupuestaria.",
+    "La del artículo 49 relativa a las personas con discapacidad."
+   ],
+   "e": "Las reformas han sido tres: art. 13.2 (1992), art. 135 (2011) y art. 49 (2024). La preferencia del varón del art. 57.1 sigue en el texto."
+  },
+  {
+   "q": "La reforma constitucional de 2011 afectó al artículo:",
+   "o": [
+    "135, sobre estabilidad presupuestaria.",
+    "13.2, sobre el derecho de sufragio de los extranjeros.",
+    "49, sobre las personas con discapacidad.",
+    "149.1, sobre las competencias exclusivas del Estado."
+   ],
+   "e": "La reforma de 27 de septiembre de 2011 dio nueva redacción al art. 135 (estabilidad presupuestaria)."
+  },
+  {
+   "q": "Las reformas de la Constitución Española llevadas a cabo hasta la fecha se han tramitado:",
+   "o": [
+    "Por el procedimiento ordinario del artículo 167 y sin referéndum.",
+    "Por el procedimiento agravado del artículo 168 y con referéndum.",
+    "Por el procedimiento ordinario del artículo 167 y con referéndum obligatorio.",
+    "Por el procedimiento agravado del artículo 168 y sin referéndum."
+   ],
+   "e": "Las tres reformas (1992, 2011 y 2024) siguieron el art. 167 y ninguna se sometió a referéndum porque no lo pidió una décima parte de los miembros de ninguna Cámara."
+  },
+  {
+   "q": "¿Cuál de las siguientes normas fue expresamente derogada por la disposición derogatoria de la Constitución Española de 1978?",
+   "o": [
+    "La Ley 1/1977, de 4 de enero, para la Reforma Política.",
+    "La Ley Orgánica 2/1979, del Tribunal Constitucional.",
+    "La Ley 50/1997, del Gobierno.",
+    "La Ley Orgánica 4/1981, de los estados de alarma, excepción y sitio."
+   ],
+   "e": "La disposición derogatoria deroga la Ley para la Reforma Política y las Leyes Fundamentales del régimen anterior. Las otras leyes son posteriores a 1978."
+  },
+  {
+   "q": "Conforme al artículo 1.1 de la Constitución Española de 1978, España propugna como valores superiores de su ordenamiento jurídico:",
+   "o": [
+    "La libertad, la justicia, la igualdad y el pluralismo político.",
+    "La libertad, la justicia, la igualdad y la seguridad jurídica.",
+    "La dignidad, la libertad, la igualdad y el pluralismo político.",
+    "La libertad, la justicia, la solidaridad y el pluralismo político."
+   ],
+   "e": "Art. 1.1 CE: cuatro valores superiores. La seguridad jurídica es un principio del art. 9.3 y la dignidad es fundamento del orden político (art. 10.1)."
+  },
+  {
+   "q": "Según el artículo 1.2 de la Constitución Española de 1978, la soberanía nacional:",
+   "o": [
+    "Reside en el pueblo español, del que emanan los poderes del Estado.",
+    "Reside en las Cortes Generales, que representan al pueblo español.",
+    "Corresponde al Rey como Jefe del Estado y símbolo de su unidad.",
+    "Reside en la Nación española y se ejerce a través de las Cortes Generales."
+   ],
+   "e": "Art. 1.2 CE: la soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado. Las Cortes lo representan (art. 66.1)."
+  },
+  {
+   "q": "La forma política del Estado español, según el artículo 1.3 de la Constitución, es:",
+   "o": [
+    "La Monarquía parlamentaria.",
+    "La Monarquía constitucional.",
+    "El Estado social y democrático de Derecho.",
+    "La Monarquía hereditaria y parlamentaria."
+   ],
+   "e": "Art. 1.3 CE: «La forma política del Estado español es la Monarquía parlamentaria»."
+  },
+  {
+   "q": "De acuerdo con el artículo 2 de la Constitución Española de 1978, esta reconoce y garantiza el derecho a la autonomía de:",
+   "o": [
+    "Las nacionalidades y regiones que integran la Nación española y la solidaridad entre todas ellas.",
+    "Los municipios, las provincias y las Comunidades Autónomas que integran el Estado, así como la solidaridad entre todos ellos.",
+    "Las Comunidades Autónomas y las ciudades de Ceuta y Melilla.",
+    "Los pueblos de España y sus instituciones forales históricas."
+   ],
+   "e": "Art. 2 CE: indisoluble unidad de la Nación española; reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones y la solidaridad entre todas ellas."
+  },
+  {
+   "q": "Según el artículo 3 de la Constitución, el castellano es la lengua española oficial del Estado y:",
+   "o": [
+    "Todos los españoles tienen el deber de conocerla y el derecho a usarla.",
+    "Todos los españoles tienen el derecho de conocerla y el deber de usarla.",
+    "Todos los españoles tienen el deber de conocerla y de usarla ante las Administraciones.",
+    "Solo los empleados públicos tienen el deber de conocerla."
+   ],
+   "e": "Art. 3.1 CE: deber de conocerla y derecho a usarla. Las demás lenguas son oficiales en sus Comunidades de acuerdo con sus Estatutos (art. 3.2)."
+  },
+  {
+   "q": "Conforme al artículo 4.1 de la Constitución, la bandera de España está formada por tres franjas horizontales:",
+   "o": [
+    "Roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas.",
+    "Roja, amarilla y roja, todas ellas de igual anchura.",
+    "Amarilla, roja y amarilla, siendo la roja de doble anchura que cada una de las amarillas.",
+    "Roja, amarilla y roja, siendo cada roja de doble anchura que la amarilla."
+   ],
+   "e": "Art. 4.1 CE: franjas roja, amarilla y roja; la amarilla de doble anchura que cada una de las rojas."
+  },
+  {
+   "q": "Según el artículo 5 de la Constitución Española de 1978, la capital del Estado:",
+   "o": [
+    "Es la villa de Madrid.",
+    "Es la ciudad de Madrid, sede de las Cortes Generales.",
+    "Se determinará por ley orgánica.",
+    "Es la villa de Madrid, salvo que una ley de las Cortes disponga otra cosa."
+   ],
+   "e": "Art. 5 CE: «La capital del Estado es la villa de Madrid»."
+  },
+  {
+   "q": "De acuerdo con el artículo 6 de la Constitución, los partidos políticos:",
+   "o": [
+    "Expresan el pluralismo político y su estructura interna y funcionamiento deberán ser democráticos.",
+    "Expresan el pluralismo político y su creación requiere autorización previa del Ministerio del Interior.",
+    "Contribuyen a la defensa de los intereses económicos y sociales que les son propios.",
+    "Son el único cauce de participación política reconocido por la Constitución."
+   ],
+   "e": "Art. 6 CE. La defensa de los intereses económicos y sociales propios corresponde a sindicatos y asociaciones empresariales (art. 7)."
+  },
+  {
+   "q": "Según el artículo 7 de la Constitución Española de 1978, contribuyen a la defensa y promoción de los intereses económicos y sociales que les son propios:",
+   "o": [
+    "Los sindicatos de trabajadores y las asociaciones empresariales.",
+    "Los partidos políticos y los sindicatos de trabajadores.",
+    "Los colegios profesionales y las cámaras de comercio.",
+    "Las organizaciones profesionales y las asociaciones de consumidores."
+   ],
+   "e": "Art. 7 CE. Los colegios profesionales están en el art. 36 y las organizaciones profesionales en el art. 52."
+  },
+  {
+   "q": "Según el artículo 8.1 de la Constitución, las Fuerzas Armadas tienen como misión:",
+   "o": [
+    "Garantizar la soberanía e independencia de España y defender su integridad territorial y el ordenamiento constitucional.",
+    "Proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana.",
+    "Garantizar la soberanía de España, defender su integridad territorial y mantener el orden público y la seguridad ciudadana en todo el territorio nacional.",
+    "Defender la integridad territorial de España bajo la dirección del Ministro de Defensa."
+   ],
+   "e": "Art. 8.1 CE. La protección de los derechos y libertades y la seguridad ciudadana es misión de las Fuerzas y Cuerpos de Seguridad (art. 104)."
+  },
+  {
+   "q": "¿Cuál de los siguientes principios NO figura en la enumeración del artículo 9.3 de la Constitución Española de 1978?",
+   "o": [
+    "El principio de igualdad ante la ley.",
+    "El principio de jerarquía normativa.",
+    "La interdicción de la arbitrariedad de los poderes públicos.",
+    "La publicidad de las normas."
+   ],
+   "e": "El art. 9.3 garantiza legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad. La igualdad ante la ley es el art. 14."
+  },
+  {
+   "q": "Conforme al artículo 9.3 de la Constitución, se garantiza la irretroactividad de:",
+   "o": [
+    "Las disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
+    "Todas las disposiciones normativas, cualquiera que sea su rango, salvo que resulten más favorables para el ciudadano.",
+    "Las leyes penales y tributarias, sin excepción alguna.",
+    "Las disposiciones de carácter general aprobadas por el Gobierno."
+   ],
+   "e": "Art. 9.3 CE: solo se garantiza la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales."
+  },
+  {
+   "q": "El mandato a los poderes públicos de «promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas» se recoge en el artículo:",
+   "o": [
+    "9.2 de la Constitución.",
+    "14 de la Constitución.",
+    "1.1 de la Constitución.",
+    "10.1 de la Constitución."
+   ],
+   "e": "Art. 9.2 CE (igualdad material). El art. 14 recoge la igualdad formal ante la ley."
+  },
+  {
+   "q": "Según el artículo 10.1 de la Constitución Española de 1978, son fundamento del orden político y de la paz social:",
+   "o": [
+    "La dignidad de la persona, los derechos inviolables que le son inherentes y el libre desarrollo de la personalidad, entre otros.",
+    "La libertad, la justicia, la igualdad y el pluralismo político, junto con el respeto a la ley y a los derechos de los demás.",
+    "La soberanía nacional, la unidad de la Nación y la solidaridad entre sus nacionalidades y regiones.",
+    "La legalidad, la jerarquía normativa, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos."
+   ],
+   "e": "Art. 10.1 CE. La segunda opción son los valores superiores (art. 1.1) y la última, principios del art. 9.3."
+  },
+  {
+   "q": "De acuerdo con el artículo 10.2 de la Constitución, las normas relativas a los derechos fundamentales y a las libertades se interpretarán de conformidad con:",
+   "o": [
+    "La Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España.",
+    "La jurisprudencia del Tribunal Supremo y del Tribunal Europeo de Derechos Humanos y los tratados internacionales firmados por España, aunque no se hayan ratificado.",
+    "La Carta de Derechos Fundamentales de la Unión Europea exclusivamente.",
+    "Las leyes orgánicas que los desarrollen y la doctrina del Consejo de Estado."
+   ],
+   "e": "Art. 10.2 CE: Declaración Universal de Derechos Humanos y tratados y acuerdos internacionales ratificados por España."
+  },
+  {
+   "q": "¿En qué capítulo del Título I de la Constitución Española de 1978 se recogen los principios rectores de la política social y económica?",
+   "o": [
+    "Capítulo III.",
+    "Capítulo II.",
+    "Capítulo IV.",
+    "Capítulo V."
+   ],
+   "e": "Título I: Cap. I (españoles y extranjeros), Cap. II (derechos y libertades), Cap. III (principios rectores), Cap. IV (garantías) y Cap. V (suspensión)."
+  },
+  {
+   "q": "Según el artículo 11 de la Constitución, ningún español de origen podrá ser privado de:",
+   "o": [
+    "Su nacionalidad.",
+    "Su derecho de sufragio.",
+    "Su derecho de residencia en España.",
+    "Su derecho a regresar a España."
+   ],
+   "e": "Art. 11.2 CE: «Ningún español de origen podrá ser privado de su nacionalidad»."
+  },
+  {
+   "q": "La mayoría de edad de los españoles se fija en la Constitución Española de 1978 en:",
+   "o": [
+    "Dieciocho años, según el artículo 12.",
+    "Dieciocho años, según el artículo 14.",
+    "Dieciséis años, según el artículo 12.",
+    "Dieciocho años, según lo que disponga el Código Civil."
+   ],
+   "e": "Art. 12 CE: «Los españoles son mayores de edad a los dieciocho años»."
+  },
+  {
+   "q": "Según el artículo 13.2 de la Constitución, los extranjeros podrán ser titulares del derecho de sufragio activo y pasivo:",
+   "o": [
+    "En las elecciones municipales, atendiendo a criterios de reciprocidad, según lo establezca un tratado o una ley.",
+    "En las elecciones municipales y autonómicas, siempre que residan legalmente en España y estén inscritos en el padrón municipal.",
+    "En las elecciones municipales y europeas, sin necesidad de reciprocidad.",
+    "En cualquier proceso electoral, si así lo establece un tratado internacional."
+   ],
+   "e": "Art. 13.2 CE, reformado en 1992 para añadir el sufragio pasivo en las elecciones municipales."
+  },
+  {
+   "q": "Conforme al artículo 13.3 de la Constitución, la extradición:",
+   "o": [
+    "Solo se concederá en cumplimiento de un tratado o de la ley, atendiendo al principio de reciprocidad, y quedan excluidos los delitos políticos.",
+    "Se concederá por decisión del Gobierno en todo caso, incluidos los delitos políticos, siempre que exista una solicitud formal del Estado requirente.",
+    "Solo podrá concederse para nacionales de Estados miembros de la Unión Europea.",
+    "Se concederá en todo caso para los delitos políticos cometidos en el extranjero."
+   ],
+   "e": "Art. 13.3 CE. Los actos de terrorismo no se consideran delitos políticos."
+  },
+  {
+   "q": "¿Qué artículo de la Constitución Española de 1978 establece que «los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social»?",
+   "o": [
+    "El artículo 14.",
+    "El artículo 9.2.",
+    "El artículo 1.1.",
+    "El artículo 23."
+   ],
+   "e": "Art. 14 CE, que abre el Capítulo II del Título I, antes de la Sección 1.ª."
+  },
+  {
+   "q": "¿Cuál de los siguientes derechos está incluido en la Sección 1.ª del Capítulo II del Título I de la Constitución Española de 1978?",
+   "o": [
+    "El derecho a la educación.",
+    "El derecho al trabajo.",
+    "El derecho a la propiedad privada.",
+    "El derecho a contraer matrimonio."
+   ],
+   "e": "La educación (art. 27) está en la Sección 1.ª; trabajo (35), propiedad (33) y matrimonio (32) están en la Sección 2.ª."
+  },
+  {
+   "q": "¿Cuál de los siguientes derechos NO está incluido en la Sección 1.ª del Capítulo II del Título I de la Constitución?",
+   "o": [
+    "El derecho a la negociación colectiva laboral.",
+    "El derecho de huelga.",
+    "El derecho de petición.",
+    "El derecho a sindicarse libremente."
+   ],
+   "e": "La negociación colectiva es el art. 37.1, en la Sección 2.ª. Sindicación y huelga (art. 28) y petición (art. 29) están en la Sección 1.ª."
+  },
+  {
+   "q": "Según el artículo 15 de la Constitución Española de 1978, queda abolida la pena de muerte:",
+   "o": [
+    "Salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.",
+    "Sin excepción alguna.",
+    "Salvo en los supuestos de terrorismo previstos en el artículo 55.2.",
+    "Salvo durante la vigencia del estado de sitio."
+   ],
+   "e": "Art. 15 CE. La LO 11/1995 la suprimió también en tiempo de guerra, pero la excepción sigue en el texto constitucional."
+  },
+  {
+   "q": "De acuerdo con el artículo 16 de la Constitución, ninguna confesión tendrá carácter estatal y:",
+   "o": [
+    "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.",
+    "El Estado no podrá mantener relaciones de cooperación con ninguna confesión.",
+    "Las confesiones religiosas deberán inscribirse en un registro para poder actuar.",
+    "Solo se garantiza la libertad de culto de las confesiones con acuerdo con el Estado."
+   ],
+   "e": "Art. 16.2 y 16.3 CE. Los poderes públicos mantendrán relaciones de cooperación con la Iglesia Católica y las demás confesiones."
+  },
+  {
+   "q": "Según el artículo 17.2 de la Constitución, la detención preventiva no podrá durar más del tiempo estrictamente necesario y, en todo caso, en el plazo máximo de:",
+   "o": [
+    "Setenta y dos horas el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial.",
+    "Cuarenta y ocho horas el detenido deberá ser puesto en libertad o a disposición judicial.",
+    "Veinticuatro horas el detenido deberá ser puesto en libertad o a disposición judicial.",
+    "Setenta y dos horas, ampliables hasta cinco días cuando se trate de delitos cometidos por bandas armadas o elementos terroristas."
+   ],
+   "e": "Art. 17.2 CE: 72 horas. La ampliación en casos de terrorismo la prevé la ley procesal al amparo del art. 55.2, no el art. 17.2."
+  },
+  {
+   "q": "El procedimiento de «habeas corpus» para la inmediata puesta a disposición judicial de toda persona detenida ilegalmente se prevé en el artículo:",
+   "o": [
+    "17.4 de la Constitución.",
+    "24.2 de la Constitución.",
+    "18.1 de la Constitución.",
+    "53.2 de la Constitución."
+   ],
+   "e": "Art. 17.4 CE, desarrollado por la LO 6/1984 reguladora del procedimiento de habeas corpus."
+  },
+  {
+   "q": "Según el artículo 18.2 de la Constitución, el domicilio es inviolable y ninguna entrada o registro podrá hacerse en él:",
+   "o": [
+    "Sin consentimiento del titular o resolución judicial, salvo en caso de flagrante delito.",
+    "Sin resolución judicial, en ningún caso.",
+    "Sin consentimiento del titular o autorización del Ministerio Fiscal, salvo en caso de flagrante delito.",
+    "Sin consentimiento del titular, salvo durante el estado de alarma."
+   ],
+   "e": "Art. 18.2 CE: consentimiento del titular, resolución judicial o flagrante delito."
+  },
+  {
+   "q": "El artículo 18.4 de la Constitución Española de 1978 establece que:",
+   "o": [
+    "La ley limitará el uso de la informática para garantizar el honor y la intimidad personal y familiar de los ciudadanos.",
+    "Se garantiza el secreto de las comunicaciones y, en especial, de las postales, telegráficas y telefónicas, salvo resolución judicial.",
+    "Se garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen.",
+    "Toda persona tiene derecho a la protección de los datos de carácter personal que le conciernan."
+   ],
+   "e": "Art. 18.4 CE, base del derecho fundamental a la protección de datos (STC 292/2000). La última opción es la redacción del art. 8 de la Carta de la UE."
+  },
+  {
+   "q": "Según el artículo 20.5 de la Constitución, el secuestro de publicaciones, grabaciones y otros medios de información:",
+   "o": [
+    "Solo podrá acordarse en virtud de resolución judicial.",
+    "Podrá acordarse por la autoridad gubernativa en caso de urgencia.",
+    "Está prohibido en todo caso.",
+    "Podrá acordarse por el Ministerio Fiscal dando cuenta al juez en 24 horas."
+   ],
+   "e": "Art. 20.5 CE: solo mediante resolución judicial."
+  },
+  {
+   "q": "De acuerdo con el artículo 21 de la Constitución, el ejercicio del derecho de reunión pacífica y sin armas:",
+   "o": [
+    "No necesitará autorización previa, y en lugares de tránsito público se dará comunicación previa a la autoridad.",
+    "Necesitará autorización previa de la autoridad cuando se celebre en lugares de tránsito público.",
+    "Necesitará autorización previa de la autoridad en todo caso.",
+    "No necesitará autorización ni comunicación previa en ningún caso."
+   ],
+   "e": "Art. 21 CE: sin autorización previa; en lugares de tránsito público y manifestaciones, comunicación previa. La autoridad solo puede prohibirlas por razones fundadas de alteración del orden público."
+  },
+  {
+   "q": "Según el artículo 22 de la Constitución, las asociaciones:",
+   "o": [
+    "Deberán inscribirse en un registro a los solos efectos de publicidad, y solo podrán ser disueltas o suspendidas en virtud de resolución judicial motivada.",
+    "Deberán inscribirse en un registro para adquirir personalidad jurídica, y podrán ser disueltas o suspendidas por resolución motivada de la autoridad gubernativa competente.",
+    "No necesitan inscribirse en ningún registro, y solo podrán ser suspendidas por el Gobierno.",
+    "Deberán obtener autorización administrativa previa a su constitución."
+   ],
+   "e": "Art. 22.3 y 22.4 CE. Se prohíben las asociaciones secretas y las de carácter paramilitar (art. 22.5)."
+  },
+  {
+   "q": "Conforme al artículo 25.3 de la Constitución, la Administración civil:",
+   "o": [
+    "No podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
+    "Solo podrá imponer sanciones privativas de libertad previa autorización judicial.",
+    "Podrá imponer sanciones privativas de libertad de hasta setenta y dos horas.",
+    "No podrá imponer sanciones económicas sin previa audiencia del interesado."
+   ],
+   "e": "Art. 25.3 CE."
+  },
+  {
+   "q": "Según el artículo 29 de la Constitución, los miembros de las Fuerzas o Institutos armados o de los Cuerpos sometidos a disciplina militar podrán ejercer el derecho de petición:",
+   "o": [
+    "Solo individualmente y con arreglo a lo dispuesto en su legislación específica.",
+    "Solo colectivamente a través de sus asociaciones profesionales.",
+    "Individual y colectivamente, en los mismos términos que el resto de los ciudadanos.",
+    "En ningún caso, al estar excluidos de este derecho."
+   ],
+   "e": "Art. 29.2 CE. Los demás españoles pueden ejercerlo individual y colectivamente, por escrito (art. 29.1)."
+  },
+  {
+   "q": "Según el artículo 27 de la Constitución Española de 1978, la enseñanza básica es:",
+   "o": [
+    "Obligatoria y gratuita.",
+    "Obligatoria, y gratuita solo en los centros públicos.",
+    "Gratuita, pero no obligatoria.",
+    "Obligatoria y gratuita hasta los dieciocho años."
+   ],
+   "e": "Art. 27.4 CE. El art. 27.10 reconoce además la autonomía de las universidades."
+  },
+  {
+   "q": "En el artículo 28.1 de la Constitución, la ley podrá limitar o exceptuar el ejercicio del derecho de sindicación a:",
+   "o": [
+    "Las Fuerzas o Institutos armados o a los demás Cuerpos sometidos a disciplina militar.",
+    "Todos los funcionarios públicos.",
+    "Los jueces, magistrados y fiscales, exclusivamente.",
+    "El personal laboral de las Administraciones públicas."
+   ],
+   "e": "Art. 28.1 CE. El art. 127.1 prohíbe además a jueces, magistrados y fiscales en activo pertenecer a sindicatos."
+  },
+  {
+   "q": "¿Cuál de los siguientes derechos se encuentra en la Sección 2.ª del Capítulo II del Título I de la Constitución?",
+   "o": [
+    "El derecho a la libre elección de profesión u oficio.",
+    "El derecho a la libertad de cátedra.",
+    "El derecho a la tutela judicial efectiva.",
+    "El derecho de asociación."
+   ],
+   "e": "Art. 35 CE, Sección 2.ª. La libertad de cátedra (20.1 c), la tutela judicial (24) y la asociación (22) son de la Sección 1.ª."
+  },
+  {
+   "q": "El artículo 30 de la Constitución Española de 1978 reconoce:",
+   "o": [
+    "El derecho y el deber de los españoles de defender a España y la objeción de conciencia.",
+    "El deber de todos de contribuir al sostenimiento de los gastos públicos de acuerdo con su capacidad económica.",
+    "El derecho a contraer matrimonio con plena igualdad jurídica.",
+    "El deber de trabajar y el derecho al trabajo."
+   ],
+   "e": "Art. 30 CE. Contribución a los gastos públicos: art. 31; matrimonio: art. 32; trabajo: art. 35."
+  },
+  {
+   "q": "Según el artículo 31.1 de la Constitución, todos contribuirán al sostenimiento de los gastos públicos mediante un sistema tributario justo inspirado en los principios de:",
+   "o": [
+    "Igualdad y progresividad, que en ningún caso tendrá alcance confiscatorio.",
+    "Igualdad y proporcionalidad, que en ningún caso tendrá alcance confiscatorio.",
+    "Capacidad económica y suficiencia financiera.",
+    "Igualdad, progresividad y estabilidad presupuestaria."
+   ],
+   "e": "Art. 31.1 CE: de acuerdo con su capacidad económica, mediante un sistema tributario justo inspirado en la igualdad y la progresividad, no confiscatorio."
+  },
+  {
+   "q": "Conforme al artículo 33.3 de la Constitución, nadie podrá ser privado de sus bienes y derechos sino:",
+   "o": [
+    "Por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes.",
+    "Por resolución judicial firme dictada en un procedimiento contradictorio y, en todo caso, previo pago del justiprecio fijado por el Jurado Provincial de Expropiación.",
+    "Por causa de utilidad pública declarada por el Consejo de Ministros, sin necesidad de indemnización.",
+    "Por razones de interés general apreciadas por las Comunidades Autónomas."
+   ],
+   "e": "Art. 33.3 CE (expropiación forzosa)."
+  },
+  {
+   "q": "Según el artículo 36 de la Constitución Española de 1978, la estructura interna y el funcionamiento de los Colegios Profesionales:",
+   "o": [
+    "Deberán ser democráticos.",
+    "Se regularán por sus propios estatutos sin sujeción a ley.",
+    "Estarán sometidos a la tutela del Ministerio de Justicia.",
+    "Deberán ser aprobados por las Comunidades Autónomas."
+   ],
+   "e": "Art. 36 CE: la ley regulará el régimen jurídico de los Colegios y el ejercicio de las profesiones tituladas; su estructura y funcionamiento deberán ser democráticos."
+  },
+  {
+   "q": "El derecho a la libertad de empresa en el marco de la economía de mercado se reconoce en el artículo:",
+   "o": [
+    "38 de la Constitución.",
+    "33 de la Constitución.",
+    "128 de la Constitución.",
+    "35 de la Constitución."
+   ],
+   "e": "Art. 38 CE, último de la Sección 2.ª."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un principio rector de la política social y económica del Capítulo III del Título I de la Constitución?",
+   "o": [
+    "El derecho a la libertad de enseñanza.",
+    "El derecho a la protección de la salud.",
+    "El derecho a disfrutar de una vivienda digna y adecuada.",
+    "El derecho a disfrutar de un medio ambiente adecuado."
+   ],
+   "e": "La libertad de enseñanza (art. 27.1) es un derecho fundamental de la Sección 1.ª. Salud (43), vivienda (47) y medio ambiente (45) son principios rectores."
+  },
+  {
+   "q": "El derecho a disfrutar de una vivienda digna y adecuada se recoge en el artículo:",
+   "o": [
+    "47 de la Constitución.",
+    "45 de la Constitución.",
+    "43 de la Constitución.",
+    "41 de la Constitución."
+   ],
+   "e": "Art. 47 CE. 41: Seguridad Social; 43: salud; 45: medio ambiente."
+  },
+  {
+   "q": "Tras la reforma constitucional de 2024, el artículo 49 de la Constitución establece que:",
+   "o": [
+    "Las personas con discapacidad ejercen los derechos previstos en el Título I en condiciones de libertad e igualdad reales y efectivas.",
+    "Los poderes públicos realizarán una política de previsión, tratamiento, rehabilitación e integración de los disminuidos físicos, sensoriales y psíquicos.",
+    "Las personas con discapacidad tienen reservado un cupo del siete por ciento en el empleo público.",
+    "Las personas con discapacidad son titulares de un derecho fundamental susceptible de amparo."
+   ],
+   "e": "La reforma de 15-2-2024 sustituyó el término «disminuidos» (segunda opción, redacción original). El cupo del 7 % lo fija el TREBEP, no la CE."
+  },
+  {
+   "q": "Según el artículo 50 de la Constitución Española de 1978, los poderes públicos garantizarán a los ciudadanos durante la tercera edad:",
+   "o": [
+    "La suficiencia económica mediante pensiones adecuadas y periódicamente actualizadas.",
+    "Una pensión pública mínima equivalente al salario mínimo interprofesional.",
+    "El acceso gratuito a los servicios sociales y sanitarios.",
+    "Una pensión vitalicia financiada exclusivamente por el Estado."
+   ],
+   "e": "Art. 50 CE."
+  },
+  {
+   "q": "¿Cuál de los siguientes contenidos corresponde al artículo 51 de la Constitución?",
+   "o": [
+    "La defensa de los consumidores y usuarios.",
+    "La protección de la juventud.",
+    "La conservación del patrimonio histórico, cultural y artístico.",
+    "La protección social, económica y jurídica de la familia."
+   ],
+   "e": "Art. 51 CE: consumidores y usuarios. Juventud: art. 48; patrimonio: art. 46; familia: art. 39."
+  },
+  {
+   "q": "Conforme al artículo 53.3 de la Constitución, los principios reconocidos en el Capítulo III del Título I:",
+   "o": [
+    "Solo podrán ser alegados ante la jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen.",
+    "Podrán ser alegados directamente ante cualquier tribunal y, una vez agotada la vía judicial previa, en amparo ante el Tribunal Constitucional.",
+    "Vinculan solo al poder legislativo y no pueden alegarse ante los tribunales.",
+    "Pueden ser alegados mediante el procedimiento preferente y sumario."
+   ],
+   "e": "Art. 53.3 CE: informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos."
+  },
+  {
+   "q": "Según el artículo 53.1 de la Constitución, los derechos y libertades del Capítulo II del Título I:",
+   "o": [
+    "Vinculan a todos los poderes públicos y solo por ley, que deberá respetar su contenido esencial, podrá regularse su ejercicio.",
+    "Vinculan a todos los poderes públicos y su ejercicio podrá regularse por real decreto-ley.",
+    "Solo vinculan a los poderes públicos cuando se desarrollen mediante ley orgánica.",
+    "Pueden regularse indistintamente por ley o por reglamento del Gobierno, siempre que se respete en todo caso su contenido esencial."
+   ],
+   "e": "Art. 53.1 CE: reserva de ley y respeto del contenido esencial, tutelados por el recurso de inconstitucionalidad."
+  },
+  {
+   "q": "De acuerdo con el artículo 53.2 de la Constitución, cualquier ciudadano podrá recabar la tutela de las libertades y derechos ante los tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional. Esta tutela se refiere a:",
+   "o": [
+    "Los derechos del artículo 14 y de la Sección 1.ª del Capítulo II, y la objeción de conciencia del artículo 30.",
+    "Todos los derechos y libertades del Capítulo II del Título I, incluidos los de la Sección 2.ª relativos a los derechos y deberes de los ciudadanos.",
+    "Los derechos de la Sección 1.ª del Capítulo II, sin incluir el artículo 14.",
+    "Los derechos de los Capítulos II y III del Título I."
+   ],
+   "e": "Art. 53.2 CE: art. 14, Sección 1.ª (arts. 15 a 29) y objeción de conciencia del art. 30."
+  },
+  {
+   "q": "¿Cuál de los siguientes derechos puede ser objeto de recurso de amparo ante el Tribunal Constitucional?",
+   "o": [
+    "La libertad ideológica, religiosa y de culto.",
+    "El derecho a la propiedad privada.",
+    "El derecho a la protección de la salud.",
+    "El derecho a la libertad de empresa."
+   ],
+   "e": "El art. 16 está en la Sección 1.ª. Propiedad (33) y libertad de empresa (38) son de la Sección 2.ª y la salud (43), principio rector."
+  },
+  {
+   "q": "Según el artículo 81.1 de la Constitución Española de 1978, son leyes orgánicas, entre otras, las relativas al:",
+   "o": [
+    "Desarrollo de los derechos fundamentales y de las libertades públicas.",
+    "Desarrollo de todos los derechos del Título I.",
+    "Desarrollo de los principios rectores de la política social y económica.",
+    "Desarrollo de los derechos de la Sección 2.ª del Capítulo II del Título I."
+   ],
+   "e": "Art. 81.1 CE. Su aprobación exige mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto (art. 81.2)."
+  },
+  {
+   "q": "Los derechos del Capítulo II del Título I de la Constitución se protegen frente al legislador mediante:",
+   "o": [
+    "El recurso de inconstitucionalidad.",
+    "El recurso de amparo.",
+    "El procedimiento preferente y sumario.",
+    "El recurso contencioso-administrativo."
+   ],
+   "e": "Art. 53.1 CE, en relación con el art. 161.1 a). El amparo y el procedimiento preferente y sumario (art. 53.2) protegen frente a las vulneraciones concretas."
+  },
+  {
+   "q": "Según el artículo 55.1 de la Constitución, ¿cuál de los siguientes derechos podrá ser suspendido cuando se acuerde la declaración del estado de excepción o de sitio?",
+   "o": [
+    "La libertad de circulación por el territorio nacional.",
+    "El derecho a la vida y a la integridad física.",
+    "El derecho a la tutela judicial efectiva.",
+    "La libertad ideológica, religiosa y de culto."
+   ],
+   "e": "El art. 55.1 permite suspender los arts. 17, 18.2, 18.3, 19, 20.1 a) y d), 20.5, 21, 28.2 y 37.2. Los arts. 15, 16 y 24 no son suspendibles."
+  },
+  {
+   "q": "¿Cuál de los siguientes derechos NO puede ser suspendido conforme al artículo 55.1 de la Constitución?",
+   "o": [
+    "El derecho de asociación.",
+    "El derecho de reunión.",
+    "El derecho a adoptar medidas de conflicto colectivo.",
+    "La inviolabilidad del domicilio."
+   ],
+   "e": "El art. 22 (asociación) no figura en el art. 55.1. Sí lo hacen la reunión (21), el conflicto colectivo (37.2) y el domicilio (18.2)."
+  },
+  {
+   "q": "En la declaración del estado de excepción, conforme al artículo 55.1 de la Constitución, NO podrá suspenderse:",
+   "o": [
+    "El derecho del detenido a ser informado de sus derechos y de las razones de su detención y a la asistencia de abogado, del artículo 17.3.",
+    "La duración máxima de la detención preventiva del artículo 17.2, que podrá ampliarse por el tiempo que fije la declaración del estado de excepción.",
+    "El derecho a la huelga de los trabajadores.",
+    "El secreto de las comunicaciones."
+   ],
+   "e": "Art. 55.1 CE: se exceptúa del estado de excepción lo establecido en el art. 17.3. En el estado de sitio sí puede suspenderse."
+  },
+  {
+   "q": "Según el artículo 55.2 de la Constitución, una ley orgánica podrá determinar la forma y los casos en que, de forma individual, pueden ser suspendidos determinados derechos para personas determinadas en relación con las investigaciones correspondientes a:",
+   "o": [
+    "La actuación de bandas armadas o elementos terroristas.",
+    "La delincuencia organizada y el blanqueo de capitales.",
+    "Los delitos contra la seguridad del Estado.",
+    "Los delitos de corrupción en el ámbito público."
+   ],
+   "e": "Art. 55.2 CE: suspensión individual de los arts. 17.2, 18.2 y 18.3, con la necesaria intervención judicial y el adecuado control parlamentario."
+  },
+  {
+   "q": "¿Qué derechos pueden suspenderse de forma individual al amparo del artículo 55.2 de la Constitución?",
+   "o": [
+    "La duración de la detención preventiva, la inviolabilidad del domicilio y el secreto de las comunicaciones.",
+    "La libertad de expresión, la de reunión y la de circulación.",
+    "La duración de la detención preventiva, el derecho de huelga de los trabajadores y la libertad de residencia y de circulación por el territorio nacional.",
+    "La inviolabilidad del domicilio, la libertad de expresión y el derecho de asociación."
+   ],
+   "e": "Art. 55.2 CE: arts. 17.2, 18.2 y 18.3."
+  },
+  {
+   "q": "Según el artículo 116.2 de la Constitución, el estado de alarma será declarado:",
+   "o": [
+    "Por el Gobierno mediante decreto acordado en Consejo de Ministros, por un plazo máximo de quince días, dando cuenta al Congreso de los Diputados.",
+    "Por el Gobierno, previa autorización del Congreso de los Diputados, por un plazo máximo de treinta días.",
+    "Por el Congreso de los Diputados, por mayoría absoluta, a propuesta exclusiva del Gobierno, que fijará su ámbito territorial, duración y condiciones.",
+    "Por el Gobierno mediante decreto, por un plazo máximo de quince días, previa autorización del Senado."
+   ],
+   "e": "Art. 116.2 CE. Solo puede prorrogarse con autorización expresa del Congreso. La segunda opción describe el estado de excepción y la tercera, el de sitio."
+  },
+  {
+   "q": "Conforme al artículo 116.3 de la Constitución, el estado de excepción:",
+   "o": [
+    "Lo declara el Gobierno, previa autorización del Congreso de los Diputados, por un plazo que no podrá exceder de treinta días, prorrogable por otro plazo igual.",
+    "Lo declara el Congreso de los Diputados por mayoría absoluta, a propuesta exclusiva del Gobierno, que determinará su ámbito territorial, su duración y sus condiciones.",
+    "Lo declara el Gobierno dando cuenta al Congreso, por un plazo máximo de quince días.",
+    "Lo declara el Gobierno, previa autorización de las Cortes Generales, por un plazo máximo de sesenta días."
+   ],
+   "e": "Art. 116.3 CE: excepción, 30 días prorrogables por otros 30."
+  },
+  {
+   "q": "Según el artículo 116.4 de la Constitución, el estado de sitio será declarado:",
+   "o": [
+    "Por la mayoría absoluta del Congreso de los Diputados, a propuesta exclusiva del Gobierno.",
+    "Por el Gobierno, previa autorización del Congreso por mayoría simple.",
+    "Por las Cortes Generales en sesión conjunta, a propuesta del Rey.",
+    "Por el Rey, a propuesta del Presidente del Gobierno y previa autorización de las Cortes."
+   ],
+   "e": "Art. 116.4 CE. El Congreso determina su ámbito territorial, duración y condiciones."
+  },
+  {
+   "q": "De acuerdo con el artículo 116.5 de la Constitución, mientras esté declarado alguno de los estados de alarma, excepción o sitio:",
+   "o": [
+    "No podrá procederse a la disolución del Congreso de los Diputados.",
+    "Quedarán suspendidas las sesiones de las Cortes Generales.",
+    "El Gobierno podrá dictar decretos-leyes sin necesidad de convalidación.",
+    "Quedará suspendido el funcionamiento del Tribunal Constitucional."
+   ],
+   "e": "Art. 116.5 CE: tampoco se interrumpe el funcionamiento de las Cámaras ni de los demás poderes constitucionales."
+  },
+  {
+   "q": "¿Cuál es la ley orgánica que regula los estados de alarma, excepción y sitio?",
+   "o": [
+    "La Ley Orgánica 4/1981, de 1 de junio.",
+    "La Ley Orgánica 2/1979, de 3 de octubre.",
+    "La Ley Orgánica 3/1981, de 6 de abril.",
+    "La Ley Orgánica 6/1984, de 24 de mayo."
+   ],
+   "e": "LO 4/1981. La LO 2/1979 es la del Tribunal Constitucional, la LO 3/1981 la del Defensor del Pueblo y la LO 6/1984 la del habeas corpus."
+  },
+  {
+   "q": "Según el artículo 166 de la Constitución, la iniciativa de reforma constitucional se ejercerá en los términos previstos en el artículo 87.1 y 87.2. Por tanto, NO podrá ejercerla:",
+   "o": [
+    "Los ciudadanos mediante iniciativa legislativa popular.",
+    "El Gobierno.",
+    "El Congreso de los Diputados.",
+    "Las Asambleas de las Comunidades Autónomas."
+   ],
+   "e": "El art. 166 remite solo a los apartados 1 y 2 del art. 87, no al apartado 3 (iniciativa popular)."
+  },
+  {
+   "q": "Por el procedimiento del artículo 167 de la Constitución, los proyectos de reforma constitucional deberán ser aprobados por:",
+   "o": [
+    "Una mayoría de tres quintos de cada una de las Cámaras.",
+    "Una mayoría de dos tercios de cada una de las Cámaras.",
+    "La mayoría absoluta de cada una de las Cámaras.",
+    "Una mayoría de tres quintos del Congreso y la mayoría absoluta del Senado."
+   ],
+   "e": "Art. 167.1 CE. Si no hay acuerdo, actúa una Comisión paritaria, y si aun así no se aprueba, basta la mayoría absoluta del Senado y dos tercios del Congreso (art. 167.2)."
+  },
+  {
+   "q": "Según el artículo 167.3 de la Constitución, la reforma aprobada por las Cortes Generales será sometida a referéndum para su ratificación cuando así lo soliciten:",
+   "o": [
+    "Una décima parte de los miembros de cualquiera de las Cámaras, dentro de los quince días siguientes a su aprobación.",
+    "Una quinta parte de los miembros de cualquiera de las Cámaras, dentro de los treinta días siguientes a su aprobación.",
+    "Una décima parte de los miembros de ambas Cámaras, dentro de los quince días siguientes a su aprobación.",
+    "El Gobierno o cincuenta diputados, dentro del mes siguiente a su aprobación."
+   ],
+   "e": "Art. 167.3 CE: una décima parte de cualquiera de las Cámaras, en quince días."
+  },
+  {
+   "q": "¿Cuál de las siguientes partes de la Constitución exige para su reforma el procedimiento agravado del artículo 168?",
+   "o": [
+    "El Título II, de la Corona.",
+    "El Título VIII, de la Organización Territorial del Estado.",
+    "El Capítulo III del Título I, de los principios rectores.",
+    "El Título III, de las Cortes Generales."
+   ],
+   "e": "Art. 168 CE: revisión total o parcial que afecte al Título Preliminar, a la Sección 1.ª del Capítulo II del Título I o al Título II."
+  },
+  {
+   "q": "Conforme al artículo 169 de la Constitución, NO podrá iniciarse la reforma constitucional:",
+   "o": [
+    "En tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116.",
+    "Durante el primer año de cada legislatura.",
+    "Cuando el Gobierno esté en funciones.",
+    "Mientras esté pendiente una moción de censura."
+   ],
+   "e": "Art. 169 CE."
+  },
+  {
+   "q": "Según el artículo 56.1 de la Constitución Española de 1978, el Rey:",
+   "o": [
+    "Es el Jefe del Estado, símbolo de su unidad y permanencia, y arbitra y modera el funcionamiento regular de las instituciones.",
+    "Es el Jefe del Estado y ejerce la función ejecutiva de acuerdo con la Constitución y las leyes.",
+    "Es el Jefe del Estado y dirige la política exterior en nombre de las Cortes Generales.",
+    "Es el Jefe del Estado y del Gobierno, y arbitra el funcionamiento de las instituciones."
+   ],
+   "e": "Art. 56.1 CE. La función ejecutiva y la dirección de la política exterior corresponden al Gobierno (art. 97)."
+  },
+  {
+   "q": "Según el artículo 56.3 de la Constitución, la persona del Rey es inviolable y no está sujeta a responsabilidad, y sus actos:",
+   "o": [
+    "Estarán siempre refrendados en la forma del artículo 64, careciendo de validez sin dicho refrendo, salvo lo dispuesto en el artículo 65.2.",
+    "Estarán refrendados por el Presidente del Congreso en todo caso.",
+    "No necesitarán refrendo cuando se trate de funciones atribuidas directamente por la Constitución.",
+    "No necesitarán refrendo cuando se trate de funciones que la Constitución le atribuye directamente, como la sanción y promulgación de las leyes."
+   ],
+   "e": "Art. 56.3 CE. La excepción del art. 65.2 es el nombramiento y relevo de los miembros de la Casa del Rey."
+  },
+  {
+   "q": "En la sucesión a la Corona de España, conforme al artículo 57.1 de la Constitución, se seguirá el orden regular de primogenitura y representación y, en la misma línea:",
+   "o": [
+    "El grado más próximo al más remoto; en el mismo grado, el varón a la mujer; y en el mismo sexo, la persona de más edad a la de menos.",
+    "El grado más remoto al más próximo; en el mismo grado, el varón a la mujer; y en el mismo sexo, la persona de menos edad.",
+    "El grado más próximo al más remoto; en el mismo grado, la persona de más edad con independencia de su sexo, y en igualdad de edad, la que designe el Rey.",
+    "La persona designada por el Rey en su testamento entre sus descendientes directos."
+   ],
+   "e": "Art. 57.1 CE: línea anterior a las posteriores; en la misma línea, grado más próximo; en el mismo grado, varón a mujer; en el mismo sexo, mayor edad."
+  },
+  {
+   "q": "El Príncipe heredero, desde su nacimiento o desde que se produzca el hecho que origine el llamamiento, tendrá según el artículo 57.2 de la Constitución la dignidad de:",
+   "o": [
+    "Príncipe de Asturias y los demás títulos vinculados tradicionalmente al sucesor de la Corona de España.",
+    "Príncipe de Gerona exclusivamente.",
+    "Infante de España y los demás títulos que el Rey le conceda mediante real decreto refrendado por el Presidente del Gobierno.",
+    "Príncipe de Asturias, previa autorización de las Cortes Generales."
+   ],
+   "e": "Art. 57.2 CE."
+  },
+  {
+   "q": "Según el artículo 57.3 de la Constitución, extinguidas todas las líneas llamadas en Derecho, la sucesión en la Corona la proveerán:",
+   "o": [
+    "Las Cortes Generales en la forma que más convenga a los intereses de España.",
+    "El Gobierno mediante real decreto, previo dictamen del Consejo de Estado.",
+    "El pueblo español mediante referéndum.",
+    "El Congreso de los Diputados por mayoría absoluta."
+   ],
+   "e": "Art. 57.3 CE."
+  },
+  {
+   "q": "Conforme al artículo 57.5 de la Constitución, las abdicaciones y renuncias y cualquier duda de hecho o de derecho que ocurra en el orden de sucesión a la Corona se resolverán por:",
+   "o": [
+    "Una ley orgánica.",
+    "Una ley ordinaria.",
+    "Un real decreto del Consejo de Ministros.",
+    "Una resolución del Tribunal Constitucional."
+   ],
+   "e": "Art. 57.5 CE. La abdicación de Juan Carlos I se hizo efectiva mediante la LO 3/2014."
+  },
+  {
+   "q": "Según el artículo 57.4 de la Constitución, quedarán excluidas de la sucesión a la Corona por sí y sus descendientes las personas con derecho a la sucesión que:",
+   "o": [
+    "Contrajeren matrimonio contra la expresa prohibición del Rey y de las Cortes Generales.",
+    "Contrajeren matrimonio sin autorización del Gobierno.",
+    "Renunciaren a la nacionalidad española de origen.",
+    "Fueren declaradas incapaces por resolución judicial."
+   ],
+   "e": "Art. 57.4 CE."
+  },
+  {
+   "q": "Según el artículo 58 de la Constitución, la Reina consorte o el consorte de la Reina:",
+   "o": [
+    "No podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia.",
+    "Podrán asumir las funciones constitucionales del Rey por delegación de este.",
+    "Ejercerán la tutela del Rey menor en todo caso.",
+    "Formarán parte del Consejo de Ministros con voz pero sin voto."
+   ],
+   "e": "Art. 58 CE."
+  },
+  {
+   "q": "Según el artículo 59.1 de la Constitución, cuando el Rey fuere menor de edad, ejercerá inmediatamente la Regencia:",
+   "o": [
+    "El padre o la madre del Rey y, en su defecto, el pariente mayor de edad más próximo a suceder en la Corona.",
+    "El Príncipe heredero de la Corona, si fuere mayor de edad.",
+    "La persona que hubiese nombrado en su testamento el Rey difunto, siempre que sea mayor de edad y español de nacimiento.",
+    "Una Regencia de una, tres o cinco personas nombrada por las Cortes Generales."
+   ],
+   "e": "Art. 59.1 CE. El Príncipe heredero es el llamado si el Rey se inhabilita (59.2); las Cortes nombran Regencia solo si no hay persona a quien corresponda (59.3)."
+  },
+  {
+   "q": "Conforme al artículo 59.2 de la Constitución, si el Rey se inhabilitare para el ejercicio de su autoridad y la imposibilidad fuere reconocida por las Cortes Generales, entrará a ejercer inmediatamente la Regencia:",
+   "o": [
+    "El Príncipe heredero de la Corona, si fuere mayor de edad.",
+    "El padre o la madre del Rey.",
+    "El Presidente del Gobierno, hasta que las Cortes nombren a un Regente.",
+    "Una Regencia de tres personas nombrada por el Congreso."
+   ],
+   "e": "Art. 59.2 CE: el Príncipe heredero si es mayor de edad; si no lo es, se procede como en el apartado anterior hasta que la alcance."
+  },
+  {
+   "q": "Según el artículo 59.3 de la Constitución, si no hubiere ninguna persona a quien corresponda la Regencia, esta será nombrada por las Cortes Generales y se compondrá de:",
+   "o": [
+    "Una, tres o cinco personas.",
+    "Una o tres personas.",
+    "Tres o cinco personas.",
+    "Una sola persona en todo caso."
+   ],
+   "e": "Art. 59.3 CE. Para ejercer la Regencia es preciso ser español y mayor de edad (art. 59.4)."
+  },
+  {
+   "q": "Según el artículo 60.1 de la Constitución, será tutor del Rey menor:",
+   "o": [
+    "La persona que en su testamento hubiese nombrado el Rey difunto, siempre que sea mayor de edad y español de nacimiento.",
+    "El Regente en todo caso, al ser obligatoria la acumulación de los cargos de Regente y de tutor del Rey menor.",
+    "El Presidente del Gobierno, mientras dure la minoría de edad.",
+    "La persona que designen las Cortes Generales en sesión conjunta, siempre que sea española de nacimiento y mayor de edad."
+   ],
+   "e": "Art. 60.1 CE: si no lo hubiese nombrado, el padre o la madre mientras permanezcan viudos y, en su defecto, lo nombrarán las Cortes Generales. Los cargos de Regente y tutor solo pueden acumularse en el padre, la madre o los ascendientes directos del Rey."
+  },
+  {
+   "q": "Según el artículo 61.1 de la Constitución, el Rey, al ser proclamado ante las Cortes Generales, prestará juramento de:",
+   "o": [
+    "Desempeñar fielmente sus funciones, guardar y hacer guardar la Constitución y las leyes y respetar los derechos de los ciudadanos y de las Comunidades Autónomas.",
+    "Desempeñar fielmente sus funciones, defender la unidad de España y la integridad de su territorio, y someterse en todo caso al control político de las Cortes Generales.",
+    "Cumplir la Constitución y someterse al control de las Cortes Generales.",
+    "Guardar la Constitución y obedecer las resoluciones del Tribunal Constitucional."
+   ],
+   "e": "Art. 61.1 CE. El Príncipe heredero y los Regentes prestan el mismo juramento y además el de fidelidad al Rey (art. 61.2)."
+  },
+  {
+   "q": "¿Cuál de las siguientes funciones NO corresponde al Rey según el artículo 62 de la Constitución?",
+   "o": [
+    "Dirigir la Administración civil y militar.",
+    "Sancionar y promulgar las leyes.",
+    "Convocar a referéndum en los casos previstos en la Constitución.",
+    "El mando supremo de las Fuerzas Armadas."
+   ],
+   "e": "Dirigir la Administración civil y militar es función del Gobierno (art. 97). Las demás figuran en el art. 62."
+  },
+  {
+   "q": "Según el artículo 62 g) de la Constitución, corresponde al Rey ser informado de los asuntos de Estado y presidir las sesiones del Consejo de Ministros:",
+   "o": [
+    "Cuando lo estime oportuno, a petición del Presidente del Gobierno.",
+    "Cuando lo estime oportuno, por propia iniciativa.",
+    "Cuando así lo acuerde el Consejo de Ministros por mayoría.",
+    "En las sesiones en que se aprueben proyectos de ley orgánica."
+   ],
+   "e": "Art. 62 g) CE: «cuando lo estime oportuno, a petición del Presidente del Gobierno»."
+  },
+  {
+   "q": "Conforme al artículo 62 i) de la Constitución, corresponde al Rey ejercer el derecho de gracia con arreglo a la ley:",
+   "o": [
+    "Que no podrá autorizar indultos generales.",
+    "Que podrá autorizar indultos generales previa autorización de las Cortes.",
+    "Incluidos los indultos generales acordados en Consejo de Ministros.",
+    "Que solo podrá aplicarse a los delitos políticos."
+   ],
+   "e": "Art. 62 i) CE: no se permiten indultos generales."
+  },
+  {
+   "q": "Según el artículo 63.3 de la Constitución, al Rey corresponde declarar la guerra y hacer la paz:",
+   "o": [
+    "Previa autorización de las Cortes Generales.",
+    "Previa autorización del Congreso de los Diputados.",
+    "A propuesta del Consejo de Seguridad Nacional.",
+    "Previa deliberación del Consejo de Ministros y sin autorización parlamentaria."
+   ],
+   "e": "Art. 63.3 CE: previa autorización de las Cortes Generales."
+  },
+  {
+   "q": "Según el artículo 64.1 de la Constitución, la propuesta y el nombramiento del Presidente del Gobierno y la disolución prevista en el artículo 99 serán refrendados por:",
+   "o": [
+    "El Presidente del Congreso de los Diputados.",
+    "El Presidente del Gobierno en funciones.",
+    "El Ministro de la Presidencia.",
+    "El Presidente del Senado."
+   ],
+   "e": "Art. 64.1 CE. Los demás actos del Rey los refrendan el Presidente del Gobierno y, en su caso, los Ministros competentes."
+  },
+  {
+   "q": "De acuerdo con el artículo 64.2 de la Constitución, de los actos del Rey serán responsables:",
+   "o": [
+    "Las personas que los refrenden.",
+    "El Rey ante las Cortes Generales.",
+    "El Gobierno de forma solidaria en todo caso.",
+    "El Jefe de la Casa del Rey."
+   ],
+   "e": "Art. 64.2 CE: el Rey es inviolable y no responsable (art. 56.3); responden quienes refrendan."
+  },
+  {
+   "q": "Según el artículo 65 de la Constitución, el Rey recibe de los Presupuestos del Estado una cantidad global para el sostenimiento de su Familia y Casa y:",
+   "o": [
+    "La distribuye libremente, y nombra y releva libremente a los miembros civiles y militares de su Casa.",
+    "La distribuye según lo acordado por el Consejo de Ministros.",
+    "La distribuye libremente, pero el nombramiento de los miembros de su Casa debe ser refrendado por el Presidente del Gobierno.",
+    "Rinde cuentas anualmente de su distribución ante el Tribunal de Cuentas."
+   ],
+   "e": "Art. 65.1 y 65.2 CE. El nombramiento de los miembros de su Casa es el acto del Rey que no necesita refrendo."
+  },
+  {
+   "q": "¿Cuál de las siguientes funciones corresponde al Rey según el artículo 63 de la Constitución?",
+   "o": [
+    "Acreditar a los embajadores y otros representantes diplomáticos.",
+    "Autorizar la celebración de tratados de carácter político o militar.",
+    "Dirigir la política exterior.",
+    "Ratificar los tratados internacionales sin intervención de las Cortes."
+   ],
+   "e": "Art. 63.1 CE. La autorización de los tratados corresponde a las Cortes (art. 94) y la dirección de la política exterior, al Gobierno (art. 97)."
+  },
+  {
+   "q": "¿Qué Título de la Constitución Española de 1978 regula la Corona?",
+   "o": [
+    "El Título II.",
+    "El Título I.",
+    "El Título III.",
+    "El Título Preliminar."
+   ],
+   "e": "Título II (arts. 56 a 65). Título I: derechos y deberes; Título III: Cortes Generales."
+  }
+ ]
+}

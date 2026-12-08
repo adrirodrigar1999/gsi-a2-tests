@@ -1,0 +1,1259 @@
+{
+ "id": "2011-L-IV",
+ "nombre": "Convocatoria 2011 · Ingreso libre",
+ "variante": "Bloques I y II + bloque IV",
+ "penalizacion": 0.3333333333333333,
+ "minutos": 90,
+ "partes": [
+  {
+   "nombre": "Bloques I y II",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "El Título Preliminar de la Constitución Española de 1978 engloba una serie de preceptos entre los que se encuentra el relativo a:",
+     "o": [
+      "La regulación sobre la adquisición de la nacionalidad española.",
+      "La naturaleza, funcionamiento y estructura de los partidos políticos.",
+      "La entrada en vigor de la propia Constitución.",
+      "El reconocimiento de los derechos históricos de los territorios forales."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:1"
+    },
+    {
+     "n": 2,
+     "q": "Según la regulación constitucional del derecho de asociación:",
+     "o": [
+      "Las asociaciones que se constituyan deben inscribirse en un registro a los efectos de publicidad.",
+      "Las asociaciones pueden ser suspendidas en virtud de resolución administrativa motivada.",
+      "Este derecho aparece regulado en el Título Preliminar de la Constitución.",
+      "Este derecho aparece regulado en la Sección 2ª del Capítulo 2º del Título I de la Constitución."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:2"
+    },
+    {
+     "n": 3,
+     "q": "En caso de dimisión del Presidente del Gobierno:",
+     "o": [
+      "El Gobierno cesa a continuación.",
+      "El Rey podrá proponer, a través del Presidente del Congreso, un nuevo candidato a la Presidencia del Gobierno.",
+      "El Pleno del Congreso, por mayoría absoluta, podrá proponer al Rey un nuevo candidato a la Presidencia del Gobierno.",
+      "El Pleno del Congreso y del Senado, por mayoría absoluta, podrá proponer al Rey un nuevo candidato a la Presidencia del Gobierno."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:3"
+    },
+    {
+     "n": 4,
+     "q": "Los certificados de identidad pública que están contenidos en el DNI electrónico pueden ser revocados por:",
+     "o": [
+      "Compromiso de la clave pública de la Autoridad de Certificación de la Dirección General de la Policía.",
+      "Declaración de que el ciudadano no tiene capacidad de firma (pródigo).",
+      "Tras la renovación en todos los casos.",
+      "Compromiso de la clave pública del ciudadano,"
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:4"
+    },
+    {
+     "n": 5,
+     "q": "Entre las competencias atribuidas constitucionalmente al Rey se encuentra la siguiente:",
+     "o": [
+      "Proponer el nombramiento de los miembros del Gobierno.",
+      "Proponer la disolución de las Cortes Generales.",
+      "La autorización de indultos generales.",
+      "Expedir los decretos acordados en Consejo de Ministros."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:5"
+    },
+    {
+     "n": 6,
+     "q": "De los 12 miembros que componen el Tribunal Constitucional:",
+     "o": [
+      "2 son propuestos por la Fiscalía General del Estado.",
+      "4 son propuestos por la Fiscalía General del Estado.",
+      "2 son propuestos por el Consejo General del Poder Judicial.",
+      "4 son propuestos por el Consejo General del Poder Judicial."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:6"
+    },
+    {
+     "n": 7,
+     "q": "El derecho a la negociación colectiva laboral:",
+     "o": [
+      "No aparece recogido entre los derechos y deberes del Título I de la Constitución.",
+      "Viene regulado en la Sección 2ª del Capítulo 2º del Título I de la Constitución, así como la fuerza vinculante de los convenios.",
+      "Aparece regulado en el Título VII de la Constitución, \"Economía y Hacienda\".",
+      "Su tutela es susceptible de recurso de amparo ante el Tribunal Constitucional."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:7"
+    },
+    {
+     "n": 8,
+     "q": "Respecto de las relaciones que constitucionalmente se regulan entre los miembros del Gobierno y las Cortes Generales:",
+     "o": [
+      "La comparecencia de los miembros del Gobierno ante las Cámaras y sus Comisiones puede extenderse también a los funcionarios de sus Departamentos.",
+      "Los funcionarios sólo comparecerán si así lo solicitasen las propias Cámaras o sus Comisiones.",
+      "Los funcionarios sólo comparecerán si así lo deciden los miembros del Gobierno.",
+      "Los funcionarios no comparecerán en ningún caso."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:8"
+    },
+    {
+     "n": 9,
+     "q": "De acuerdo con lo previsto en el artículo 20 de la Ley Orgánica 3/2007, los poderes públicos deben considerar la variable sexo, en la realización:",
+     "o": [
+      "De compras públicas de bienes y servicios informáticos.",
+      "De estadísticas, encuestas y recogidas de datos que lleven a cabo.",
+      "Del diseño de formularios de las autoliquidaciones tributarias.",
+      "De proyectos de actuación o reforma de bienes inmuebles del patrimonio del estado."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:9"
+    },
+    {
+     "n": 10,
+     "q": "En la Ley Orgánica 1/2004 de 28 de diciembre, en su artículo 63, se indica que en las actuaciones y procedimientos relacionados con la violencia de género se protegerá:",
+     "o": [
+      "La libre circulación de las víctimas.",
+      "La intimidad de las víctimas.",
+      "El derecho de asociación de las víctimas.",
+      "El secreto de las comunicaciones bajo inspección judicial realizadas a la víctima."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:10"
+    },
+    {
+     "n": 11,
+     "q": "En el ámbito de la Sociedad de la Información, el Gobierno ha definido una \"Estrategia 2011-2015\" para la ejecución del Plan Avanza 2. En esta estrategia se definen 10 objetivos donde centrar los esfuerzos. Indique cuál de los siguientes NO es uno de los objetivos definidos por la estrategia.",
+     "o": [
+      "Desarrollar las TIC verdes.",
+      "Potenciar la transferencia de conocimiento mediante el uso de las TIC.",
+      "Extender las TIC en la sanidad y el bienestar social.",
+      "Fortalecer el sector de contenidos digitales."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:11"
+    },
+    {
+     "n": 12,
+     "q": "Según la LOPD, ¿qué es el Registro General de Protección de Datos?",
+     "o": [
+      "Se trata de un fichero genérico, presente en cada una de las diferentes Agencias de Protección de Datos, en el que se inscriben, a su vez, los ficheros de datos personales.",
+      "Es la denominación oficial del registro electrónico de la Agencia Española de Protección de datos.",
+      "Es un órgano integrado en la Agencia Española de Protección de Datos.",
+      "Es la denominación oficial del conjunto de buenas prácticas para la protección de datos personales, establecidas por la Agencia Española de Protección de Datos."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:12"
+    },
+    {
+     "n": 13,
+     "q": "Una empresa tiene una página web con información sobre su actividad, productos y servicios que vende, pero éstos no pueden comprarse a través de la página web. ¿Le afectan a la empresa las obligaciones establecidas en la Ley de Servicios de la Sociedad de la Información para los prestadores de servicios?",
+     "o": [
+      "Sí, ya que se trata de una actividad con trascendencia económica que se realiza por medios electrónicos.",
+      "No, al no haber venta directa de productos por medios electrónicos.",
+      "Sí, cualquier servicio que se preste a través de internet incurre en estas obligaciones.",
+      "No, la Ley no establece obligaciones para los prestadores de servicios."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:13"
+    },
+    {
+     "n": 14,
+     "q": "En el Real Decreto 1720/2007, se establecen las medidas de seguridad que se deben aplicar a los ficheros y tratamientos automatizados. Indica que medida se corresponde con una medida de nivel básico según se establece en el citado Real Decreto:",
+     "o": [
+      "El responsable del fichero o tratamiento establecerá un mecanismo que limite la posibilidad de intentar reiteradamente el acceso no autorizado al sistema de información.",
+      "Exclusivamente el personal autorizado en el documento de seguridad podrá tener acceso a los lugares donde se hallen instalados los equipos físicos que den soporte a los sistemas de información.",
+      "El responsable del fichero o tratamiento adoptará las medidas necesarias para que el personal conozca de una forma comprensible las normas de seguridad que afecten al desarrollo de sus funciones así como las consecuencias en que pudiera incurrir en caso de incumplimiento.",
+      "En el documento de seguridad deberán designarse uno o varios responsables de seguridad encargados de coordinar y controlar las medidas definidas en el mismo."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:14"
+    },
+    {
+     "n": 15,
+     "q": "¿A cuál de los siguientes ámbitos establecidos en el artículo 2 de la Ley 11/2007 NO aplica el Esquema Nacional de Seguridad (ENS)?:",
+     "o": [
+      "A la Administración General del Estado, Administraciones de las Comunidades Autónomas y las Entidades que integran la Administración Local, así como las entidades de derecho público vinculadas o dependientes de las mismas.",
+      "A los ciudadanos en sus relaciones con las Administraciones Públicas",
+      "A las relaciones entre las distintas Administraciones Públicas",
+      "Sistemas que tratan información clasificada regulada por Ley 9/1968 de 5 de abril."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:15"
+    },
+    {
+     "n": 16,
+     "q": "De acuerdo con el Real Decreto 4/2010, por el que se regula el Esquema Nacional de Interoperabilidad, aquella dimensión de la interoperabilidad relativa a que la información intercambiada pueda ser interpretable de forma automática y reutilizable por aplicaciones que no intervinieron en su creación, es la referente a la:",
+     "o": [
+      "Interoperabilidad, en general.",
+      "Interoperabilidad organizativa.",
+      "Interoperabilidad técnica.",
+      "Interoperabilidad semántica."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:16"
+    },
+    {
+     "n": 17,
+     "q": "Según el Real Decreto 1720/2007, en la disposición o acuerdo de creación de un fichero que contenga datos de carácter personal y que sea de titularidad pública, NO se incluye:",
+     "o": [
+      "Las comunicaciones de datos previstas.",
+      "Las transferencias internacionales de datos previstas a terceros países.",
+      "La identificación del encargado del tratamiento.",
+      "El procedimiento de recogida de los datos y su procedencia."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:17"
+    },
+    {
+     "n": 18,
+     "q": "El Real Decreto 1671/2009 obliga a incluir unos contenidos mínimos en los certificados de sello electrónico, entre los que NO se incluye:",
+     "o": [
+      "Descripción del tipo de certificado, con la denominación sello electrónico.",
+      "Actuaciones y procedimientos en los que podrá ser utilizado.",
+      "Número de identificación fiscal del suscriptor.",
+      "Nombre del suscriptor."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:18"
+    },
+    {
+     "n": 19,
+     "q": "El DNI electrónico es una tarjeta que cumple con la normativa Europea CWA-14890-1:2004, concretamente esta normativa define:",
+     "o": [
+      "El formato en el que se almacena el certificado reconocido de autenticación y de firma.",
+      "Los ficheros que se generan al realizarse la firma electrónica.",
+      "Cómo realizar la comunicación entre una aplicación y un dispositivo seguro de creación de firma.",
+      "La normativa de accesibilidad para la firma electrónica para personas con capacidad reducida."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:19"
+    },
+    {
+     "n": 20,
+     "q": "¿Cuál de los siguientes NO es un instrumento utilizado por las Administraciones Públicas en materia de Administración Electrónica?",
+     "o": [
+      "DNI electrónico.",
+      "Proyecto PISTA.",
+      "CNC.",
+      "Red SARA."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:20"
+    },
+    {
+     "n": 21,
+     "q": "Las sentencias SQL (Structured Query Language) CREATE y DROP forman parte del:",
+     "o": [
+      "TCL (Transactional Control Language).",
+      "DCL (Data Control Language).",
+      "DDL (Data Definition Language).",
+      "DML (Data Manipulation Language)."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:21"
+    },
+    {
+     "n": 22,
+     "q": "¿Cuál es el sistema operativo auspiciado por la Linux Foundation como un sistema preparado para funcionar en netbooks, dispositivos portátiles, sistemas en vehículos, televisiones y teléfonos multimedia?",
+     "o": [
+      "Meego.",
+      "Android.",
+      "Chrome OS.",
+      "Symbian OS."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:22"
+    },
+    {
+     "n": 23,
+     "q": "La arquitectura de proceso paralelo en la cual cada procesador tiene su propia memoria local y además puede acceder a las memorias de otros procesadores se conoce como:",
+     "o": [
+      "SMP",
+      "Grid",
+      "NUMA",
+      "Cluster"
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:23"
+    },
+    {
+     "n": 24,
+     "q": "Las siglas SSI (Single System Image) corresponden a:",
+     "o": [
+      "Una interfaz única de acceso al sistema para un clúster de servidores.",
+      "Una imagen del sistema operativo de un ordenador que se utiliza para la creación de clones.",
+      "Una copia completa de un ordenador personal Windows que sirve para restaurar el sistema.",
+      "Una representación de la memoria del sistema que se utiliza en .NET."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:24"
+    },
+    {
+     "n": 25,
+     "q": "Si se quisiera un middleware para una grid, se elegiría:",
+     "o": [
+      "Globus Toolkit.",
+      "Cluster Veritas.",
+      "Arduino.",
+      "Data protector."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:25"
+    },
+    {
+     "n": 26,
+     "q": "Indicad cuál de las siguientes versiones NO se corresponde con una distribución de Linux:",
+     "o": [
+      "Kubuntu.",
+      "Red Hat.",
+      "Slackware.",
+      "IRIX."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:26"
+    },
+    {
+     "n": 27,
+     "q": "Indicad cuál de los siguientes sistemas de ficheros se corresponde con un sistema de ficheros de alto rendimiento con soporte transaccional:",
+     "o": [
+      "NFS",
+      "CIFS",
+      "JFS",
+      "FAT"
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:27"
+    },
+    {
+     "n": 28,
+     "q": "¿Cuál es la finalidad de JAVA IDL?",
+     "o": [
+      "Permitir a las aplicaciones Java EE invocar a objetos CORBA externos usando el protocolo IIOP.",
+      "Dotar de acceso a directorios y servicios de nombres.",
+      "Permitir a las aplicaciones incorporar la funcionalidad de envío y recepción de mensajes de correo electrónico.",
+      "Permitir a los componentes Java EE gestionar sus propias transacciones."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:28"
+    },
+    {
+     "n": 29,
+     "q": "En el editor \"vi\" el comando \"dd\" ¿Qué función realiza?",
+     "o": [
+      "No realiza ninguna acción.",
+      "Borra la línea anterior.",
+      "Borra la línea actual.",
+      "Borra la línea posterior."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:29"
+    },
+    {
+     "n": 30,
+     "q": "Los controles ActiveX pueden ser escritos:",
+     "o": [
+      "Únicamente en Microsoft Visual Basic, al ser tecnología propietaria.",
+      "Únicamente en Java, dada su enfoque el entorno web reusable.",
+      "Únicamente en C++, para proveer neutralidad tecnológica frente a los modelos J2EE y .Net.",
+      "En casi todos los lenguajes de programación, incluyendo Java, C++ y Microsoft Visual Basic."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:30"
+    },
+    {
+     "n": 31,
+     "q": "Si queremos programar la ejecución del script \"/home/user/script.sh\" todos los miércoles y domingos cada 4 horas, la entrada a añadir en el fichero cron sería:",
+     "o": [
+      "0 */4 * * 3,7 /home/user/script.sh",
+      "* 4 * * 0,3 /home/user/script.sh",
+      "0 */4 wed,sun * * /home/user/script.sh",
+      "* */4 * * 3-7 /home/user/script.sh"
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:31"
+    },
+    {
+     "n": 32,
+     "q": "El tamaño en bits del campo Puerto Destino de un paquete UDP es de:",
+     "o": [
+      "15",
+      "16",
+      "14",
+      "12"
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:32"
+    },
+    {
+     "n": 33,
+     "q": "La dirección IP 0.0.0.0:",
+     "o": [
+      "Se usa para difusión en una subred local.",
+      "Se usa para difundir un mensaje a todos los nodos de una red distante.",
+      "La usa inicialmente un host cuando arranca.",
+      "Se usa para pruebas de realimentación."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:33"
+    },
+    {
+     "n": 34,
+     "q": "¿Con qué dispositivo se relaciona la tecnología de reconocimiento de pulso acústico?",
+     "o": [
+      "Memoria RAM.",
+      "Pantalla táctil.",
+      "Tarjeta de sonido.",
+      "Disco duro."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:34"
+    },
+    {
+     "n": 35,
+     "q": "El sistema que permite almacenar datos en un sistema de base de datos relacional y en una base de datos multidimensional se denomina:",
+     "o": [
+      "MOLAP",
+      "HOLAP",
+      "ROLAP",
+      "MROLAP"
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:35"
+    },
+    {
+     "n": 36,
+     "q": "En el entorno de la Gestión Documental, a la estructura jerárquica y lógica que refleja las funciones y las actividades de una organización, funciones que generan la creación o la recepción de documentos y comprende el diagrama jerárquico en el cuál se incluyen dichos documentos se denomina:",
+     "o": [
+      "Serie Documental.",
+      "Cuadro de Clasificación.",
+      "Esquema de Metadatos.",
+      "Carpetas Documentales."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:36"
+    },
+    {
+     "n": 37,
+     "q": "Señale cuál de los siguientes mecanismos de transporte NO es válido para el intercambio de mensajes SOAP:",
+     "o": [
+      "HTTP GET.",
+      "HTTP PUT.",
+      "SMTP.",
+      "UDP."
+     ],
+     "anulada": true,
+     "a": -1,
+     "id": "o:2011-L:I-II:37"
+    },
+    {
+     "n": 38,
+     "q": "¿Cuál de los siguientes NO es un tipo de dirección en IPv6?",
+     "o": [
+      "Broadcast.",
+      "Anycast.",
+      "Multicast.",
+      "Unicast."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:38"
+    },
+    {
+     "n": 39,
+     "q": "¿Qué indica el campo \"Data Offset\" en el segmento TCP?",
+     "o": [
+      "Este campo no pertenece a TCP.",
+      "Indica dónde terminan los datos.",
+      "Indica dónde empiezan los datos.",
+      "Indica el número de campos de control."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:39"
+    },
+    {
+     "n": 40,
+     "q": "¿Qué atributo reservado se usa para declarar un espacio de nombres en el lenguaje XML?",
+     "o": [
+      "nsxml",
+      "snxml",
+      "xmlns",
+      "xmlsn"
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:40"
+    },
+    {
+     "n": 41,
+     "q": "Según MAGERIT v2, NO se considera un activo relevante:",
+     "o": [
+      "Las instalaciones que acogen equipos informáticos y de comunicaciones.",
+      "El equipamiento auxiliar que complementa el material informático.",
+      "Las redes de comunicaciones que permiten intercambiar datos.",
+      "La metodología utilizada en el diseño."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:41"
+    },
+    {
+     "n": 42,
+     "q": "En MAGERIT v2, la frecuencia se modela como una tasa anual de ocurrencia. El valor tipo 10 indica:",
+     "o": [
+      "Mensual.",
+      "Anual.",
+      "Diaria.",
+      "Semanal."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:42"
+    },
+    {
+     "n": 43,
+     "q": "¿Cómo se llama la conexión que recientemente ha lanzado Intel que supera en velocidad a USB 3.0, basada en LightPeak?",
+     "o": [
+      "Thundercat",
+      "LightFire",
+      "Thunderbolt",
+      "USB 4.0"
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:43"
+    },
+    {
+     "n": 44,
+     "q": "¿Cómo se denominan a las pruebas de auditoria para comprobar la correcta aplicación y configuración de contramedidas de seguridad en los dispositivos de información y comunicaciones según lo especificado en la política de seguridad, y así alertar de posibles desviaciones detectadas?",
+     "o": [
+      "Pruebas de Penetración.",
+      "Pruebas de Configuración.",
+      "Pruebas de Resistencia.",
+      "Pruebas de Explotación."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:44"
+    },
+    {
+     "n": 45,
+     "q": "La versión publicada por el W3C que permite crear archivos XML, que pueden reproducir sonido digitalizado se conoce como:",
+     "o": [
+      "DVoiceXML",
+      "VoiceXML",
+      "XMLVoIP",
+      "SpeechVoiceXML"
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:45"
+    },
+    {
+     "n": 46,
+     "q": "Señale de entre las siguientes herramientas aquella que permita realizar las siguientes tareas: auditar código, estudiar métricas de software implementado, realizar análisis de dependencias y generar test unitarios.",
+     "o": [
+      "Jmeter.",
+      "SharePoint.",
+      "Selenium IDE.",
+      "CodePro AnalytiX."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:46"
+    },
+    {
+     "n": 47,
+     "q": "La tecnología de protección de derechos digitales usada sobre dispositivos móviles y que ha sido creada y promovida por los fabricantes de este tipo de dispositivos se denomina:",
+     "o": [
+      "OMA DRM.",
+      "SecuRom MDRM.",
+      "Windows Media DRM.",
+      "Steam MDRM."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:47"
+    },
+    {
+     "n": 48,
+     "q": "En Seguridad Informática, ¿qué se entiende por botnet?",
+     "o": [
+      "Red de ordenadores que utiliza alguna tecnología de red para usos de índole privada, no comparte sus recursos o su información con redes ilegítimas.",
+      "Red espía de agencias europeas para proyectos de investigación anti-hackers.",
+      "Red de ordenadores zombis infectados por un tipo de software malicioso, que permite al atacante controlar dicha red de forma remota.",
+      "Red de computadoras que conecta redes de área local a través de un área geográfica limitada y securizada, como una base militar."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:48"
+    },
+    {
+     "n": 49,
+     "q": "¿Qué es el Eavesdropping?",
+     "o": [
+      "Es un ataque que permite eliminar información de la base de datos de la víctima.",
+      "Es un proceso mediante el cual un agente capta información - en claro o cifrada - que no le iba dirigida.",
+      "Consiste en un acceso físico no autorizado a un CPD.",
+      "Es una técnica de saturación de redes que se basa en principios similares a los de un ataque DoS."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:49"
+    },
+    {
+     "n": 50,
+     "q": "Señale cual de las siguientes afirmaciones relativas a C# es FALSA:",
+     "o": [
+      "Es un lenguaje desarrollado por Microsoft como parte de su plataforma .NET, y sólo permite generar programas para esa plataforma.",
+      "Corresponde a un estándar ISO (ISO/IEC 23270).",
+      "En su versión 3.0 incluye tipos anónimos.",
+      "Su sintaxis básica deriva de C y C++."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:50"
+    }
+   ]
+  },
+  {
+   "nombre": "Bloque IV",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "¿Cómo se denomina al subsistema de cableado estructurado que interconecta los armarios de planta de un edificio?",
+     "o": [
+      "Subsistema campus.",
+      "Subsistema horizontal.",
+      "Subsistema intermodal.",
+      "Subsistema troncal."
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:1"
+    },
+    {
+     "n": 2,
+     "q": "¿Puedo saber, utilizando SNMP, si una impresora de red tiene o no papel?",
+     "o": [
+      "No, solo puedo conocer el estado de variables de red.",
+      "Sí, si tiene el agente activado.",
+      "No, los dispositivos de impresión se tienen que gestionar con programas propietarios.",
+      "Sí, si en su árbol MIB tiene una extensión CUPS."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:2"
+    },
+    {
+     "n": 3,
+     "q": "¿Qué conjunto de normas estandarizan los sistemas de cableado en clases?",
+     "o": [
+      "EIA/TIA 586",
+      "ISO/EIS DIS 11108",
+      "EIA/TIA 568",
+      "ISO/EIS DIS 11801"
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:3"
+    },
+    {
+     "n": 4,
+     "q": "El protocolo IEEE que define el concepto de VLAN es:",
+     "o": [
+      "802.1D",
+      "802.1X",
+      "802.1i",
+      "802.1Q"
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:4"
+    },
+    {
+     "n": 5,
+     "q": "¿Cuál de los siguientes NO es un producto de directorio para gestión de usuarios?",
+     "o": [
+      "Apache Directory Server.",
+      "Apple Finder.",
+      "Microsoft Active Directory.",
+      "OpenDS."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:5"
+    },
+    {
+     "n": 6,
+     "q": "Draft Martini hace referencia a un protocolo de:",
+     "o": [
+      "Enrutamiento por vector de distancia que utiliza el número de saltos como único sistema métrico.",
+      "Transporte de tramas de nivel 2 sobre MPLS.",
+      "Estado de enlace que nos da una idea exacta de la topología de la red y no efectúa actualizaciones a menos que ocurra un cambio en la topología.",
+      "Enrutamiento por vector de distancia capaz de utilizar hasta 5 métricas distintas (ancho de banda K1, retraso K3, carga, fiabilidad, MTU)."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:6"
+    },
+    {
+     "n": 7,
+     "q": "¿Cuál de los siguientes NO es un servicio de administración centralizada de servidores vía web?",
+     "o": [
+      "Aptitude.",
+      "Spacewalk.",
+      "Red Hat Network Satellite.",
+      "Landscape."
+     ],
+     "a": 0,
+     "id": "o:2011-L:IV:7"
+    },
+    {
+     "n": 8,
+     "q": "¿Qué tipo de registros DNS recomienda utilizar la RFC 3363 en relación a IPv6?",
+     "o": [
+      "ALIAS",
+      "AAAA",
+      "CNAME",
+      "HIPV6"
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:8"
+    },
+    {
+     "n": 9,
+     "q": "Señale cuál de entre las siguientes NO es una regla de codificación para el lenguaje ASN.1:",
+     "o": [
+      "FER",
+      "CER",
+      "BER",
+      "DER"
+     ],
+     "a": 0,
+     "id": "o:2011-L:IV:9"
+    },
+    {
+     "n": 10,
+     "q": "¿Cuál de las siguientes es una conocida aplicación de servidor de DNS?",
+     "o": [
+      "BISS",
+      "DNSOPI",
+      "DHCP",
+      "BIND"
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:10"
+    },
+    {
+     "n": 11,
+     "q": "¿Qué se entiende por tiempo de convergencia cuando hablamos de routers?",
+     "o": [
+      "Tiempo que tardan dos datagramas que siguen distinto encaminamiento en llegar al router final.",
+      "Rapidez con la cual los routers de la red comparten información de enrutamiento.",
+      "Tiempo que tarda un paquete en alcanzar su destino atravesando el mínimo número de routers posible.",
+      "Tiempo medio que tarda un paquete en alcanzar cualquier nodo de la red, desde un mismo origen."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:11"
+    },
+    {
+     "n": 12,
+     "q": "¿Cuál es el estándar del IEEE conocido como PoE+ (Power over Ethernet Plus) que aumenta la potencia de entrega respecto a su predecesor?",
+     "o": [
+      "IEEE 802.3af",
+      "IEEE 802.3ab",
+      "IEEE 802.3at",
+      "IEEE 802.1ba"
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:12"
+    },
+    {
+     "n": 13,
+     "q": "Indique la respuesta INCORRECTA, respecto al protocolo FTP (File Transfer Protocol) en modo pasivo:",
+     "o": [
+      "Siempre se abren dos puertos, uno para comando y otro para datos en cada extremo.",
+      "El servidor ftp establece la conexión de datos con el cliente.",
+      "Se usa para soslayar problemas de comunicaciones, cuando las tramas entrantes pueden ser filtradas por un firewall.",
+      "El puerto de control en el servidor normalmente es el puerto 21."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:13"
+    },
+    {
+     "n": 14,
+     "q": "En un CPD se tiene la siguiente política de backup: los domingos se hace una copia de seguridad completa y a diario una copia de seguridad diferencial. Si se necesita recuperar un backup del martes, ¿qué se debería restaurar?",
+     "o": [
+      "Sólo el backup del martes.",
+      "El backup del domingo y el del lunes.",
+      "El backup del domingo y el del martes.",
+      "El backup del domingo, el del lunes y el del martes."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:14"
+    },
+    {
+     "n": 15,
+     "q": "¿Cuál de los siguientes NO es un tipo de paquete del protocolo OSPF?",
+     "o": [
+      "Descripción de la Base de Datos (Database Description).",
+      "Petición de Estado de Enlace (Link State Request).",
+      "Señalización de Siguiente Salto (Next Hop Signal).",
+      "Actualización de Estado de Enlace (Link State Update)."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:15"
+    },
+    {
+     "n": 16,
+     "q": "Los dispositivos físicos que se utilizan para conectar servidores a través de una red típicamente de fibra con sus dispositivos de almacenamiento, se llaman:",
+     "o": [
+      "LUN",
+      "ESX",
+      "HBA",
+      "IDS"
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:16"
+    },
+    {
+     "n": 17,
+     "q": "¿ En qué consiste el llamado ataque de dia-cero o 0day?",
+     "o": [
+      "Vulnerabilidades en sistemas o programas informáticos que son conocidas por determinadas personas pero no lo son por los fabricantes.",
+      "Ataque DDoS contra una web o sistema que se realiza en una fecha determinada desde una botnet.",
+      "Parte de código insertada intencionalmente en un programa informático que permanece oculto hasta cumplirse una o más condiciones preprogramadas, en ese momento se ejecuta una acción maliciosa.",
+      "Es un tipo de Worm o gusano que en una fecha determinada se activa copiándose dentro de otros programas, infectando a otros ordenadores y propagándose automáticamente en una red independientemente de la acción humana."
+     ],
+     "a": 0,
+     "id": "o:2011-L:IV:17"
+    },
+    {
+     "n": 18,
+     "q": "En un sistema de almacenamiento con 6 discos de 400 GB de capacidad cada uno, ¿cuál de las siguientes configuraciones RAID tiene al menos 1 TB de capacidad y podría resistir el fallo de 3 discos en algunas ocasiones sin pérdida de datos?",
+     "o": [
+      "RAID 6+0",
+      "RAID 5+0",
+      "RAID 5+1",
+      "RAID 0+1"
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:18"
+    },
+    {
+     "n": 19,
+     "q": "Un acceso no autorizado a privilegios de superusuario, sería un ataque perteneciente a la categoría:",
+     "o": [
+      "A2U (Admin to User).",
+      "U2A (User to Admin).",
+      "U2R (User to Root).",
+      "R2U (Root to User)."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:19"
+    },
+    {
+     "n": 20,
+     "q": "La actriz austriaca Hedy Lamarr y el compositor George Antheil patentaron en la década de los 40:",
+     "o": [
+      "El modo de cifrado CBC (Cipher Block Chaining).",
+      "Un sistema de comunicaciones secretas basado en la técnica de espectro ensanchado.",
+      "La máquina de cifrado Enigma utilizada por los alemanes durante la Segunda Guerra Mundial.",
+      "El STSC (Sistema Tricromático Secuencial de Campos)."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:20"
+    },
+    {
+     "n": 21,
+     "q": "El principio de Kerckhoffs está relacionado con:",
+     "o": [
+      "Propagación de ondas.",
+      "La criptografía.",
+      "Transmisión inalámbrica.",
+      "Codificación para canales con ruido."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:21"
+    },
+    {
+     "n": 22,
+     "q": "Confusión y difusión son dos conceptos relacionados con la teoría de la información y de la comunicación vertidos por Shannon. Señale la respuesta correcta:",
+     "o": [
+      "Difusión es ocultar la relación entre el texto plano, el texto cifrado y la clave.",
+      "Difusión consiste en repartir la influencia de cada bit del mensaje original lo más posible entre el mensaje cifrado.",
+      "Confusión es la característica que asegura que haciendo que cambios en el texto original se reflejen en muchas partes del cifrado.",
+      "Difusión es la medida en que está oculta la relación entre el texto claro y el texto cifrado."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:22"
+    },
+    {
+     "n": 23,
+     "q": "¿A qué se refiere el término \"pharming\" dentro del mundo informático y de Internet?",
+     "o": [
+      "Recepción masiva de correos electrónicos publicitarios no solicitados.",
+      "Estafa relaciona con la recepción de ofertas de empleo o disposiciones de dinero a través de correo electrónico.",
+      "Fraude que consiste en el que la victima recibe un correo electrónico de su entidad bancaria, supuestamente, en el que se le ofrece un teléfono gratuito al que ha de llamar. Una grabación le pide los datos de su tarjeta y las claves de la misma.",
+      "Fraude que consiste en la manipulación de las direcciones DNS logrando así que la URL tecleada en el navegador de Internet no nos lleve a la página web de la entidad bancaria buscada, sino a otra página web idéntica y que los delincuentes han creado expresamente para desviar el tráfico de la misma."
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:23"
+    },
+    {
+     "n": 24,
+     "q": "En la tecnología MPLS, ¿cuántas veces y donde se asigna un paquete a un determinado FEC?",
+     "o": [
+      "Tantas como LSR atraviese el paquete, ya que cada LSR se comprueba la etiqueta y le asigna un nuevo FEC.",
+      "Una sola vez en el LER de salida del domino MPLS.",
+      "Los paquetes no se asignan a un FEC si no a un LSR concreto.",
+      "Una sola vez en el primer LER de entrada al dominio MPLS."
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:24"
+    },
+    {
+     "n": 25,
+     "q": "En GMPLS el LSP (Label Switch Path) es un trayecto:",
+     "o": [
+      "Unidireccional.",
+      "Bidireccional, ambos sentidos deben tener las mismas características y parámetros de ingeniería de tráfico.",
+      "Bidireccional, ambos sentidos pueden tener las distintas características y distintos parámetros de ingeniería de tráfico.",
+      "Bidireccional semiduplex."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:25"
+    },
+    {
+     "n": 26,
+     "q": "¿Qué es Asterisk?",
+     "o": [
+      "La supercomputadora francesa del Comisariado Francés para la Energía Atómica, actualmente la más potente de Europa.",
+      "Un cortafuegos para la protección de ataques externos.",
+      "Un programa de software libre para implementar una centralita PBX.",
+      "Un proyecto paneuropeo de identidad digital."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:26"
+    },
+    {
+     "n": 27,
+     "q": "¿Cuál de los siguientes estándares IEEE para la transmisión de datos gigabit sobre Ethernet puede operar con fibra óptica tanto monomodo como multimodo?",
+     "o": [
+      "1000BASE-SX",
+      "1000BASE-LX",
+      "1000BASE-TX",
+      "1000BASE-CX"
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:27"
+    },
+    {
+     "n": 28,
+     "q": "¿Cuál es el significado de las siglas LTE?",
+     "o": [
+      "LED Trassmision Evolution.",
+      "LAN Transport Evolution.",
+      "Long Term Evolution.",
+      "Linear Technology Evolution."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:28"
+    },
+    {
+     "n": 29,
+     "q": "En una arquitectura JEE 5, si decimos que el classloader va a utilizar una política de carga de clases Parent First, ¿cuál de las siguientes situaciones se dará?",
+     "o": [
+      "Se cargarán primero las clases que incluye el software del servidor de aplicaciones y de las librerías comunes antes que las incluidas en el directorio lib del jar de despliegue.",
+      "Se cargarán primero las clases del directorio lib del jar de despliegue.",
+      "Se cargan las librerías antes de cargarse el programa en la JVM.",
+      "Se cargan las librerías después de cargarse el programa en la JVM."
+     ],
+     "a": 0,
+     "id": "o:2011-L:IV:29"
+    },
+    {
+     "n": 30,
+     "q": "¿Qué es rsync?",
+     "o": [
+      "Es un servicio de Cloud Computing para almacenamiento en la nube.",
+      "Es una aplicación de gestión de versiones.",
+      "Es un servicio web que permite la sincronización de los mensajes enviados en diferentes redes sociales y de microblogging.",
+      "Es una utilidad para la transferencia de ficheros y directorios."
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:30"
+    },
+    {
+     "n": 31,
+     "q": "ICMP es un protocolo de:",
+     "o": [
+      "Intercambio de correos electrónicos.",
+      "Oficina de correo para obtener los mensajes de correo electrónico de un servidor remoto.",
+      "Control y notificación de errores.",
+      "Red utilizado para el intercambio de mensajes de correo electrónico."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:31"
+    },
+    {
+     "n": 32,
+     "q": "MongoDB se caracteriza por:",
+     "o": [
+      "Estar orientada a documentos.",
+      "Estar escrita en Java.",
+      "Distribuirse bajo licencia LGPL.",
+      "La última versión estable es la 2.6.38."
+     ],
+     "a": 0,
+     "id": "o:2011-L:IV:32"
+    },
+    {
+     "n": 33,
+     "q": "De los niveles de aislamiento de un DBMS (Database Management System) siguientes, ¿cuál permite mayor nivel de concurrencia de transacciones protegiendo además contra el problema de las lecturas sucias?",
+     "o": [
+      "Read Commited (lectura confirmada).",
+      "Serializable.",
+      "Read Uncommited (lectura no confirmada).",
+      "Repeatable Read (lectura repetible)."
+     ],
+     "a": 0,
+     "id": "o:2011-L:IV:33"
+    },
+    {
+     "n": 34,
+     "q": "Respecto al estándar 802.22 aprobado por el IEEE también conocido como WRAN (Wireless Regional Area Networks) , señale la opción FALSA:",
+     "o": [
+      "Usa los \"espacios blancos\", que son frecuencias no utilizadas que se ubican entre los canales de TV con el objetivo de evitar interferencias.",
+      "Permite ofrecer acceso de banda ancha inalámbrica de hasta 200 kilómetros alrededor del transmisor.",
+      "Se encargará de llevar internet de manera inalámbrica a zonas rurales con escaso o nulo acceso a la red.",
+      "Transmite la señal en bandas de frecuencia VHF y el UHF."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:34"
+    },
+    {
+     "n": 35,
+     "q": "El estándar de radio digital que admite la posibilidad de convivencia de receptores analógicos y digitales para la misma señal recibida es:",
+     "o": [
+      "Ningún estándar permite dicha posibilidad.",
+      "RDT",
+      "IBOC",
+      "DAB"
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:35"
+    },
+    {
+     "n": 36,
+     "q": "¿Qué estándar se utiliza para la transmisión de la señal de TDT (Televisión Digital Terrestre) en España?",
+     "o": [
+      "DVB-T",
+      "DVB-S",
+      "DVB-ES",
+      "DVB-EUR"
+     ],
+     "a": 0,
+     "id": "o:2011-L:IV:36"
+    },
+    {
+     "n": 37,
+     "q": "¿A que hace referencia el término care-of address?",
+     "o": [
+      "Dirección IPv6 compatible con IPv4.",
+      "Dirección IPv4 mapeada en IPv6.",
+      "Dirección IP temporal para un dispositivo móvil.",
+      "Dirección IP para transacciones de Terminales Punto de Venta (TPV)."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:37"
+    },
+    {
+     "n": 38,
+     "q": "Modos de funcionamiento de la tecnología NFC (Near Field Communicator):",
+     "o": [
+      "Independiente/Infraestructura.",
+      "Activo/Pasivo.",
+      "Manual/Continuo.",
+      "Modo voz/Modo voz + datos."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:38"
+    },
+    {
+     "n": 39,
+     "q": "En el protocolo 802.11, una trama de beacon o baliza es una trama de tipo:",
+     "o": [
+      "Control.",
+      "Datos.",
+      "Monitorización.",
+      "Gestión."
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:39"
+    },
+    {
+     "n": 40,
+     "q": "En las comunicaciones móviles, permitir que se mantenga la conexión cuando un dispositivo móvil se cambia dentro de la red a la que pertenece de la zona cubierta por una estación base a otra, se conoce como:",
+     "o": [
+      "Roaming.",
+      "Cobertura.",
+      "Talk-out.",
+      "hand-off o handover."
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:40"
+    },
+    {
+     "n": 41,
+     "q": "\"Un proceso sistemático para conocer y predecir el conjunto de recursos (instalaciones, maquinas, equipos, etc) necesarios para atender la carga de trabajo esperada en el futuro\" es una forma de definir:",
+     "o": [
+      "Control de acceso físico.",
+      "Planificación de la capacidad.",
+      "Diseño arquitectónico de un sistema de información.",
+      "Throughput."
+     ],
+     "a": 1,
+     "id": "o:2011-L:IV:41"
+    },
+    {
+     "n": 42,
+     "q": "MOS (\"Mean Opinion Score\") es un índice subjetivo que sirve para medir la calidad de la voz. Su rango de valores está entre 1 y 5. Si toma el valor 4, significa:",
+     "o": [
+      "La calidad es equiparable a una conversión cara a cara o escuchar la radio.",
+      "Apenas se entiende nada.",
+      "Se perciben imperfecciones pero el sonido es claro.",
+      "Se requiere un esfuerzo considerable para seguir la comunicación."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:42"
+    },
+    {
+     "n": 43,
+     "q": "En relación a los sistemas Ubuntu Server, ¿qué implica una versión LTS?",
+     "o": [
+      "Que es una versión inestable o en fase de desarrollo del kernel.",
+      "Que es una versión Lite o ligera, especialmente adaptada para tabletas.",
+      "Que existe soporte para esa versión durante al menos 5 años desde el lanzamiento.",
+      "Que existe soporte para esa versión durante al menos 4 años desde el lanzamiento."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:43"
+    },
+    {
+     "n": 44,
+     "q": "El tamaño máximo de archivos que puede manejar FAT32 es:",
+     "o": [
+      "32 MB.",
+      "1 GB.",
+      "2 GB.",
+      "4 GB."
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:44"
+    },
+    {
+     "n": 45,
+     "q": "¿Cuál de los siguientes NO es una parte de una red HFC (Hybrid Fiber Coaxial) de telecomunicaciones por cable?",
+     "o": [
+      "Acometida.",
+      "Red troncal.",
+      "Red de distribución.",
+      "Red de difusión."
+     ],
+     "a": 3,
+     "id": "o:2011-L:IV:45"
+    },
+    {
+     "n": 46,
+     "q": "Uno de los siguientes NO es un modelo de servicio de Cloud Computing definido por el NIST (National Institute of Standards and Technology). Señálalo.",
+     "o": [
+      "NaaS - La red como servicio.",
+      "SaaS - Software como servicio.",
+      "PaaS - Plataforma como servicio.",
+      "IaaS - Infraestructura como servicio."
+     ],
+     "a": 0,
+     "id": "o:2011-L:IV:46"
+    },
+    {
+     "n": 47,
+     "q": "¿Qué es SPARQL?",
+     "o": [
+      "Se trata de una herramienta para lanzar ataques de tipo SQL Injection sobre aplicaciones Web.",
+      "Es una base de datos relacional de código abierto, utilizada en entornos de inteligencia artificial.",
+      "Se trata de un lenguaje de consulta, que el W3C define como el lenguaje de consulta de la Web Semántica.",
+      "Es un proyecto de la ISOC (Internet Society) que ha generado un conjunto de directrices para la optimización de las consultas SQL."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:47"
+    },
+    {
+     "n": 48,
+     "q": "¿Cuál de los siguientes se puede considerar un servicio de Internet 2.0?",
+     "o": [
+      "Correo electrónico.",
+      "Registros electrónicos.",
+      "Facebook.",
+      "Microsoft Update."
+     ],
+     "anulada": true,
+     "a": -1,
+     "id": "o:2011-L:IV:48"
+    },
+    {
+     "n": 49,
+     "q": "Un ataque de denegación de servicio (DoS) a un servidor Web afecta a:",
+     "o": [
+      "La Confidencialidad.",
+      "La integridad de la información.",
+      "La disponibilidad de la información.",
+      "Todas son correctas."
+     ],
+     "a": 2,
+     "id": "o:2011-L:IV:49"
+    },
+    {
+     "n": 50,
+     "q": "El futuro estándar conocido como Very High Throughput< 6GHz que alcanzará velocidades de 1 Gbps se le conoce como:",
+     "o": [
+      "802.11ac",
+      "802.11p",
+      "802.11t",
+      "802.11v"
+     ],
+     "a": 0,
+     "id": "o:2011-L:IV:50"
+    }
+   ]
+  }
+ ],
+ "reserva": [
+  {
+   "n": 1,
+   "q": "La infraestructura básica (servidores, software y equipamiento de red) gestionada por un proveedor como un servicio bajo demanda, en el cual se pueden crear entornos para desarrollar, ejecutar o probar aplicaciones, es el concepto de:",
+   "o": [
+    "IaaS.",
+    "Hosting.",
+    "Housing.",
+    "CPD de respaldo."
+   ],
+   "a": 0,
+   "id": "o:2011-L:R-IV:1"
+  },
+  {
+   "n": 2,
+   "q": "A la hora de transmitir una señal sobre un medio de transmisión, se observan distintos efectos negativos sobre la señal, motivados por las propiedades físicas del propio medio. ¿Cuál de los siguientes NO es uno de ellos?",
+   "o": [
+    "Atenuación.",
+    "Interferencia electromagnética.",
+    "Desfase.",
+    "Ditonía."
+   ],
+   "a": 3,
+   "id": "o:2011-L:R-IV:2"
+  },
+  {
+   "n": 3,
+   "q": "Señale cuál de entre los protocolos que componen SSL reside al nivel más bajo y proporciona el encapsulado a los protocolos del nivel superior:",
+   "o": [
+    "Record.",
+    "Handshake.",
+    "Alert.",
+    "Change Cipher Spec."
+   ],
+   "a": 0,
+   "id": "o:2011-L:R-IV:3"
+  }
+ ]
+}

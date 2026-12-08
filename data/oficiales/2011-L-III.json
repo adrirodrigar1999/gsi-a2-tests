@@ -1,0 +1,1259 @@
+{
+ "id": "2011-L-III",
+ "nombre": "Convocatoria 2011 · Ingreso libre",
+ "variante": "Bloques I y II + bloque III",
+ "penalizacion": 0.3333333333333333,
+ "minutos": 90,
+ "partes": [
+  {
+   "nombre": "Bloques I y II",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "El Título Preliminar de la Constitución Española de 1978 engloba una serie de preceptos entre los que se encuentra el relativo a:",
+     "o": [
+      "La regulación sobre la adquisición de la nacionalidad española.",
+      "La naturaleza, funcionamiento y estructura de los partidos políticos.",
+      "La entrada en vigor de la propia Constitución.",
+      "El reconocimiento de los derechos históricos de los territorios forales."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:1"
+    },
+    {
+     "n": 2,
+     "q": "Según la regulación constitucional del derecho de asociación:",
+     "o": [
+      "Las asociaciones que se constituyan deben inscribirse en un registro a los efectos de publicidad.",
+      "Las asociaciones pueden ser suspendidas en virtud de resolución administrativa motivada.",
+      "Este derecho aparece regulado en el Título Preliminar de la Constitución.",
+      "Este derecho aparece regulado en la Sección 2ª del Capítulo 2º del Título I de la Constitución."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:2"
+    },
+    {
+     "n": 3,
+     "q": "En caso de dimisión del Presidente del Gobierno:",
+     "o": [
+      "El Gobierno cesa a continuación.",
+      "El Rey podrá proponer, a través del Presidente del Congreso, un nuevo candidato a la Presidencia del Gobierno.",
+      "El Pleno del Congreso, por mayoría absoluta, podrá proponer al Rey un nuevo candidato a la Presidencia del Gobierno.",
+      "El Pleno del Congreso y del Senado, por mayoría absoluta, podrá proponer al Rey un nuevo candidato a la Presidencia del Gobierno."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:3"
+    },
+    {
+     "n": 4,
+     "q": "Los certificados de identidad pública que están contenidos en el DNI electrónico pueden ser revocados por:",
+     "o": [
+      "Compromiso de la clave pública de la Autoridad de Certificación de la Dirección General de la Policía.",
+      "Declaración de que el ciudadano no tiene capacidad de firma (pródigo).",
+      "Tras la renovación en todos los casos.",
+      "Compromiso de la clave pública del ciudadano,"
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:4"
+    },
+    {
+     "n": 5,
+     "q": "Entre las competencias atribuidas constitucionalmente al Rey se encuentra la siguiente:",
+     "o": [
+      "Proponer el nombramiento de los miembros del Gobierno.",
+      "Proponer la disolución de las Cortes Generales.",
+      "La autorización de indultos generales.",
+      "Expedir los decretos acordados en Consejo de Ministros."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:5"
+    },
+    {
+     "n": 6,
+     "q": "De los 12 miembros que componen el Tribunal Constitucional:",
+     "o": [
+      "2 son propuestos por la Fiscalía General del Estado.",
+      "4 son propuestos por la Fiscalía General del Estado.",
+      "2 son propuestos por el Consejo General del Poder Judicial.",
+      "4 son propuestos por el Consejo General del Poder Judicial."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:6"
+    },
+    {
+     "n": 7,
+     "q": "El derecho a la negociación colectiva laboral:",
+     "o": [
+      "No aparece recogido entre los derechos y deberes del Título I de la Constitución.",
+      "Viene regulado en la Sección 2ª del Capítulo 2º del Título I de la Constitución, así como la fuerza vinculante de los convenios.",
+      "Aparece regulado en el Título VII de la Constitución, \"Economía y Hacienda\".",
+      "Su tutela es susceptible de recurso de amparo ante el Tribunal Constitucional."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:7"
+    },
+    {
+     "n": 8,
+     "q": "Respecto de las relaciones que constitucionalmente se regulan entre los miembros del Gobierno y las Cortes Generales:",
+     "o": [
+      "La comparecencia de los miembros del Gobierno ante las Cámaras y sus Comisiones puede extenderse también a los funcionarios de sus Departamentos.",
+      "Los funcionarios sólo comparecerán si así lo solicitasen las propias Cámaras o sus Comisiones.",
+      "Los funcionarios sólo comparecerán si así lo deciden los miembros del Gobierno.",
+      "Los funcionarios no comparecerán en ningún caso."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:8"
+    },
+    {
+     "n": 9,
+     "q": "De acuerdo con lo previsto en el artículo 20 de la Ley Orgánica 3/2007, los poderes públicos deben considerar la variable sexo, en la realización:",
+     "o": [
+      "De compras públicas de bienes y servicios informáticos.",
+      "De estadísticas, encuestas y recogidas de datos que lleven a cabo.",
+      "Del diseño de formularios de las autoliquidaciones tributarias.",
+      "De proyectos de actuación o reforma de bienes inmuebles del patrimonio del estado."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:9"
+    },
+    {
+     "n": 10,
+     "q": "En la Ley Orgánica 1/2004 de 28 de diciembre, en su artículo 63, se indica que en las actuaciones y procedimientos relacionados con la violencia de género se protegerá:",
+     "o": [
+      "La libre circulación de las víctimas.",
+      "La intimidad de las víctimas.",
+      "El derecho de asociación de las víctimas.",
+      "El secreto de las comunicaciones bajo inspección judicial realizadas a la víctima."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:10"
+    },
+    {
+     "n": 11,
+     "q": "En el ámbito de la Sociedad de la Información, el Gobierno ha definido una \"Estrategia 2011-2015\" para la ejecución del Plan Avanza 2. En esta estrategia se definen 10 objetivos donde centrar los esfuerzos. Indique cuál de los siguientes NO es uno de los objetivos definidos por la estrategia.",
+     "o": [
+      "Desarrollar las TIC verdes.",
+      "Potenciar la transferencia de conocimiento mediante el uso de las TIC.",
+      "Extender las TIC en la sanidad y el bienestar social.",
+      "Fortalecer el sector de contenidos digitales."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:11"
+    },
+    {
+     "n": 12,
+     "q": "Según la LOPD, ¿qué es el Registro General de Protección de Datos?",
+     "o": [
+      "Se trata de un fichero genérico, presente en cada una de las diferentes Agencias de Protección de Datos, en el que se inscriben, a su vez, los ficheros de datos personales.",
+      "Es la denominación oficial del registro electrónico de la Agencia Española de Protección de datos.",
+      "Es un órgano integrado en la Agencia Española de Protección de Datos.",
+      "Es la denominación oficial del conjunto de buenas prácticas para la protección de datos personales, establecidas por la Agencia Española de Protección de Datos."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:12"
+    },
+    {
+     "n": 13,
+     "q": "Una empresa tiene una página web con información sobre su actividad, productos y servicios que vende, pero éstos no pueden comprarse a través de la página web. ¿Le afectan a la empresa las obligaciones establecidas en la Ley de Servicios de la Sociedad de la Información para los prestadores de servicios?",
+     "o": [
+      "Sí, ya que se trata de una actividad con trascendencia económica que se realiza por medios electrónicos.",
+      "No, al no haber venta directa de productos por medios electrónicos.",
+      "Sí, cualquier servicio que se preste a través de internet incurre en estas obligaciones.",
+      "No, la Ley no establece obligaciones para los prestadores de servicios."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:13"
+    },
+    {
+     "n": 14,
+     "q": "En el Real Decreto 1720/2007, se establecen las medidas de seguridad que se deben aplicar a los ficheros y tratamientos automatizados. Indica que medida se corresponde con una medida de nivel básico según se establece en el citado Real Decreto:",
+     "o": [
+      "El responsable del fichero o tratamiento establecerá un mecanismo que limite la posibilidad de intentar reiteradamente el acceso no autorizado al sistema de información.",
+      "Exclusivamente el personal autorizado en el documento de seguridad podrá tener acceso a los lugares donde se hallen instalados los equipos físicos que den soporte a los sistemas de información.",
+      "El responsable del fichero o tratamiento adoptará las medidas necesarias para que el personal conozca de una forma comprensible las normas de seguridad que afecten al desarrollo de sus funciones así como las consecuencias en que pudiera incurrir en caso de incumplimiento.",
+      "En el documento de seguridad deberán designarse uno o varios responsables de seguridad encargados de coordinar y controlar las medidas definidas en el mismo."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:14"
+    },
+    {
+     "n": 15,
+     "q": "¿A cuál de los siguientes ámbitos establecidos en el artículo 2 de la Ley 11/2007 NO aplica el Esquema Nacional de Seguridad (ENS)?:",
+     "o": [
+      "A la Administración General del Estado, Administraciones de las Comunidades Autónomas y las Entidades que integran la Administración Local, así como las entidades de derecho público vinculadas o dependientes de las mismas.",
+      "A los ciudadanos en sus relaciones con las Administraciones Públicas",
+      "A las relaciones entre las distintas Administraciones Públicas",
+      "Sistemas que tratan información clasificada regulada por Ley 9/1968 de 5 de abril."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:15"
+    },
+    {
+     "n": 16,
+     "q": "De acuerdo con el Real Decreto 4/2010, por el que se regula el Esquema Nacional de Interoperabilidad, aquella dimensión de la interoperabilidad relativa a que la información intercambiada pueda ser interpretable de forma automática y reutilizable por aplicaciones que no intervinieron en su creación, es la referente a la:",
+     "o": [
+      "Interoperabilidad, en general.",
+      "Interoperabilidad organizativa.",
+      "Interoperabilidad técnica.",
+      "Interoperabilidad semántica."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:16"
+    },
+    {
+     "n": 17,
+     "q": "Según el Real Decreto 1720/2007, en la disposición o acuerdo de creación de un fichero que contenga datos de carácter personal y que sea de titularidad pública, NO se incluye:",
+     "o": [
+      "Las comunicaciones de datos previstas.",
+      "Las transferencias internacionales de datos previstas a terceros países.",
+      "La identificación del encargado del tratamiento.",
+      "El procedimiento de recogida de los datos y su procedencia."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:17"
+    },
+    {
+     "n": 18,
+     "q": "El Real Decreto 1671/2009 obliga a incluir unos contenidos mínimos en los certificados de sello electrónico, entre los que NO se incluye:",
+     "o": [
+      "Descripción del tipo de certificado, con la denominación sello electrónico.",
+      "Actuaciones y procedimientos en los que podrá ser utilizado.",
+      "Número de identificación fiscal del suscriptor.",
+      "Nombre del suscriptor."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:18"
+    },
+    {
+     "n": 19,
+     "q": "El DNI electrónico es una tarjeta que cumple con la normativa Europea CWA-14890-1:2004, concretamente esta normativa define:",
+     "o": [
+      "El formato en el que se almacena el certificado reconocido de autenticación y de firma.",
+      "Los ficheros que se generan al realizarse la firma electrónica.",
+      "Cómo realizar la comunicación entre una aplicación y un dispositivo seguro de creación de firma.",
+      "La normativa de accesibilidad para la firma electrónica para personas con capacidad reducida."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:19"
+    },
+    {
+     "n": 20,
+     "q": "¿Cuál de los siguientes NO es un instrumento utilizado por las Administraciones Públicas en materia de Administración Electrónica?",
+     "o": [
+      "DNI electrónico.",
+      "Proyecto PISTA.",
+      "CNC.",
+      "Red SARA."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:20"
+    },
+    {
+     "n": 21,
+     "q": "Las sentencias SQL (Structured Query Language) CREATE y DROP forman parte del:",
+     "o": [
+      "TCL (Transactional Control Language).",
+      "DCL (Data Control Language).",
+      "DDL (Data Definition Language).",
+      "DML (Data Manipulation Language)."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:21"
+    },
+    {
+     "n": 22,
+     "q": "¿Cuál es el sistema operativo auspiciado por la Linux Foundation como un sistema preparado para funcionar en netbooks, dispositivos portátiles, sistemas en vehículos, televisiones y teléfonos multimedia?",
+     "o": [
+      "Meego.",
+      "Android.",
+      "Chrome OS.",
+      "Symbian OS."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:22"
+    },
+    {
+     "n": 23,
+     "q": "La arquitectura de proceso paralelo en la cual cada procesador tiene su propia memoria local y además puede acceder a las memorias de otros procesadores se conoce como:",
+     "o": [
+      "SMP",
+      "Grid",
+      "NUMA",
+      "Cluster"
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:23"
+    },
+    {
+     "n": 24,
+     "q": "Las siglas SSI (Single System Image) corresponden a:",
+     "o": [
+      "Una interfaz única de acceso al sistema para un clúster de servidores.",
+      "Una imagen del sistema operativo de un ordenador que se utiliza para la creación de clones.",
+      "Una copia completa de un ordenador personal Windows que sirve para restaurar el sistema.",
+      "Una representación de la memoria del sistema que se utiliza en .NET."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:24"
+    },
+    {
+     "n": 25,
+     "q": "Si se quisiera un middleware para una grid, se elegiría:",
+     "o": [
+      "Globus Toolkit.",
+      "Cluster Veritas.",
+      "Arduino.",
+      "Data protector."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:25"
+    },
+    {
+     "n": 26,
+     "q": "Indicad cuál de las siguientes versiones NO se corresponde con una distribución de Linux:",
+     "o": [
+      "Kubuntu.",
+      "Red Hat.",
+      "Slackware.",
+      "IRIX."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:26"
+    },
+    {
+     "n": 27,
+     "q": "Indicad cuál de los siguientes sistemas de ficheros se corresponde con un sistema de ficheros de alto rendimiento con soporte transaccional:",
+     "o": [
+      "NFS",
+      "CIFS",
+      "JFS",
+      "FAT"
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:27"
+    },
+    {
+     "n": 28,
+     "q": "¿Cuál es la finalidad de JAVA IDL?",
+     "o": [
+      "Permitir a las aplicaciones Java EE invocar a objetos CORBA externos usando el protocolo IIOP.",
+      "Dotar de acceso a directorios y servicios de nombres.",
+      "Permitir a las aplicaciones incorporar la funcionalidad de envío y recepción de mensajes de correo electrónico.",
+      "Permitir a los componentes Java EE gestionar sus propias transacciones."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:28"
+    },
+    {
+     "n": 29,
+     "q": "En el editor \"vi\" el comando \"dd\" ¿Qué función realiza?",
+     "o": [
+      "No realiza ninguna acción.",
+      "Borra la línea anterior.",
+      "Borra la línea actual.",
+      "Borra la línea posterior."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:29"
+    },
+    {
+     "n": 30,
+     "q": "Los controles ActiveX pueden ser escritos:",
+     "o": [
+      "Únicamente en Microsoft Visual Basic, al ser tecnología propietaria.",
+      "Únicamente en Java, dada su enfoque el entorno web reusable.",
+      "Únicamente en C++, para proveer neutralidad tecnológica frente a los modelos J2EE y .Net.",
+      "En casi todos los lenguajes de programación, incluyendo Java, C++ y Microsoft Visual Basic."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:30"
+    },
+    {
+     "n": 31,
+     "q": "Si queremos programar la ejecución del script \"/home/user/script.sh\" todos los miércoles y domingos cada 4 horas, la entrada a añadir en el fichero cron sería:",
+     "o": [
+      "0 */4 * * 3,7 /home/user/script.sh",
+      "* 4 * * 0,3 /home/user/script.sh",
+      "0 */4 wed,sun * * /home/user/script.sh",
+      "* */4 * * 3-7 /home/user/script.sh"
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:31"
+    },
+    {
+     "n": 32,
+     "q": "El tamaño en bits del campo Puerto Destino de un paquete UDP es de:",
+     "o": [
+      "15",
+      "16",
+      "14",
+      "12"
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:32"
+    },
+    {
+     "n": 33,
+     "q": "La dirección IP 0.0.0.0:",
+     "o": [
+      "Se usa para difusión en una subred local.",
+      "Se usa para difundir un mensaje a todos los nodos de una red distante.",
+      "La usa inicialmente un host cuando arranca.",
+      "Se usa para pruebas de realimentación."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:33"
+    },
+    {
+     "n": 34,
+     "q": "¿Con qué dispositivo se relaciona la tecnología de reconocimiento de pulso acústico?",
+     "o": [
+      "Memoria RAM.",
+      "Pantalla táctil.",
+      "Tarjeta de sonido.",
+      "Disco duro."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:34"
+    },
+    {
+     "n": 35,
+     "q": "El sistema que permite almacenar datos en un sistema de base de datos relacional y en una base de datos multidimensional se denomina:",
+     "o": [
+      "MOLAP",
+      "HOLAP",
+      "ROLAP",
+      "MROLAP"
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:35"
+    },
+    {
+     "n": 36,
+     "q": "En el entorno de la Gestión Documental, a la estructura jerárquica y lógica que refleja las funciones y las actividades de una organización, funciones que generan la creación o la recepción de documentos y comprende el diagrama jerárquico en el cuál se incluyen dichos documentos se denomina:",
+     "o": [
+      "Serie Documental.",
+      "Cuadro de Clasificación.",
+      "Esquema de Metadatos.",
+      "Carpetas Documentales."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:36"
+    },
+    {
+     "n": 37,
+     "q": "Señale cuál de los siguientes mecanismos de transporte NO es válido para el intercambio de mensajes SOAP:",
+     "o": [
+      "HTTP GET.",
+      "HTTP PUT.",
+      "SMTP.",
+      "UDP."
+     ],
+     "anulada": true,
+     "a": -1,
+     "id": "o:2011-L:I-II:37"
+    },
+    {
+     "n": 38,
+     "q": "¿Cuál de los siguientes NO es un tipo de dirección en IPv6?",
+     "o": [
+      "Broadcast.",
+      "Anycast.",
+      "Multicast.",
+      "Unicast."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:38"
+    },
+    {
+     "n": 39,
+     "q": "¿Qué indica el campo \"Data Offset\" en el segmento TCP?",
+     "o": [
+      "Este campo no pertenece a TCP.",
+      "Indica dónde terminan los datos.",
+      "Indica dónde empiezan los datos.",
+      "Indica el número de campos de control."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:39"
+    },
+    {
+     "n": 40,
+     "q": "¿Qué atributo reservado se usa para declarar un espacio de nombres en el lenguaje XML?",
+     "o": [
+      "nsxml",
+      "snxml",
+      "xmlns",
+      "xmlsn"
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:40"
+    },
+    {
+     "n": 41,
+     "q": "Según MAGERIT v2, NO se considera un activo relevante:",
+     "o": [
+      "Las instalaciones que acogen equipos informáticos y de comunicaciones.",
+      "El equipamiento auxiliar que complementa el material informático.",
+      "Las redes de comunicaciones que permiten intercambiar datos.",
+      "La metodología utilizada en el diseño."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:41"
+    },
+    {
+     "n": 42,
+     "q": "En MAGERIT v2, la frecuencia se modela como una tasa anual de ocurrencia. El valor tipo 10 indica:",
+     "o": [
+      "Mensual.",
+      "Anual.",
+      "Diaria.",
+      "Semanal."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:42"
+    },
+    {
+     "n": 43,
+     "q": "¿Cómo se llama la conexión que recientemente ha lanzado Intel que supera en velocidad a USB 3.0, basada en LightPeak?",
+     "o": [
+      "Thundercat",
+      "LightFire",
+      "Thunderbolt",
+      "USB 4.0"
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:43"
+    },
+    {
+     "n": 44,
+     "q": "¿Cómo se denominan a las pruebas de auditoria para comprobar la correcta aplicación y configuración de contramedidas de seguridad en los dispositivos de información y comunicaciones según lo especificado en la política de seguridad, y así alertar de posibles desviaciones detectadas?",
+     "o": [
+      "Pruebas de Penetración.",
+      "Pruebas de Configuración.",
+      "Pruebas de Resistencia.",
+      "Pruebas de Explotación."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:44"
+    },
+    {
+     "n": 45,
+     "q": "La versión publicada por el W3C que permite crear archivos XML, que pueden reproducir sonido digitalizado se conoce como:",
+     "o": [
+      "DVoiceXML",
+      "VoiceXML",
+      "XMLVoIP",
+      "SpeechVoiceXML"
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:45"
+    },
+    {
+     "n": 46,
+     "q": "Señale de entre las siguientes herramientas aquella que permita realizar las siguientes tareas: auditar código, estudiar métricas de software implementado, realizar análisis de dependencias y generar test unitarios.",
+     "o": [
+      "Jmeter.",
+      "SharePoint.",
+      "Selenium IDE.",
+      "CodePro AnalytiX."
+     ],
+     "a": 3,
+     "id": "o:2011-L:I-II:46"
+    },
+    {
+     "n": 47,
+     "q": "La tecnología de protección de derechos digitales usada sobre dispositivos móviles y que ha sido creada y promovida por los fabricantes de este tipo de dispositivos se denomina:",
+     "o": [
+      "OMA DRM.",
+      "SecuRom MDRM.",
+      "Windows Media DRM.",
+      "Steam MDRM."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:47"
+    },
+    {
+     "n": 48,
+     "q": "En Seguridad Informática, ¿qué se entiende por botnet?",
+     "o": [
+      "Red de ordenadores que utiliza alguna tecnología de red para usos de índole privada, no comparte sus recursos o su información con redes ilegítimas.",
+      "Red espía de agencias europeas para proyectos de investigación anti-hackers.",
+      "Red de ordenadores zombis infectados por un tipo de software malicioso, que permite al atacante controlar dicha red de forma remota.",
+      "Red de computadoras que conecta redes de área local a través de un área geográfica limitada y securizada, como una base militar."
+     ],
+     "a": 2,
+     "id": "o:2011-L:I-II:48"
+    },
+    {
+     "n": 49,
+     "q": "¿Qué es el Eavesdropping?",
+     "o": [
+      "Es un ataque que permite eliminar información de la base de datos de la víctima.",
+      "Es un proceso mediante el cual un agente capta información - en claro o cifrada - que no le iba dirigida.",
+      "Consiste en un acceso físico no autorizado a un CPD.",
+      "Es una técnica de saturación de redes que se basa en principios similares a los de un ataque DoS."
+     ],
+     "a": 1,
+     "id": "o:2011-L:I-II:49"
+    },
+    {
+     "n": 50,
+     "q": "Señale cual de las siguientes afirmaciones relativas a C# es FALSA:",
+     "o": [
+      "Es un lenguaje desarrollado por Microsoft como parte de su plataforma .NET, y sólo permite generar programas para esa plataforma.",
+      "Corresponde a un estándar ISO (ISO/IEC 23270).",
+      "En su versión 3.0 incluye tipos anónimos.",
+      "Su sintaxis básica deriva de C y C++."
+     ],
+     "a": 0,
+     "id": "o:2011-L:I-II:50"
+    }
+   ]
+  },
+  {
+   "nombre": "Bloque III",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "Dentro de Hibernate, ¿cuál de los siguientes NO es un método de la clase \"Session\"?",
+     "o": [
+      "session.persist()",
+      "session.save()",
+      "session.store()",
+      "session.saveOrUpdate()"
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:1"
+    },
+    {
+     "n": 2,
+     "q": "El modelo de ciclo de vida software orientado a objetos en el que el concepto clave consiste en reunir un conjunto de clases relacionadas entre sí con un objetivo común es:",
+     "o": [
+      "El modelo fuente.",
+      "El modelo común.",
+      "El modelo remolino.",
+      "El modelo de agrupamiento."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:2"
+    },
+    {
+     "n": 3,
+     "q": "La Especificación del W3C para optimizar la Transmisión de Mensajes para SOAP es:",
+     "o": [
+      "RRSHB",
+      "CORBA",
+      "MTOM",
+      "SOAP HEADER"
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:3"
+    },
+    {
+     "n": 4,
+     "q": "¿Cuál de las siguientes respuestas NO identifica a un servidor OLAP?",
+     "o": [
+      "icCube.",
+      "Essbase.",
+      "Oracle HyperCube.",
+      "Mondrian OLAP server."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:4"
+    },
+    {
+     "n": 5,
+     "q": "¿Qué parte de un sistema experto efectúa el razonamiento a partir de los datos?",
+     "o": [
+      "Base de Conocimiento.",
+      "Motor de Inferencia.",
+      "Interfaz de Adquisición.",
+      "Módulo de Inteligencia artificial."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:5"
+    },
+    {
+     "n": 6,
+     "q": "¿Cómo se denomina a la conversión implícita de cualquier tipo de valor al tipo objeto en el lenguaje C#?",
+     "o": [
+      "Casting.",
+      "Boxing.",
+      "Unboxing.",
+      "Down-casting."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:6"
+    },
+    {
+     "n": 7,
+     "q": "Señale la respuesta que se corresponde con un nivel de cohesión definido en Métrica v3:",
+     "o": [
+      "Comunicación.",
+      "Control.",
+      "Marca.",
+      "Datos."
+     ],
+     "a": 0,
+     "id": "o:2011-L:III:7"
+    },
+    {
+     "n": 8,
+     "q": "LINQ es una extensión al framework de la plataforma .NET. ¿Qué funcionalidad añade este componente?",
+     "o": [
+      "Añade una capa de seguridad al runtime, centralizadas en una clase proveedora externa al programa en ejecución.",
+      "Permite la encapsulación automática de objetos COM a objetos del runtime, permitiendo su manipulación de manera natural.",
+      "Hace posible la Programación Orientada a Aspectos, exponiendo los \"concerns\" definidos a todas las capas de la aplicación.",
+      "Permite efectuar nativamente en el lenguaje de programación consultas a bases de datos relacionales y otras fuentes."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:8"
+    },
+    {
+     "n": 9,
+     "q": "¿Cuál de las siguientes descripciones sobre archivos asociados a ASP.Net es INCORRECTA?",
+     "o": [
+      ".dbml: Archivo de clases de datos LINQ a SQL.",
+      ".browser: Archivos de capacidades del navegador almacenadas en formato XML.",
+      ".resx: Archivos de recursos para localización e internacionalización.",
+      ".ascx: Páginas de servicios web."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:9"
+    },
+    {
+     "n": 10,
+     "q": "¿Cuáles son los perfiles definidos en la metodología Métrica V3?",
+     "o": [
+      "Directivo, Jefe de Proyecto, Consultor, Analista, Programador.",
+      "Directivo, Jefe de Proyecto, Diseñador, Analista, Programador.",
+      "Directivo, Diseñador, Consultor, Analista, Programador.",
+      "Directivo, Jefe de Proyecto, Consultor, Manager, Programador."
+     ],
+     "a": 0,
+     "id": "o:2011-L:III:10"
+    },
+    {
+     "n": 11,
+     "q": "Dentro de los procesos de ciclo de vida del software, indicar la respuesta correcta del estándar que se enfoca a procesos de mantenimiento:",
+     "o": [
+      "ISO 8402.",
+      "IEEE 730/1984.",
+      "ISO 14764.",
+      "Ninguna de las anteriores."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:11"
+    },
+    {
+     "n": 12,
+     "q": "¿Cuál de los siguientes NO es un método del objeto XMLHttpRequest de Javascript? Para la respuesta no tenga en cuenta los posibles parámetros que pueda contener la llamada al mismo.",
+     "o": [
+      "open",
+      "stop",
+      "setRequestHeader",
+      "getAllResponseHeaders"
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:12"
+    },
+    {
+     "n": 13,
+     "q": "En la recomendación WCAG 2.0 (Web Content Accessibility Guidelines), el principio 3 es \"Comprensible - la información y el uso del interfaz de usuario deben ser comprensibles\". Este principio contiene tres pautas, señale la que NO es una de ellas:",
+     "o": [
+      "Asistencia a la introducción de datos: ayude a los usuarios a evitar y corregir errores.",
+      "Legible: haga el contenido textual legible y comprensible.",
+      "Predecible: haga que las páginas web aparezcan y funcionen de manera predecible.",
+      "Alternativas legibles para todo el contenido: proporcione descripciones textuales exhaustivas para todo el contenido no textual."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:13"
+    },
+    {
+     "n": 14,
+     "q": "¿Cuál de las siguientes herramientas de comprobación de accesibilidad de paginas Web ha sido desarrollada por el INTECO (Instituto Nacional de Tecnologías de la Comunicación, S.A)?",
+     "o": [
+      "TAW",
+      "HERA",
+      "INTAV",
+      "WAI"
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:14"
+    },
+    {
+     "n": 15,
+     "q": "Cocoa es el conjunto de frameworks orientados a objetos que permiten el desarrollo de aplicaciones nativas para Mac OS X. ¿Cómo se llama la versión para iOS?",
+     "o": [
+      "Cocoa Touch.",
+      "MiniCocoa.",
+      "Cocoa iOS.",
+      "iTunes."
+     ],
+     "a": 0,
+     "id": "o:2011-L:III:15"
+    },
+    {
+     "n": 16,
+     "q": "¿Qué es SQLMetal?",
+     "o": [
+      "Es un lenguaje declarativo de acceso a bases de datos relacionales.",
+      "Es una herramienta de generación de código de LINQ.",
+      "Es un conjunto de extensiones a ANSI SQL.",
+      "Es un estándar de acceso a bases de datos."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:16"
+    },
+    {
+     "n": 17,
+     "q": "¿Cuál de las siguientes respuestas NO es un factor de calidad del software en el modelo de McCall?",
+     "o": [
+      "Corrección.",
+      "Fiabilidad.",
+      "Disponibilidad.",
+      "Facilidad de uso."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:17"
+    },
+    {
+     "n": 18,
+     "q": "Un atacante a la página web de un ministerio consigue inyectar un fragmento de código javascript malicioso en un mensaje de un foro. Así, cada vez que un usuario accede a ver el contenido del mensaje introducido, el script es ejecutado en el cliente. ¿De qué tipo de ataque Web estamos hablando?",
+     "o": [
+      "SQL Injection.",
+      "Cross-Site Scripting.",
+      "Script flood.",
+      "WebSite Hijacking."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:18"
+    },
+    {
+     "n": 19,
+     "q": "Según Métrica v3, ¿a qué interfaz o proceso principal pertenece la actividad de Planificación?",
+     "o": [
+      "Al proceso principal de Planificación de Sistema de la Información (PSI).",
+      "Al Estudio de Viabilidad del Sistema (EVS).",
+      "Al Interfaz de Gestión de Proyectos.",
+      "A ninguno de ellos."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:19"
+    },
+    {
+     "n": 20,
+     "q": "Señale de los siguientes participantes se agrupa dentro del perfil de Analista en Métrica v3:",
+     "o": [
+      "Especialista en Comunicaciones.",
+      "Técnico de Sistemas.",
+      "Equipo de Operación.",
+      "Programador de Bases de Datos."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:20"
+    },
+    {
+     "n": 21,
+     "q": "CMMI es un modelo para la mejora y evaluación de procesos para el desarrollo, mantenimiento y operación de sistemas de software. ¿Cual de las siguientes NO es un área del modelo CMMI?",
+     "o": [
+      "Desarrollo",
+      "Servicios",
+      "Adquisición",
+      "Pruebas"
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:21"
+    },
+    {
+     "n": 22,
+     "q": "Supongamos la siguiente relación (A1,A2,A3,A4,A5,A6), donde A1,A2,A3 es la clave principal. Sabiendo que existen las siguientes dependencias funcionales: (A2 --> A4) y (A5 --> A6) ¿Cuál sería el resultado después de aplicar hasta la 3ª forma normal?",
+     "o": [
+      "(A1,A3,A5), (A2,A4) (A5,A6).",
+      "(A1,A3,A2,A4,A5,A6).",
+      "(A1,A3), (A2, A5,A4,A6).",
+      "(A1,A2,A3,A5), (A2,A4) (A5,A6)."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:22"
+    },
+    {
+     "n": 23,
+     "q": "¿En cuál de los siguientes estándares NO se basa la metodología Métrica Versión 3?:",
+     "o": [
+      "ISO 12.207",
+      "ISO/IEC TR 15.504/SPICE",
+      "UNE-EN-ISO 9001:2000",
+      "ISO 17799"
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:23"
+    },
+    {
+     "n": 24,
+     "q": "En la gestión de proyectos existen tres grupos de actividades. Según Métrica v3, ¿a qué grupo pertenece la actividad de Aceptación (GPS 13)?",
+     "o": [
+      "Actividades de Inicio del Proyecto.",
+      "Actividades de Seguimiento y Control.",
+      "Actividades de Finalización del Proyecto.",
+      "A ninguno, dicha actividad no pertenece a la gestión de proyectos."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:24"
+    },
+    {
+     "n": 25,
+     "q": "Cuáles de los siguientes NO es un modelo de estimación de proyectos software:",
+     "o": [
+      "COCOMO II.",
+      "Delphi.",
+      "PROBE.",
+      "Método Box-Cox."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:25"
+    },
+    {
+     "n": 26,
+     "q": "¿Qué es REST?",
+     "o": [
+      "La denominación que recibe RPC over HTTP, publicada recientemente por Oracle como alternativa a Web Services.",
+      "Una extensión del estándar WS-Security, simplificándolo siempre que se usen peticiones sin estado (stateless).",
+      "Una arquitectura ligera de llamada a servicios remotos, basada típicamente en HTTP, alternativa a Web Services.",
+      "Es una codificación alternativa a XML, más compacta y ligera, para su uso en SOAP en la codificación de mensajes."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:26"
+    },
+    {
+     "n": 27,
+     "q": "¿En qué categoría se encuentra el tipo de pruebas walkthrough?",
+     "o": [
+      "Pruebas de caja negra estáticas.",
+      "Pruebas de caja blanca estáticas.",
+      "Pruebas de caja negra dinámicas.",
+      "Pruebas de caja blanca dinámicas."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:27"
+    },
+    {
+     "n": 28,
+     "q": "En especificaciones de requisitos, la norma IEEE 830-1998 (Recommended Practice for Software Requirements Specifications) establece las características de una buena especificación de requisitos:",
+     "o": [
+      "3 características: Correcta, completa y consistente.",
+      "6 características: Correcta, completa, consistente, verificable, modificable y trazable.",
+      "8 características: Correcta, no ambigua, completa, consistente, clasificada en rangos de importancia y/o estabilidad, verificable, modificable y trazable.",
+      "9 características: Correcta, no ambigua, completa, consistente, clasificados en rangos de importancia y/o estabilidad, verificable, modificable, trazable y consensuada con el usuario."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:28"
+    },
+    {
+     "n": 29,
+     "q": "¿Cómo se representa un proceso de último nivel en un diagrama de flujo de datos?",
+     "o": [
+      "Con una doble barra en la lateral derecho del rectángulo.",
+      "Con una doble barra en el lateral izquierdo del rectángulo.",
+      "No tiene una representación especial.",
+      "Con un asterisco en el ángulo inferior derecho separado con una línea inclinada."
+     ],
+     "anulada": true,
+     "a": -1,
+     "id": "o:2011-L:III:29"
+    },
+    {
+     "n": 30,
+     "q": "¿Cuál de las siguientes opciones NO es un tipo de Flujo de datos de un DFD?",
+     "o": [
+      "De control.",
+      "De diálogo.",
+      "De actualización.",
+      "De consulta."
+     ],
+     "a": 0,
+     "id": "o:2011-L:III:30"
+    },
+    {
+     "n": 31,
+     "q": "Según Métrica v3, ¿cómo se representa un parámetro de control en un diagrama de estructura de cuadros?",
+     "o": [
+      "Con una línea discontinua acabada en punta de flecha que une dos módulos.",
+      "Con una línea continua acabada en punta de flecha que une dos módulos.",
+      "Con una flecha contigua a una conexión que tiene en el extremo opuesto a la flecha un círculo vacío.",
+      "Con una flecha contigua a una conexión que tiene en el extremo opuesto a la flecha un círculo relleno."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:31"
+    },
+    {
+     "n": 32,
+     "q": "En una base de datos tenemos que representar la división territorial. Si tenemos las entidades Ayuntamiento y Comunidad Autónoma, ¿Qué relación habría que crear entre ellas en el modelo conceptual?",
+     "o": [
+      "Una relación 1:n donde Ayuntamiento está en la parte de la n y que con respecto a la cardinalidad es opcional.",
+      "Una relación 1:n donde Comunidad Autónoma está en la parte de la n y que con respecto a la cardinalidad es opcional.",
+      "Una relación 1:n con Ayuntamiento en la parte de la n y que con respecto a la cardinalidad es obligatoria.",
+      "Una relación 1:n con Comunidad Autónoma en la parte de la n y que con respecto a la cardinalidad es obligatoria."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:32"
+    },
+    {
+     "n": 33,
+     "q": "Para definir un diccionario de datos es necesario emplear una notación. En la notación EBNF ¿cuál es el elemento empleado para representar una iteración?",
+     "o": [
+      "Los paréntesis ( ).",
+      "Los corchetes [ ].",
+      "Las llaves { }.",
+      "La arroba @."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:33"
+    },
+    {
+     "n": 34,
+     "q": "¿Cual de las siguientes NO es una característica del algoritmo de ordenamiento básico por marcas de tiempo utilizado para lograr la concurrencia en el acceso a las bases de datos?",
+     "o": [
+      "Asegura secuencialidad según conflictos.",
+      "No se puede dar reinicio cíclico (inanición).",
+      "Asegura que no hay bloqueos mortales (deadlocks).",
+      "No garantiza que las transacciones sean recuperables."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:34"
+    },
+    {
+     "n": 35,
+     "q": "Si tenemos el grafo definido por los siguientes conjuntos de vértices y aristas: V:={a,b,c,d,e} E:={{a,b},{a,c},{c,d},{c,e}}. ¿Cuál de las siguientes afirmaciones es correcta?",
+     "o": [
+      "Es un grafo completo.",
+      "Es un grafo no conexo.",
+      "Es un grafo trivial.",
+      "Es un árbol."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:35"
+    },
+    {
+     "n": 36,
+     "q": "La Iniciativa de Accesibilidad Web (WAI) del Consorcio World Wide Web (W3C) desarrolla pautas de accesibilidad Web para diferentes componentes, ¿cuál de las siguientes respuestas NO se corresponde con una pauta de la WAI?",
+     "o": [
+      "Pautas de Accesibilidad para Herramientas Web (WTAG).",
+      "Pautas de Accesibilidad al Contenido en la Web (WCAG).",
+      "Pautas de Accesibilidad para Herramientas de Autor (ATAG).",
+      "Pautas de Accesibilidad para Herramientas de Usuario (UAAG)."
+     ],
+     "a": 0,
+     "id": "o:2011-L:III:36"
+    },
+    {
+     "n": 37,
+     "q": "Según Métrica Versión 3, ¿cuándo se determina el Acuerdo de Nivel de Servicio?",
+     "o": [
+      "Antes de implantar el sistema en el entorno de operación.",
+      "Una vez que el sistema se encuentra en su entorno de operación y antes de aceptarlo.",
+      "Una vez que el sistema se encuentra en su entorno de operación y ha sido aceptado.",
+      "Ninguna de las anteriores es correcta."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:37"
+    },
+    {
+     "n": 38,
+     "q": "El Agile Manifesto recoge los principios de las metodologías de desarrollo ligeras o ágiles. Indique cuál de las siguientes frases forma parte del manifiesto:",
+     "o": [
+      "Entregamos software funcional frecuentemente, entre dos semanas y dos meses.",
+      "No esperamos por requisitos, añadimos la máxima funcionalidad antes de conocerlos.",
+      "Los usuarios componen los requisitos, dejándolos cerrados en la primera etapa de desarrollo.",
+      "El equipo de trabajo ágil debe saber trabajar bajo presión y abrazar la irregularidad."
+     ],
+     "a": 0,
+     "id": "o:2011-L:III:38"
+    },
+    {
+     "n": 39,
+     "q": "¿Cuál de los siguientes participantes interviene en la tarea \"Registro de la Nueva Versión de los Sistemas de Información en el Sistema de Gestión de la Configuración\" del Interface Gestión de la Configuración de Métrica v3?",
+     "o": [
+      "Equipo de Soporte Técnico.",
+      "Responsable de Gestión de la Configuración.",
+      "Técnico de la Configuración.",
+      "Técnico de Mantenimiento."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:39"
+    },
+    {
+     "n": 40,
+     "q": "¿Cuál de los siguientes NO es uno de los lenguajes basados en XML utilizados en .NET para aplicaciones Entity Framework?",
+     "o": [
+      "Lenguaje de definición de esquemas conceptuales (CSDL).",
+      "Lenguaje de definición de esquemas de almacenamiento (SSDL).",
+      "Lenguaje de especificación de entidades (ESL).",
+      "Lenguaje de especificación de asignaciones (MSL)."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:40"
+    },
+    {
+     "n": 41,
+     "q": "Métrica v3 contempla distintos tipos de mantenimiento, ¿a qué tipo de mantenimiento pertenece un cambio en el software base?",
+     "o": [
+      "Correctivo.",
+      "Evolutivo.",
+      "Adaptativo.",
+      "Perfectivo."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:41"
+    },
+    {
+     "n": 42,
+     "q": "¿Cuál de los siguientes NO es un tipo primitivo de datos definido en el Core de UML según la especificación de UML 2.3?",
+     "o": [
+      "Integer",
+      "Boolean",
+      "UnlimitedNatural",
+      "Char"
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:42"
+    },
+    {
+     "n": 43,
+     "q": "¿Qué es MOF (Meta Object Facility)?",
+     "o": [
+      "Un framework java que facilita el desarrollo de sistemas orientados a objetos con webServices.",
+      "Un sistema de captura de errores empleado en arquitecturas redundantes.",
+      "Una utilidad que analiza los logs de los sistemas de información para identificar posibles ataques.",
+      "Un estándar que permite la gestión de metadatos y lenguajes de definición."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:43"
+    },
+    {
+     "n": 44,
+     "q": "Una estructura de datos que soporta las operaciones de introducir, \"I(x)\", y extraer enteros, \"y = E()\". Si tras realizar las operaciones I(1), I(2), a=E(), I(3), I(5), I(7), b=E(), c=E(), el resultado es a=2, b=7, c=5. ¿De qué tipo de estructura estamos hablando?",
+     "o": [
+      "De una FIFO.",
+      "De una LIFT.",
+      "De una FIFT.",
+      "De una LIFO."
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:44"
+    },
+    {
+     "n": 45,
+     "q": "En UML 2.0 hay 13 tipos diferentes de diagramas. Estos se pueden dividir en: Diagramas de estructura y de Comportamiento. ¿Cuál de los siguientes es un diagrama de comportamiento?",
+     "o": [
+      "Diagrama de clases.",
+      "Diagrama de casos de uso.",
+      "Diagrama de componentes.",
+      "Diagrama de paquetes."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:45"
+    },
+    {
+     "n": 46,
+     "q": "¿Cuál de las siguientes plataformas permite la implementación de aplicaciones ricas de internet (RIA)?",
+     "o": [
+      "Java RIA",
+      "Java EE",
+      "Java ME",
+      "Java FX"
+     ],
+     "a": 3,
+     "id": "o:2011-L:III:46"
+    },
+    {
+     "n": 47,
+     "q": "¿Cuál de los siguientes NO es un framework que permita el acceso y manipulación de datos en una base de datos relacional?",
+     "o": [
+      "Apache Torque.",
+      "MyBatis.",
+      "Sun Mapper.",
+      "NHibernate."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:47"
+    },
+    {
+     "n": 48,
+     "q": "En la arquitectura J2EE, ¿qué papel juega GlassFish?",
+     "o": [
+      "Un framework ligero (lightweight) de Java EE para realizar pruebas de integración.",
+      "Es un servidor de aplicaciones de software libre que soporta la plataforma Java EE 6.",
+      "Es la API y el framework asociado que permite ADO independientemente del SGBD.",
+      "Es el nombre en clave de la última versión del framework de Java EE, la 6."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:48"
+    },
+    {
+     "n": 49,
+     "q": "En lenguaje Java, añadir metadatos al código fuente que están disponibles para la aplicación en tiempo de ejecución se consigue con una característica denominada:",
+     "o": [
+      "CDATA.",
+      "Closure.",
+      "Annotation.",
+      "Enum."
+     ],
+     "a": 2,
+     "id": "o:2011-L:III:49"
+    },
+    {
+     "n": 50,
+     "q": "Uno de los 4 propósitos principales del Marco Común de Evaluación (CAF) es:",
+     "o": [
+      "Facilitar el benchmarking entre las organizaciones del sector privado.",
+      "Facilitar la autoevaluación de una organización pública con el fin de obtener un diagnóstico y definir acciones de mejora.",
+      "Ser el referente exclusivo en la gestión de la calidad total en las Administraciones Públicas.",
+      "Ninguna de las anteriores."
+     ],
+     "a": 1,
+     "id": "o:2011-L:III:50"
+    }
+   ]
+  }
+ ],
+ "reserva": [
+  {
+   "n": 1,
+   "q": "Existen diversos tipos de sistemas gestores de bases de datos (SGBD) en función del modelo lógico en el cual se basan. Indique a que tipo pertenece el SGBD IMS de IBM:",
+   "o": [
+    "Modelo lógico relacional.",
+    "Modelo lógico jerárquico.",
+    "Modelo lógico en red.",
+    "Modelo lógico orientado a objetos."
+   ],
+   "a": 1,
+   "id": "o:2011-L:R-III:1"
+  },
+  {
+   "n": 2,
+   "q": "En la técnica de obtención de requisitos denominan Brainstorming es recomendable que los participantes sean:",
+   "o": [
+    "Del mismo departamento.",
+    "De diferentes departamentos.",
+    "Expertos.",
+    "Únicamente desarrolladores."
+   ],
+   "a": 1,
+   "id": "o:2011-L:R-III:2"
+  },
+  {
+   "n": 3,
+   "q": "En el contexto de la teoría de grafos y en relación a la definición de pseudografos, señale la opción INCORRECTA:",
+   "o": [
+    "Son grafos en los que existen aristas cuyos extremos coinciden.",
+    "Son grafos en los que existe al menos un vértice que es adyacente de sí mismo.",
+    "Son grafos que tienen alguna arista que es un bucle.",
+    "Son grafos que tienen pares de vértices unidos por más de una arista."
+   ],
+   "a": 3,
+   "id": "o:2011-L:R-III:3"
+  }
+ ]
+}

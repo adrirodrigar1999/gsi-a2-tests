@@ -1,0 +1,1259 @@
+{
+ "id": "2013-L-IV",
+ "nombre": "Convocatoria 2013 · Ingreso libre",
+ "variante": "Bloques I y II + bloque IV",
+ "penalizacion": 0.3333333333333333,
+ "minutos": 90,
+ "partes": [
+  {
+   "nombre": "Bloques I y II",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "Las dos Cámaras que configuran las Cortes Generales:",
+     "o": [
+      "Se reúnen en dos periodos ordinarios: de septiembre a diciembre, y de febrero a julio.",
+      "Se reúnen en dos periodos ordinarios: de septiembre a noviembre, y de febrero a junio.",
+      "Pueden reunirse en sesiones extraordinarias, a petición de la Diputación Permanente.",
+      "Pueden reunirse en sesiones extraordinarias, a petición de la mayoría simple de los miembros de cualquiera de las Cámaras."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:1"
+    },
+    {
+     "n": 2,
+     "q": "A través de la moción de censura se exige la responsabilidad política del Gobierno:",
+     "o": [
+      "A propuesta de la décima parte de los Diputados y los Senadores representados en las cámaras, en la que incluirán un candidato a Presidente del Gobierno.",
+      "Mediante su adopción por mayoría absoluta de las Cortes Generales.",
+      "A propuesta de la décima parte de los Diputados, que incluirá un candidato a presidente del Gobierno. No podrá ser votada hasta que transcurran cinco días desde su presentación y se adoptará por mayoría absoluta del Congreso de los Diputados.",
+      "A propuesta de la décima parte de los Diputados, que incluirá un candidato a Presidente del Gobierno. Su adopción requiere mayoría absoluta en una primera votación y mayoría simple en una segunda votación."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:2"
+    },
+    {
+     "n": 3,
+     "q": "Según la Constitución Española, es competencia del Rey:",
+     "o": [
+      "Refrendar los actos del Presidente de Gobierno.",
+      "Previa autorización del Presidente de Gobierno, declarar la guerra y hacer la paz.",
+      "El Alto Patronazgo de las Reales Academias.",
+      "Sancionar y publicar las leyes."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:3"
+    },
+    {
+     "n": 4,
+     "q": "¿En qué artículo de la Constitución de 1978 se hace referencia a la regulación de la institución del Defensor del Pueblo?",
+     "o": [
+      "Artículo 70.",
+      "Artículo 54.",
+      "Articulo 62.",
+      "Articulo 55."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:4"
+    },
+    {
+     "n": 5,
+     "q": "La Constitución Española, en el artículo 9 del Título Preliminar, garantiza el principio de:",
+     "o": [
+      "Retroactividad de las disposiciones sancionadoras no favorables de derechos individuales.",
+      "Publicidad de las normas.",
+      "Defensa jurídica ante los tribunales.",
+      "Coordinación normativa."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:5"
+    },
+    {
+     "n": 6,
+     "q": "A partir de lo dispuesto en la Constitución Española ¿cómo se denominan las Leyes en las que las Cortes atribuyen a las Comunidades Autónomas facultades para dictar normas legislativas en materias de competencia estatal, fijando los principios, bases y directrices para ello?",
+     "o": [
+      "Leyes de Transferencia.",
+      "Leyes Marco.",
+      "Leyes de Bases.",
+      "Leyes Básicas."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:6"
+    },
+    {
+     "n": 7,
+     "q": "Según se establece en la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, todo trato desfavorable a las mujeres relacionado con el embarazo o maternidad, constituye discriminación por razón de sexo del tipo:",
+     "o": [
+      "Indirecta.",
+      "Directa.",
+      "Directa, si concurre violencia física, e indirecta en el resto de casos.",
+      "Directa o indirecta, según decisión judicial, considerando las circunstancias que concurran."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:7"
+    },
+    {
+     "n": 8,
+     "q": "¿Qué tres derechos específicos incorpora la Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género, para las funcionarias víctimas de violencia de género?",
+     "o": [
+      "La reducción o reordenación de su tiempo de trabajo, la movilidad geográfica de centro de trabajo y la excedencia por este motivo.",
+      "La movilidad geográfica de centro de trabajo, la excedencia por este motivo y la reserva de plazas en los procesos de promoción interna de grupo administrativo.",
+      "La reserva de plazas en los procesos de promoción interna de grupo administrativo, la reducción o reordenación de su tiempo de trabajo y la excedencia por este motivo.",
+      "La excedencia por este motivo, la movilidad geográfica de centro de trabajo y la reserva de plazas en los procesos de promoción interna."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:8"
+    },
+    {
+     "n": 9,
+     "q": "El uso conjunto de los certificados ubicados en el DNI electrónico proporcionan las siguientes garantías:",
+     "o": [
+      "Disponibilidad, autenticidad de origen, confidencialidad y no repudio de origen.",
+      "Disponibilidad, integridad, autenticidad de origen.",
+      "Integridad, autenticidad de origen y no repudio de origen.",
+      "Integridad, confidencialidad, autenticidad de origen y no repudio de destino."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:9"
+    },
+    {
+     "n": 10,
+     "q": "¿Cuáles son áreas de actuación dentro de la Estrategia 2011-2015 del Plan Avanza 2?",
+     "o": [
+      "Ciudadanía Digital, Economía Digital, Educación y Servicios Públicos Digitales, Publicación Digital.",
+      "Infraestructura, Gobernanza, Confianza y Seguridad, Espacio único de información.",
+      "Administración sin papeles, Infraestructuras, Uso y confianza en Internet, Impulso de la industria TIC española.",
+      "Administración en línea, Comercio electrónico, Salud y Educación en línea, Banda Ancha."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:10"
+    },
+    {
+     "n": 11,
+     "q": "En la Ley 59/2003, de firma electrónica, se indica que la prestación de servicios de certificación:",
+     "o": [
+      "Está sujeta a autorización previa por parte del Ministro de Hacienda.",
+      "Está sujeta a autorización previa por parte del Consejo de Ministros.",
+      "No está sujeta a autorización previa.",
+      "Es una competencia autonómica."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:11"
+    },
+    {
+     "n": 12,
+     "q": "Según la Ley 59/2003 de Firma electrónica, los prestadores de servicios de certificación que expidan certificados reconocidos deberán conservar registrada por cualquier medio seguro toda la información y documentación relativa a un certificado reconocido al menos durante:",
+     "o": [
+      "5 años.",
+      "10 años.",
+      "Permanentemente.",
+      "15 años."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:12"
+    },
+    {
+     "n": 13,
+     "q": "Según la Ley Orgánica 15/1999 de protección de datos, cuando se trata de ficheros de titularidad pública, el plazo para comunicar a la Agencia Española de Protección de Datos la inscripción de ficheros en el Registro General (RGPD) es:",
+     "o": [
+      "No hace falta dicha comunicación al tratarse de ficheros de titularidad pública.",
+      "De 10 días desde que se publica su norma o acuerdo de creación en el diario oficial correspondiente.",
+      "De 3 meses desde que se publica su norma o acuerdo de creación en el diario oficial correspondiente.",
+      "De 30 días desde que se publica su norma o acuerdo de creación en el diario oficial correspondiente."
+     ],
+     "anulada": true,
+     "a": -1,
+     "id": "o:2013-L:I-II:13"
+    },
+    {
+     "n": 14,
+     "q": "¿Cuál es el ámbito del Registro Electrónico Común?",
+     "o": [
+      "Todas las Administraciones Públicas.",
+      "La Administración General del Estado y la Administración Autonómica.",
+      "La Administración General del Estado y los Organismos Públicos adscritos o dependientes de la misma.",
+      "La Secretaria de Estado de Administraciones Públicas, como responsable de su gestión."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:14"
+    },
+    {
+     "n": 15,
+     "q": "¿Cuál de las siguientes medidas de seguridad NO pertenece al grupo \"Medidas de protección [mp]\" según el RD 3/2010 (Esquema Nacional de Seguridad)?",
+     "o": [
+      "Detección de intrusión.",
+      "Formación.",
+      "Desarrollo.",
+      "Energía eléctrica."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:15"
+    },
+    {
+     "n": 16,
+     "q": "Indique la opción INCORRECTA en relación con el Esquema Nacional de Seguridad (ENS):",
+     "o": [
+      "Los sistemas de información a los que se refiere el ENS serán objeto de una auditoría regular ordinaria, al menos cada dos años, que verifique el cumplimiento de los requerimientos expuestos en el ENS.",
+      "Gestión de riesgos, función diferenciada y reevaluación periódica son 3 de los principios básicos que deberán tenerse en cuenta en las decisiones en materia de seguridad.",
+      "El Instituto Nacional de las Tecnologías de la Información (INTECO), en el ejercicio de sus competencias, elaborará y difundirá las correspondientes guías de la seguridad de las tecnologías de la información y las comunicaciones.",
+      "Si a los 12 meses de la entrada en vigor del ENS hubiera circunstancias que impidan la plena aplicación de lo exigido en el mismo, se dispondrá de un plan de adecuación que marque los plazos de ejecución, los cuales, en ningún caso, serán superiores a 48 meses desde la entrada en vigor."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:16"
+    },
+    {
+     "n": 17,
+     "q": "En el supuesto de documentos emitidos originalmente en soporte papel de los que se hayan efectuado copias electrónicas, de acuerdo a lo dispuesto en el art 30 de la ley 11/2007, se podrá:",
+     "o": [
+      "Destruir los originales en los términos y condiciones que por cada Administración Pública se establezcan.",
+      "Destruir los originales, en cualquier caso, al cabo de cinco años de su presentación.",
+      "Nunca se podrán destruir, con carácter general para todo el Estado.",
+      "Destruir los originales, previo consentimiento del interesado."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:17"
+    },
+    {
+     "n": 18,
+     "q": "De las siguientes opciones señalar cuál forma parte del contenido mínimo que debe contener la norma que crea una sede electrónica, de acuerdo con el Real Decreto 1671/2009, de 6 de noviembre:",
+     "o": [
+      "Relación de los servicios disponibles en la sede.",
+      "Medios disponibles para la formulación de sugerencias y quejas.",
+      "Mapa de navegación de la sede electrónica.",
+      "Carta de servicios electrónicos."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:18"
+    },
+    {
+     "n": 19,
+     "q": "Según el Real Decreto 1671/2009, la obligatoriedad de comunicarse por medios electrónicos con los órganos de la Administración General del Estado o sus organismos públicos vinculados o dependientes, en los supuestos previstos en la Ley 11/2007, podrá establecerse mediante:",
+     "o": [
+      "Ley ordinaria.",
+      "Orden Ministerial.",
+      "Ley orgánica.",
+      "Comunicación en la sede electrónica."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:19"
+    },
+    {
+     "n": 20,
+     "q": "Señalar el nombre de la aplicación de generación de copia auténtica en papel de documentos con firma electrónica y de justificantes de firma electrónica, que el Ministerio de Hacienda y AAPP ofrece en modelo federado:",
+     "o": [
+      "STORK",
+      "eDocument",
+      "eSign",
+      "eVisor"
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:20"
+    },
+    {
+     "n": 21,
+     "q": "Según Métrica v3, en el contexto del modelo entidad-relación extendido, señale la opción INCORRECTA:",
+     "o": [
+      "La cardinalidad representa la participación en la relación de cada una de las entidades afectadas.",
+      "Un tipo de entidad describe el esquema o intensión para un conjunto de entidades que poseen la misma estructura.",
+      "Cuando las ocurrencias de una entidad no pueden existir si desaparece el ejemplar del tipo de entidad regular del cual depende, se dice que existe una dependencia en existencia.",
+      "La agregación, consiste en relacionar dos tipos de entidades que normalmente son de dominios independientes, pero coyunturalmente se asocian."
+     ],
+     "anulada": true,
+     "a": -1,
+     "id": "o:2013-L:I-II:21"
+    },
+    {
+     "n": 22,
+     "q": "¿Cuál de las siguientes unidades de magnitud en relación al almacenamiento de información es mayor?",
+     "o": [
+      "Pettabyte (PB)",
+      "Terabyte (TB)",
+      "Yottabyte (YB)",
+      "Zettabyte (ZB)"
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:22"
+    },
+    {
+     "n": 23,
+     "q": "La velocidad del estándar USB 3.0 es:",
+     "o": [
+      "Similar a la del USB 2.0.",
+      "10 veces superior a la del USB 2.0.",
+      "480 Mbps.",
+      "15 veces superior a la del USB 2.0."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:23"
+    },
+    {
+     "n": 24,
+     "q": "¿Cuál de los siguientes nombres NO se corresponde con una versión del sistema operativo Android?",
+     "o": [
+      "Kit Kat.",
+      "Ice Cream Sandwich.",
+      "Donut.",
+      "Candy Marzipan."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:24"
+    },
+    {
+     "n": 25,
+     "q": "La técnica que permite solapar instrucciones mediante la división de su ejecución en etapas se denomina:",
+     "o": [
+      "Parametrización",
+      "Segmentación",
+      "Multiplexación",
+      "Paginación"
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:25"
+    },
+    {
+     "n": 26,
+     "q": "Indique cuál de los siguientes sistemas de archivos se corresponde con el nuevo desarrollado por Microsoft y que fue presentado junto a Windows Server 2012:",
+     "o": [
+      "ReFS",
+      "NTFS",
+      "HPFS",
+      "CSFS"
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:26"
+    },
+    {
+     "n": 27,
+     "q": "Podremos almacenar un fichero de 6 GB en un dispositivo, si el sistema de ficheros con el que está formateado es:",
+     "o": [
+      "FAT32.",
+      "NTFS.",
+      "HPFS.",
+      "ISO 9660:1988 Level 2."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:27"
+    },
+    {
+     "n": 28,
+     "q": "TinyOS, cuyo diseño está orientado a sistemas embebidos inalámbricos de baja potencia, está escrito en el lenguaje:",
+     "o": [
+      "Java",
+      "Python",
+      ".Net",
+      "nesC"
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:28"
+    },
+    {
+     "n": 29,
+     "q": "En el sistema operativo Linux, ¿cuál de las siguientes opciones busca la palabra \"libro\" dentro de ficheros?",
+     "o": [
+      "find -type f | xwygs grep \"libro\"",
+      "find -type f | xaygs grep \"libro\"",
+      "find -type f | xargs grep \"libro\"",
+      "find -type f | xargp grep \"libro\""
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:29"
+    },
+    {
+     "n": 30,
+     "q": "Para entornos Unix, indica cómo se asigna el sticky bit a un directorio:",
+     "o": [
+      "chmod u+s /directorio/fichero",
+      "chmog g+s /directorio",
+      "chmod 177 /directorio",
+      "chmod +t /directorio"
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:30"
+    },
+    {
+     "n": 31,
+     "q": "¿Cuál de los siguientes NO es un gestor de ventanas de Linux?",
+     "o": [
+      "Metacity de GNOME.",
+      "KWIN de KDE.",
+      "GTK de CDE.",
+      "Enlightenment de GNOME."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:31"
+    },
+    {
+     "n": 32,
+     "q": "¿Con qué directiva se declara una página maestra en ASP.Net?",
+     "o": [
+      "Master",
+      "MasterPage",
+      "Master.Page",
+      "Page"
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:32"
+    },
+    {
+     "n": 33,
+     "q": "CODASYL, modelo de Sistemas Gestores de Bases de datos en red, es acrónimo de:",
+     "o": [
+      "Conference on Data Systems Languages.",
+      "Concurrent Database Systems Languages.",
+      "Coherent Data Symmetric Location.",
+      "CODe And Systematic Language."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:33"
+    },
+    {
+     "n": 34,
+     "q": "¿Cuál de las siguientes herramientas utiliza un SGBD (sistema de gestión de bases de datos) para asegurar la atomicidad y persistencia de las transacciones?",
+     "o": [
+      "Módulo de comprobación de la integridad.",
+      "El esquema conceptual.",
+      "Fichero diario.",
+      "Triggers."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:34"
+    },
+    {
+     "n": 35,
+     "q": "Señale la afirmación es correcta respecto a firmar digitalmente mediante XML Signature al usar WS-Security:",
+     "o": [
+      "WS-Security no contempla el uso de XML Signature por no adaptarse bien al modelo petición respuesta de Web Services.",
+      "WS-Security contemplaba el uso de XML Signature en la versión 1.0 pero se abandonó en favor de XML DynaSign.",
+      "WS-Security contempla el uso de XML Signature con algunas limitaciones, como recomendar el no usar Enveloped Signature Transform.",
+      "WS-Security contempla el uso de XML Signature, sin establecer limitaciones ni extensiones especiales."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:35"
+    },
+    {
+     "n": 36,
+     "q": "Señale cuál de las siguientes opciones está basada en el protocolo ICMP:",
+     "o": [
+      "SMTP",
+      "SNMP",
+      "PING",
+      "DNS"
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:36"
+    },
+    {
+     "n": 37,
+     "q": "El lenguaje de marcado PMML (Predictive Model Markup Language) es un lenguaje relacionado con las técnicas relativas a:",
+     "o": [
+      "Virtualización de escritorio.",
+      "Virtualización de servidores.",
+      "Sistemas SAN.",
+      "Minería de datos."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:37"
+    },
+    {
+     "n": 38,
+     "q": "En un documento XML los valores de un atributo:",
+     "o": [
+      "Deben ir siempre entre comillas.",
+      "Deben ir entre comillas si no son números o fechas.",
+      "No deben ir entre comillas.",
+      "Deben ir entre comillas si son números o fechas."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:38"
+    },
+    {
+     "n": 39,
+     "q": "Según Magerit v2, quien NO es un participante en un proyecto de análisis y gestión de riesgos:",
+     "o": [
+      "Comité de Gestión.",
+      "Grupos de Interlocutores.",
+      "Comité de Seguimiento.",
+      "Equipo de Proyecto."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:39"
+    },
+    {
+     "n": 40,
+     "q": "Según Magerit v2 cuál de las siguientes tareas NO forma parte de la actividad de caracterización de los activos en el Análisis de Riesgos:",
+     "o": [
+      "Identificación de los activos.",
+      "Dependencias entre activos.",
+      "Auditoría de los activos.",
+      "Valoración de los activos."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:40"
+    },
+    {
+     "n": 41,
+     "q": "Cual de los siguientes NO es un elemento VoiceXML 2.0:",
+     "o": [
+      "<input>",
+      "<transfer>",
+      "<object>",
+      "<log>"
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:41"
+    },
+    {
+     "n": 42,
+     "q": "PLS es un estándar relacionado con VoiceXML, ¿para qué se utiliza en concreto?",
+     "o": [
+      "\"Decora\" las locuciones de forma que se generen de la mejor forma posible; por ejemplo, indicando el tono de una determinada locución (más alto o más bajo).",
+      "Realiza el control de la llamada con VoiceXML.",
+      "Define la forma en la que las palabras son pronunciadas.",
+      "Define la estructura de las gramáticas usadas en el reconocimiento del habla."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:42"
+    },
+    {
+     "n": 43,
+     "q": "La norma ISO/IEC 27002 es un conjunto de controles de seguridad para sistemas de información genéricos. Esta norma está relacionada con el Esquema Nacional de Seguridad (ENS). Señale la opción INCORRECTA:",
+     "o": [
+      "Numerosas medidas de seguridad del ENS coinciden con controles de ISO/IEC 27002.",
+      "El ENS es más preciso que la norma ISO/IEC 27002 y establece un sistema de protección proporcionado a la información y servicios a proteger para racionalizar la implantación de medidas de seguridad y reducir la discrecionalidad.",
+      "La norma ISO/IEC 27002 carece de la proporcionalidad del ENS, quedando a la mejor opinión del auditor que certifica la conformidad con ISO/IEC 27001. La certificación de la conformidad con ISO/IEC 27001 no es obligatoria en el ENS.",
+      "Tanto la norma ISO/IEC 27002 como el ENS contemplan diversos aspectos relativos a la firma o la autenticación electrónica."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:43"
+    },
+    {
+     "n": 44,
+     "q": "¿Cuál es el objetivo principal perseguido por un keylogger?",
+     "o": [
+      "\"Intercepción\" y captura de datos.",
+      "Suplantación de identidad.",
+      "Denegación de servicio.",
+      "Manipulación de un recurso."
+     ],
+     "a": 0,
+     "id": "o:2013-L:I-II:44"
+    },
+    {
+     "n": 45,
+     "q": "En el contexto de la seguridad, el shoulder surfing consiste en:",
+     "o": [
+      "Espiar a los usuarios modificando los navegadores web para obtener sus claves de acceso.",
+      "Uso de aplicaciones intermedias llamadas shoulders para la obtención de los datos de navegación.",
+      "Espiar físicamente a los usuarios, para obtener generalmente claves de acceso al sistema.",
+      "Es un sinónimo del ataque man in the middle"
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:45"
+    },
+    {
+     "n": 46,
+     "q": "Respecto a las licencias de software libre y su compatibilidad con la GPL, señale la sentencia correcta:",
+     "o": [
+      "Todas las versiones de la Apache license son incompatibles con las versiones de GPL (v1, v2 y v3).",
+      "Las versiones de Apache License anteriores a la v2.0 son incompatibles con GPLv3.",
+      "La GPLv2 no es compatible con la Apache License v2 porque tiene algunos requisitos que no están en esa versión de la Apache License, por ejemplo ciertas disposiciones sobre las indemnizaciones y la terminación por patentes.",
+      "Si uso una librería bajo la GPLv3 en un proyecto GPLv2, se puede publicar ese proyecto bajo GPLv2 únicamente, ya que solo interactúa con esa librería mediante mecanismos típicos, no copia su código en el proyecto."
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:46"
+    },
+    {
+     "n": 47,
+     "q": "¿Cuál de entre los siguientes es un software de gestión documental?",
+     "o": [
+      "Steam",
+      "OpenKM",
+      "Avast",
+      "Lucene"
+     ],
+     "a": 1,
+     "id": "o:2013-L:I-II:47"
+    },
+    {
+     "n": 48,
+     "q": "El Lenguaje de Ontologías Web (OWL) proporciona tres sublenguajes, cada uno con nivel de expresividad mayor que el anterior. Señale el que NO es correcto:",
+     "o": [
+      "OWL Lite.",
+      "OWL DL.",
+      "OWL Extension.",
+      "OWL Full."
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:48"
+    },
+    {
+     "n": 49,
+     "q": "Señale de los siguientes el que NO es un lector de feeds RSS:",
+     "o": [
+      "Digg",
+      "Feedly",
+      "Mephisto",
+      "Netvibes"
+     ],
+     "a": 2,
+     "id": "o:2013-L:I-II:49"
+    },
+    {
+     "n": 50,
+     "q": "Indique la respuesta FALSA en relación a MoReq:",
+     "o": [
+      "Es una especificación de requisitos para la gestión de registros.",
+      "Tiene una versión posterior denominada MoReq2.",
+      "Fue desarrollado para el programa IDA.",
+      "No es gratuito."
+     ],
+     "a": 3,
+     "id": "o:2013-L:I-II:50"
+    }
+   ]
+  },
+  {
+   "nombre": "Bloque IV",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "¿Cuál NO es una sentencia del lenguaje JCL (Job Control Language)?",
+     "o": [
+      "EXEC",
+      "DD",
+      "JOB",
+      "CALL"
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:1"
+    },
+    {
+     "n": 2,
+     "q": "En el ámbito de las bases de datos Oracle una vista materializada:",
+     "o": [
+      "Es un objeto de la base de datos donde se almacena la información de todas las vistas de la BD.",
+      "Es un objeto de la base de datos donde se almacena la definición de la tabla que materializa.",
+      "Es un objeto de la base de datos donde se almacena el resultado de una consulta.",
+      "Es una vista ordinaria que automáticamente se actualizará siempre que se actualicen las tablas involucradas en esa vista."
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:2"
+    },
+    {
+     "n": 3,
+     "q": "En Sql Server 2012 ¿qué comando se utiliza para configurar una conexión de servidor de informes?",
+     "o": [
+      "rdlccfg",
+      "tsmrpt",
+      "rptsetup",
+      "rsconfig"
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:3"
+    },
+    {
+     "n": 4,
+     "q": "Indique qué solución de las siguientes NO está relacionada con los Sistemas Gestores de Base de Datos (SGBD):",
+     "o": [
+      "MongoDB",
+      "MariaDB",
+      "HeidiSQL",
+      "MarcoDB"
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:4"
+    },
+    {
+     "n": 5,
+     "q": "RMAN es:",
+     "o": [
+      "Una especificación de monitorización remota de IETF.",
+      "Una invocación de métodos remotos utilizada en Java.",
+      "Una herramienta de Oracle que permite hacer backups online de bases de datos.",
+      "Una herramienta de IBM que permite realizar administración remota de bases de datos."
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:5"
+    },
+    {
+     "n": 6,
+     "q": "¿Qué tipo de mantenimiento debe realizarse como consecuencia de los cambios en el entorno de operación?",
+     "o": [
+      "Operativo",
+      "Correctivo",
+      "Perfectivo",
+      "Adaptativo"
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:6"
+    },
+    {
+     "n": 7,
+     "q": "En la herramienta de control de versiones Subversion, ¿con que comando se suben los cambios al repositorio?",
+     "o": [
+      "svn commit",
+      "svn checkin",
+      "svn checkout",
+      "svn upload"
+     ],
+     "a": 0,
+     "id": "o:2013-L:IV:7"
+    },
+    {
+     "n": 8,
+     "q": "En el contexto de copias de seguridad o respaldo, un TMS es acrónimo de:",
+     "o": [
+      "Tape Management System.",
+      "Transaction Multiplexing System.",
+      "Tape Mapping System.",
+      "Transaction Management System."
+     ],
+     "a": 0,
+     "id": "o:2013-L:IV:8"
+    },
+    {
+     "n": 9,
+     "q": "¿Cuál de las siguientes respuestas NO se emplea para realizar pruebas de carga?",
+     "o": [
+      "Jmeter",
+      "Loadrunner",
+      "Grinder",
+      "Turbine"
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:9"
+    },
+    {
+     "n": 10,
+     "q": "¿Cuál de los siguientes comandos de Solaris 11 NO devuelve información relativa a discos?",
+     "o": [
+      "iostat",
+      "df",
+      "sar",
+      "nc"
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:10"
+    },
+    {
+     "n": 11,
+     "q": "Indique cuál de los siguientes NO es un mecanismo en la gestión de una SAN para incrementar la seguridad:",
+     "o": [
+      "Masking",
+      "Cluning",
+      "Zoning",
+      "Port Binding"
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:11"
+    },
+    {
+     "n": 12,
+     "q": "Una desventaja de la topología física de bus es que:",
+     "o": [
+      "Un fallo en el concentrador provoca el aislamiento de todos los nodos a él conectados.",
+      "Requiere más cable que la topología en estrella.",
+      "Es vulnerable a la atenuación, ya que pierde señal a través de la distancia del cable.",
+      "Es compleja y difícil de arreglar."
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:12"
+    },
+    {
+     "n": 13,
+     "q": "¿A qué altitud aproximada está la órbita de los satélites que forman el sistema GPS?",
+     "o": [
+      "5.200 km",
+      "20.200 km",
+      "36.200 km",
+      "45.200 km"
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:13"
+    },
+    {
+     "n": 14,
+     "q": "Uno de los siguientes términos NO se corresponde con un tipo de antena satelital:",
+     "o": [
+      "Cassegrain",
+      "Krenwinkel",
+      "Gregorian",
+      "Offset"
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:14"
+    },
+    {
+     "n": 15,
+     "q": "Indique cuál de los siguientes es un tipo válido de cable de par trenzado según su aislamiento o apantallamiento:",
+     "o": [
+      "scp",
+      "htp",
+      "ftp",
+      "ssh"
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:15"
+    },
+    {
+     "n": 16,
+     "q": "¿Cuál es el grupo de trabajo correspondiente al estándar WRAN (Wireless Regional Area Network)?:",
+     "o": [
+      "802.19",
+      "802.20",
+      "802.21",
+      "802.22"
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:16"
+    },
+    {
+     "n": 17,
+     "q": "En redes de área local, ¿cuál de los siguientes es un método de acceso al medio compartido con escucha por contienda?",
+     "o": [
+      "Paso de testigo en anillo.",
+      "CSMA no persistente.",
+      "ALOHA ranurado.",
+      "Contención."
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:17"
+    },
+    {
+     "n": 18,
+     "q": "En SNMP ¿qué puerto utilizan las traps y en qué sentido se transmiten?",
+     "o": [
+      "Puerto 162 y las envía el agente al gestor.",
+      "Puerto 162 y las envía el gestor al agente.",
+      "Puerto 161 y las envía el agente al gestor.",
+      "Puerto 161 y las envía el gestor al agente."
+     ],
+     "a": 0,
+     "id": "o:2013-L:IV:18"
+    },
+    {
+     "n": 19,
+     "q": "Señale cuál de las siguientes NO es una Protocol Data Unit (PDU) del protocolo SNMP v2/v3:",
+     "o": [
+      "GETREQUEST PDU",
+      "SETRESPONSE PDU",
+      "RESPONSE PDU",
+      "INFORMREQUEST PDU"
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:19"
+    },
+    {
+     "n": 20,
+     "q": "En la administración de un dispositivo switch ¿qué es un trunk?",
+     "o": [
+      "Un puerto de velocidad GigaEthernet o 10 GigaEthernet.",
+      "Un enlace que agrega tráfico de varias VLANs.",
+      "Un adaptador fibra - par trenzado.",
+      "Una versión estable del firmware del dispositivo."
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:20"
+    },
+    {
+     "n": 21,
+     "q": "Indicar de las siguientes, cuál es una cabecera de extensión IPv6:",
+     "o": [
+      "Cabecera siguiente.",
+      "Enrutamiento.",
+      "Longitud de la carga útil.",
+      "Límite de saltos."
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:21"
+    },
+    {
+     "n": 22,
+     "q": "Indicar cuál de las siguientes direcciones IP puede ser asignada a un host en la siguiente subred 135.26.41.80/28",
+     "o": [
+      "135.26.41.94",
+      "135.26.41.95",
+      "135.26.41.96",
+      "135.26.41.97"
+     ],
+     "a": 0,
+     "id": "o:2013-L:IV:22"
+    },
+    {
+     "n": 23,
+     "q": "En IPv6 (RFC 2460), ¿cuánto ocupa el campo \"tipo de enrutamiento\"?",
+     "o": [
+      "15 bits.",
+      "8 bits.",
+      "10 bits.",
+      "3 bits."
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:23"
+    },
+    {
+     "n": 24,
+     "q": "Internet Small Computer Systems Interface (iSCSI) según el RFC 3720 es un protocolo de:",
+     "o": [
+      "Enlace.",
+      "Red.",
+      "Transporte.",
+      "Aplicación."
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:24"
+    },
+    {
+     "n": 25,
+     "q": "Indicar cuál de los siguientes NO es un modo de transferencia de datos utilizado por el protocolo HDLC (High Level Data Link Control):",
+     "o": [
+      "Modo de respuesta normal (NRM, Normal Response Mode).",
+      "Modo balanceado asíncrono (ABM, Asynchronous Balanced Mode).",
+      "Modo de respuesta asíncrono (ARM, Asynchronous Response Mode).",
+      "Modo balanceado síncrono (SBM, Synchronous Balanced Mode)."
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:25"
+    },
+    {
+     "n": 26,
+     "q": "En las comunicaciones a través de sockets, ¿cuál de las siguientes NO se corresponde con una primitiva?",
+     "o": [
+      "Bind",
+      "Listen",
+      "Reject",
+      "Socket"
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:26"
+    },
+    {
+     "n": 27,
+     "q": "¿De qué tipo es la dirección de IPv6 ff00::/8?",
+     "o": [
+      "No es válida.",
+      "Unicast.",
+      "Multicast.",
+      "Loopback."
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:27"
+    },
+    {
+     "n": 28,
+     "q": "Según la ANSI/TIA-942 el porcentaje de disponibilidad de 99.982% en un CPD corresponde a:",
+     "o": [
+      "TIER I",
+      "TIER II",
+      "TIER III",
+      "TIER IV"
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:28"
+    },
+    {
+     "n": 29,
+     "q": "En una empresa con 2.000 puestos de usuario en su red local de comunicaciones existen 3 subredes con estos direccionamientos: red A: 10.X.X.X, red B: 192.168.1.X y red C: 195.57.72.X.Teniendo en cuenta que en la ubicación de los equipos de usuarios y servidores se busca mantener la red operativa y a la vez con la máxima seguridad posible, ¿dónde se ubicarían los servidores de Base de Datos de los que se alimentan tanto los servidores web públicos como los de la intranet?",
+     "o": [
+      "Red A.",
+      "Red B.",
+      "Red C.",
+      "Habría dos servidores de bases de datos, el público en la red C y el privado en la red B."
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:29"
+    },
+    {
+     "n": 30,
+     "q": "Los fuegos de clase D son los que implican:",
+     "o": [
+      "Combustibles sólidos como papel, cartón, madera, plásticos, etc.",
+      "Metales y aleaciones: magnesio, sodio, etc.",
+      "Combustibles líquidos, por ejemplo: aceite, derivados del petróleo, etc.",
+      "Gases: butano, metano, propano, etc."
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:30"
+    },
+    {
+     "n": 31,
+     "q": "¿Cuál de los siguientes NO es un mecanismo de control de la congestión en redes?",
+     "o": [
+      "Cubeta con ficha.",
+      "Paquetes de estrangulamiento.",
+      "Control de admisión.",
+      "Vector distancia."
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:31"
+    },
+    {
+     "n": 32,
+     "q": "¿Cuál de los siguientes canales de acceso NO se emplea en RDSI?",
+     "o": [
+      "B",
+      "D",
+      "H",
+      "I"
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:32"
+    },
+    {
+     "n": 33,
+     "q": "El algoritmo PLC (Packet Loss Concealment):",
+     "o": [
+      "Lo utiliza Frame Relay para el reenvío de tramas pérdidas por la congestión en el sentido de la transmisión.",
+      "Algoritmo de ocultamiento de pérdida de paquetes utilizado por VoIP.",
+      "Utilizado por TCP para la retransmisión de paquetes después de una trama NACK (negative acknowledgement).",
+      "Algoritmo de descarte de paquetes en situación de congestión en redes Frame Relay."
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:33"
+    },
+    {
+     "n": 34,
+     "q": "En MPLS, la asignación de un paquete a un FEC (Forwarding Equivalence Class) tiene lugar:",
+     "o": [
+      "Sólo una vez, cuando el paquete entra en la red MPLS.",
+      "Antes de entrar en la red MPLS, en el último router convencional conectado antes del primer nodo MPLS.",
+      "Al iniciar una conexión de red, negociando el host de origen con el primer nodo MPLS el FEC a usar.",
+      "Cuando el primer paquete abandona la red MPLS, y se ha podido descubrir la ruta por medios convencionales."
+     ],
+     "a": 0,
+     "id": "o:2013-L:IV:34"
+    },
+    {
+     "n": 35,
+     "q": "Indique la respuesta FALSA, respecto al protocolo IPSEC :",
+     "o": [
+      "El protocolo IPSEC AH garantiza integridad y autenticación, pero no confidencialidad.",
+      "El protocolo IPSEC ESP utiliza el número de protocolo 50 en la cabecera IP.",
+      "IPSEC utiliza IKE como protocolo de intercambio de claves.",
+      "IPSEC ESP es incompatible con el modo transporte, sólo se puede utilizar en modo túnel."
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:35"
+    },
+    {
+     "n": 36,
+     "q": "Indique de entre las siguientes cuál es la definición de secráfono:",
+     "o": [
+      "Equipo de frontera que, situado fuera de la red interna, ofrece servicios al exterior.",
+      "Equipo infectado por un atacante remoto no detectado.",
+      "Equipo que genera y entrega claves criptográficas para su distribución.",
+      "Equipo para realizar el cifrado analógico de la voz."
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:36"
+    },
+    {
+     "n": 37,
+     "q": "SAFER (Secure And Fast Encryption Routine) es un algoritmo de cifrado:",
+     "o": [
+      "Simétrico de bloques.",
+      "Simétrico de flujo.",
+      "Asimétrico de factorización entera.",
+      "Asimétrico de logaritmo discreto."
+     ],
+     "a": 0,
+     "id": "o:2013-L:IV:37"
+    },
+    {
+     "n": 38,
+     "q": "Indicar de qué zonas se encarga RIPE-NCC como Registro Regional de Internet (RIR):",
+     "o": [
+      "América Central, América del Norte y del Sur.",
+      "Europa y Norte de África.",
+      "Europa, América Central y América del Sur.",
+      "Europa, Oriente Medio y Asia Central."
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:38"
+    },
+    {
+     "n": 39,
+     "q": "¿Cómo se llama la clasificación no jerárquica de la información mediante etiquetas/tags por parte de los usuarios de la misma?",
+     "o": [
+      "Web 3.0.",
+      "Labelling.",
+      "Taxonomía.",
+      "Folcsonomía."
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:39"
+    },
+    {
+     "n": 40,
+     "q": "Entre los tipos de modulación en las tecnologías xDSL se encuentra:",
+     "o": [
+      "SDH (Synchronous Digital Hierarchy).",
+      "SGL (Splitterless G. Lite).",
+      "SHDSL (Single-pair High-speed Digital Subscriber Line).",
+      "CAP (Carrierless Amplitude Phase)."
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:40"
+    },
+    {
+     "n": 41,
+     "q": "Analizando los problemas con la calidad de servicio en VoIP, ¿qué se entiende por jitter?",
+     "o": [
+      "Una reflexión retardada de la señal acústica original.",
+      "El tiempo que tarda un paquete en llegar desde la fuente al destino.",
+      "Variación en el tiempo de llegada de los paquetes, causada por congestión de red, perdida de sincronización o por las diferentes rutas seguidas.",
+      "Cantidad de información o de datos que se puede enviar a través de una conexión de red en un período de tiempo dado."
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:41"
+    },
+    {
+     "n": 42,
+     "q": "Qué datos NO incorporará una descripción de sesión SDP (Session Description Protocol - RFC 4566) en una iniciación de sesión utilizada en SIP (Session Initiation Protocol):",
+     "o": [
+      "Tipo de medio.",
+      "Protocolo de transporte (RTP/UDP/IP, H 320, etc.).",
+      "Formato del medio (video H.261, video MPEG, etc.).",
+      "Tamaño de los datos."
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:42"
+    },
+    {
+     "n": 43,
+     "q": "El protocolo de acceso de datos para redes de telefonía móvil calificado como 3.5G es:",
+     "o": [
+      "GPRS",
+      "HSDPA",
+      "HSUPA",
+      "UMTS"
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:43"
+    },
+    {
+     "n": 44,
+     "q": "El VLR en una arquitectura de red móvil, es una base de datos:",
+     "o": [
+      "Donde están inscritos todos los clientes de un operador, que se utiliza para la gestión de abonados móviles.",
+      "Asociada a un MSC, donde se almacena información dinámica sobre los usuarios transeúntes en el área geográfica cubierta por la MSC.",
+      "Donde se guardan las identidades IMSI de los clientes junto con la clave secreta de identificación de cada usuario.",
+      "Que contiene las identidades de los equipos móviles, el IMEI que permite identificar de forma inequívoca a un terminal a escala internacional."
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:44"
+    },
+    {
+     "n": 45,
+     "q": "Sobre LTE (Long Term Evolution) es cierto que:",
+     "o": [
+      "Se conoce comercialmente como Generación 3.0 G.",
+      "Utiliza multiplexación OFDM (Orthogonal frequency-division multiplexing) en el enlace descendente.",
+      "Abandona el uso de antenas MIMO de la generación anterior.",
+      "Es un estándar norteamericano incompatible en Europa."
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:45"
+    },
+    {
+     "n": 46,
+     "q": "Señale cuales de las siguiente afirmaciones NO es una característica del protocolo EAP-TTLS:",
+     "o": [
+      "En la creación del túnel TLS el servidor se autentica mediante certificado.",
+      "El cliente puede usar un método de autenticación distinto a EAP.",
+      "Está soportado de forma nativa en sistemas operativos Windows 7.",
+      "Los mensajes de autenticación del cliente son enviados cifrados al servidor."
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:46"
+    },
+    {
+     "n": 47,
+     "q": "La tecnología WiMAX 2 es conocida formalmente como:",
+     "o": [
+      "802.16m",
+      "802.16a",
+      "802.11x",
+      "802.11n"
+     ],
+     "a": 0,
+     "id": "o:2013-L:IV:47"
+    },
+    {
+     "n": 48,
+     "q": "Los términos scatternet y piconet están relacionados con la tecnología:",
+     "o": [
+      "RDSI",
+      "Bluetooth",
+      "DECT",
+      "Wimax"
+     ],
+     "a": 1,
+     "id": "o:2013-L:IV:48"
+    },
+    {
+     "n": 49,
+     "q": "¿Qué banda de frecuencia se utiliza para la prestación de los servicios de televisión terrestre con tecnología digital, según el Cuadro Nacional de Atribuciones de Frecuencia?",
+     "o": [
+      "100 a 224 MHz",
+      "225 a 356 MHz",
+      "357 a 469 MHz",
+      "470 a 862 MHz"
+     ],
+     "a": 3,
+     "id": "o:2013-L:IV:49"
+    },
+    {
+     "n": 50,
+     "q": "¿Qué nombre recibe el estándar de Televisión Digital Terrestre utilizado en Europa?",
+     "o": [
+      "ATSC",
+      "ISDB-T",
+      "DVB-T",
+      "EDTVB"
+     ],
+     "a": 2,
+     "id": "o:2013-L:IV:50"
+    }
+   ]
+  }
+ ],
+ "reserva": [
+  {
+   "n": 1,
+   "q": "En un sistema UNIX, ¿cuál es la diferencia entre los ficheros /etc/passwd y /etc/shadow?",
+   "o": [
+    "/etc/shadow es una copia exacta del fichero /etc/password pero sólo visible por root.",
+    "/etc/password alberga las passwords de los usuarios y /etc/shadow alberga la historia de comandos realizadas por los mismos.",
+    "/etc/passwd es legible por todos los usuarios, mientras que /etc/shadow es legible sólo por root.",
+    "/etc/passwd alberga las passwords de los usuarios mientras que /etc/shadow alberga el nombre de los usuarios."
+   ],
+   "a": 2,
+   "id": "o:2013-L:R-IV:1"
+  },
+  {
+   "n": 2,
+   "q": "El algoritmo SHA-1 (RFC 3174) produce un resumen de salida de:",
+   "o": [
+    "128 bits",
+    "160 bits",
+    "224 bits",
+    "256 bits"
+   ],
+   "a": 1,
+   "id": "o:2013-L:R-IV:2"
+  },
+  {
+   "n": 3,
+   "q": "En el contexto de comunicaciones inalámbricas, MIMO significa:",
+   "o": [
+    "Multiple Input Multiple Output.",
+    "Massive Input Massive Output.",
+    "Multiplexed Input Multiplexed Output.",
+    "Mapped Input Mapped Output. PL V S VLTRA"
+   ],
+   "a": 0,
+   "id": "o:2013-L:R-IV:3"
+  }
+ ]
+}
