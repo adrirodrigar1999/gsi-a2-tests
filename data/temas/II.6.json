@@ -7,7 +7,7 @@
     "Presentación, lógica de negocio y datos.",
     "Cliente, red y servidor de ficheros.",
     "Física, enlace y aplicación.",
-    "Interfaz, middleware y sistema operativo."
+    "Interfaz, middleware y SO."
    ],
    "e": "Cada capa puede desplegarse y escalarse por separado."
   },
@@ -115,7 +115,7 @@
    "q": "¿Cuál de las siguientes NO es una función típica de un bus de servicios empresarial (ESB)?",
    "o": [
     "La compilación del código fuente de los servicios.",
-    "El enrutado de mensajes por contenido o por reglas.",
+    "El enrutado de mensajes por contenido.",
     "La transformación de formatos y modelos de datos.",
     "La conversión entre protocolos de comunicación."
    ],
@@ -335,7 +335,7 @@
    "q": "El código de estado HTTP que indica que el cliente ha superado el límite de peticiones permitido es:",
    "o": [
     "429 Too Many Requests.",
-    "503 Service Unavailable.",
+    "503 Unavailable.",
     "409 Conflict.",
     "413 Payload Too Large."
    ],

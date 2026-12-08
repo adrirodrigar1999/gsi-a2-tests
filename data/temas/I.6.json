@@ -545,9 +545,9 @@
    "q": "La plataforma @firma del Ministerio competente en transformación digital ofrece principalmente:",
    "o": [
     "Servicios de validación multi-PKI de certificados y firmas electrónicas.",
-    "Servicios de notificación electrónica a ciudadanos y empresas.",
-    "Servicios de registro electrónico e intercambio de asientos registrales.",
-    "Servicios de emisión de certificados electrónicos para empleados públicos."
+    "Servicios de notificación electrónica a la ciudadanía y a empresas.",
+    "Servicios de registro electrónico y de intercambio registral.",
+    "Servicios de emisión de certificados para empleados públicos."
    ],
    "e": "@firma valida certificados de todos los prestadores reconocidos. Las notificaciones son Notific@ y el intercambio registral, SIR."
   },
@@ -557,7 +557,7 @@
     "Cl@ve permanente.",
     "Cl@ve PIN.",
     "Cl@ve Firma.",
-    "Cl@ve Móvil (app)."
+    "Cl@ve Móvil app."
    ],
    "e": "Cl@ve PIN usa un código temporal, Cl@ve Firma permite firmar en la nube y Cl@ve Móvil confirma la identidad desde la app."
   },

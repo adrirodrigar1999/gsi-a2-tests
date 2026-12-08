@@ -16,7 +16,7 @@
    "o": [
     "Al día siguiente de su publicación en el BOE.",
     "Al año de su publicación en el BOE.",
-    "A los veinte días de su publicación en el BOE.",
+    "A los veinte días de su publicación.",
     "A los dos años de su publicación en el BOE."
    ],
    "e": "El Título II entró en vigor el 11-12-2013; el título preliminar y los Títulos I y III, al año. Las CCAA y entidades locales tuvieron hasta dos años para adaptarse."
@@ -125,7 +125,7 @@
    "q": "Según el artículo 11 de la Ley 19/2013, el Portal de la Transparencia se rige por los principios técnicos de:",
    "o": [
     "Accesibilidad, interoperabilidad y reutilización.",
-    "Accesibilidad, gratuidad y neutralidad tecnológica.",
+    "Accesibilidad, gratuidad y neutralidad técnica.",
     "Seguridad, integridad y disponibilidad.",
     "Publicidad, veracidad y actualización."
    ],
@@ -335,9 +335,9 @@
    "q": "Contra las resoluciones dictadas por los órganos constitucionales del artículo 2.1 f) de la Ley 19/2013 en materia de acceso:",
    "o": [
     "Solo cabrá la interposición de recurso contencioso-administrativo.",
-    "Cabrá reclamación ante el Consejo de Transparencia y Buen Gobierno.",
+    "Cabrá reclamación ante el Consejo de Transparencia.",
     "Cabrá recurso de alzada ante el Presidente del órgano.",
-    "Cabrá recurso de amparo ante el Tribunal Constitucional en todo caso."
+    "Cabrá recurso de amparo ante el Tribunal Constitucional siempre."
    ],
    "e": "Art. 23.2 Ley 19/2013."
   },
@@ -447,7 +447,7 @@
     "La Comisión de Transparencia y Buen Gobierno y el Presidente del Consejo.",
     "El Pleno, la Comisión Permanente y el Secretario General.",
     "El Presidente, el Vicepresidente y el Consejo Asesor.",
-    "La Comisión de Transparencia, la Comisión de Buen Gobierno y el Presidente."
+    "La Comisión de Transparencia, la de Buen Gobierno y el Presidente."
    ],
    "e": "Art. 35 Ley 19/2013."
   },
@@ -527,7 +527,7 @@
     "Paz, justicia e instituciones sólidas.",
     "Alianzas para lograr los objetivos.",
     "Reducción de las desigualdades.",
-    "Industria, innovación e infraestructura."
+    "Industria e infraestructura."
    ],
    "e": "ODS 16. Su meta 16.10 pide garantizar el acceso público a la información, objeto de la Ley 19/2013. El 17 son las alianzas, el 10 la reducción de desigualdades y el 9 la industria e innovación."
   },

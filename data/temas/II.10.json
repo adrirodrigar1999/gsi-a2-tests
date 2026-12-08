@@ -1,0 +1,605 @@
+{
+ "tema": "II.10",
+ "preguntas": [
+  {
+   "q": "Según la norma UNE 71504:2008, un activo es:",
+   "o": [
+    "Un componente o funcionalidad de un sistema susceptible de ser atacado, con consecuencias para la organización.",
+    "La causa potencial de un incidente que puede causar daños a un sistema de información o a una organización.",
+    "Una debilidad de un componente o de sus medidas de protección que facilita el éxito de una amenaza concreta.",
+    "La medida del daño sobre un sistema derivado de la materialización de una amenaza concreta."
+   ],
+   "e": "La segunda opción define la amenaza, la tercera la vulnerabilidad y la cuarta el impacto."
+  },
+  {
+   "q": "Según la UNE 71504:2008, la causa potencial de un incidente que puede causar daños a un sistema de información o a una organización es:",
+   "o": [
+    "La amenaza.",
+    "La vulnerabilidad.",
+    "El riesgo.",
+    "El impacto."
+   ],
+   "e": "Las amenazas explotan vulnerabilidades y degradan activos."
+  },
+  {
+   "q": "En el análisis de riesgos, la vulnerabilidad es:",
+   "o": [
+    "Una debilidad que facilita el éxito de una amenaza.",
+    "La probabilidad de que se materialice una amenaza sobre el activo.",
+    "El daño causado al materializarse una amenaza.",
+    "El valor del activo en la dimensión afectada."
+   ],
+   "e": "En MAGERIT equivale a las ausencias o ineficacias de las salvaguardas pertinentes."
+  },
+  {
+   "q": "En MAGERIT, el riesgo que existiría si no hubiera desplegada ninguna salvaguarda se denomina riesgo:",
+   "o": [
+    "Potencial.",
+    "Residual.",
+    "Repercutido.",
+    "De terceros."
+   ],
+   "e": "El residual es el que permanece tras considerar la eficacia de las salvaguardas."
+  },
+  {
+   "q": "El riesgo residual es:",
+   "o": [
+    "El que permanece tras considerar la eficacia de las salvaguardas desplegadas.",
+    "El que existiría si no hubiera ninguna salvaguarda desplegada en el sistema.",
+    "El que se transfiere a un tercero mediante la contratación de un seguro o la externalización del servicio.",
+    "El que se acepta formalmente por la Dirección sin ningún análisis previo."
+   ],
+   "e": "La segunda opción describe el riesgo potencial."
+  },
+  {
+   "q": "Según el artículo 7 del Esquema Nacional de Seguridad, el análisis y la gestión de los riesgos deben constituir:",
+   "o": [
+    "Una actividad continua y permanentemente actualizada.",
+    "Una actividad que se realiza una sola vez antes de la puesta en producción.",
+    "Una actividad bienal coincidente con la auditoría de seguridad.",
+    "Una actividad opcional para los sistemas de categoría básica."
+   ],
+   "e": "Es el principio de gestión de la seguridad basada en los riesgos."
+  },
+  {
+   "q": "Según la medida op.pl.1 del Esquema Nacional de Seguridad, en los sistemas de categoría BÁSICA el análisis de riesgos puede ser:",
+   "o": [
+    "Informal, realizado en lenguaje natural.",
+    "Semiformal, con tablas y un catálogo básico de amenazas.",
+    "Formal, con fundamento matemático reconocido.",
+    "Innecesario, si se aplica la declaración de aplicabilidad."
+   ],
+   "e": "MEDIA añade el refuerzo R1 (semiformal) y ALTA exige un análisis formal."
+  },
+  {
+   "q": "Según la medida op.pl.1 del Esquema Nacional de Seguridad, los sistemas de categoría ALTA requieren un análisis de riesgos:",
+   "o": [
+    "Formal, con un fundamento matemático reconocido a nivel internacional.",
+    "Informal, en lenguaje natural, redactado por el responsable del sistema.",
+    "Semiformal, basado en tablas y en un catálogo básico de amenazas.",
+    "Externo, realizado exclusivamente por el Centro Criptológico Nacional."
+   ],
+   "e": "Refuerzo R2."
+  },
+  {
+   "q": "La norma internacional que establece los principios y directrices para la gestión de cualquier tipo de riesgo, con la que se alineó MAGERIT v3, es la:",
+   "o": [
+    "ISO 31000.",
+    "ISO/IEC 27005.",
+    "ISO/IEC 27001.",
+    "ISO 22301."
+   ],
+   "e": "La ISO/IEC 27005 es la guía específica de riesgos de seguridad de la información; la 22301 trata la continuidad de negocio."
+  },
+  {
+   "q": "La norma ISO específica de gestión de riesgos de seguridad de la información, de apoyo a un SGSI conforme con la ISO/IEC 27001, es la:",
+   "o": [
+    "ISO/IEC 27005.",
+    "ISO 31000.",
+    "ISO/IEC 27002.",
+    "ISO/IEC 20000."
+   ],
+   "e": "Última edición de 2022."
+  },
+  {
+   "q": "La versión vigente de MAGERIT es:",
+   "o": [
+    "La versión 3, de 2012.",
+    "La versión 2, de 2005.",
+    "La versión 4, de 2022.",
+    "La versión 1, de 1997."
+   ],
+   "e": "Elaborada por el Ministerio de Hacienda y Administraciones Públicas con participación del CCN."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un objetivo directo de MAGERIT?",
+   "o": [
+    "Preparar a la organización para procesos de auditoría y certificación.",
+    "Concienciar a los responsables de la existencia de riesgos y de la necesidad de gestionarlos.",
+    "Ofrecer un método sistemático para analizar los riesgos derivados del uso de las TIC.",
+    "Ayudar a descubrir y planificar el tratamiento oportuno de los riesgos."
+   ],
+   "e": "Preparar para evaluación, auditoría o certificación es su objetivo indirecto."
+  },
+  {
+   "q": "MAGERIT v3 se publica en tres libros. El Libro II contiene:",
+   "o": [
+    "El catálogo de elementos.",
+    "El método de análisis.",
+    "La guía de técnicas.",
+    "Los casos prácticos."
+   ],
+   "e": "Libro I: método; Libro II: catálogo de elementos; Libro III: guía de técnicas."
+  },
+  {
+   "q": "¿Cuál es el orden correcto de los pasos del análisis de riesgos según MAGERIT?",
+   "o": [
+    "Activos, amenazas, salvaguardas, impacto y riesgo.",
+    "Amenazas, activos, impacto, salvaguardas y riesgo.",
+    "Salvaguardas, activos, amenazas, riesgo e impacto.",
+    "Activos, salvaguardas, amenazas, riesgo e impacto."
+   ],
+   "e": "Entre los pasos 2 y 3 se calculan el impacto y el riesgo potenciales."
+  },
+  {
+   "q": "En MAGERIT, los activos esenciales son:",
+   "o": [
+    "La información que se maneja y los servicios que se prestan.",
+    "Los equipos informáticos y las redes de comunicaciones.",
+    "Las instalaciones y el personal de la organización.",
+    "Las claves criptográficas y los soportes de información extraíbles."
+   ],
+   "e": "El resto de activos están subordinados a ellos."
+  },
+  {
+   "q": "En MAGERIT, las dependencias entre activos:",
+   "o": [
+    "Propagan el daño de abajo hacia arriba y el valor de arriba hacia abajo.",
+    "Propagan el daño de arriba hacia abajo y el valor de abajo hacia arriba.",
+    "Propagan tanto el daño como el valor de arriba hacia abajo.",
+    "No influyen en el cálculo del impacto ni del riesgo."
+   ],
+   "e": "La información y los servicios están arriba; equipos, comunicaciones, instalaciones y personal, abajo."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una de las cinco dimensiones de valoración de los activos en MAGERIT?",
+   "o": [
+    "Fiabilidad.",
+    "Disponibilidad.",
+    "Autenticidad.",
+    "Trazabilidad."
+   ],
+   "e": "Disponibilidad, integridad, confidencialidad, autenticidad y trazabilidad, las mismas del ENS."
+  },
+  {
+   "q": "En MAGERIT, la escala común de valoración de los activos va de 0 a 10 y es:",
+   "o": [
+    "Logarítmica, siendo 10 un daño extremadamente grave.",
+    "Lineal, siendo 10 un daño extremadamente grave.",
+    "Logarítmica, siendo 0 un daño extremadamente grave.",
+    "Porcentual, siendo 10 el 100 % del valor del activo."
+   ],
+   "e": "10 extremo, 9 muy alto, 6-8 alto, 3-5 medio, 1-2 bajo y 0 despreciable."
+  },
+  {
+   "q": "En MAGERIT, cada amenaza se valora en dos sentidos:",
+   "o": [
+    "Degradación y probabilidad.",
+    "Impacto y riesgo residual.",
+    "Valor propio y dependencia.",
+    "Eficacia y madurez."
+   ],
+   "e": "La degradación mide cuán perjudicado resultaría el valor del activo."
+  },
+  {
+   "q": "En MAGERIT, el impacto que se calcula con el valor propio de un activo y las amenazas de los activos de los que depende, útil como presentación gerencial, es el impacto:",
+   "o": [
+    "Repercutido.",
+    "Acumulado sobre el activo inferior.",
+    "Residual.",
+    "Potencial."
+   ],
+   "e": "El acumulado se calcula con el valor acumulado del activo y sus propias amenazas."
+  },
+  {
+   "q": "En MAGERIT, el impacto acumulado sirve fundamentalmente para:",
+   "o": [
+    "Decidir las salvaguardas de los medios de trabajo.",
+    "Presentar a la dirección las consecuencias sobre la misión.",
+    "Calcular la prima de los seguros contratados.",
+    "Fijar los plazos de las auditorías del sistema."
+   ],
+   "e": "El repercutido es la presentación gerencial."
+  },
+  {
+   "q": "En el plano impacto-probabilidad de MAGERIT, la zona 4 corresponde a los riesgos:",
+   "o": [
+    "Improbables pero de impacto muy alto.",
+    "Muy probables y de impacto muy alto.",
+    "Improbables y de impacto bajo.",
+    "Muy probables pero de impacto bajo o despreciable."
+   ],
+   "e": "Piden medidas de reacción y recuperación más que preventivas."
+  },
+  {
+   "q": "En el plano impacto-probabilidad de MAGERIT, los riesgos muy probables y de muy alto impacto se sitúan en la zona:",
+   "o": [
+    "1.",
+    "2.",
+    "3.",
+    "4."
+   ],
+   "e": "Hay que sacarlos de esa zona reduciéndolos."
+  },
+  {
+   "q": "En MAGERIT, la eficacia de una salvaguarda se gradúa combinando su idoneidad técnica con su madurez, medida en una escala de:",
+   "o": [
+    "L0 (inexistente) a L5 (optimizado).",
+    "1 (inicial) a 5 (optimizado), como CMMI.",
+    "0 (nula) a 10 (extrema), logarítmica.",
+    "A (máxima) a E (mínima), cualitativa."
+   ],
+   "e": "La eficacia va del 0 % al 100 %."
+  },
+  {
+   "q": "En MAGERIT, las salvaguardas de tipo [PR] son:",
+   "o": [
+    "Preventivas.",
+    "Recuperativas.",
+    "De monitorización.",
+    "Administrativas."
+   ],
+   "e": "[RC] recuperativas, [MN] de monitorización, [AD] administrativas."
+  },
+  {
+   "q": "En MAGERIT, ¿cuál de los siguientes tipos de salvaguarda acota la degradación, en lugar de reducir la probabilidad?",
+   "o": [
+    "La correctiva [CR].",
+    "Disuasoria [DR].",
+    "Eliminatoria [EL].",
+    "Preventiva [PR]."
+   ],
+   "e": "Acotan la degradación las minimizadoras [IM], correctivas [CR] y recuperativas [RC]."
+  },
+  {
+   "q": "En MAGERIT, una copia de seguridad con restauración probada es una salvaguarda de tipo:",
+   "o": [
+    "Recuperativa [RC].",
+    "Disuasoria [DR].",
+    "Preventiva [PR].",
+    "De concienciación [AW]."
+   ],
+   "e": "Acota la degradación de la disponibilidad y la integridad."
+  },
+  {
+   "q": "En MAGERIT, las salvaguardas que consolidan el efecto de las demás incluyen las de:",
+   "o": [
+    "Monitorización, detección, concienciación y administrativas.",
+    "Prevención, disuasión y eliminación de las amenazas identificadas.",
+    "Minimización, corrección y recuperación del servicio tras el incidente.",
+    "Cifrado, firma y sellado de tiempo de la información."
+   ],
+   "e": "[MN], [DC], [AW] y [AD]."
+  },
+  {
+   "q": "En MAGERIT, la tarea MAR.1 corresponde a la:",
+   "o": [
+    "Caracterización de los activos.",
+    "Caracterización de las amenazas.",
+    "Caracterización de las salvaguardas.",
+    "Estimación del estado de riesgo."
+   ],
+   "e": "MAR.2 amenazas, MAR.3 salvaguardas y MAR.4 estimación del estado de riesgo."
+  },
+  {
+   "q": "En MAGERIT, el informe resultante de la caracterización de los activos (MAR.1) es el:",
+   "o": [
+    "Modelo de valor.",
+    "Mapa de riesgos.",
+    "Estado de riesgo.",
+    "Informe de insuficiencias."
+   ],
+   "e": "MAR.2 produce el mapa de riesgos."
+  },
+  {
+   "q": "En MAGERIT, el mapa de riesgos es el informe resultante de la tarea de:",
+   "o": [
+    "Caracterización de las amenazas (MAR.2).",
+    "Caracterización de los activos.",
+    "Caracterización de las salvaguardas.",
+    "Estimación del estado de riesgo."
+   ],
+   "e": "Recoge la identificación y valoración de las amenazas."
+  },
+  {
+   "q": "Según MAGERIT, la aceptación del riesgo residual corresponde a:",
+   "o": [
+    "La Dirección de la organización.",
+    "El responsable del sistema.",
+    "El auditor de seguridad.",
+    "El Centro Criptológico Nacional."
+   ],
+   "e": "No es una decisión técnica: cualquier nivel de riesgo es aceptable si la Dirección lo conoce y lo acepta formalmente."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una de las opciones de tratamiento del riesgo que contempla MAGERIT?",
+   "o": [
+    "Ocultación.",
+    "Eliminación.",
+    "Mitigación.",
+    "Financiación."
+   ],
+   "e": "Las cuatro son eliminación, mitigación, compartición y financiación."
+  },
+  {
+   "q": "En MAGERIT, la opción de tratamiento que consiste en reservar fondos de contingencia para responder si el riesgo aceptado se materializa es la:",
+   "o": [
+    "Financiación.",
+    "Compartición.",
+    "Mitigación.",
+    "Eliminación."
+   ],
+   "e": "La compartición es la clásica transferencia (externalización o seguros)."
+  },
+  {
+   "q": "La contratación de un seguro que cubra los daños de un ciberincidente es un ejemplo de tratamiento del riesgo por:",
+   "o": [
+    "Compartición (transferencia).",
+    "Eliminación de la fuente del riesgo.",
+    "Mitigación con salvaguardas.",
+    "Aceptación formal del riesgo."
+   ],
+   "e": "En MAGERIT se denomina compartición cuantitativa."
+  },
+  {
+   "q": "En MAGERIT, la opción de tratamiento que suprime la fuente del riesgo, por ejemplo prescindiendo de un componente no esencial, es la:",
+   "o": [
+    "Eliminación.",
+    "Mitigación.",
+    "Compartición.",
+    "Financiación."
+   ],
+   "e": "Exige repetir el análisis sobre el sistema modificado."
+  },
+  {
+   "q": "En MAGERIT, el proyecto de análisis de riesgos (PAR) se desarrolla en tres actividades:",
+   "o": [
+    "Actividades preliminares, elaboración del análisis y comunicación de resultados.",
+    "Identificación de proyectos, planificación y ejecución del plan de seguridad.",
+    "Caracterización de activos, de amenazas y de salvaguardas.",
+    "Auditoría, certificación y acreditación del sistema analizado."
+   ],
+   "e": "La segunda opción corresponde al plan de seguridad (PS)."
+  },
+  {
+   "q": "En MAGERIT, el plan de seguridad (PS) se desarrolla en las actividades:",
+   "o": [
+    "Identificación de proyectos de seguridad, planificación y ejecución.",
+    "Actividades preliminares, elaboración del análisis y comunicación.",
+    "Caracterización de activos, amenazas y salvaguardas.",
+    "Evaluación, aceptación y tratamiento del riesgo residual."
+   ],
+   "e": "Convierte las decisiones de tratamiento en proyectos."
+  },
+  {
+   "q": "En el catálogo de activos de MAGERIT, el código [L] corresponde a:",
+   "o": [
+    "Las instalaciones.",
+    "Las licencias de software.",
+    "Los logs del sistema.",
+    "Las líneas de comunicaciones."
+   ],
+   "e": "[COM] son las redes de comunicaciones y [SW] el software."
+  },
+  {
+   "q": "En el catálogo de activos de MAGERIT, el código [K] corresponde a:",
+   "o": [
+    "Las claves criptográficas.",
+    "El conocimiento del personal.",
+    "Los kits de instalación.",
+    "Los equipos de red."
+   ],
+   "e": "También [P] personal, [AUX] equipamiento auxiliar y [Media] soportes de información."
+  },
+  {
+   "q": "El catálogo de amenazas de MAGERIT las agrupa en:",
+   "o": [
+    "Desastres naturales, de origen industrial, errores no intencionados y ataques intencionados.",
+    "Amenazas físicas, lógicas, humanas y organizativas, según el tipo de activo que resulta afectado.",
+    "Amenazas internas y externas, según el origen del agente que las provoca o las desencadena.",
+    "Amenazas a la confidencialidad, a la integridad y a la disponibilidad."
+   ],
+   "e": "Grupos [N], [I], [E] y [A]."
+  },
+  {
+   "q": "En el catálogo de amenazas de MAGERIT, el corte del suministro eléctrico es una amenaza de tipo:",
+   "o": [
+    "[I] De origen industrial.",
+    "[N] Desastre natural.",
+    "[E] Error no deliberado.",
+    "[A] Ataque intencionado."
+   ],
+   "e": "[I.6] corte del suministro eléctrico."
+  },
+  {
+   "q": "En el catálogo de amenazas de MAGERIT, la difusión de software dañino es una amenaza de tipo:",
+   "o": [
+    "[A] Ataque intencionado.",
+    "[E] Error del usuario.",
+    "[I] Origen industrial.",
+    "[N] Desastre natural."
+   ],
+   "e": "[A.8]."
+  },
+  {
+   "q": "En el catálogo de amenazas de MAGERIT, la alteración accidental de la información es una amenaza de tipo:",
+   "o": [
+    "[E] Error no intencionado.",
+    "[A] Ataque intencionado.",
+    "[I] De origen industrial.",
+    "[N] Desastre natural."
+   ],
+   "e": "[E.15]. La modificación deliberada sería una amenaza de tipo [A]."
+  },
+  {
+   "q": "La técnica de valoración del Libro III de MAGERIT basada en rondas sucesivas de opinión de expertos hasta alcanzar un consenso es:",
+   "o": [
+    "El método Delphi.",
+    "El análisis de Pareto.",
+    "El diagrama de Ishikawa.",
+    "El análisis DAFO."
+   ],
+   "e": "Otras técnicas: análisis mediante tablas, análisis algorítmico y árboles de ataque."
+  },
+  {
+   "q": "La herramienta del Centro Criptológico Nacional que automatiza el análisis y la gestión de riesgos según MAGERIT es:",
+   "o": [
+    "PILAR.",
+    "LUCÍA.",
+    "INES.",
+    "CLARA."
+   ],
+   "e": "Tiene versiones reducidas como μPILAR."
+  },
+  {
+   "q": "La versión simplificada de la herramienta de análisis de riesgos del CCN, pensada para análisis rápidos o de pequeños sistemas, es:",
+   "o": [
+    "μPILAR.",
+    "PILAR Basic Plus.",
+    "MARGARITA.",
+    "EMMA."
+   ],
+   "e": "Forma parte de la familia de herramientas PILAR."
+  },
+  {
+   "q": "La metodología de análisis de riesgos desarrollada por la Universidad Carnegie Mellon, basada en la autoevaluación de la organización, es:",
+   "o": [
+    "OCTAVE.",
+    "CRAMM.",
+    "EBIOS.",
+    "MEHARI."
+   ],
+   "e": "CRAMM es británica, EBIOS francesa (ANSSI) y MEHARI francesa (CLUSIF)."
+  },
+  {
+   "q": "La metodología de análisis de riesgos de la agencia francesa de ciberseguridad (ANSSI) es:",
+   "o": [
+    "EBIOS.",
+    "OCTAVE.",
+    "CRAMM.",
+    "FAIR."
+   ],
+   "e": "Su versión actual es EBIOS Risk Manager."
+  },
+  {
+   "q": "La guía del NIST para la realización de evaluaciones de riesgos de los sistemas de información es la:",
+   "o": [
+    "SP 800-30.",
+    "SP 800-53.",
+    "SP 800-61.",
+    "SP 800-145."
+   ],
+   "e": "La 800-53 es el catálogo de controles, la 800-61 la gestión de incidentes y la 800-145 la definición de nube."
+  },
+  {
+   "q": "El análisis de riesgos cuantitativo se caracteriza por:",
+   "o": [
+    "Expresar los valores en términos numéricos, idealmente económicos.",
+    "Expresar los valores en niveles cualitativos (alto, medio o bajo).",
+    "No tener en cuenta la probabilidad de las amenazas.",
+    "Aplicarse solo a los activos esenciales de información."
+   ],
+   "e": "El cualitativo usa escalas de niveles en órdenes de magnitud."
+  },
+  {
+   "q": "En el análisis cuantitativo de riesgos, la expectativa de pérdida anual (ALE) se calcula como:",
+   "o": [
+    "La expectativa de pérdida por incidente (SLE) por la tasa anual de ocurrencia (ARO).",
+    "El valor del activo dividido entre el número de amenazas identificadas sobre ese activo concreto.",
+    "La suma de los valores de todos los activos del sistema multiplicada por su degradación media.",
+    "La tasa anual de ocurrencia dividida entre la eficacia de las salvaguardas."
+   ],
+   "e": "SLE = valor del activo × factor de exposición."
+  },
+  {
+   "q": "Las cuatro opciones clásicas de tratamiento del riesgo, en terminología general, son:",
+   "o": [
+    "Evitar, reducir, transferir y aceptar.",
+    "Identificar, analizar, evaluar y tratar.",
+    "Prevenir, detectar, responder y reponer.",
+    "Planificar, hacer, verificar y actuar."
+   ],
+   "e": "MAGERIT las concreta en eliminación, mitigación, compartición y financiación."
+  },
+  {
+   "q": "El riesgo introducido por componentes y servicios de proveedores externos con los que interactúa el sistema se denomina:",
+   "o": [
+    "Riesgo de terceros.",
+    "Riesgo residual.",
+    "Riesgo inherente.",
+    "Riesgo repercutido."
+   ],
+   "e": "Afecta a la cadena de suministro y a la externalización."
+  },
+  {
+   "q": "En MAGERIT, la interrupción de la disponibilidad de un activo se valora:",
+   "o": [
+    "Por escalones temporales: no es lo mismo una parada de una hora que de un mes.",
+    "Con un único valor fijo, independiente de la duración de la parada que se produzca.",
+    "Solo de forma cuantitativa, en euros por cada hora de interrupción del servicio afectado.",
+    "Exclusivamente en función del número de usuarios afectados."
+   ],
+   "e": "El valor de la disponibilidad depende de la duración de la interrupción."
+  },
+  {
+   "q": "En MAGERIT, el resultado de seleccionar las salvaguardas pertinentes y justificar las descartadas como «no aplica» o «no se justifica» es la:",
+   "o": [
+    "Declaración de aplicabilidad.",
+    "Política de seguridad del ENS.",
+    "Matriz de dependencias de activos.",
+    "Valoración Delphi de expertos."
+   ],
+   "e": "Es también un documento exigido por el ENS."
+  },
+  {
+   "q": "Según MAGERIT, el análisis de riesgos debe revisarse:",
+   "o": [
+    "Periódicamente y cuando se produzcan cambios relevantes en el sistema.",
+    "Solo cuando se produzca un incidente de seguridad grave que afecte a los servicios esenciales.",
+    "Una única vez, antes de la puesta en producción del sistema.",
+    "Cada cinco años, coincidiendo con la renovación tecnológica."
+   ],
+   "e": "Es un proceso continuo."
+  },
+  {
+   "q": "Un árbol de ataque, técnica recogida en el Libro III de MAGERIT, representa:",
+   "o": [
+    "Las distintas formas de alcanzar un objetivo de ataque, descompuestas en subobjetivos.",
+    "La jerarquía de dependencias entre los activos esenciales y los activos de soporte del sistema.",
+    "El organigrama de responsabilidades de seguridad de la organización.",
+    "La secuencia temporal de las fases de un proyecto de análisis de riesgos."
+   ],
+   "e": "La raíz es el objetivo del atacante y las ramas las alternativas para conseguirlo."
+  },
+  {
+   "q": "En el catálogo de amenazas de MAGERIT, la denegación de servicio se codifica como:",
+   "o": [
+    "[A.24].",
+    "[E.24].",
+    "[I.24].",
+    "[N.24]."
+   ],
+   "e": "[A.24] denegación de servicio; [E.24] es la caída del sistema por agotamiento de recursos no intencionada."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre MAGERIT es INCORRECTA?",
+   "o": [
+    "Es una norma de obligado cumplimiento aprobada por real decreto.",
+    "Es la metodología de referencia de las administraciones públicas españolas.",
+    "Está alineada con la terminología de la norma ISO 31000.",
+    "Es el camino habitual para cumplir la medida op.pl.1 del ENS."
+   ],
+   "e": "MAGERIT es una metodología publicada en el PAe; lo obligatorio es el análisis de riesgos que exige el ENS."
+  }
+ ]
+}

@@ -54,7 +54,7 @@ Cada vez que se sube un cambio a `main`, GitHub Actions hace lo siguiente:
 
 Para instalarlo, ábrelo desde el móvil. Se instala encima de la versión anterior sin perder nada, porque la firma es siempre la misma (`app/gsitests.keystore`).
 
-Antes de subir preguntas nuevas hay que pasar `python3 tools/revisar.py`, que comprueba el formato y el sesgo de longitud de las respuestas. La longitud nunca debe delatar la correcta: en cada tema la correcta puede ser la opción más larga en como mucho el 30 % de las preguntas (lo esperable al azar con 4 opciones es el 25 %), la más corta en como mucho el 35 %, y en ninguna pregunta puede ser claramente más larga que las demás.
+Antes de subir preguntas nuevas hay que pasar `python3 tools/revisar.py`, que comprueba el formato y el sesgo de longitud de las respuestas. La longitud nunca debe delatar la correcta: en cada tema la correcta debe ser la opción más larga en entre el 15 % y el 30 % de las preguntas (lo esperable al azar con 4 opciones es el 25 %), la más corta en como mucho el 35 %, y en ninguna pregunta puede ser claramente más larga que las demás.
 
 En local: `python3 tools/build.py` y después Android Studio (Build → Build APK) o `gradle assembleRelease`.
 
@@ -69,7 +69,7 @@ Es un script distinto del de OposTIC: guarda en la carpeta *Oposiciones GSI - co
 | Bloque | Temas con banco | Preguntas |
 |---|---|---|
 | I | I.1 – I.10 | 756 |
-| II | II.1 – II.8 | 589 |
+| II | II.1 – II.10 | 709 |
 | III | – | – |
 | IV | – | – |
 

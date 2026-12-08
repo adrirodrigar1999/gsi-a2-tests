@@ -416,7 +416,7 @@
    "o": [
     "El control de flujo mediante ventana deslizante.",
     "El control de congestión mediante slow start.",
-    "La retransmisión rápida tras tres ACK duplicados.",
+    "La retransmisión rápida tras tres ACK.",
     "La multiplexación de conexiones por puertos."
    ],
    "e": "El control de congestión ajusta la ventana de congestión según el estado de la red."
@@ -547,7 +547,7 @@
     "13, replicadas globalmente mediante anycast.",
     "7, una por continente habitado.",
     "26, una por cada letra del alfabeto inglés.",
-    "Un único servidor raíz con copias de respaldo."
+    "Un único servidor raíz replicado."
    ],
    "e": "De a.root-servers.net a m.root-servers.net."
   },

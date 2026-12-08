@@ -1,0 +1,605 @@
+{
+ "tema": "II.9",
+ "preguntas": [
+  {
+   "q": "El metalenguaje de marcado del que derivan tanto HTML como XML, normalizado como ISO 8879, es:",
+   "o": [
+    "SGML.",
+    "XHTML.",
+    "XSLT.",
+    "DSSSL."
+   ],
+   "e": "Standard Generalized Markup Language (1986)."
+  },
+  {
+   "q": "Respecto de la relación entre SGML y XML, es correcto que:",
+   "o": [
+    "XML es un subconjunto simplificado de SGML.",
+    "SGML es un subconjunto simplificado de XML.",
+    "XML es una aplicación de HTML con datos.",
+    "SGML es la versión binaria de XML."
+   ],
+   "e": "XML (Recomendación W3C de 1998) simplifica SGML para la web. HTML fue originalmente una aplicación de SGML."
+  },
+  {
+   "q": "El organismo que mantiene actualmente HTML como estándar vivo (Living Standard), sin números de versión, es:",
+   "o": [
+    "WHATWG.",
+    "IETF.",
+    "ISO/IEC JTC 1.",
+    "Ecma International."
+   ],
+   "e": "Por acuerdo con el W3C de 2019. Ecma mantiene ECMAScript."
+  },
+  {
+   "q": "HTML5 fue publicado como Recomendación del W3C en:",
+   "o": [
+    "Octubre de 2014.",
+    "Enero de 2008.",
+    "Diciembre de 1999.",
+    "Junio de 2019."
+   ],
+   "e": "28 de octubre de 2014."
+  },
+  {
+   "q": "La declaración que activa el modo estándar del navegador en un documento HTML5 es:",
+   "o": [
+    "<!DOCTYPE html>",
+    "<?xml version=\"1.0\"?>",
+    "<html version=\"5\">",
+    "<meta doctype=\"html5\">"
+   ],
+   "e": "Se sitúa al comienzo del documento."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un elemento semántico estructural introducido por HTML5?",
+   "o": [
+    "<article>",
+    "<div>",
+    "<span>",
+    "<font>"
+   ],
+   "e": "También <header>, <nav>, <main>, <section>, <aside> y <footer>. <font> está obsoleto."
+  },
+  {
+   "q": "¿Cuál de los siguientes elementos se considera obsoleto en HTML5, al haber pasado su función a CSS?",
+   "o": [
+    "<center>",
+    "<section>",
+    "<figure>",
+    "<main>"
+   ],
+   "e": "También <font>, <strike>, <frame> o <applet>."
+  },
+  {
+   "q": "En HTML, el atributo que permite que una celda de tabla ocupe varias columnas es:",
+   "o": [
+    "colspan.",
+    "rowspan.",
+    "span.",
+    "cellspacing."
+   ],
+   "e": "rowspan fusiona filas."
+  },
+  {
+   "q": "En una lista de definiciones de HTML (<dl>), el término se marca con la etiqueta:",
+   "o": [
+    "<dt>",
+    "<dd>",
+    "<li>",
+    "<th>"
+   ],
+   "e": "<dd> contiene la descripción."
+  },
+  {
+   "q": "En un formulario HTML que permita subir ficheros, el atributo enctype debe tomar el valor:",
+   "o": [
+    "multipart/form-data.",
+    "application/x-www-form-urlencoded.",
+    "text/plain.",
+    "application/json."
+   ],
+   "e": "Y el método debe ser POST."
+  },
+  {
+   "q": "En un formulario HTML enviado con el método GET:",
+   "o": [
+    "Los datos viajan en la URL como parámetros de consulta.",
+    "Los datos viajan cifrados en el cuerpo de la petición.",
+    "Los datos se envían en una cabecera HTTP específica.",
+    "Solo pueden enviarse ficheros adjuntos."
+   ],
+   "e": "Con POST los datos viajan en el cuerpo de la petición."
+  },
+  {
+   "q": "¿Cuál de los siguientes tipos de <input> fue introducido por HTML5?",
+   "o": [
+    "email.",
+    "password.",
+    "checkbox.",
+    "hidden."
+   ],
+   "e": "También url, tel, number, range, date, time, color y search."
+  },
+  {
+   "q": "En HTML5, el atributo que permite validar un campo de formulario frente a una expresión regular es:",
+   "o": [
+    "pattern.",
+    "regex.",
+    "validate.",
+    "match."
+   ],
+   "e": "Junto con required, min, max o maxlength."
+  },
+  {
+   "q": "El elemento de HTML5 que proporciona una superficie de dibujo de mapa de bits manipulable desde JavaScript es:",
+   "o": [
+    "<canvas>",
+    "<svg>",
+    "<embed>",
+    "<picture>"
+   ],
+   "e": "SVG es un formato vectorial basado en XML."
+  },
+  {
+   "q": "El elemento de HTML5 que añade subtítulos a un vídeo es:",
+   "o": [
+    "<track>",
+    "<source>",
+    "<caption>",
+    "<subtitle>"
+   ],
+   "e": "Se usa dentro de <video> con ficheros WebVTT."
+  },
+  {
+   "q": "En la API Web Storage de HTML5, el almacenamiento que persiste aunque se cierre el navegador es:",
+   "o": [
+    "localStorage.",
+    "sessionStorage.",
+    "cookieStorage.",
+    "cacheStorage temporal."
+   ],
+   "e": "sessionStorage se limita a la pestaña."
+  },
+  {
+   "q": "XHTML es:",
+   "o": [
+    "Una reformulación de HTML como aplicación XML, con documentos bien formados.",
+    "La versión de HTML para dispositivos móviles basada en el antiguo lenguaje WML.",
+    "El nombre que recibe HTML5 cuando incluye código JavaScript.",
+    "Un lenguaje de plantillas para generar páginas HTML dinámicas en el servidor."
+   ],
+   "e": "El W3C abandonó XHTML 2.0 en favor de HTML5."
+  },
+  {
+   "q": "En CSS, ¿cuál de los siguientes selectores tiene mayor especificidad?",
+   "o": [
+    "Un selector de id (#menu).",
+    "Un selector de clase (.menu).",
+    "Un selector de tipo (nav).",
+    "Un selector universal (*)."
+   ],
+   "e": "Orden: estilos en línea > id > clase, atributo o pseudoclase > tipo."
+  },
+  {
+   "q": "En CSS, el selector «div > p» selecciona:",
+   "o": [
+    "Los <p> que son hijos directos de un <div>.",
+    "Todos los <p> descendientes de un <div>.",
+    "El <p> inmediatamente posterior a un <div>.",
+    "Todos los <div> y todos los <p>."
+   ],
+   "e": "«div p» selecciona los descendientes; «div + p» el hermano inmediato; «div, p» ambos."
+  },
+  {
+   "q": "En CSS, «a:hover» es un ejemplo de:",
+   "o": [
+    "Pseudoclase.",
+    "Pseudoelemento.",
+    "Selector de atributo.",
+    "Combinador de hermanos."
+   ],
+   "e": "Los pseudoelementos usan doble dos puntos, como ::before."
+  },
+  {
+   "q": "En el modelo de caja de CSS, la propiedad box-sizing: border-box hace que el ancho declarado:",
+   "o": [
+    "Incluya el relleno (padding) y el borde.",
+    "Incluya solo el contenido, sin relleno ni borde.",
+    "Incluya también el margen exterior.",
+    "Se calcule respecto del elemento raíz."
+   ],
+   "e": "Es el ajuste habitual hoy."
+  },
+  {
+   "q": "En CSS, la unidad rem es relativa a:",
+   "o": [
+    "El tamaño de fuente del elemento raíz.",
+    "El tamaño de fuente del propio elemento.",
+    "El ancho de la ventana del navegador.",
+    "El tamaño en píxeles de la pantalla."
+   ],
+   "e": "em es relativa a la fuente del propio elemento; vw al ancho de la ventana."
+  },
+  {
+   "q": "El modo de maquetación CSS pensado para distribuir elementos en una sola dimensión (fila o columna) es:",
+   "o": [
+    "Flexbox.",
+    "Grid.",
+    "Float.",
+    "Table."
+   ],
+   "e": "Grid está pensado para dos dimensiones (filas y columnas)."
+  },
+  {
+   "q": "En CSS, la regla que aplica estilos según las características del dispositivo, como el ancho de la pantalla, es:",
+   "o": [
+    "@media.",
+    "@import.",
+    "@font-face.",
+    "@keyframes."
+   ],
+   "e": "Base del diseño web adaptativo. @keyframes define animaciones."
+  },
+  {
+   "q": "Sass y LESS son:",
+   "o": [
+    "Preprocesadores que compilan a CSS añadiendo anidamiento, mixins y funciones.",
+    "Frameworks de JavaScript para construir interfaces de usuario reactivas.",
+    "Motores de renderizado utilizados por los navegadores basados en Chromium.",
+    "Lenguajes de plantillas para generar documentos XML a partir de datos."
+   ],
+   "e": "Las variables nativas de CSS han reducido su necesidad."
+  },
+  {
+   "q": "La especificación estándar de la que JavaScript es un dialecto es:",
+   "o": [
+    "ECMAScript (ECMA-262).",
+    "ECMA-404 (JSON).",
+    "ISO/IEC 9075 (SQL).",
+    "W3C DOM Level 3 Core."
+   ],
+   "e": "ECMA-404 define JSON."
+  },
+  {
+   "q": "En JavaScript, la declaración de variables con ámbito de bloque introducida en ES6 es:",
+   "o": [
+    "let.",
+    "var.",
+    "def.",
+    "dim."
+   ],
+   "e": "const declara constantes; var tiene ámbito de función."
+  },
+  {
+   "q": "JavaScript se caracteriza por ser un lenguaje:",
+   "o": [
+    "Interpretado, dinámico y basado en prototipos.",
+    "Compilado, con tipado estático y basado en clases.",
+    "Compilado a bytecode de la máquina virtual Java.",
+    "Interpretado y con tipado estático obligatorio."
+   ],
+   "e": "Las clases de ES6 son azúcar sintáctico sobre los prototipos."
+  },
+  {
+   "q": "En JavaScript, la sintaxis async/await permite:",
+   "o": [
+    "Escribir código asíncrono basado en promesas con estilo secuencial.",
+    "Ejecutar varias funciones en paralelo en distintos hilos del sistema.",
+    "Bloquear el bucle de eventos hasta que termine una operación de E/S.",
+    "Declarar variables que solo existen dentro de un bloque."
+   ],
+   "e": "Introducida en ES2017."
+  },
+  {
+   "q": "La API estándar del navegador para realizar peticiones HTTP, sucesora de XMLHttpRequest, es:",
+   "o": [
+    "fetch.",
+    "AJAX.",
+    "XHR2.",
+    "WebSocket."
+   ],
+   "e": "AJAX es el nombre histórico de la técnica, no una API."
+  },
+  {
+   "q": "El término AJAX (2005) designa:",
+   "o": [
+    "La técnica de intercambiar datos con el servidor en segundo plano sin recargar la página.",
+    "Un framework de JavaScript desarrollado por Google para aplicaciones de una sola página.",
+    "Un formato de intercambio de datos basado en XML y alternativo a JSON.",
+    "El motor de JavaScript que utilizaba el navegador Internet Explorer."
+   ],
+   "e": "Originalmente se hacía con XMLHttpRequest y XML."
+  },
+  {
+   "q": "TypeScript es:",
+   "o": [
+    "Un superconjunto tipado de JavaScript que se transpila a JavaScript.",
+    "Un subconjunto de JavaScript sin tipos para navegadores antiguos.",
+    "Un lenguaje compilado a código nativo con sintaxis de JavaScript.",
+    "Un motor de ejecución de JavaScript alternativo a Node.js."
+   ],
+   "e": "Desarrollado por Microsoft (2012). Todo JavaScript válido es TypeScript válido."
+  },
+  {
+   "q": "Respecto de AngularJS y Angular, es correcto que:",
+   "o": [
+    "Angular (v2+) es una reescritura incompatible y AngularJS fue descontinuado en 2022.",
+    "Angular es la denominación comercial de AngularJS a partir de la versión 1.5 del framework.",
+    "AngularJS es la versión de Angular para servidores Node.js.",
+    "Ambos son el mismo producto, con distintas versiones plenamente compatibles entre sí."
+   ],
+   "e": "Son productos distintos pese al nombre."
+  },
+  {
+   "q": "La biblioteca de interfaces de usuario de Meta basada en componentes, JSX y DOM virtual es:",
+   "o": [
+    "React.",
+    "Angular.",
+    "Vue.",
+    "Svelte."
+   ],
+   "e": "Los hooks (useState, useEffect) gestionan el estado en componentes de función."
+  },
+  {
+   "q": "El entorno de ejecución de JavaScript en el servidor, basado en el motor V8 y con un bucle de eventos no bloqueante, es:",
+   "o": [
+    "Node.js.",
+    "Deno Deploy.",
+    "Nashorn.",
+    "SpiderMonkey."
+   ],
+   "e": "Creado por Ryan Dahl en 2009. Su gestor de paquetes es npm."
+  },
+  {
+   "q": "El motor de JavaScript desarrollado por Google y utilizado en Chrome y Node.js es:",
+   "o": [
+    "V8.",
+    "SpiderMonkey.",
+    "JavaScriptCore.",
+    "Chakra."
+   ],
+   "e": "SpiderMonkey es el de Firefox y JavaScriptCore el de Safari."
+  },
+  {
+   "q": "El motor de renderizado del navegador Firefox es:",
+   "o": [
+    "Gecko.",
+    "Blink.",
+    "WebKit.",
+    "Trident."
+   ],
+   "e": "Blink lo usan Chrome y los navegadores basados en Chromium; WebKit, Safari; Trident, el antiguo Internet Explorer."
+  },
+  {
+   "q": "Desde 2020, Microsoft Edge utiliza el motor de renderizado:",
+   "o": [
+    "Blink, al basarse en Chromium.",
+    "EdgeHTML, desarrollado por Microsoft.",
+    "Trident, heredado de Internet Explorer.",
+    "Gecko, licenciado por Mozilla."
+   ],
+   "e": "EdgeHTML se usó antes del cambio a Chromium."
+  },
+  {
+   "q": "Un documento XML bien formado debe cumplir, entre otras condiciones, que:",
+   "o": [
+    "Tenga un único elemento raíz y los elementos estén bien anidados y cerrados.",
+    "Se ajuste a una gramática definida en un DTD o en un esquema XML Schema (XSD).",
+    "Incluya una referencia a una hoja de estilos XSLT para su presentación.",
+    "No utilice atributos, ya que toda la información debe ir en elementos."
+   ],
+   "e": "La segunda condición es la que lo hace además válido."
+  },
+  {
+   "q": "Respecto de XML, ¿cuál de las siguientes afirmaciones es INCORRECTA?",
+   "o": [
+    "No distingue entre mayúsculas y minúsculas en los nombres de los elementos.",
+    "Los valores de los atributos deben ir siempre entre comillas simples o dobles.",
+    "Todo documento bien formado tiene un único elemento raíz que contiene a los demás.",
+    "Los elementos deben cerrarse y anidarse correctamente."
+   ],
+   "e": "XML es sensible a mayúsculas y minúsculas."
+  },
+  {
+   "q": "La ventaja de XML Schema frente a DTD es que:",
+   "o": [
+    "Usa sintaxis XML, soporta tipos de datos y espacios de nombres.",
+    "Es más sencillo de escribir y no requiere conocer XML.",
+    "Permite incluir código ejecutable en el documento validado.",
+    "Es el único que puede definirse dentro del propio documento."
+   ],
+   "e": "El DTD usa una sintaxis propia y no admite tipos de datos."
+  },
+  {
+   "q": "La API de procesamiento de XML que recorre el documento elemento a elemento mediante eventos, sin cargarlo en memoria, es:",
+   "o": [
+    "SAX.",
+    "DOM.",
+    "XPath.",
+    "XSLT."
+   ],
+   "e": "Es rápida, pero no permite modificar los datos. DOM construye el árbol completo en memoria."
+  },
+  {
+   "q": "El lenguaje del W3C que permite transformar un documento XML en otro formato, como HTML o texto, mediante plantillas, es:",
+   "o": [
+    "XSLT.",
+    "XPath.",
+    "XQuery.",
+    "XLink."
+   ],
+   "e": "Forma parte de la familia XSL."
+  },
+  {
+   "q": "El lenguaje del W3C para construir expresiones que localizan nodos dentro de un documento XML es:",
+   "o": [
+    "XPath.",
+    "XPointer.",
+    "XSL-FO.",
+    "XInclude."
+   ],
+   "e": "XPointer, construido sobre XPath, direcciona fragmentos de un documento."
+  },
+  {
+   "q": "El componente de la familia XSL que especifica cómo formatear los datos para su presentación paginada, por ejemplo en PDF, es:",
+   "o": [
+    "XSL-FO.",
+    "XSLT.",
+    "XQuery.",
+    "XLink."
+   ],
+   "e": "XSL Formatting Objects."
+  },
+  {
+   "q": "El lenguaje del W3C que permite crear enlaces entre documentos XML, más allá de los enlaces simples de HTML, es:",
+   "o": [
+    "XLink.",
+    "XPath.",
+    "XSD.",
+    "RDF."
+   ],
+   "e": "XQuery es el lenguaje de consulta sobre datos XML."
+  },
+  {
+   "q": "El formato basado en XML para la sindicación de contenidos web es:",
+   "o": [
+    "RSS.",
+    "SVG.",
+    "XBRL.",
+    "XAML."
+   ],
+   "e": "También Atom."
+  },
+  {
+   "q": "El formato estándar basado en XML para el intercambio de información contable, financiera y tributaria es:",
+   "o": [
+    "XBRL.",
+    "XAdES.",
+    "Facturae.",
+    "MathML."
+   ],
+   "e": "eXtensible Business Reporting Language."
+  },
+  {
+   "q": "El lenguaje basado en XML desarrollado por Microsoft para definir interfaces de usuario en aplicaciones Windows es:",
+   "o": [
+    "XAML.",
+    "XUL.",
+    "WML.",
+    "VML."
+   ],
+   "e": "XUL era el lenguaje de interfaces de Mozilla."
+  },
+  {
+   "q": "El fichero XML en el que Maven define las dependencias y la construcción de un proyecto Java es:",
+   "o": [
+    "pom.xml.",
+    "build.xml.",
+    "web.xml.",
+    "package.xml."
+   ],
+   "e": "build.xml es el fichero de Ant y web.xml el descriptor de despliegue de una aplicación web Java."
+  },
+  {
+   "q": "El formato de gráficos vectoriales escalables basado en XML es:",
+   "o": [
+    "SVG.",
+    "PNG.",
+    "VML.",
+    "EPS."
+   ],
+   "e": "Puede integrarse directamente en documentos HTML."
+  },
+  {
+   "q": "El modelo del W3C para describir recursos mediante tripletas sujeto-predicado-objeto, base de la web semántica, es:",
+   "o": [
+    "RDF.",
+    "RSS.",
+    "OWL.",
+    "SKOS."
+   ],
+   "e": "OWL define ontologías sobre RDF."
+  },
+  {
+   "q": "YAML se diferencia de JSON en que:",
+   "o": [
+    "Usa una sintaxis basada en la indentación y admite comentarios.",
+    "Usa una sintaxis basada en etiquetas de apertura y cierre.",
+    "Es un formato binario que no puede leerse sin herramientas.",
+    "Solo puede representar listas y no objetos con claves."
+   ],
+   "e": "Es un superconjunto de JSON muy usado en ficheros de configuración."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre los lenguajes de script es correcta?",
+   "o": [
+    "Suelen ser interpretados y se usan para automatizar tareas o extender aplicaciones.",
+    "Deben compilarse siempre a código máquina nativo antes de poder ejecutarse.",
+    "Solo pueden ejecutarse dentro de un navegador web.",
+    "No permiten el uso de variables, funciones ni estructuras de control de flujo."
+   ],
+   "e": "Ejemplos: JavaScript, Python, Perl, PHP, Bash o PowerShell."
+  },
+  {
+   "q": "El lenguaje de script de Microsoft orientado a objetos y basado en cmdlets para la administración de sistemas Windows es:",
+   "o": [
+    "PowerShell.",
+    "VBScript.",
+    "JScript.",
+    "Batch (CMD)."
+   ],
+   "e": "VBScript está en proceso de retirada."
+  },
+  {
+   "q": "El lenguaje de script de servidor que se incrusta en páginas HTML y es la base de CMS como WordPress o Drupal es:",
+   "o": [
+    "PHP.",
+    "Perl.",
+    "Ruby.",
+    "Lua."
+   ],
+   "e": "Se ejecuta habitualmente con PHP-FPM tras Nginx o Apache."
+  },
+  {
+   "q": "El lenguaje de script creado por Larry Wall, muy usado históricamente en el procesamiento de textos y la administración UNIX, es:",
+   "o": [
+    "Perl.",
+    "Python.",
+    "Tcl.",
+    "awk."
+   ],
+   "e": "Python fue creado por Guido van Rossum."
+  },
+  {
+   "q": "En JavaScript, el formato de intercambio nativo se convierte de texto a objeto con el método:",
+   "o": [
+    "JSON.parse().",
+    "JSON.stringify().",
+    "eval().",
+    "Object.parse()."
+   ],
+   "e": "JSON.stringify() hace la conversión inversa. No debe usarse eval() con datos recibidos."
+  },
+  {
+   "q": "El modelo de objetos que el navegador expone para que JavaScript pueda leer y modificar la estructura de la página es:",
+   "o": [
+    "El DOM (Document Object Model).",
+    "El BOM (Browser Object Model).",
+    "El CSSOM (CSS Object Model).",
+    "El SAX (Simple API for XML)."
+   ],
+   "e": "El BOM representa la ventana del navegador (window, history, location)."
+  },
+  {
+   "q": "La biblioteca de JavaScript lanzada en 2006 que simplificaba la manipulación del DOM y AJAX con la sintaxis $() es:",
+   "o": [
+    "jQuery.",
+    "Prototype.",
+    "Dojo.",
+    "Backbone.js."
+   ],
+   "e": "Hoy sus funciones las cubren en gran medida las API nativas."
+  }
+ ]
+}

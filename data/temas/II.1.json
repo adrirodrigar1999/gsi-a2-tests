@@ -7,7 +7,7 @@
     "Alta disponibilidad (HA).",
     "Alto rendimiento (HPC).",
     "Balanceo de carga.",
-    "Computación en malla (grid)."
+    "Computación en malla."
    ],
    "e": "El de alto rendimiento paraleliza el cálculo y el de balanceo reparte peticiones entre nodos."
   },
@@ -96,7 +96,7 @@
    "o": [
     "Dos veces al año, en junio y en noviembre.",
     "Una vez al año, en el mes de diciembre.",
-    "Cuatro veces al año, al final de cada trimestre.",
+    "Cuatro veces al año, cada trimestre.",
     "Dos veces al año, en enero y en julio."
    ],
    "e": "Se basa en el benchmark HPL (LINPACK)."
@@ -135,8 +135,8 @@
    "q": "El supercomputador MareNostrum 5 lo opera:",
    "o": [
     "El Barcelona Supercomputing Center (BSC-CNS).",
-    "El Centro de Supercomputación de Galicia (CESGA).",
-    "El Consejo Superior de Investigaciones Científicas.",
+    "El Centro de Supercomputación de Galicia.",
+    "El Consejo Superior de Investigaciones.",
     "La Universitat de València."
    ],
    "e": "El CESGA opera Finisterrae y la Universitat de València, Tirant."
@@ -275,9 +275,9 @@
    "q": "Según el modelo de responsabilidad compartida de la nube, los datos, su clasificación y el control de accesos son responsabilidad:",
    "o": [
     "Del cliente, sea cual sea el modelo de servicio.",
-    "Del proveedor, sea cual sea el modelo de servicio.",
-    "Del cliente en IaaS y del proveedor en PaaS y SaaS.",
-    "Del proveedor en SaaS y del cliente en IaaS y PaaS."
+    "Del proveedor, sea cual sea el modelo.",
+    "Del cliente en IaaS y del proveedor en SaaS.",
+    "Del proveedor en SaaS y del cliente en IaaS."
    ],
    "e": "Es la única capa que nunca se traslada al proveedor."
   },
@@ -434,7 +434,7 @@
   {
    "q": "La diferencia entre los sistemas convergentes y los hiperconvergentes es que estos últimos:",
    "o": [
-    "Utilizan la virtualización para ofrecer una infraestructura definida por software.",
+    "Utilizan la virtualización para ofrecer una infraestructura completa definida por software.",
     "Agrupan en un único equipo físico el cómputo, el almacenamiento y las comunicaciones.",
     "Se integran en un chasis que comparte las fuentes de alimentación y la refrigeración.",
     "Prescinden del almacenamiento local y dependen siempre de una red SAN externa."
@@ -635,7 +635,7 @@
    "q": "Los módulos de memoria DDR4 y DDR5 de los ordenadores de sobremesa utilizan el formato físico:",
    "o": [
     "DIMM de 288 pines.",
-    "SO-DIMM de 200 pines.",
+    "SO-DIMM de 260.",
     "SIMM de 72 pines.",
     "DIMM de 168 pines."
    ],
@@ -824,7 +824,7 @@
   {
    "q": "Las herramientas de gestión de movilidad empresarial que incorporan todos los tipos de dispositivos finales (móviles, portátiles y equipos de escritorio) en una única consola son las:",
    "o": [
-    "UEM (Unified Endpoint Management).",
+    "UEM (Unified Endpoint Management) único.",
     "MDM (Mobile Device Management).",
     "EMM (Enterprise Mobility Management).",
     "MAM (Mobile Application Management)."
@@ -874,10 +874,10 @@
   {
    "q": "¿Cuál de las siguientes funcionalidades NO es propia de una solución de gestión de dispositivos móviles (MDM)?",
    "o": [
-    "La compilación del código fuente de las aplicaciones.",
-    "El borrado remoto de los datos en caso de robo o pérdida.",
+    "La compilación del código de las aplicaciones.",
+    "El borrado remoto de los datos si hay robo.",
     "La localización geográfica del dispositivo.",
-    "El inventario y registro de los dispositivos."
+    "El inventario y registro de dispositivos."
    ],
    "e": "También restricciones de hardware y software, cifrado, actualizaciones y copias de seguridad."
   },

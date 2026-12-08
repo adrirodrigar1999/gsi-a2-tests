@@ -6,7 +6,8 @@ Uso:  python3 tools/revisar.py [tema ...]
 Comprueba que cada pregunta tenga 4 opciones distintas y no repetidas en el banco, y mide
 el sesgo de longitud. La longitud no debe delatar la respuesta: con 4 opciones, la correcta
 debería ser la más larga (y la más corta) en torno al 25 % de las preguntas. Se exige:
-  - correcta más larga en no más del 30 % de las preguntas;
+  - correcta más larga en no más del 30 % ni menos del 15 % de las preguntas (si casi
+    nunca lo es, descartar la más larga también se convierte en un truco);
   - correcta más corta en no más del 35 % (para no crear el sesgo contrario);
   - ninguna pregunta en la que la correcta sea claramente más larga (más de un 12 % y al menos 4
     caracteres más que la distractora más larga).
@@ -62,7 +63,7 @@ def main(temas):
               % (t, len(P), round(larga * 100 / len(P)), round(corta * 100 / len(P)), clara or "ninguna", round(neg * 100 / len(P))))
         for p in problemas:
             print("   PROBLEMA " + p)
-        sesgo = larga * 100 / len(P) > 30 or corta * 100 / len(P) > 35 or clara
+        sesgo = larga * 100 / len(P) > 30 or larga * 100 / len(P) < 15 or corta * 100 / len(P) > 35 or clara
         if sesgo:
             print("   SESGO DE LONGITUD: hay que reequilibrar las opciones")
         ok = ok and not problemas and not sesgo
