@@ -1,0 +1,605 @@
+{
+ "tema": "II.3",
+ "preguntas": [
+  {
+   "q": "En programación orientada a objetos, las tres características de todo objeto son:",
+   "o": [
+    "Identidad, estado y comportamiento.",
+    "Clase, atributo y método público.",
+    "Herencia, encapsulación y polimorfismo.",
+    "Interfaz, implementación y visibilidad."
+   ],
+   "e": "La identidad lo distingue de cualquier otro objeto aunque tengan el mismo estado."
+  },
+  {
+   "q": "El principio de la orientación a objetos que consiste en ocultar la información interna del objeto, de modo que solo se manipule a través de su interfaz pública, es:",
+   "o": [
+    "La encapsulación.",
+    "La abstracción.",
+    "La herencia.",
+    "El polimorfismo."
+   ],
+   "e": "La abstracción consiste en quedarse con las características esenciales del concepto modelado."
+  },
+  {
+   "q": "El polimorfismo por sobrecarga (overloading) consiste en:",
+   "o": [
+    "Varios métodos con el mismo nombre y distinta signatura en una misma clase.",
+    "Una subclase que redefine un método de su superclase manteniendo la misma signatura.",
+    "Código escrito para un tipo genérico que funciona con cualquier tipo concreto.",
+    "Un objeto que cambia de clase en tiempo de ejecución según su estado interno."
+   ],
+   "e": "La segunda opción es el polimorfismo de inclusión (overriding) y la tercera el paramétrico (genéricos)."
+  },
+  {
+   "q": "En Java, la signatura de un método que se tiene en cuenta para la sobrecarga está formada por:",
+   "o": [
+    "El nombre del método y los tipos de sus parámetros.",
+    "El nombre del método y su tipo de retorno.",
+    "El tipo de retorno y los tipos de los parámetros.",
+    "El nombre, el tipo de retorno y las excepciones."
+   ],
+   "e": "El tipo de retorno no forma parte de la signatura."
+  },
+  {
+   "q": "El polimorfismo paramétrico se implementa en Java y C# mediante:",
+   "o": [
+    "Los genéricos, como List<T>.",
+    "La sobrecarga de operadores.",
+    "La redefinición de métodos heredados.",
+    "Las clases abstractas."
+   ],
+   "e": "En C++ mediante plantillas (template)."
+  },
+  {
+   "q": "En el diseño modular, el objetivo es conseguir:",
+   "o": [
+    "Bajo acoplamiento y alta cohesión.",
+    "Alto acoplamiento y alta cohesión.",
+    "Bajo acoplamiento y baja cohesión.",
+    "Alto acoplamiento y baja cohesión."
+   ],
+   "e": "Poca interdependencia entre módulos y elementos de cada módulo relacionados funcionalmente."
+  },
+  {
+   "q": "En Java, un miembro declarado sin modificador de acceso (package-private) es visible:",
+   "o": [
+    "Solo dentro del mismo paquete.",
+    "Desde cualquier clase de cualquier paquete.",
+    "En la propia clase y en todas sus subclases.",
+    "Únicamente dentro de la propia clase."
+   ],
+   "e": "protected: la propia clase, sus subclases y el paquete; private: solo la clase."
+  },
+  {
+   "q": "Una clase abstracta:",
+   "o": [
+    "No puede instanciarse y puede combinar métodos implementados y abstractos.",
+    "Puede instanciarse, pero no puede tener subclases que la extiendan.",
+    "Solo puede contener declaraciones de métodos, sin ninguna implementación.",
+    "Es aquella que implementa varias interfaces a la vez."
+   ],
+   "e": "Una interfaz declara operaciones sin implementarlas, y una clase puede implementar varias."
+  },
+  {
+   "q": "La recomendación clásica de diseño orientado a objetos respecto de la reutilización es:",
+   "o": [
+    "Favorecer la composición frente a la herencia.",
+    "Favorecer la herencia frente a la composición.",
+    "Evitar tanto la herencia como las interfaces.",
+    "Usar siempre herencia múltiple."
+   ],
+   "e": "La herencia acopla fuertemente la subclase a la superclase; se reserva para relaciones «es un»."
+  },
+  {
+   "q": "En los principios SOLID, la «L» corresponde al principio de:",
+   "o": [
+    "Sustitución de Liskov.",
+    "Responsabilidad única.",
+    "Segregación de interfaces.",
+    "Inversión de dependencias."
+   ],
+   "e": "Toda subclase debe poder usarse donde se espera su superclase sin romper el programa."
+  },
+  {
+   "q": "El principio SOLID según el cual una clase debe estar abierta a la extensión y cerrada a la modificación es el:",
+   "o": [
+    "Principio abierto/cerrado.",
+    "Principio de responsabilidad única.",
+    "Principio de sustitución de Liskov.",
+    "Principio de inversión de dependencias."
+   ],
+   "e": "Es la «O» de SOLID."
+  },
+  {
+   "q": "El principio SOLID que recomienda depender de abstracciones y no de implementaciones concretas, base de la inyección de dependencias, es el de:",
+   "o": [
+    "Inversión de dependencias.",
+    "Principio de segregación de interfaces.",
+    "Responsabilidad única.",
+    "Abierto/cerrado."
+   ],
+   "e": "Es la «D» de SOLID."
+  },
+  {
+   "q": "El principio SOLID según el cual cada clase debe tener una sola razón para cambiar es el de:",
+   "o": [
+    "Responsabilidad única.",
+    "Abierto/cerrado.",
+    "Segregación de interfaces.",
+    "Sustitución de Liskov."
+   ],
+   "e": "Es la «S» de SOLID."
+  },
+  {
+   "q": "¿Cuántos patrones de diseño recoge el catálogo GoF (Gang of Four)?",
+   "o": [
+    "23.",
+    "12.",
+    "30.",
+    "16."
+   ],
+   "e": "Gamma, Helm, Johnson y Vlissides, Design Patterns (1994), en tres categorías."
+  },
+  {
+   "q": "Las tres categorías en que se organizan los patrones de diseño GoF son:",
+   "o": [
+    "Creacionales, estructurales y de comportamiento.",
+    "Creacionales, arquitectónicos y de integración.",
+    "Estructurales, funcionales y de concurrencia o sincronización.",
+    "De presentación, de negocio y de persistencia."
+   ],
+   "e": "Los patrones arquitectónicos, como MVC, quedan fuera del catálogo GoF."
+  },
+  {
+   "q": "El patrón de diseño que garantiza que una clase tenga una única instancia con un punto de acceso global es:",
+   "o": [
+    "Singleton.",
+    "Prototype.",
+    "Factory Method.",
+    "Flyweight."
+   ],
+   "e": "Es un patrón creacional."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un patrón creacional del catálogo GoF?",
+   "o": [
+    "Builder.",
+    "Adapter.",
+    "Observer.",
+    "Decorator."
+   ],
+   "e": "Creacionales: Abstract Factory, Builder, Factory Method, Prototype y Singleton."
+  },
+  {
+   "q": "El patrón de diseño que hace compatibles dos interfaces incompatibles envolviendo una en otra es:",
+   "o": [
+    "Adapter.",
+    "Bridge.",
+    "Facade.",
+    "Proxy."
+   ],
+   "e": "Facade ofrece una interfaz simple sobre un subsistema complejo; Proxy controla el acceso a otro objeto."
+  },
+  {
+   "q": "El patrón de diseño que añade responsabilidades a un objeto de forma dinámica, sin modificar su clase, es:",
+   "o": [
+    "Decorator.",
+    "Composite.",
+    "Strategy.",
+    "Template Method."
+   ],
+   "e": "Es un patrón estructural."
+  },
+  {
+   "q": "El patrón de diseño que ofrece una interfaz unificada y simple sobre un subsistema complejo es:",
+   "o": [
+    "Facade.",
+    "Adapter.",
+    "Mediator.",
+    "Bridge."
+   ],
+   "e": "Mediator centraliza la comunicación entre objetos."
+  },
+  {
+   "q": "El patrón de diseño que establece una dependencia uno-a-muchos, de modo que cuando el sujeto cambia se notifica automáticamente a sus dependientes, es:",
+   "o": [
+    "Observer.",
+    "Mediator.",
+    "Chain of Responsibility.",
+    "Command."
+   ],
+   "e": "Es un patrón de comportamiento."
+  },
+  {
+   "q": "El patrón de diseño que encapsula una familia de algoritmos intercambiables tras una misma interfaz es:",
+   "o": [
+    "Strategy.",
+    "State.",
+    "Visitor.",
+    "Iterator."
+   ],
+   "e": "En State el objeto cambia de comportamiento al cambiar su estado interno."
+  },
+  {
+   "q": "El patrón de diseño que encapsula una orden como objeto, lo que permite encolarla, registrarla o deshacerla, es:",
+   "o": [
+    "Command.",
+    "Memento.",
+    "Interpreter.",
+    "Observer."
+   ],
+   "e": "Memento captura el estado de un objeto para restaurarlo después."
+  },
+  {
+   "q": "El patrón de diseño que estructura los objetos en árboles parte-todo y permite tratar igual al objeto simple y al compuesto es:",
+   "o": [
+    "Composite.",
+    "Decorator.",
+    "Flyweight.",
+    "Bridge."
+   ],
+   "e": "Flyweight comparte el estado común de muchos objetos similares para ahorrar memoria."
+  },
+  {
+   "q": "El patrón de diseño que define en la superclase el esqueleto de un algoritmo y deja que las subclases implementen pasos concretos es:",
+   "o": [
+    "Template Method.",
+    "Factory Method.",
+    "Strategy.",
+    "Builder."
+   ],
+   "e": "Factory Method delega en las subclases la decisión de qué clase instanciar."
+  },
+  {
+   "q": "El patrón de diseño que permite añadir nuevas operaciones a una jerarquía de objetos sin modificar sus clases es:",
+   "o": [
+    "Visitor.",
+    "Iterator.",
+    "Proxy.",
+    "Adapter."
+   ],
+   "e": "Es un patrón de comportamiento."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un patrón del catálogo GoF?",
+   "o": [
+    "MVC (modelo-vista-controlador).",
+    "Abstract Factory (creacional).",
+    "Chain of Responsibility.",
+    "Flyweight (peso ligero)."
+   ],
+   "e": "MVC y sus variantes MVP y MVVM son patrones arquitectónicos."
+  },
+  {
+   "q": "El antipatrón que consiste en un objeto que sabe o hace demasiado y del que depende todo el sistema es:",
+   "o": [
+    "God Object.",
+    "Lava Flow.",
+    "Golden Hammer.",
+    "Poltergeist."
+   ],
+   "e": "Lava Flow es código muerto que nadie se atreve a tocar; Golden Hammer, aplicar siempre la misma solución."
+  },
+  {
+   "q": "El antipatrón que consiste en aplicar la tecnología o el patrón favorito a cualquier problema («para un martillo, todo son clavos») es:",
+   "o": [
+    "Golden Hammer.",
+    "Spaghetti Code.",
+    "The Blob.",
+    "Cut & Paste Programming."
+   ],
+   "e": "The Blob son clases gigantes con decenas de atributos y métodos."
+  },
+  {
+   "q": "El antipatrón formado por código muerto o experimental que nadie se atreve a eliminar y que se fosiliza en el sistema es:",
+   "o": [
+    "Lava Flow.",
+    "Poltergeist.",
+    "God Object.",
+    "Golden Hammer."
+   ],
+   "e": "Poltergeists son clases efímeras que solo invocan métodos de otras."
+  },
+  {
+   "q": "¿Cuál de los siguientes lenguajes se compila a un código intermedio (bytecode) que ejecuta una máquina virtual?",
+   "o": [
+    "Java.",
+    "C.",
+    "Go.",
+    "Rust."
+   ],
+   "e": "C, Go y Rust se compilan a código máquina nativo. C# también usa código intermedio (CIL) sobre el CLR."
+  },
+  {
+   "q": "En un lenguaje con tipado estático:",
+   "o": [
+    "Los tipos se comprueban en tiempo de compilación.",
+    "Los tipos se comprueban solo en tiempo de ejecución.",
+    "Las variables no tienen tipo asociado.",
+    "No se permiten conversiones de tipos."
+   ],
+   "e": "Java, C# y TypeScript tienen tipado estático; Python y JavaScript, dinámico."
+  },
+  {
+   "q": "¿Cuál de los siguientes lenguajes gestiona la memoria sin recolector de basura, mediante un sistema de propiedad verificado en compilación?",
+   "o": [
+    "Rust.",
+    "Java.",
+    "Python.",
+    "Estático y débil, con conversiones implícitas."
+   ],
+   "e": "C y C++ gestionan la memoria de forma manual; Java, Python y C# usan recolector de basura."
+  },
+  {
+   "q": "Python se caracteriza por tener un tipado:",
+   "o": [
+    "Dinámico y fuerte.",
+    "Estático y fuerte.",
+    "Dinámico y débil.",
+    "Estático y débil."
+   ],
+   "e": "Admite anotaciones de tipos opcionales, verificables con herramientas externas."
+  },
+  {
+   "q": "Python 2 dejó de tener soporte oficial el:",
+   "o": [
+    "1 de enero de 2020.",
+    "1 de enero de 2018.",
+    "1 de octubre de 2022.",
+    "31 de diciembre de 2015."
+   ],
+   "e": "Python publica una versión anual cada octubre."
+  },
+  {
+   "q": "El repositorio oficial de paquetes de Python, desde el que se instalan con pip, es:",
+   "o": [
+    "PyPI.",
+    "npm.",
+    "Maven Central.",
+    "NuGet."
+   ],
+   "e": "npm es el de JavaScript, Maven Central el de Java y NuGet el de .NET."
+  },
+  {
+   "q": "La cadencia de versiones de Java es de una versión cada seis meses y una versión LTS cada:",
+   "o": [
+    "Dos años.",
+    "Tres años.",
+    "Un año.",
+    "Cuatro años."
+   ],
+   "e": "LTS: Java 8, 11, 17, 21 (2023) y 25 (septiembre de 2025)."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una versión LTS de Java?",
+   "o": [
+    "Java 21.",
+    "Java 22.",
+    "Java 19.",
+    "Java 23."
+   ],
+   "e": "Java 25 (septiembre de 2025) es la LTS más reciente."
+  },
+  {
+   "q": "La especificación empresarial de Java que Oracle cedió a la Fundación Eclipse en 2017 se denomina actualmente:",
+   "o": [
+    "Jakarta EE.",
+    "Java ME.",
+    "Spring Framework.",
+    "OpenJDK."
+   ],
+   "e": "Antes Java EE. Incluye Servlets, JPA, CDI y JAX-RS."
+  },
+  {
+   "q": "En el ecosistema Java, la especificación estándar de mapeo objeto-relacional es:",
+   "o": [
+    "JPA (Jakarta Persistence).",
+    "JDBC (Java Database Connectivity).",
+    "JAX-RS (Jakarta RESTful Web Services).",
+    "CDI (Contexts and Dependency Injection)."
+   ],
+   "e": "Hibernate es su implementación más extendida. JAX-RS es para servicios REST y CDI para inyección de dependencias."
+  },
+  {
+   "q": "El framework Java dominante de facto, basado en la inversión de control y la inyección de dependencias, es:",
+   "o": [
+    "Spring.",
+    "Struts.",
+    "JSF.",
+    "Hibernate."
+   ],
+   "e": "Spring Boot añade autoconfiguración y servidor embebido."
+  },
+  {
+   "q": "En la plataforma .NET, los lenguajes como C# se compilan a un código intermedio que ejecuta:",
+   "o": [
+    "El CLR (Common Language Runtime).",
+    "La JVM (Java Virtual Machine).",
+    "El motor V8.",
+    "El intérprete Zend."
+   ],
+   "e": "El código intermedio es CIL, equivalente al bytecode de Java."
+  },
+  {
+   "q": "Respecto de .NET, es correcto que:",
+   "o": [
+    "Es libre y multiplataforma; el .NET Framework clásico quedó congelado en la versión 4.8.",
+    "Solo puede ejecutarse en Windows Server y su última versión es .NET Framework 5.0 de 2020.",
+    "Es propietario y solo admite el lenguaje Visual Basic .NET.",
+    "Fue sustituido por Java como plataforma oficial de desarrollo de aplicaciones de Microsoft."
+   ],
+   "e": "Las versiones LTS salen en noviembre de los años impares, como .NET 8 y .NET 10."
+  },
+  {
+   "q": "El ORM de la plataforma .NET es:",
+   "o": [
+    "Entity Framework Core.",
+    "Hibernate ORM.",
+    "Doctrine ORM.",
+    "Eloquent ORM de Laravel."
+   ],
+   "e": "Doctrine y Eloquent son ORM de PHP."
+  },
+  {
+   "q": "El gestor de dependencias de PHP, que obtiene los paquetes del repositorio Packagist, es:",
+   "o": [
+    "Composer.",
+    "pip.",
+    "Gradle.",
+    "NuGet."
+   ],
+   "e": "Los frameworks principales son Laravel y Symfony."
+  },
+  {
+   "q": "En PHP, la ejecución tras servidores web como Nginx se realiza habitualmente mediante:",
+   "o": [
+    "PHP-FPM.",
+    "Apache Tomcat.",
+    "Node.js.",
+    "Kestrel."
+   ],
+   "e": "Tomcat es el contenedor de servlets de Java y Kestrel el servidor web de ASP.NET Core."
+  },
+  {
+   "q": "El lenguaje desarrollado por Google en 2009, orientado a la simplicidad y la concurrencia, en el que están escritos Docker y Kubernetes, es:",
+   "o": [
+    "Go.",
+    "Rust.",
+    "Kotlin.",
+    "Dart."
+   ],
+   "e": "Kotlin es el lenguaje principal de Android y Dart el de Flutter."
+  },
+  {
+   "q": "TypeScript es:",
+   "o": [
+    "Un superconjunto de JavaScript con tipado estático.",
+    "Un lenguaje compilado a bytecode de la máquina virtual Java.",
+    "La versión de JavaScript que se ejecuta en el servidor.",
+    "Un lenguaje de plantillas para HTML."
+   ],
+   "e": "Node.js es el entorno que ejecuta JavaScript en el servidor."
+  },
+  {
+   "q": "¿Cuál de los siguientes lenguajes pertenece al paradigma lógico?",
+   "o": [
+    "Prolog.",
+    "Haskell.",
+    "Lisp.",
+    "Smalltalk."
+   ],
+   "e": "Haskell y Lisp son funcionales; Smalltalk, orientado a objetos."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un lenguaje funcional puro?",
+   "o": [
+    "Haskell.",
+    "Prolog.",
+    "Pascal.",
+    "COBOL."
+   ],
+   "e": "La programación funcional se basa en funciones sin efectos secundarios, inmutabilidad y funciones de orden superior."
+  },
+  {
+   "q": "En programación funcional, una función de orden superior es aquella que:",
+   "o": [
+    "Recibe otras funciones como argumento o devuelve una función.",
+    "Se ejecuta con mayor prioridad que el resto de funciones.",
+    "Exige que la secuencia esté ordenada y tiene complejidad lineal O(n).",
+    "Modifica variables globales del programa."
+   ],
+   "e": "Ejemplos: map, filter o reduce."
+  },
+  {
+   "q": "La validación de la letra del NIF de una persona física se basa en:",
+   "o": [
+    "El resto de dividir el número entre 23.",
+    "El resto de dividir el número entre 11.",
+    "La suma de las cifras del número módulo 26.",
+    "El cociente de dividir el número entre 23."
+   ],
+   "e": "El resto se usa como índice sobre la cadena TRWAGMYFPDXBNJZSQVHLCKE."
+  },
+  {
+   "q": "La búsqueda binaria sobre una secuencia de n elementos:",
+   "o": [
+    "Exige que la secuencia esté ordenada y tiene complejidad O(log n).",
+    "No exige ordenación previa y tiene complejidad O(log n).",
+    "Exige que la secuencia esté ordenada y tiene complejidad O(n).",
+    "No exige ordenación previa y tiene complejidad O(n log n)."
+   ],
+   "e": "Cada paso descarta la mitad del espacio de búsqueda."
+  },
+  {
+   "q": "El coste medio de insertar o consultar un elemento en una tabla hash es:",
+   "o": [
+    "O(1).",
+    "No requiere escribir código en ningún caso y está dirigida exclusivamente a los usuarios de negocio.",
+    "O(n).",
+    "O(n log n)."
+   ],
+   "e": "Por eso es la estructura adecuada para contar apariciones por clave."
+  },
+  {
+   "q": "La complejidad de los algoritmos de ordenación eficientes basados en comparaciones, como mergesort, es:",
+   "o": [
+    "O(n log n).",
+    "O(n²).",
+    "O(log n).",
+    "O(n)."
+   ],
+   "e": "O(n²) es la complejidad de los métodos simples como la burbuja o la inserción en el peor caso."
+  },
+  {
+   "q": "La programación low-code se diferencia de la no-code en que:",
+   "o": [
+    "Combina interfaces visuales y componentes preconstruidos con algo de código para la lógica compleja.",
+    "No requiere escribir código en ningún caso y está dirigida exclusivamente a usuarios de negocio.",
+    "Solo puede utilizarse para crear sitios web y no aplicaciones de gestión.",
+    "Genera siempre código fuente abierto que puede llevarse a cualquier otra plataforma."
+   ],
+   "e": "El no-code construye aplicaciones sin escribir código mediante bloques preconfigurados."
+  },
+  {
+   "q": "El empleado no informático que construye aplicaciones para su unidad con plataformas low-code o no-code se denomina:",
+   "o": [
+    "Desarrollador ciudadano (citizen developer).",
+    "Ingeniero de plataformas DevOps.",
+    "Propietario del producto (product owner).",
+    "Analista funcional de negocio."
+   ],
+   "e": "Idealmente, bajo el gobierno y la supervisión del departamento TIC."
+  },
+  {
+   "q": "El riesgo de que proliferen aplicaciones desarrolladas fuera del control del departamento TIC, con problemas de seguridad y mantenimiento, se conoce como:",
+   "o": [
+    "Shadow IT.",
+    "Vendor lock-in.",
+    "Deuda técnica.",
+    "Golden Hammer."
+   ],
+   "e": "Es uno de los principales riesgos del low-code y no-code."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una plataforma low-code empresarial?",
+   "o": [
+    "OutSystems.",
+    "Composer.",
+    "Gradle.",
+    "OpenJDK."
+   ],
+   "e": "También Mendix y Microsoft Power Apps."
+  },
+  {
+   "q": "Un lenguaje interpretado se caracteriza porque:",
+   "o": [
+    "El código fuente se traduce y ejecuta instrucción a instrucción en tiempo de ejecución.",
+    "El código fuente se traduce completamente a código máquina antes de ejecutarse.",
+    "El código fuente se compila a bytecode que solo puede ejecutarse en la JVM.",
+    "El código fuente solo puede ejecutarse en el sistema operativo en que se escribió."
+   ],
+   "e": "Muchos intérpretes modernos aplican además compilación JIT."
+  }
+ ]
+}

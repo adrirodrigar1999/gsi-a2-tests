@@ -1,0 +1,605 @@
+{
+ "tema": "II.4",
+ "preguntas": [
+  {
+   "q": "Según la definición clásica de Inmon, un almacén de datos (data warehouse) es una colección de datos:",
+   "o": [
+    "Orientada a un tema, integrada, no volátil y variable en el tiempo.",
+    "Orientada a las aplicaciones, normalizada, volátil y actualizada en tiempo real.",
+    "Orientada a las transacciones, distribuida, volátil y sin histórico.",
+    "Orientada a los usuarios, desnormalizada, modificable y referida al momento actual."
+   ],
+   "e": "Sirve de apoyo a la toma de decisiones."
+  },
+  {
+   "q": "Que un almacén de datos sea «no volátil» significa que:",
+   "o": [
+    "Los datos se cargan y se consultan, pero no se modifican ni se borran en la operación normal.",
+    "Los datos se almacenan en memoria no volátil para que no se pierdan ante un corte del suministro eléctrico.",
+    "Los datos se actualizan en tiempo real a medida que cambian en los sistemas operacionales.",
+    "Los datos se conservan únicamente durante el ejercicio en curso y luego se archivan."
+   ],
+   "e": "La característica «variable en el tiempo» se refiere a que conserva el histórico."
+  },
+  {
+   "q": "Un datamart es:",
+   "o": [
+    "Un subconjunto del almacén de datos centrado en un área de negocio o departamento.",
+    "Un repositorio de datos en bruto en su formato original, que aplica el esquema al leer.",
+    "El proceso de extracción, transformación y carga de los datos de origen.",
+    "Un cubo multidimensional con todos los agregados precalculados."
+   ],
+   "e": "Suele estructurarse en esquema de estrella."
+  },
+  {
+   "q": "El enfoque de construcción del almacén de datos que parte de datamarts dimensionales integrados mediante dimensiones conformadas (arquitectura de bus) es el de:",
+   "o": [
+    "Kimball (bottom-up).",
+    "Inmon (top-down).",
+    "Codd (relacional).",
+    "Laney (3 V)."
+   ],
+   "e": "Inmon construye primero el almacén corporativo normalizado y de él deriva los datamarts."
+  },
+  {
+   "q": "En el modelo multidimensional, las perspectivas de análisis de los hechos, como el tiempo, el lugar o el producto, se denominan:",
+   "o": [
+    "Dimensiones.",
+    "Medidas.",
+    "Hechos.",
+    "Métricas derivadas."
+   ],
+   "e": "Las medidas son los aspectos cuantificables de cada hecho, como el importe o las unidades."
+  },
+  {
+   "q": "El esquema de implementación multidimensional que consiste en una tabla de hechos central rodeada de tablas de dimensiones desnormalizadas es el esquema en:",
+   "o": [
+    "Estrella.",
+    "Copo de nieve.",
+    "Constelación.",
+    "Galaxia normalizada."
+   ],
+   "e": "Es simple y eficiente en consulta."
+  },
+  {
+   "q": "En el esquema en copo de nieve, respecto del esquema en estrella:",
+   "o": [
+    "Las dimensiones se normalizan en varias tablas, lo que ahorra espacio a costa de más composiciones (join).",
+    "Las dimensiones se desnormalizan en una única tabla, lo que mejora el rendimiento de las consultas.",
+    "Varias tablas de hechos comparten las mismas tablas de dimensiones.",
+    "Se eliminan las tablas de dimensiones y toda la información descriptiva se guarda en la tabla de hechos."
+   ],
+   "e": "La tercera opción describe el esquema en constelación."
+  },
+  {
+   "q": "El esquema multidimensional en el que varias tablas de hechos comparten tablas de dimensiones se denomina:",
+   "o": [
+    "Constelación.",
+    "Estrella.",
+    "Copo de nieve.",
+    "Hipercubo."
+   ],
+   "e": "También llamado esquema de galaxia."
+  },
+  {
+   "q": "¿Cuál de las siguientes características corresponde a los sistemas OLTP?",
+   "o": [
+    "Lecturas y escrituras cortas y frecuentes sobre datos detallados y normalizados.",
+    "Consultas complejas, casi exclusivamente de lectura, sobre datos agregados e históricos.",
+    "Organización de los datos en cubos y esquemas en estrella para el análisis.",
+    "Uso por un número reducido de analistas y miembros de la dirección."
+   ],
+   "e": "Las otras tres describen OLAP."
+  },
+  {
+   "q": "El modelo de datos habitual de los sistemas OLTP es:",
+   "o": [
+    "Relacional normalizado (tercera forma normal).",
+    "Multidimensional en estrella desnormalizado.",
+    "Copo de nieve con dimensiones normalizadas.",
+    "Clave-valor sin esquema predefinido."
+   ],
+   "e": "OLAP trabaja con cubos y esquemas en estrella."
+  },
+  {
+   "q": "El operador OLAP que desagrega los datos hacia un mayor nivel de detalle, por ejemplo de año a mes, es:",
+   "o": [
+    "Drill-down.",
+    "Roll-up.",
+    "Slice.",
+    "Pivot."
+   ],
+   "e": "Roll-up agrega subiendo por la jerarquía de la dimensión."
+  },
+  {
+   "q": "El operador OLAP que filtra el cubo fijando un valor de una sola dimensión, obteniendo una «rebanada», es:",
+   "o": [
+    "Slice.",
+    "Dice.",
+    "Drill-down.",
+    "Roll-up."
+   ],
+   "e": "Dice filtra por valores de varias dimensiones, obteniendo un subcubo."
+  },
+  {
+   "q": "El operador OLAP que rota los ejes de análisis para reorientar la vista de los datos es:",
+   "o": [
+    "Pivot.",
+    "Dice.",
+    "Drill-through.",
+    "Roll-up."
+   ],
+   "e": "También llamado rotación."
+  },
+  {
+   "q": "La implementación OLAP que utiliza estructuras multidimensionales nativas con agregados precalculados es:",
+   "o": [
+    "MOLAP.",
+    "ROLAP.",
+    "HOLAP.",
+    "DOLAP."
+   ],
+   "e": "ROLAP simula el cubo sobre una base de datos relacional y HOLAP es un híbrido de ambas."
+  },
+  {
+   "q": "La implementación OLAP que simula el cubo sobre una base de datos relacional es:",
+   "o": [
+    "ROLAP.",
+    "MOLAP.",
+    "HOLAP.",
+    "OLTP."
+   ],
+   "e": "Aprovecha la escalabilidad del SGBD relacional a costa de cierto rendimiento."
+  },
+  {
+   "q": "En los procesos ETL, la fase de limpieza de duplicados, errores y valores faltantes, así como la normalización de formatos y el cálculo de agregados, es la de:",
+   "o": [
+    "Transformación.",
+    "Extracción.",
+    "Carga.",
+    "Replicación."
+   ],
+   "e": "ETL: Extract, Transform, Load."
+  },
+  {
+   "q": "La variante ELT, frente a ETL, se caracteriza porque:",
+   "o": [
+    "Los datos se cargan en bruto y se transforman dentro de la plataforma de destino.",
+    "Los datos se transforman en el origen antes de extraerlos de los sistemas operacionales.",
+    "Los datos se extraen y se cargan sin transformarse nunca.",
+    "Los datos se cargan solo de forma incremental y nunca completa."
+   ],
+   "e": "Aprovecha la potencia de los almacenes en la nube, como BigQuery, Snowflake o Redshift."
+  },
+  {
+   "q": "Un data lake se caracteriza por:",
+   "o": [
+    "Almacenar datos en bruto en su formato original, aplicando el esquema al leer (schema-on-read).",
+    "Almacenar datos integrados y normalizados, aplicando el esquema al escribir (schema-on-write).",
+    "Almacenar solo datos estructurados procedentes de bases de datos relacionales.",
+    "Almacenar únicamente los agregados precalculados de los cubos OLAP."
+   ],
+   "e": "Hoy se implementa sobre todo en almacenamiento de objetos en la nube."
+  },
+  {
+   "q": "Un data lake sin catálogo, calidad ni gobernanza, en el que la información es imposible de localizar e interpretar, se denomina:",
+   "o": [
+    "Data swamp.",
+    "Data mesh.",
+    "Data fabric.",
+    "Lakehouse."
+   ],
+   "e": "«Pantano de datos»."
+  },
+  {
+   "q": "La arquitectura que añade al data lake capacidades de almacén de datos, como transacciones ACID y rendimiento SQL, mediante formatos de tabla abiertos, es:",
+   "o": [
+    "El data lakehouse.",
+    "El data mesh federado.",
+    "El datamart dimensional.",
+    "El data swamp."
+   ],
+   "e": "Formatos: Delta Lake, Apache Iceberg y Apache Hudi."
+  },
+  {
+   "q": "El data mesh es:",
+   "o": [
+    "Un enfoque organizativo y descentralizado basado en la propiedad de los datos por dominios.",
+    "Una capa tecnológica centralizada de integración y virtualización de fuentes de datos heterogéneas.",
+    "Un formato de tabla abierto que aporta transacciones ACID a los data lakes.",
+    "Un esquema multidimensional en el que varias tablas de hechos comparten dimensiones."
+   ],
+   "e": "Principios: propiedad por dominios, dato como producto, plataforma autoservicio y gobernanza federada. La segunda opción describe el data fabric."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una de las 5 V con que se caracteriza habitualmente el Big Data?",
+   "o": [
+    "Visibilidad.",
+    "Veracidad.",
+    "Velocidad.",
+    "Variedad."
+   ],
+   "e": "Volumen, velocidad, variedad, veracidad y valor. Las 3 V originales (Laney, 2001) eran volumen, velocidad y variedad."
+  },
+  {
+   "q": "La arquitectura de procesamiento Big Data que combina una capa batch, una capa de velocidad y una capa de servicio es la arquitectura:",
+   "o": [
+    "Lambda.",
+    "Kappa.",
+    "Hexagonal.",
+    "MapReduce."
+   ],
+   "e": "La arquitectura Kappa trata todo como flujo con un único pipeline."
+  },
+  {
+   "q": "En el ecosistema Hadoop, el sistema de ficheros distribuido que divide los ficheros en bloques grandes replicados en varios nodos es:",
+   "o": [
+    "HDFS.",
+    "YARN.",
+    "HBase.",
+    "ZooKeeper."
+   ],
+   "e": "YARN gestiona los recursos y planifica los trabajos del clúster."
+  },
+  {
+   "q": "En el ecosistema Hadoop, el gestor de recursos y planificador de los trabajos del clúster es:",
+   "o": [
+    "YARN.",
+    "HDFS.",
+    "Hive.",
+    "Oozie."
+   ],
+   "e": "Oozie planifica flujos de trabajo."
+  },
+  {
+   "q": "El componente del ecosistema Hadoop que permite realizar consultas tipo SQL sobre datos almacenados en HDFS es:",
+   "o": [
+    "Hive.",
+    "Pig.",
+    "Sqoop.",
+    "Flume."
+   ],
+   "e": "Pig usa el lenguaje de flujos Pig Latin; Sqoop y Flume se usan para la ingesta."
+  },
+  {
+   "q": "La base de datos NoSQL columnar que funciona sobre HDFS en el ecosistema Hadoop es:",
+   "o": [
+    "HBase.",
+    "Hive.",
+    "Cassandra.",
+    "MongoDB."
+   ],
+   "e": "Cassandra es otra base columnar, pero independiente de Hadoop."
+  },
+  {
+   "q": "Apache Spark, frente a MapReduce, se caracteriza por:",
+   "o": [
+    "Procesar los datos en memoria, con gran ventaja en cargas iterativas e interactivas.",
+    "Guardar en disco los resultados intermedios entre la fase map y la fase reduce.",
+    "Funcionar solo sobre HDFS y no poder ejecutarse fuera de un clúster Hadoop.",
+    "Estar limitado al procesamiento por lotes, sin capacidades de streaming."
+   ],
+   "e": "Módulos: Spark SQL, Structured Streaming, MLlib y GraphX."
+  },
+  {
+   "q": "La plataforma distribuida de eventos basada en publicación-suscripción, habitual en las arquitecturas de streaming, es:",
+   "o": [
+    "Apache Kafka.",
+    "Apache Hive.",
+    "Apache Oozie.",
+    "Apache Pig."
+   ],
+   "e": "Apache Flink es un motor de procesamiento nativo de flujos."
+  },
+  {
+   "q": "El modelo de proceso estándar más utilizado para estructurar los proyectos de minería de datos es:",
+   "o": [
+    "CRISP-DM.",
+    "SEMMA.",
+    "KDD Cup.",
+    "PMML."
+   ],
+   "e": "CRoss Industry Standard Process for Data Mining (2000). PMML es un formato XML de intercambio de modelos."
+  },
+  {
+   "q": "¿Cuántas fases tiene el modelo CRISP-DM?",
+   "o": [
+    "Seis.",
+    "Cuatro.",
+    "Cinco.",
+    "Ocho."
+   ],
+   "e": "Comprensión del negocio, comprensión de los datos, preparación, modelado, evaluación y despliegue."
+  },
+  {
+   "q": "En CRISP-DM, la fase que sigue a la de comprensión del negocio es la de:",
+   "o": [
+    "Comprensión de los datos.",
+    "Preparación de los datos.",
+    "Modelado.",
+    "Despliegue."
+   ],
+   "e": "Las fases no son estrictamente secuenciales."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una tarea descriptiva de la minería de datos?",
+   "o": [
+    "El agrupamiento (clustering).",
+    "La clasificación supervisada.",
+    "La regresión lineal.",
+    "La priorización de instancias."
+   ],
+   "e": "Las tareas descriptivas trabajan con datos no etiquetados; también las reglas de asociación y la detección de anomalías."
+  },
+  {
+   "q": "La tarea de minería de datos que predice valores numéricos continuos es:",
+   "o": [
+    "La regresión.",
+    "La clasificación.",
+    "El agrupamiento.",
+    "La asociación."
+   ],
+   "e": "La clasificación asigna etiquetas de clase."
+  },
+  {
+   "q": "El algoritmo k-NN (k vecinos más cercanos) es un ejemplo de aprendizaje:",
+   "o": [
+    "Perezoso (lazy learning).",
+    "Anticipativo (eager learning).",
+    "Por refuerzo.",
+    "Evolutivo."
+   ],
+   "e": "No construye un modelo explícito: generaliza en el momento de predecir."
+  },
+  {
+   "q": "La técnica de ensemble que entrena modelos sobre submuestras aleatorias y promedia sus predicciones, como Random Forest, es:",
+   "o": [
+    "Bagging.",
+    "Boosting.",
+    "Stacking.",
+    "Pruning."
+   ],
+   "e": "En el boosting cada modelo corrige los errores del anterior."
+  },
+  {
+   "q": "La técnica de reducción de dimensionalidad clásica basada en componentes principales se conoce por las siglas:",
+   "o": [
+    "PCA.",
+    "SVM.",
+    "LDA de Dirichlet.",
+    "k-NN."
+   ],
+   "e": "Análisis de componentes principales."
+  },
+  {
+   "q": "La técnica de evaluación de modelos que divide los datos en k particiones y entrena y prueba k veces rotando la partición de prueba es:",
+   "o": [
+    "La validación cruzada (k-fold).",
+    "El remuestreo bootstrap.",
+    "La división simple (holdout).",
+    "La matriz de confusión."
+   ],
+   "e": "Leave-One-Out es el caso extremo con k igual al número de instancias."
+  },
+  {
+   "q": "En la evaluación de un clasificador, la exhaustividad o sensibilidad (recall) se calcula como:",
+   "o": [
+    "TP / (TP + FN).",
+    "TP / (TP + FP).",
+    "(TP + TN) / total.",
+    "TN / (TN + FP)."
+   ],
+   "e": "La segunda es la precisión, la tercera la exactitud (accuracy) y la cuarta la especificidad."
+  },
+  {
+   "q": "En la evaluación de un clasificador, la precisión (precision) mide:",
+   "o": [
+    "Cuántos de los positivos predichos son correctos.",
+    "Cuántos de los positivos reales se detectan.",
+    "La proporción global de aciertos del clasificador.",
+    "Cuántos de los negativos reales se detectan."
+   ],
+   "e": "TP / (TP + FP)."
+  },
+  {
+   "q": "El valor F1 es:",
+   "o": [
+    "La media armónica de la precisión y la exhaustividad.",
+    "La media aritmética de la exactitud y la especificidad.",
+    "El área bajo la curva ROC.",
+    "La proporción de falsos positivos."
+   ],
+   "e": "2·(P·R)/(P+R)."
+  },
+  {
+   "q": "En un problema con clases muy desbalanceadas, un clasificador que predice siempre la clase mayoritaria:",
+   "o": [
+    "Puede tener una exactitud muy alta y, sin embargo, una exhaustividad nula.",
+    "Tiene siempre una exactitud baja y una exhaustividad alta, por el desbalanceo.",
+    "Tiene siempre un valor F1 igual a su exactitud, al no haber falsos positivos.",
+    "Tiene siempre un área bajo la curva ROC igual a 1."
+   ],
+   "e": "Por eso la exactitud no es una métrica fiable con clases desbalanceadas."
+  },
+  {
+   "q": "En la curva ROC, un área bajo la curva (AUC) de 0,5 corresponde a:",
+   "o": [
+    "Un clasificador aleatorio.",
+    "Un clasificador perfecto.",
+    "Un clasificador que siempre falla.",
+    "Un clasificador con precisión del 50 %."
+   ],
+   "e": "El clasificador perfecto tiene AUC 1."
+  },
+  {
+   "q": "La curva ROC representa:",
+   "o": [
+    "La tasa de verdaderos positivos frente a la de falsos positivos según el umbral.",
+    "La precisión frente a la exhaustividad del clasificador para un umbral de decisión fijo.",
+    "El error cuadrático medio frente al número de iteraciones del entrenamiento del modelo.",
+    "La exactitud frente al tamaño del conjunto de entrenamiento."
+   ],
+   "e": "Cuanto más se acerca al vértice superior izquierdo, mejor es el clasificador."
+  },
+  {
+   "q": "En las reglas de asociación, la medida que indica la probabilidad de que se dé la consecuencia cuando se da el antecedente es:",
+   "o": [
+    "La confianza.",
+    "El soporte.",
+    "El lift.",
+    "La verosimilitud."
+   ],
+   "e": "El soporte es la proporción de instancias en que aplica la regla."
+  },
+  {
+   "q": "El formato XML del Data Mining Group para definir y compartir modelos de minería de datos entre plataformas es:",
+   "o": [
+    "PMML.",
+    "ONNX.",
+    "CRISP-DM.",
+    "XBRL."
+   ],
+   "e": "ONNX es el formato abierto actual de intercambio de modelos de aprendizaje automático."
+  },
+  {
+   "q": "MLOps consiste en:",
+   "o": [
+    "Aplicar los principios de DevOps al ciclo de vida de los modelos de aprendizaje automático.",
+    "Un lenguaje de consulta para los modelos de minería de datos almacenados en un data lake.",
+    "Una metodología de seis fases para estructurar proyectos de minería de datos.",
+    "Un formato de intercambio de modelos entre distintas herramientas de IA."
+   ],
+   "e": "Incluye versionado, despliegue automatizado y monitorización de la deriva de los datos."
+  },
+  {
+   "q": "El cuadro de mando integral (Balanced Scorecard) fue propuesto por:",
+   "o": [
+    "Kaplan y Norton.",
+    "Inmon y Kimball.",
+    "Porter y Millar.",
+    "Davenport y Prusak."
+   ],
+   "e": "Traduce la estrategia en objetivos e indicadores."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una de las cuatro perspectivas clásicas del cuadro de mando integral?",
+   "o": [
+    "Tecnológica.",
+    "Financiera.",
+    "Del cliente.",
+    "De aprendizaje y crecimiento."
+   ],
+   "e": "La cuarta es la de procesos internos."
+  },
+  {
+   "q": "En el cuadro de mando integral, la herramienta que representa gráficamente las relaciones causa-efecto entre los objetivos de las distintas perspectivas es:",
+   "o": [
+    "El mapa estratégico.",
+    "El diagrama de Gantt.",
+    "El cubo OLAP.",
+    "La matriz DAFO."
+   ],
+   "e": "Muestra cómo los objetivos de aprendizaje y procesos impulsan los de cliente y los financieros."
+  },
+  {
+   "q": "Los indicadores clave de rendimiento que se siguen en los cuadros de mando se conocen por las siglas:",
+   "o": [
+    "KPI.",
+    "SLA.",
+    "ROI.",
+    "TCO."
+   ],
+   "e": "Key Performance Indicators."
+  },
+  {
+   "q": "Los sistemas de información diseñados para la alta dirección, que presentan de forma sintética los indicadores clave de la organización, son los:",
+   "o": [
+    "EIS (sistemas de información ejecutiva).",
+    "TPS (sistemas de procesamiento de transacciones).",
+    "MRP (planificación de requerimientos de materiales).",
+    "SCM (gestión de la cadena de suministro)."
+   ],
+   "e": "Executive Information Systems."
+  },
+  {
+   "q": "Los sistemas de soporte a las decisiones (DSS) se caracterizan por:",
+   "o": [
+    "Ayudar a resolver problemas semiestructurados combinando datos, modelos e interacción.",
+    "Automatizar por completo las decisiones operativas de la organización sin intervención humana.",
+    "Registrar las transacciones diarias de la organización con alta concurrencia.",
+    "Presentar exclusivamente informes estáticos predefinidos para los miembros de la alta dirección."
+   ],
+   "e": "Decision Support Systems."
+  },
+  {
+   "q": "Los sistemas que dan soporte a la toma de decisiones de un grupo de personas, facilitando la comunicación y la votación, se denominan:",
+   "o": [
+    "GDSS (sistemas de soporte a la decisión en grupo).",
+    "EIS (sistemas de información ejecutiva).",
+    "ERP (planificación de recursos empresariales).",
+    "OLTP (procesamiento de transacciones en línea)."
+   ],
+   "e": "Group Decision Support Systems."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una plataforma de inteligencia de negocio para informes y cuadros de mando interactivos?",
+   "o": [
+    "Power BI.",
+    "Apache Kafka.",
+    "Hadoop YARN.",
+    "PostgreSQL."
+   ],
+   "e": "También Tableau y Qlik Sense."
+  },
+  {
+   "q": "El Reglamento (UE) 2023/2854, sobre normas armonizadas para un acceso justo a los datos y su utilización, se conoce como:",
+   "o": [
+    "Data Act (Reglamento de Datos).",
+    "Data Governance Act (Gobernanza).",
+    "Digital Markets Act (Mercados).",
+    "Cyber Resilience Act (Ciberresiliencia)."
+   ],
+   "e": "Aplicable en lo esencial desde el 12 de septiembre de 2025; regula los datos de productos conectados y el cambio de proveedor de nube."
+  },
+  {
+   "q": "La iniciativa europea de infraestructura federada de datos y nube que da soporte técnico a la soberanía del dato en los espacios de datos es:",
+   "o": [
+    "Gaia-X.",
+    "EuroHPC.",
+    "GÉANT.",
+    "TESTA."
+   ],
+   "e": "EuroHPC es la empresa común de supercomputación y GÉANT la red académica europea."
+  },
+  {
+   "q": "En el modelo multidimensional, las jerarquías de una dimensión, como día, mes y año en la dimensión tiempo, permiten:",
+   "o": [
+    "Agregar o desagregar las medidas a distintos niveles de detalle.",
+    "Normalizar las tablas de dimensiones hasta la tercera forma normal.",
+    "Garantizar la integridad referencial entre los hechos y las dimensiones.",
+    "Cifrar los datos del almacén según su nivel de sensibilidad."
+   ],
+   "e": "Son la base de los operadores drill-down y roll-up."
+  },
+  {
+   "q": "La documentación del origen, la estructura, las transformaciones y el linaje de los datos de un almacén se realiza mediante:",
+   "o": [
+    "Los metadatos.",
+    "Las medidas.",
+    "Los índices de mapa de bits.",
+    "Los datamarts."
+   ],
+   "e": "Su catalogación es una función central de la gobernanza del dato."
+  },
+  {
+   "q": "En la minería de datos, la técnica de preparación que convierte atributos categóricos en representaciones numéricas, como la codificación one-hot, se denomina:",
+   "o": [
+    "Numerización.",
+    "Discretización.",
+    "Imputación.",
+    "Normalización Z."
+   ],
+   "e": "La discretización convierte atributos numéricos continuos en categorías."
+  }
+ ]
+}

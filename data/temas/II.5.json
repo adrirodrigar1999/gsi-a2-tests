@@ -1,0 +1,635 @@
+{
+ "tema": "II.5",
+ "preguntas": [
+  {
+   "q": "La arquitectura ANSI/SPARC de los sistemas de gestión de bases de datos distingue tres niveles:",
+   "o": [
+    "Externo, conceptual e interno.",
+    "Físico, lógico y de presentación.",
+    "Cliente, servidor y almacenamiento.",
+    "Usuario, aplicación y sistema operativo."
+   ],
+   "e": "Propuesta en 1975 para separar las aplicaciones de la organización física de los datos."
+  },
+  {
+   "q": "En la arquitectura ANSI/SPARC, el nivel que describe la estructura lógica global de la base de datos (entidades, relaciones y restricciones) es el:",
+   "o": [
+    "Conceptual.",
+    "Externo.",
+    "Interno.",
+    "Físico de almacenamiento."
+   ],
+   "e": "El externo contiene las vistas de cada usuario y el interno la organización física."
+  },
+  {
+   "q": "En la arquitectura ANSI/SPARC, el nivel que recoge la parte de la base de datos que ve cada usuario o aplicación es el:",
+   "o": [
+    "Externo.",
+    "Conceptual.",
+    "Interno.",
+    "Lógico global."
+   ],
+   "e": "Está formado por las vistas de usuario."
+  },
+  {
+   "q": "La independencia física de los datos consiste en poder modificar:",
+   "o": [
+    "El esquema interno sin afectar al esquema conceptual.",
+    "El esquema conceptual sin afectar a los esquemas externos.",
+    "Los esquemas externos sin afectar al esquema interno.",
+    "El SGBD sin afectar al sistema operativo del servidor."
+   ],
+   "e": "La independencia lógica permite modificar el esquema conceptual sin afectar a los externos ni a las aplicaciones."
+  },
+  {
+   "q": "El sublenguaje de SQL que permite crear y modificar la estructura de los objetos de la base de datos es el:",
+   "o": [
+    "DDL.",
+    "DML.",
+    "DCL.",
+    "TCL."
+   ],
+   "e": "CREATE, ALTER, DROP y TRUNCATE."
+  },
+  {
+   "q": "¿A qué sublenguaje de SQL pertenecen las sentencias GRANT y REVOKE?",
+   "o": [
+    "DCL.",
+    "DDL.",
+    "DML.",
+    "TCL."
+   ],
+   "e": "Lenguaje de control de datos (permisos)."
+  },
+  {
+   "q": "¿Cuál de las siguientes sentencias pertenece al lenguaje de control de transacciones (TCL)?",
+   "o": [
+    "SAVEPOINT.",
+    "TRUNCATE.",
+    "REVOKE.",
+    "MERGE."
+   ],
+   "e": "COMMIT, ROLLBACK y SAVEPOINT. TRUNCATE es DDL y MERGE es DML."
+  },
+  {
+   "q": "¿A qué sublenguaje de SQL pertenece la sentencia TRUNCATE?",
+   "o": [
+    "DDL.",
+    "DML.",
+    "DCL.",
+    "TCL."
+   ],
+   "e": "Aunque elimina filas, se clasifica como DDL."
+  },
+  {
+   "q": "La propiedad ACID según la cual los cambios confirmados persisten aunque falle el sistema es la:",
+   "o": [
+    "Durabilidad.",
+    "Atomicidad.",
+    "Consistencia.",
+    "Aislamiento."
+   ],
+   "e": "La atomicidad garantiza que la transacción se confirma o se deshace entera."
+  },
+  {
+   "q": "La propiedad ACID según la cual una transacción se ejecuta por completo o no se ejecuta en absoluto es la:",
+   "o": [
+    "Atomicidad.",
+    "Durabilidad.",
+    "Consistencia.",
+    "Aislamiento."
+   ],
+   "e": "Si falla, se deshace con ROLLBACK."
+  },
+  {
+   "q": "El modelo relacional fue propuesto por:",
+   "o": [
+    "Edgar F. Codd, en 1970.",
+    "Peter Chen, en 1976.",
+    "Ralph Kimball, en 1996.",
+    "Charles Bachman, en 1965."
+   ],
+   "e": "Peter Chen propuso el modelo entidad-relación y Bachman el modelo en red (CODASYL)."
+  },
+  {
+   "q": "En el modelo relacional, el número de atributos (columnas) de una relación se denomina:",
+   "o": [
+    "Grado.",
+    "Cardinalidad.",
+    "Dominio.",
+    "Aridad de las tuplas."
+   ],
+   "e": "La cardinalidad es el número de tuplas (filas)."
+  },
+  {
+   "q": "En el modelo relacional, la cardinalidad de una relación es:",
+   "o": [
+    "El número de tuplas (filas).",
+    "El número de atributos (columnas).",
+    "El número de claves candidatas.",
+    "El número de claves ajenas."
+   ],
+   "e": "El grado es el número de atributos."
+  },
+  {
+   "q": "Una clave candidata es:",
+   "o": [
+    "Una superclave mínima, sin atributos superfluos.",
+    "Cualquier conjunto de atributos que identifique una tupla.",
+    "Un atributo que referencia la clave primaria de otra tabla.",
+    "La clave primaria elegida entre las claves alternativas."
+   ],
+   "e": "La clave primaria es la candidata elegida; las demás son alternativas."
+  },
+  {
+   "q": "La regla de integridad de entidad establece que:",
+   "o": [
+    "Ningún atributo de la clave primaria puede tomar un valor nulo.",
+    "Toda clave ajena debe contener valores existentes en la relación referenciada o nulos.",
+    "Cada valor de un atributo debe pertenecer al dominio definido para ese atributo.",
+    "Ninguna tabla puede tener más de una clave candidata."
+   ],
+   "e": "La segunda opción es la integridad referencial y la tercera la de dominio."
+  },
+  {
+   "q": "Según la regla 2 de Codd (acceso garantizado), todo dato es accesible conociendo:",
+   "o": [
+    "El nombre de la tabla, el valor de la clave primaria y el nombre del atributo.",
+    "La dirección física del bloque, el desplazamiento y la longitud del registro.",
+    "El índice de la tabla, el número de fila y el número de columna.",
+    "El nombre de la vista, el usuario propietario y el permiso de acceso."
+   ],
+   "e": "Codd definió 12 reglas más una regla 0 fundamental."
+  },
+  {
+   "q": "La regla de Codd que exige que los metadatos se almacenen en tablas relacionales y se consulten con el mismo lenguaje que los datos es la del:",
+   "o": [
+    "Catálogo dinámico en línea.",
+    "Sublenguaje de datos completo.",
+    "Acceso garantizado.",
+    "Tratamiento sistemático de nulos."
+   ],
+   "e": "Regla 4."
+  },
+  {
+   "q": "La regla de Codd que impide saltarse las reglas de integridad del SGBD mediante lenguajes de bajo nivel es la regla de:",
+   "o": [
+    "No subversión.",
+    "Independencia de integridad.",
+    "Independencia de distribución.",
+    "Actualización de vistas."
+   ],
+   "e": "Regla 12."
+  },
+  {
+   "q": "El orden de las fases del diseño de una base de datos es:",
+   "o": [
+    "Conceptual, lógico y físico.",
+    "Lógico, conceptual y físico.",
+    "Físico, lógico y conceptual.",
+    "Conceptual, físico y lógico."
+   ],
+   "e": "El conceptual obtiene el esquema E/R, el lógico el esquema relacional y el físico la implementación en el SGBD."
+  },
+  {
+   "q": "En el modelo entidad-relación, una entidad débil es aquella que:",
+   "o": [
+    "Depende para su existencia de una entidad fuerte.",
+    "No tiene ningún atributo además de su identificador.",
+    "Participa en relaciones de grado superior a dos.",
+    "Tiene un atributo multivaluado o compuesto."
+   ],
+   "e": "Al pasar al modelo relacional, su clave primaria incluye la de la entidad fuerte."
+  },
+  {
+   "q": "En el modelo entidad-relación, la edad calculada a partir de la fecha de nacimiento es un atributo:",
+   "o": [
+    "Derivado.",
+    "Multivaluado.",
+    "Compuesto.",
+    "Identificador."
+   ],
+   "e": "Se calcula a partir de otros atributos almacenados."
+  },
+  {
+   "q": "En el modelo entidad-relación, un atributo como «teléfonos», que puede tomar varios valores para una misma ocurrencia, es un atributo:",
+   "o": [
+    "Multivaluado.",
+    "Compuesto.",
+    "Derivado.",
+    "Monovaluado opcional."
+   ],
+   "e": "Al pasar al modelo relacional genera una tabla propia con clave ajena a la entidad."
+  },
+  {
+   "q": "En el modelo E/R extendido, una generalización «total y disjunta» significa que toda ocurrencia de la superclase:",
+   "o": [
+    "Pertenece a alguna subclase y solo a una.",
+    "Pertenece a alguna subclase y puede pertenecer a varias.",
+    "Puede no pertenecer a ninguna subclase y, si pertenece, solo a una.",
+    "Puede no pertenecer a ninguna subclase o pertenecer a varias."
+   ],
+   "e": "Total: siempre pertenece a alguna; disjunta: a una sola."
+  },
+  {
+   "q": "Al transformar un esquema entidad-relación al modelo relacional, una relación N:M entre dos entidades da lugar a:",
+   "o": [
+    "Una tabla intermedia con las claves primarias de ambas entidades.",
+    "Una clave ajena en la tabla que corresponde al lado N.",
+    "Una clave ajena en cualquiera de las dos tablas resultantes.",
+    "La fusión de las dos entidades en una sola tabla con ambos atributos."
+   ],
+   "e": "Las relaciones 1:N se resuelven con una clave ajena en el lado N."
+  },
+  {
+   "q": "Al transformar un esquema entidad-relación al modelo relacional, una relación 1:N se resuelve:",
+   "o": [
+    "Con una clave ajena en la tabla del lado N.",
+    "Con una clave ajena en la tabla del lado 1.",
+    "Con una tabla intermedia con ambas claves.",
+    "Fusionando ambas entidades en una tabla."
+   ],
+   "e": "La tabla del lado N referencia la clave primaria del lado 1."
+  },
+  {
+   "q": "Una relación está en primera forma normal (1FN) cuando:",
+   "o": [
+    "Todos sus atributos son atómicos, sin grupos repetitivos.",
+    "Todo atributo no clave depende de la clave completa.",
+    "No existen dependencias transitivas respecto de la clave.",
+    "Todo determinante es una clave candidata."
+   ],
+   "e": "La segunda opción es la 2FN, la tercera la 3FN y la cuarta la FNBC."
+  },
+  {
+   "q": "La segunda forma normal (2FN) solo puede incumplirse en relaciones que tengan:",
+   "o": [
+    "Una clave primaria compuesta.",
+    "Atributos multivaluados.",
+    "Valores nulos en algún atributo.",
+    "Más de una clave ajena."
+   ],
+   "e": "Porque exige eliminar las dependencias parciales respecto de la clave."
+  },
+  {
+   "q": "Una relación en 2FN está además en tercera forma normal (3FN) cuando:",
+   "o": [
+    "Ningún atributo no clave depende transitivamente de la clave.",
+    "Todos sus atributos son atómicos y no hay grupos repetitivos.",
+    "No existen dependencias multivaluadas no triviales entre atributos.",
+    "No existen dependencias de reunión no triviales."
+   ],
+   "e": "Las dependencias multivaluadas se eliminan en la 4FN y las de reunión en la 5FN."
+  },
+  {
+   "q": "Una relación está en forma normal de Boyce-Codd (FNBC) cuando:",
+   "o": [
+    "En toda dependencia funcional no trivial, el determinante es una clave candidata.",
+    "Está en 3FN y no contiene ningún atributo que pueda tomar valores nulos.",
+    "No tiene dependencias multivaluadas ni dependencias de reunión no triviales.",
+    "Todos sus atributos dependen de la clave primaria y solo de una parte de ella."
+   ],
+   "e": "Es una versión reforzada de la 3FN."
+  },
+  {
+   "q": "La cuarta forma normal (4FN) elimina:",
+   "o": [
+    "Las dependencias multivaluadas no triviales.",
+    "Las dependencias funcionales parciales.",
+    "Las dependencias funcionales transitivas.",
+    "Los grupos repetitivos de atributos."
+   ],
+   "e": "La 5FN elimina las dependencias de reunión (join)."
+  },
+  {
+   "q": "La desnormalización de una base de datos consiste en:",
+   "o": [
+    "Introducir redundancia controlada para mejorar el rendimiento de las consultas.",
+    "Eliminar redundancias para evitar anomalías de inserción, actualización y borrado.",
+    "Convertir una base de datos relacional en una base de datos NoSQL documental.",
+    "Suprimir las claves ajenas para facilitar la carga masiva de datos."
+   ],
+   "e": "Se asume el coste de mantener la redundancia."
+  },
+  {
+   "q": "La norma internacional que define el lenguaje SQL es:",
+   "o": [
+    "ISO/IEC 9075.",
+    "ISO/IEC 27001.",
+    "ISO/IEC 9126.",
+    "ISO/IEC 11179."
+   ],
+   "e": "La edición vigente es SQL:2023. ISO/IEC 11179 trata los registros de metadatos."
+  },
+  {
+   "q": "La edición SQL:2023 de la norma incorporó, entre otras novedades:",
+   "o": [
+    "Consultas sobre grafos de propiedades (SQL/PGQ).",
+    "Las primeras sentencias de definición de datos.",
+    "La sustitución de SQL por un lenguaje procedimental.",
+    "La eliminación de las funciones de agregación."
+   ],
+   "e": "Y mejoras en el soporte de JSON."
+  },
+  {
+   "q": "En una consulta SQL, la cláusula que filtra los grupos después de agrupar es:",
+   "o": [
+    "HAVING.",
+    "WHERE.",
+    "ORDER BY.",
+    "DISTINCT."
+   ],
+   "e": "WHERE filtra las filas antes de agrupar."
+  },
+  {
+   "q": "El orden correcto de las cláusulas de una consulta SQL es:",
+   "o": [
+    "SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY.",
+    "SELECT, WHERE, FROM, HAVING, GROUP BY, ORDER BY.",
+    "FROM, SELECT, GROUP BY, WHERE, ORDER BY, HAVING.",
+    "SELECT, FROM, GROUP BY, WHERE, ORDER BY, HAVING."
+   ],
+   "e": "Las cláusulas WHERE, GROUP BY, HAVING y ORDER BY son opcionales."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una función de agregación del estándar SQL?",
+   "o": [
+    "SUBSTRING.",
+    "COUNT(*).",
+    "AVG.",
+    "MAX."
+   ],
+   "e": "Las de agregación son COUNT, SUM, AVG, MIN y MAX. SUBSTRING opera sobre cadenas."
+  },
+  {
+   "q": "La composición LEFT OUTER JOIN entre dos tablas devuelve:",
+   "o": [
+    "Todas las filas de la tabla izquierda, con nulos donde no hay correspondencia en la derecha.",
+    "Solo las filas que tienen correspondencia en ambas tablas según la condición de reunión.",
+    "Todas las filas de ambas tablas, con nulos donde no hay correspondencia en la otra.",
+    "El producto cartesiano de las filas de las dos tablas sin condición de reunión."
+   ],
+   "e": "La segunda es INNER JOIN, la tercera FULL OUTER JOIN y la cuarta CROSS JOIN."
+  },
+  {
+   "q": "La composición que devuelve el producto cartesiano de dos tablas es:",
+   "o": [
+    "CROSS JOIN.",
+    "INNER JOIN.",
+    "NATURAL JOIN.",
+    "FULL OUTER JOIN."
+   ],
+   "e": "Combina cada fila de la primera con cada fila de la segunda."
+  },
+  {
+   "q": "En SQL, una vista es:",
+   "o": [
+    "Una consulta almacenada que se usa como una tabla virtual.",
+    "Una copia física de una tabla que se actualiza periódicamente.",
+    "Una estructura que acelera las búsquedas a costa de más espacio.",
+    "Un procedimiento que se ejecuta automáticamente ante una inserción."
+   ],
+   "e": "Simplifica el acceso y permite aplicar seguridad por columnas o filas. La tercera opción es un índice y la cuarta un trigger."
+  },
+  {
+   "q": "La estructura de datos más utilizada para implementar los índices de las bases de datos relacionales es:",
+   "o": [
+    "El árbol B (B-tree).",
+    "La lista doblemente enlazada.",
+    "La pila (LIFO).",
+    "El grafo dirigido acíclico."
+   ],
+   "e": "Acelera las búsquedas a costa de más espacio y escrituras más lentas."
+  },
+  {
+   "q": "Un disparador (trigger) es:",
+   "o": [
+    "Lógica almacenada en el servidor que se ejecuta automáticamente ante un INSERT, UPDATE o DELETE.",
+    "Un procedimiento almacenado que solo puede invocarse expresamente desde una aplicación cliente.",
+    "Una restricción de integridad que impide insertar valores nulos en una columna obligatoria.",
+    "Un índice que se reconstruye automáticamente cuando su fragmentación supera un umbral."
+   ],
+   "e": "Los procedimientos almacenados se invocan de forma explícita."
+  },
+  {
+   "q": "¿Cuál de los siguientes es el nivel de aislamiento de transacciones más estricto definido en el estándar SQL?",
+   "o": [
+    "SERIALIZABLE.",
+    "REPEATABLE READ.",
+    "READ COMMITTED.",
+    "READ UNCOMMITTED."
+   ],
+   "e": "Los niveles gradúan el equilibrio entre concurrencia y consistencia."
+  },
+  {
+   "q": "El fenómeno de concurrencia en el que una transacción lee datos modificados por otra que todavía no se ha confirmado se denomina:",
+   "o": [
+    "Lectura sucia.",
+    "Lectura no repetible.",
+    "Lectura fantasma.",
+    "Actualización perdida."
+   ],
+   "e": "Solo se permite en el nivel READ UNCOMMITTED."
+  },
+  {
+   "q": "En el álgebra relacional, la operación que obtiene el subconjunto de tuplas que satisfacen una condición es la:",
+   "o": [
+    "Selección.",
+    "Proyección.",
+    "Diferencia.",
+    "División."
+   ],
+   "e": "La proyección selecciona atributos (columnas)."
+  },
+  {
+   "q": "En el álgebra relacional, ¿cuál de las siguientes es una operación derivada, y no primitiva?",
+   "o": [
+    "La intersección.",
+    "La unión.",
+    "La diferencia.",
+    "El producto cartesiano."
+   ],
+   "e": "Primitivas: selección, proyección, unión, diferencia y producto cartesiano. Derivadas: intersección, reunión (join) y división."
+  },
+  {
+   "q": "Según el teorema CAP, un sistema distribuido no puede garantizar simultáneamente:",
+   "o": [
+    "Consistencia, disponibilidad y tolerancia a particiones.",
+    "Atomicidad, consistencia, aislamiento y durabilidad.",
+    "Escalabilidad horizontal, rendimiento y seguridad.",
+    "Replicación, particionado (sharding) y cifrado."
+   ],
+   "e": "Ante una partición hay que elegir entre sistemas CP o AP."
+  },
+  {
+   "q": "El modelo de consistencia BASE, propio de muchas bases de datos NoSQL, se basa en:",
+   "o": [
+    "La consistencia eventual: las réplicas convergen con el tiempo.",
+    "La consistencia estricta: todas las réplicas ven siempre el mismo dato.",
+    "Las transacciones distribuidas con confirmación en dos fases.",
+    "El bloqueo pesimista de los registros antes de modificarlos."
+   ],
+   "e": "Basically Available, Soft state, Eventual consistency."
+  },
+  {
+   "q": "¿Cuál de las siguientes bases de datos NoSQL es de tipo documental?",
+   "o": [
+    "MongoDB.",
+    "Redis.",
+    "Neo4j.",
+    "Apache Cassandra."
+   ],
+   "e": "Redis es clave-valor, Neo4j de grafos y Cassandra de familias de columnas."
+  },
+  {
+   "q": "¿Cuál de las siguientes bases de datos NoSQL es de tipo grafo?",
+   "o": [
+    "Neo4j.",
+    "CouchDB.",
+    "DynamoDB.",
+    "HBase."
+   ],
+   "e": "Usos típicos: redes sociales, detección de fraude y recomendación."
+  },
+  {
+   "q": "Las bases de datos que combinan la escalabilidad horizontal de NoSQL con SQL y transacciones ACID, como Google Spanner o CockroachDB, se denominan:",
+   "o": [
+    "NewSQL.",
+    "Bases de datos vectoriales.",
+    "Bases de datos documentales.",
+    "Motores de búsqueda."
+   ],
+   "e": "Las vectoriales almacenan embeddings y buscan por similitud."
+  },
+  {
+   "q": "Las bases de datos que almacenan embeddings y realizan búsquedas por similitud, popularizadas como soporte de la generación aumentada por recuperación (RAG), son las bases de datos:",
+   "o": [
+    "Vectoriales.",
+    "Columnares.",
+    "Jerárquicas.",
+    "NewSQL."
+   ],
+   "e": "Ejemplos: Milvus, Qdrant o la extensión pgvector de PostgreSQL."
+  },
+  {
+   "q": "ODBC es:",
+   "o": [
+    "Un estándar de acceso a bases de datos mediante una interfaz de nivel de llamada (CLI).",
+    "Una API de Java para conectar aplicaciones con cualquier gestor de bases de datos relacional.",
+    "Un mapeador objeto-relacional para la plataforma .NET de Microsoft y su lenguaje C#.",
+    "El lenguaje de consulta de la especificación Java Persistence API."
+   ],
+   "e": "Open Database Connectivity. La segunda opción describe JDBC y la cuarta JPQL."
+  },
+  {
+   "q": "El tipo de driver JDBC que convierte las llamadas JDBC en llamadas ODBC es el:",
+   "o": [
+    "Tipo 1 (puente JDBC-ODBC).",
+    "Tipo 2 (parcialmente nativo).",
+    "Tipo 3 (middleware de red).",
+    "Tipo 4 (Java puro)."
+   ],
+   "e": "Hoy está en desuso."
+  },
+  {
+   "q": "El tipo de driver JDBC escrito íntegramente en Java que usa directamente el protocolo de red del SGBD es el:",
+   "o": [
+    "Tipo 4.",
+    "Tipo 1.",
+    "Tipo 2.",
+    "Tipo 3."
+   ],
+   "e": "Ofrece el mejor rendimiento, pero está ligado a un SGBD concreto."
+  },
+  {
+   "q": "El tipo de driver JDBC en el que el cliente usa un driver Java puro que se conecta a un servidor intermedio encargado de traducir las llamadas al protocolo del SGBD es el:",
+   "o": [
+    "Tipo 3.",
+    "Tipo 2.",
+    "Tipo 4.",
+    "Tipo 1."
+   ],
+   "e": "El tipo 2 convierte las llamadas JDBC a una API nativa instalada en el cliente."
+  },
+  {
+   "q": "El lenguaje de consulta orientado a objetos de la especificación Java Persistence API es:",
+   "o": [
+    "JPQL.",
+    "HQL.",
+    "SQL/PSM.",
+    "LINQ."
+   ],
+   "e": "HQL es el de Hibernate y LINQ el de .NET."
+  },
+  {
+   "q": "La tecnología de acceso a datos de Microsoft basada en objetos COM, hoy considerada superada por ADO.NET, es:",
+   "o": [
+    "OLE DB.",
+    "ODBC.",
+    "JDBC.",
+    "PDO."
+   ],
+   "e": "Se mantiene por compatibilidad con aplicaciones antiguas."
+  },
+  {
+   "q": "En PHP, la capa de abstracción de acceso a bases de datos que ofrece drivers para los gestores más habituales es:",
+   "o": [
+    "PDO (PHP Data Objects).",
+    "ADO.NET (Microsoft).",
+    "JDBC (Java).",
+    "OLE DB (basado en COM)."
+   ],
+   "e": "Para funcionalidades específicas se recurre a los drivers del fabricante."
+  },
+  {
+   "q": "El mapeo objeto-relacional (ORM) es:",
+   "o": [
+    "Una técnica para convertir datos entre un lenguaje orientado a objetos y una base de datos relacional.",
+    "Un método de normalización que transforma las tablas relacionales en objetos documentales JSON.",
+    "Un estándar de ISO para el intercambio de esquemas entre distintos gestores de bases de datos.",
+    "Un tipo de índice que relaciona cada objeto con su posición física en el disco."
+   ],
+   "e": "Ejemplos: Hibernate y JPA en Java, Entity Framework y NHibernate en .NET, Doctrine en PHP."
+  },
+  {
+   "q": "¿Cuál de los siguientes sistemas de gestión de bases de datos relacionales es software libre?",
+   "o": [
+    "PostgreSQL.",
+    "Oracle Database.",
+    "Microsoft SQL Server.",
+    "IBM Db2."
+   ],
+   "e": "También MySQL, MariaDB y SQLite."
+  },
+  {
+   "q": "La persona responsable de los esquemas, la seguridad y el rendimiento de la base de datos es el:",
+   "o": [
+    "Administrador de la base de datos (DBA).",
+    "Analista funcional del sistema de información.",
+    "Responsable del tratamiento (RGPD).",
+    "Jefe de proyecto de desarrollo software."
+   ],
+   "e": "Database Administrator."
+  },
+  {
+   "q": "La restricción SQL que impide que dos filas tengan el mismo valor en una columna que no es clave primaria es:",
+   "o": [
+    "UNIQUE.",
+    "CHECK.",
+    "NOT NULL.",
+    "DEFAULT."
+   ],
+   "e": "CHECK comprueba una condición sobre el valor."
+  },
+  {
+   "q": "En SQL, la sentencia que deshace los cambios de la transacción en curso es:",
+   "o": [
+    "ROLLBACK.",
+    "COMMIT.",
+    "REVOKE.",
+    "DROP."
+   ],
+   "e": "COMMIT confirma los cambios."
+  }
+ ]
+}
