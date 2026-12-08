@@ -6,7 +6,7 @@
    "o": [
     "La política interior y exterior, la Administración civil y militar y la defensa del Estado.",
     "La política interior y exterior y controla la acción de las Cortes Generales.",
-    "La política exterior bajo la autoridad del Rey y la Administración civil del Estado.",
+    "La política exterior bajo la autoridad del Rey, la Administración civil y la defensa nacional.",
     "La Administración civil y militar y la política judicial del Estado."
    ],
    "e": "Art. 97 CE: ejerce además la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes."
@@ -17,7 +17,7 @@
     "El Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que establezca la ley.",
     "El Presidente, los Vicepresidentes, los Ministros y los Secretarios de Estado.",
     "El Presidente, los Ministros y los Subsecretarios de cada Departamento.",
-    "El Presidente y los Ministros, siendo los Vicepresidentes órganos de apoyo sin la condición de miembros."
+    "El Presidente y los Ministros, siendo los Vicepresidentes y los Secretarios de Estado órganos de apoyo sin la condición de miembros."
    ],
    "e": "Art. 98.1 CE. Según la Ley 50/1997, los Secretarios de Estado no son miembros del Gobierno."
   },
@@ -77,7 +77,7 @@
     "Dos meses a partir de la primera votación de investidura.",
     "Dos meses a partir de la constitución del Congreso.",
     "Un mes a partir de la primera votación de investidura.",
-    "Tres meses a partir de la celebración de las elecciones."
+    "Tres meses a partir de la celebración de las elecciones generales."
    ],
    "e": "Art. 99.5 CE. Esa disolución la refrenda el Presidente del Congreso (art. 64.1)."
   },
@@ -185,7 +185,7 @@
    "q": "¿Cuál de las siguientes funciones corresponde en todo caso al Presidente del Gobierno según el artículo 2 de la Ley 50/1997?",
    "o": [
     "Crear, modificar y suprimir, por Real Decreto, los Departamentos Ministeriales y las Secretarías de Estado.",
-    "Aprobar el proyecto de ley de Presupuestos Generales del Estado y remitirlo al Congreso de los Diputados.",
+    "Aprobar el proyecto de ley de Presupuestos Generales del Estado y remitirlo al Congreso de los Diputados para su tramitación.",
     "Aprobar los Reales Decretos-leyes y los Reales Decretos Legislativos que afecten a varios Departamentos.",
     "Declarar los estados de alarma y de excepción."
    ],
@@ -245,7 +245,7 @@
    "q": "Según la Ley 50/1997, los Secretarios de Estado:",
    "o": [
     "Son órganos superiores de la Administración General del Estado, pero no son miembros del Gobierno.",
-    "Son miembros del Gobierno con voz pero sin voto en las deliberaciones del Consejo de Ministros.",
+    "Son miembros del Gobierno con voz pero sin voto en las deliberaciones del Consejo de Ministros y de sus Comisiones.",
     "Son miembros del Gobierno cuando así lo determine el Presidente.",
     "Son órganos directivos de los Ministerios con rango de Subsecretario y nombrados por el Ministro."
    ],
@@ -415,7 +415,7 @@
    "q": "Si la moción de censura no fuera aprobada por el Congreso, según el artículo 113.4 de la Constitución, sus signatarios:",
    "o": [
     "No podrán presentar otra durante el mismo período de sesiones.",
-    "No podrán presentar otra durante el resto de la legislatura.",
+    "No podrán presentar otra durante el resto de la legislatura en curso.",
     "No podrán presentar otra hasta transcurrido un año.",
     "Podrán presentar otra transcurridos cinco días."
    ],
@@ -577,7 +577,7 @@
     "El ejercicio de las funciones que les encomiende el Presidente.",
     "La suplencia del Presidente solo en caso de fallecimiento.",
     "La presidencia de todas las Comisiones Delegadas del Gobierno.",
-    "La dirección de la política exterior por delegación del Rey."
+    "La dirección de la política exterior por delegación expresa del Rey."
    ],
    "e": "Art. 3.1 Ley 50/1997. Si asumen la titularidad de un Departamento, tienen además la condición de Ministro (art. 3.2)."
   },

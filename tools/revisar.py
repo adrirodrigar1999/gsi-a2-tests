@@ -4,8 +4,13 @@
 Uso:  python3 tools/revisar.py [tema ...]
 
 Comprueba que cada pregunta tenga 4 opciones distintas y no repetidas en el banco, y mide
-el sesgo de longitud: en los exámenes reales la correcta es la opción más larga en torno
-al 30 % de las preguntas, y nunca debería serlo de forma evidente (más de un 12 % más larga).
+el sesgo de longitud. La longitud no debe delatar la respuesta: con 4 opciones, la correcta
+debería ser la más larga (y la más corta) en torno al 25 % de las preguntas. Se exige:
+  - correcta más larga en no más del 30 % de las preguntas;
+  - correcta más corta en no más del 35 % (para no crear el sesgo contrario);
+  - ninguna pregunta en la que la correcta sea claramente más larga (más de un 12 % y al menos 4
+    caracteres más que la distractora más larga).
+Con --lista se muestran los números de las preguntas en que la correcta es la más larga.
 """
 import glob
 import json
@@ -15,6 +20,18 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEG = re.compile(r"\bNO\b|INCORRECTA|FALSA")
+
+
+LISTA = "--lista" in sys.argv
+
+
+def mas_larga(o):
+    """La correcta (posición 0) es estrictamente la más larga: un empate no delata nada."""
+    return all(len(o[0]) > len(x) for x in o[1:])
+
+
+def mas_corta(o):
+    return all(len(o[0]) < len(x) for x in o[1:])
 
 
 def main(temas):
@@ -34,16 +51,23 @@ def main(temas):
             vistos.add(q["q"])
             if not q.get("e"):
                 problemas.append("%d: sin explicación" % i)
-        larga = sum(1 for q in P if len({len(x) for x in q["o"]}) > 1 and max(range(4), key=lambda k: len(q["o"][k])) == 0)
-        clara = [i for i, q in enumerate(P, 1) if len(q["o"][0]) > 1.12 * max(len(x) for x in q["o"][1:])]
+        larga = sum(1 for q in P if mas_larga(q["o"]))
+        corta = sum(1 for q in P if mas_corta(q["o"]))
+        if LISTA:
+            print("%-6s correcta más larga en: %s" % (t, [i for i, q in enumerate(P, 1) if mas_larga(q["o"])]))
+        clara = [i for i, q in enumerate(P, 1) if len(q["o"][0]) > 1.12 * max(len(x) for x in q["o"][1:])
+                 and len(q["o"][0]) - max(len(x) for x in q["o"][1:]) >= 4]
         neg = sum(1 for q in P if NEG.search(q["q"]))
-        print("%-6s %3d preguntas · correcta más larga %3d %% · claramente más larga: %s · negativas %d %%"
-              % (t, len(P), round(larga * 100 / len(P)), clara or "ninguna", round(neg * 100 / len(P))))
+        print("%-6s %3d preguntas · correcta más larga %3d %% · más corta %3d %% · claramente más larga: %s · negativas %d %%"
+              % (t, len(P), round(larga * 100 / len(P)), round(corta * 100 / len(P)), clara or "ninguna", round(neg * 100 / len(P))))
         for p in problemas:
             print("   PROBLEMA " + p)
-        ok = ok and not problemas and len(clara) <= 2
+        sesgo = larga * 100 / len(P) > 30 or corta * 100 / len(P) > 35 or clara
+        if sesgo:
+            print("   SESGO DE LONGITUD: hay que reequilibrar las opciones")
+        ok = ok and not problemas and not sesgo
     sys.exit(0 if ok else 1)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    main([a for a in sys.argv[1:] if not a.startswith("--")])

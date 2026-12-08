@@ -65,7 +65,7 @@
    "q": "Según el artículo 11 de la Ley 39/2015, las Administraciones Públicas solo requerirán a los interesados el uso obligatorio de firma para:",
    "o": [
     "Formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir y renunciar a derechos.",
-    "Cualquier actuación en el procedimiento, incluidos los actos de mero trámite y la consulta del estado del expediente.",
+    "Cualquier actuación en el procedimiento, incluidos los actos de mero trámite, las alegaciones y la consulta del estado del expediente.",
     "Formular solicitudes y aportar documentos, siendo suficiente la identificación para interponer recursos o desistir.",
     "Acceder a las notificaciones electrónicas y obtener copias auténticas de los documentos del expediente."
    ],
@@ -145,7 +145,7 @@
    "q": "Según el artículo 24 de la Ley 39/2015, en los procedimientos iniciados a solicitud del interesado, el silencio tendrá efecto desestimatorio en:",
    "o": [
     "Los procedimientos de responsabilidad patrimonial de las Administraciones Públicas.",
-    "Los procedimientos de autorización para el ejercicio de actividades económicas.",
+    "Los procedimientos de autorización para el ejercicio de actividades económicas y profesionales.",
     "Los procedimientos de concesión de licencias de obra menor.",
     "Los procedimientos de inscripción en registros administrativos."
    ],
@@ -155,7 +155,7 @@
    "q": "Según el artículo 24 de la Ley 39/2015, cuando el recurso de alzada se haya interpuesto contra la desestimación por silencio de una solicitud, y no se resuelva en plazo:",
    "o": [
     "Se entenderá estimado, salvo que se refiera a las materias del párrafo anterior del mismo artículo.",
-    "Se entenderá desestimado en todo caso, quedando expedita la vía contencioso-administrativa.",
+    "Se entenderá desestimado en todo caso, quedando expedita la vía contencioso-administrativa para el interesado.",
     "Se producirá la caducidad del procedimiento y el archivo de las actuaciones.",
     "El órgano competente deberá resolver en el plazo de un mes adicional."
    ],
@@ -275,7 +275,7 @@
    "q": "Según el artículo 37 de la Ley 39/2015, las resoluciones administrativas de carácter particular que vulneren lo establecido en una disposición de carácter general son:",
    "o": [
     "Nulas, aunque procedan de un órgano de igual o superior jerarquía al que dictó la disposición.",
-    "Anulables, salvo que procedan de un órgano de superior jerarquía al que dictó la disposición.",
+    "Anulables, salvo que procedan de un órgano de superior jerarquía al que dictó la disposición general.",
     "Válidas, siempre que procedan de un órgano de superior jerarquía al que dictó la disposición.",
     "Irregulares, sin que su vicio afecte a su validez ni a su eficacia."
    ],
@@ -347,7 +347,7 @@
     "Solo implicará la anulabilidad del acto cuando así lo imponga la naturaleza del término o plazo.",
     "Implicará en todo caso la nulidad de pleno derecho del acto.",
     "Implicará en todo caso la anulabilidad del acto.",
-    "No afectará nunca a la validez del acto, sin perjuicio de la responsabilidad del funcionario."
+    "No afectará nunca a la validez del acto, sin perjuicio de la responsabilidad disciplinaria del funcionario."
    ],
    "e": "Art. 48.3 Ley 39/2015."
   },
@@ -425,7 +425,7 @@
    "q": "Según el artículo 69 de la Ley 39/2015, las declaraciones responsables y las comunicaciones permitirán el reconocimiento o ejercicio de un derecho o el inicio de una actividad:",
    "o": [
     "Desde el día de su presentación, sin perjuicio de las facultades de comprobación de la Administración.",
-    "Desde que la Administración compruebe la veracidad de los datos y lo comunique al interesado.",
+    "Desde que la Administración compruebe la veracidad de los datos declarados y lo comunique al interesado.",
     "Transcurrido un mes desde su presentación sin oposición expresa de la Administración.",
     "Desde su inscripción en el registro de actividades de la Administración competente."
    ],
@@ -525,7 +525,7 @@
    "q": "Según el artículo 96 de la Ley 39/2015, salvo que reste menos para su tramitación ordinaria, los procedimientos tramitados de manera simplificada deberán ser resueltos en:",
    "o": [
     "Treinta días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada.",
-    "Quince días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada.",
+    "Quince días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada, prorrogables.",
     "Dos meses, a contar desde la fecha de entrada de la solicitud en el registro del órgano competente.",
     "Tres meses, a contar desde la fecha de entrada de la solicitud en el registro del órgano competente."
    ],
@@ -645,7 +645,7 @@
    "q": "Según el artículo 133 de la Ley 39/2015, con carácter previo a la elaboración del proyecto o anteproyecto de ley o de reglamento, se sustanciará:",
    "o": [
     "Una consulta pública, a través del portal web de la Administración competente.",
-    "Un trámite de audiencia a los interesados durante un plazo mínimo de un mes.",
+    "Un trámite de audiencia a los interesados durante un plazo mínimo de un mes natural.",
     "Un dictamen preceptivo del Consejo de Estado sobre la oportunidad de la norma.",
     "Un informe del Consejo de Transparencia y Buen Gobierno."
    ],
@@ -835,7 +835,7 @@
    "q": "Según el artículo 42 de la Ley 40/2015, en el ejercicio de la competencia en la actuación administrativa automatizada, cada Administración podrá determinar el uso de:",
    "o": [
     "Sello electrónico basado en certificado cualificado o código seguro de verificación vinculado a la Administración.",
-    "Firma electrónica cualificada del titular del órgano competente o de un empleado público designado al efecto.",
+    "Firma electrónica cualificada del titular del órgano competente o de un empleado público designado expresamente al efecto.",
     "Firma manuscrita digitalizada del titular del órgano, incorporada al documento mediante su imagen escaneada.",
     "Clave concertada del responsable del sistema de información, registrada previamente en Cl@ve."
    ],
@@ -856,7 +856,7 @@
    "o": [
     "Cuatro años, salvo que normativamente se prevea un plazo superior.",
     "Dos años, prorrogables por otros dos de forma tácita.",
-    "Cinco años, salvo que normativamente se prevea un plazo inferior.",
+    "Cinco años, salvo que normativamente se prevea un plazo inferior o superior.",
     "Diez años, sin posibilidad de prórroga."
    ],
    "e": "Art. 49 h). Antes de su finalización pueden prorrogarse por acuerdo unánime hasta cuatro años adicionales."
@@ -897,7 +897,7 @@
     "Tres años, ampliable hasta doce meses más por las leyes de función pública.",
     "Dos años, sin posibilidad de ampliación.",
     "Seis meses, ampliable hasta otros seis meses.",
-    "Cuatro años, ampliable hasta dos años más por las leyes de función pública."
+    "Cuatro años, ampliable hasta dos años más por las leyes de función pública de cada Administración."
    ],
    "e": "Art. 10.1 c). El de exceso o acumulación de tareas es de nueve meses dentro de un período de dieciocho."
   },
@@ -955,7 +955,7 @@
    "q": "Según el artículo 50 del TREBEP, los funcionarios públicos tendrán derecho a disfrutar, durante cada año natural, de unas vacaciones retribuidas de:",
    "o": [
     "Veintidós días hábiles, o de los días que correspondan proporcionalmente si el tiempo de servicio es menor.",
-    "Treinta días naturales, o de los días que correspondan proporcionalmente si el tiempo de servicio es menor.",
+    "Treinta días naturales, o de los días que correspondan proporcionalmente si el tiempo de servicio es inferior al año.",
     "Veinticinco días hábiles, sin que a estos efectos los sábados se consideren días hábiles.",
     "Un mes natural, que deberá disfrutarse preferentemente en los meses de verano."
    ],
@@ -996,7 +996,7 @@
    "o": [
     "Dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.",
     "Dieciocho años y no exceder de la edad de sesenta y cinco años.",
-    "Dieciocho años y no exceder, en su caso, de la edad máxima de jubilación forzosa.",
+    "Dieciocho años y no exceder, en su caso, de la edad máxima de jubilación forzosa del personal.",
     "Dieciséis años y no exceder de la edad de sesenta años."
    ],
    "e": "Art. 56.1 c). Solo por ley puede establecerse otra edad máxima distinta."

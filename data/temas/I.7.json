@@ -56,7 +56,7 @@
    "o": [
     "La persona física o jurídica, autoridad pública u otro organismo que trate datos personales por cuenta del responsable.",
     "La persona física o jurídica que determina los fines y los medios del tratamiento de datos personales.",
-    "La persona designada para supervisar el cumplimiento de la normativa de protección de datos en una organización.",
+    "La persona designada para supervisar el cumplimiento de la normativa de protección de datos en una organización concreta.",
     "La autoridad pública independiente que controla la aplicación del Reglamento en cada Estado miembro."
    ],
    "e": "Art. 4.8 RGPD. La segunda opción es el responsable (art. 4.7), la tercera el delegado de protección de datos y la cuarta la autoridad de control."
@@ -106,7 +106,7 @@
    "o": [
     "No es aplicable al tratamiento realizado por las autoridades públicas en el ejercicio de sus funciones.",
     "Es la base de licitud preferente para los tratamientos realizados por las Administraciones públicas.",
-    "Permite tratar categorías especiales de datos sin necesidad de consentimiento explícito del interesado.",
+    "Permite tratar categorías especiales de datos sin necesidad de obtener el consentimiento explícito del interesado.",
     "Exige en todo caso la autorización previa de la autoridad de control antes del inicio del tratamiento."
    ],
    "e": "Art. 6.1, párrafo segundo, RGPD."
@@ -116,7 +116,7 @@
    "o": [
     "Libre, específica, informada e inequívoca, mediante una declaración o una clara acción afirmativa.",
     "Libre y expresa, manifestada siempre por escrito y con firma manuscrita del interesado.",
-    "Libre, general e informada, que puede deducirse del silencio o de la inacción del interesado.",
+    "Libre, general e informada, que puede deducirse válidamente del silencio o de la inacción del interesado.",
     "Expresa y por escrito, que se presume otorgada mientras el interesado no la revoque."
    ],
    "e": "Art. 4.11 RGPD. El silencio, las casillas premarcadas o la inacción no constituyen consentimiento."
@@ -147,7 +147,7 @@
     "En el plazo de un mes, prorrogable otros dos meses en caso necesario.",
     "En el plazo de diez días hábiles, sin posibilidad de prórroga.",
     "En el plazo de un mes, prorrogable otro mes más en caso necesario.",
-    "En el plazo de tres meses, prorrogable otros tres en caso necesario."
+    "En el plazo de tres meses, prorrogable otros tres meses en caso necesario."
    ],
    "e": "Art. 12.3 RGPD."
   },
@@ -174,8 +174,8 @@
   {
    "q": "Según el artículo 22 del Reglamento General de Protección de Datos, todo interesado tendrá derecho a no ser objeto de:",
    "o": [
-    "Una decisión basada únicamente en el tratamiento automatizado, incluida la elaboración de perfiles, que le afecte significativamente.",
-    "Un tratamiento de sus datos personales por parte de responsables o encargados establecidos fuera de la Unión Europea.",
+    "Una decisión basada solo en el tratamiento automatizado, incluida la elaboración de perfiles, que le afecte significativamente.",
+    "Un tratamiento de sus datos personales por parte de responsables o encargados establecidos fuera de la Unión Europea, sin su consentimiento.",
     "Cualquier tratamiento de sus datos con fines estadísticos o de investigación científica sin su consentimiento previo.",
     "Una comunicación comercial por correo electrónico, aunque exista una relación contractual previa con el remitente."
    ],
@@ -186,7 +186,7 @@
    "o": [
     "Sin dilación indebida y, de ser posible, a más tardar 72 horas después de que haya tenido constancia de ella.",
     "En el plazo máximo de 24 horas desde que se produjo la violación de la seguridad.",
-    "En el plazo de un mes desde que tuvo constancia de la violación, junto con el informe de la auditoría.",
+    "En el plazo de un mes desde que tuvo constancia de la violación, junto con el informe de la auditoría de seguridad.",
     "Solo si la violación afecta a más de cien interesados y a categorías especiales de datos."
    ],
    "e": "Art. 33.1 RGPD. No es necesaria si es improbable que la violación constituya un riesgo para los derechos y libertades."
@@ -207,7 +207,7 @@
     "Cuando sea probable que el tratamiento entrañe un alto riesgo para los derechos y libertades de las personas físicas.",
     "En todos los tratamientos realizados por las Administraciones públicas, cualquiera que sea su nivel de riesgo.",
     "Solo cuando se traten datos personales de más de diez mil interesados en un mismo año natural.",
-    "Solo cuando el tratamiento se realice fuera de la Unión Europea o lo lleve a cabo un encargado del tratamiento."
+    "Solo cuando el tratamiento se realice fuera de la Unión Europea o lo lleve a cabo un encargado del tratamiento externo."
    ],
    "e": "Art. 35.1 RGPD. Si el riesgo no se mitiga, debe consultarse a la autoridad de control (art. 36)."
   },
@@ -215,7 +215,7 @@
    "q": "Según el artículo 37 del Reglamento General de Protección de Datos, el delegado de protección de datos es obligatorio, entre otros supuestos, cuando:",
    "o": [
     "El tratamiento lo lleve a cabo una autoridad u organismo público, excepto los tribunales en su función judicial.",
-    "La organización tenga más de doscientos cincuenta trabajadores en plantilla, cualquiera que sea su actividad.",
+    "La organización tenga más de doscientos cincuenta trabajadores en plantilla, cualquiera que sea su actividad principal.",
     "El responsable trate datos personales de cualquier tipo de sus clientes, proveedores o trabajadores.",
     "El responsable tenga su sede fuera de la Unión Europea y trate datos personales de residentes en España."
    ],
@@ -254,10 +254,10 @@
   {
    "q": "Según la Ley Orgánica 3/2018, el bloqueo de los datos consiste en:",
    "o": [
-    "La identificación y reserva de los datos para impedir su tratamiento, salvo su puesta a disposición de jueces, fiscales o Administraciones.",
+    "Su identificación y reserva para impedir su tratamiento, salvo para ponerlos a disposición de jueces, fiscales o Administraciones.",
     "La supresión definitiva e irreversible de los datos tras la finalización de la relación contractual con el interesado.",
     "El cifrado de los datos para que solo pueda acceder a ellos el delegado de protección de datos de la organización.",
-    "La anonimización de los datos para que puedan seguir utilizándose con fines estadísticos o de investigación científica."
+    "La anonimización de los datos para que puedan seguir utilizándose con fines estadísticos o de investigación científica e histórica."
    ],
    "e": "Art. 32 LOPDGDD: el responsable está obligado a bloquear los datos cuando proceda a su rectificación o supresión."
   },
@@ -275,7 +275,7 @@
    "q": "Según el artículo 22 de la Ley Orgánica 3/2018, las imágenes captadas por sistemas de videovigilancia con fines de seguridad serán suprimidas en el plazo máximo de:",
    "o": [
     "Un mes desde su captación, salvo que deban conservarse para acreditar actos contra personas, bienes o instalaciones.",
-    "Quince días desde su captación, sin excepciones, salvo que exista una orden judicial que obligue a conservarlas.",
+    "Quince días desde su captación, sin excepciones, salvo que exista una orden judicial que obligue expresamente a conservarlas.",
     "Tres meses desde su captación, salvo que exista una reclamación pendiente ante la autoridad de control.",
     "Una semana desde su captación, salvo autorización expresa de la autoridad de control para un plazo mayor."
    ],
@@ -315,7 +315,7 @@
    "q": "Según la Ley Orgánica 3/2018, los trabajadores y los empleados públicos tendrán derecho a la desconexión digital a fin de garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido:",
    "o": [
     "El respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar.",
-    "Que no reciban ninguna comunicación de su empresa, ni siquiera en situaciones de emergencia.",
+    "Que no reciban ninguna comunicación de su empresa fuera de su horario, ni siquiera en situaciones de emergencia.",
     "Que la empresa les abone las horas de conexión fuera de la jornada como horas extraordinarias.",
     "Que puedan desactivar los sistemas de control horario y de geolocalización de la empresa."
    ],
@@ -375,7 +375,7 @@
    "q": "Según el Reglamento General de Protección de Datos, las transferencias internacionales de datos a un tercer país podrán realizarse sin autorización específica cuando:",
    "o": [
     "La Comisión Europea haya decidido que el país garantiza un nivel de protección adecuado.",
-    "El responsable cuente con un delegado de protección de datos en el país de destino.",
+    "El responsable cuente con un delegado de protección de datos establecido en el país tercero de destino.",
     "Los datos estén cifrados durante su transmisión al país de destino.",
     "El país de destino sea miembro de la Organización Mundial del Comercio."
    ],

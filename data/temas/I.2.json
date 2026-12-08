@@ -55,7 +55,7 @@
    "q": "Según el artículo 68.6 de la Constitución, el Congreso electo deberá ser convocado:",
    "o": [
     "Dentro de los veinticinco días siguientes a la celebración de las elecciones.",
-    "Dentro de los quince días siguientes a la celebración de las elecciones.",
+    "Dentro de los quince días siguientes a la proclamación oficial de los resultados electorales.",
     "Dentro de los treinta días siguientes a la proclamación de los electos.",
     "Dentro del mes siguiente a la terminación del mandato anterior."
    ],
@@ -75,7 +75,7 @@
    "q": "Según el artículo 69.5 de la Constitución, las Comunidades Autónomas designarán:",
    "o": [
     "Un Senador y otro más por cada millón de habitantes de su respectivo territorio.",
-    "Dos Senadores y otro más por cada millón de habitantes de su territorio.",
+    "Dos Senadores y otro más por cada millón de habitantes de su respectivo territorio.",
     "Un Senador por cada quinientos mil habitantes de su territorio.",
     "Un Senador por cada provincia que integre la Comunidad Autónoma."
    ],
@@ -117,7 +117,7 @@
     "Gozarán de inmunidad y solo podrán ser detenidos en caso de flagrante delito.",
     "Gozarán de inviolabilidad y nunca podrán ser detenidos.",
     "Solo podrán ser detenidos con autorización del Tribunal Supremo.",
-    "Gozarán de inmunidad salvo en los delitos contra la seguridad del Estado."
+    "Gozarán de inmunidad salvo en los delitos contra la seguridad del Estado y de terrorismo."
    ],
    "e": "Art. 71.2 CE: no pueden ser inculpados ni procesados sin la previa autorización de la Cámara respectiva (suplicatorio)."
   },
@@ -155,7 +155,7 @@
    "q": "Según el artículo 73.1 de la Constitución, las Cámaras se reunirán anualmente en dos períodos ordinarios de sesiones:",
    "o": [
     "El primero, de septiembre a diciembre, y el segundo, de febrero a junio.",
-    "El primero, de enero a junio, y el segundo, de septiembre a diciembre.",
+    "El primero, de enero a junio, y el segundo, de septiembre a diciembre, ambos inclusive.",
     "El primero, de octubre a diciembre, y el segundo, de febrero a julio.",
     "El primero, de septiembre a enero, y el segundo, de marzo a junio."
    ],

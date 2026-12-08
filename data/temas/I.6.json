@@ -5,9 +5,9 @@
    "q": "¿Qué norma regula en España los servicios de la sociedad de la información y el comercio electrónico?",
    "o": [
     "La Ley 34/2002, de 11 de julio.",
-    "La Ley 6/2020, de 11 de noviembre, de servicios electrónicos de confianza.",
-    "La Ley 59/2003, de 19 de diciembre, de firma electrónica.",
-    "La Ley 11/2022, de 28 de junio, General de Telecomunicaciones."
+    "La Ley 6/2020, de 11 de noviembre.",
+    "La Ley 59/2003, de 19 de diciembre.",
+    "La Ley 9/2014, de 9 de mayo."
    ],
    "e": "LSSI: Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico."
   },
@@ -27,7 +27,7 @@
     "No estará sujeta a autorización previa.",
     "Requiere autorización previa del Ministerio competente en materia de telecomunicaciones y la inscripción en un registro.",
     "Requiere la inscripción previa en el Registro Mercantil y la comunicación a la Agencia Española de Protección de Datos.",
-    "Está sujeta a licencia administrativa cuando el prestador esté establecido fuera de la Unión Europea."
+    "Requiere una licencia del Ministerio."
    ],
    "e": "Art. 6 LSSI: principio de libre prestación, sin perjuicio de los regímenes de autorización no dirigidos específicamente a estos servicios."
   },
@@ -166,7 +166,7 @@
    "o": [
     "La firma electrónica cualificada.",
     "Cualquier firma electrónica avanzada, sin necesidad de certificado.",
-    "La firma electrónica simple, si así lo acepta el destinatario.",
+    "La firma electrónica simple.",
     "La firma avanzada basada en certificado reconocido por cualquier Estado."
    ],
    "e": "Art. 25.2 eIDAS. Además, no se denegarán efectos jurídicos a una firma por el mero hecho de ser electrónica (art. 25.1)."
@@ -454,8 +454,8 @@
   {
    "q": "La lista de confianza de prestadores de servicios de confianza cualificados de España (TSL) la publica:",
    "o": [
-    "El ministerio con competencias en transformación digital, como órgano de supervisión.",
-    "La Agencia Española de Protección de Datos, como autoridad de control.",
+    "El ministerio competente en transformación digital, como órgano de supervisión.",
+    "La Agencia Española de Protección de Datos, como autoridad de control independiente.",
     "El Centro Criptológico Nacional, como organismo de certificación.",
     "La Fábrica Nacional de Moneda y Timbre, como prestador público."
    ],

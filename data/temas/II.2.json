@@ -1,0 +1,945 @@
+{
+ "tema": "II.2",
+ "preguntas": [
+  {
+   "q": "El mecanismo por el que una aplicación en modo usuario solicita un servicio al núcleo del sistema operativo es:",
+   "o": [
+    "La llamada al sistema.",
+    "La interrupción de reloj.",
+    "El cambio de contexto.",
+    "La paginación por demanda."
+   ],
+   "e": "Se realiza mediante una instrucción de trap que pasa el procesador a modo privilegiado."
+  },
+  {
+   "q": "La norma que estandariza la interfaz de llamadas al sistema y el entorno de los sistemas tipo UNIX para facilitar la portabilidad es:",
+   "o": [
+    "POSIX.",
+    "Win32.",
+    "ANSI C.",
+    "ELF."
+   ],
+   "e": "Portable Operating System Interface. Win32 es la API de Windows y ELF un formato de ejecutables."
+  },
+  {
+   "q": "En POSIX, la creación de un nuevo proceso que ejecute un programa distinto se realiza mediante la combinación de las llamadas:",
+   "o": [
+    "fork y exec.",
+    "open y read.",
+    "kill y wait.",
+    "clone y mmap."
+   ],
+   "e": "El equivalente en Win32 es CreateProcess."
+  },
+  {
+   "q": "¿Qué tipo de núcleo tiene Linux?",
+   "o": [
+    "Monolítico con módulos cargables.",
+    "Microkernel puro, como MINIX 3.",
+    "Híbrido basado en el núcleo Mach.",
+    "Exokernel de investigación."
+   ],
+   "e": "Windows y macOS (XNU) son híbridos; MINIX y QNX son microkernel."
+  },
+  {
+   "q": "En la arquitectura microkernel:",
+   "o": [
+    "El núcleo ofrece servicios mínimos y el resto se ejecuta como procesos servidores que se comunican por paso de mensajes.",
+    "Todo el sistema operativo se ejecuta en modo núcleo, con módulos que se cargan dinámicamente según se necesitan.",
+    "El sistema operativo se organiza en una jerarquía estricta de niveles, cada uno de los cuales usa solo los del nivel inferior.",
+    "La aplicación y un sistema operativo mínimo se enlazan en una única imagen que se ejecuta sobre el hipervisor."
+   ],
+   "e": "La segunda opción es el núcleo monolítico; la tercera, la arquitectura por capas; la cuarta, el unikernel."
+  },
+  {
+   "q": "La técnica de protección del sistema operativo que coloca en posiciones aleatorias las zonas de memoria de un proceso para dificultar la explotación de vulnerabilidades es:",
+   "o": [
+    "ASLR.",
+    "DEP/NX.",
+    "Secure Boot.",
+    "Sandboxing."
+   ],
+   "e": "DEP/NX impide ejecutar código en páginas de datos."
+  },
+  {
+   "q": "La estructura de datos en la que el sistema operativo guarda la información de control de un proceso (estado, contador de programa, registros, ficheros abiertos) es:",
+   "o": [
+    "El PCB (bloque de control del proceso).",
+    "La TLB (buffer de traducción anticipada).",
+    "La tabla de páginas del proceso.",
+    "El superbloque del sistema de ficheros."
+   ],
+   "e": "Process Control Block."
+  },
+  {
+   "q": "Respecto de los hilos de un mismo proceso, es correcto que:",
+   "o": [
+    "Comparten la memoria y los recursos del proceso, lo que abarata la comunicación y el cambio de contexto.",
+    "Cada uno dispone de su propio espacio de direcciones protegido, como los procesos independientes.",
+    "Solo pueden comunicarse entre sí mediante tuberías con nombre o colas de mensajes del núcleo.",
+    "No pueden ejecutarse en paralelo en procesadores distintos, aunque el sistema sea multiprocesador."
+   ],
+   "e": "El hilo es la unidad de ejecución dentro de un proceso."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los estados básicos de un proceso?",
+   "o": [
+    "Compilado.",
+    "Listo.",
+    "En ejecución.",
+    "Bloqueado."
+   ],
+   "e": "Además, nuevo y terminado, y en algunos modelos los estados suspendidos."
+  },
+  {
+   "q": "En la planificación de procesos, el tiempo de retorno de un proceso es:",
+   "o": [
+    "El tiempo transcurrido desde que llega hasta que termina.",
+    "La suma de los tiempos que pasa en la cola de procesos listos.",
+    "El tiempo transcurrido hasta su primera respuesta al usuario.",
+    "El tiempo que tarda el planificador en cambiar de contexto."
+   ],
+   "e": "Espera = retorno − ráfaga. La tercera opción es el tiempo de respuesta."
+  },
+  {
+   "q": "El algoritmo de planificación que asigna la CPU al trabajo con la ráfaga más corta y es óptimo en cuanto a tiempo medio de espera es:",
+   "o": [
+    "SJF.",
+    "FCFS.",
+    "Round Robin.",
+    "Por prioridades sin envejecimiento."
+   ],
+   "e": "Su versión apropiativa es SRTF (Shortest Remaining Time First)."
+  },
+  {
+   "q": "El fenómeno por el que, en la planificación FCFS, los procesos cortos que llegan tras uno largo sufren grandes esperas se denomina:",
+   "o": [
+    "Efecto convoy.",
+    "Inanición.",
+    "Hiperpaginación.",
+    "Anomalía de Belady."
+   ],
+   "e": "La inanición afecta a procesos de baja prioridad y se evita con envejecimiento."
+  },
+  {
+   "q": "El algoritmo de planificación clásico de los sistemas de tiempo compartido, que asigna la CPU por turnos durante un intervalo fijo (quantum), es:",
+   "o": [
+    "Round Robin.",
+    "SJF apropiativo.",
+    "FCFS (FIFO).",
+    "SRTF."
+   ],
+   "e": "Empeora los tiempos medios, pero ofrece un tiempo de respuesta corto y equitativo."
+  },
+  {
+   "q": "En la planificación por prioridades, la técnica que aumenta progresivamente la prioridad de los procesos que llevan mucho tiempo esperando para evitar su inanición es:",
+   "o": [
+    "El envejecimiento (aging).",
+    "La expropiación.",
+    "El quantum variable.",
+    "La realimentación de colas."
+   ],
+   "e": "La inanición es la espera indefinida de los procesos de baja prioridad."
+  },
+  {
+   "q": "En Linux, el valor nice de un proceso de la clase normal de tiempo compartido puede variar entre:",
+   "o": [
+    "−20 y +19.",
+    "0 y 99.",
+    "−10 y +10.",
+    "1 y 32."
+   ],
+   "e": "Las prioridades 0-99 corresponden a las clases de tiempo real."
+  },
+  {
+   "q": "Desde el núcleo 6.6 de Linux (2023), el planificador de la clase normal es:",
+   "o": [
+    "EEVDF, que sustituyó a CFS.",
+    "CFS, que sustituyó a EEVDF.",
+    "O(1), que sustituyó a CFS.",
+    "BFS, que sustituyó a O(1)."
+   ],
+   "e": "CFS (Completely Fair Scheduler) se usó desde 2007."
+  },
+  {
+   "q": "¿Cuál es el mecanismo de comunicación entre procesos más rápido, al no requerir copias a través del núcleo, aunque exige sincronización?",
+   "o": [
+    "La memoria compartida.",
+    "Las tuberías (pipes).",
+    "Las colas de mensajes.",
+    "Los sockets."
+   ],
+   "e": "Las tuberías son flujos unidireccionales; los sockets permiten comunicación por red."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una de las cuatro condiciones de Coffman necesarias para que se produzca un interbloqueo?",
+   "o": [
+    "Planificación apropiativa de la CPU.",
+    "Exclusión mutua sobre los recursos.",
+    "Retención y espera de recursos.",
+    "Espera circular entre procesos."
+   ],
+   "e": "Las cuatro son exclusión mutua, retención y espera, no expropiación y espera circular."
+  },
+  {
+   "q": "El algoritmo del banquero se utiliza para:",
+   "o": [
+    "Evitar los interbloqueos.",
+    "Detectar los interbloqueos ya producidos.",
+    "Planificar los procesos por prioridades.",
+    "Reemplazar páginas en la memoria virtual."
+   ],
+   "e": "Comprueba que la asignación de recursos deja el sistema en un estado seguro."
+  },
+  {
+   "q": "La primitiva de sincronización propuesta por Dijkstra, basada en un contador y las operaciones de espera y señal, es:",
+   "o": [
+    "El semáforo.",
+    "El monitor.",
+    "La tubería.",
+    "La señal SIGTERM."
+   ],
+   "e": "Los monitores son construcciones de más alto nivel."
+  },
+  {
+   "q": "El componente hardware que traduce las direcciones virtuales a direcciones físicas es:",
+   "o": [
+    "La MMU.",
+    "La ALU.",
+    "El DMA.",
+    "El PCB."
+   ],
+   "e": "Memory Management Unit, que incorpora la TLB."
+  },
+  {
+   "q": "La TLB es:",
+   "o": [
+    "Una caché de las traducciones de direcciones virtuales a físicas usadas recientemente.",
+    "La tabla que asocia cada nombre de fichero con su i-nodo en el sistema de ficheros.",
+    "La zona del disco en la que se guardan las páginas expulsadas de la memoria principal.",
+    "La cola de procesos listos para ejecutarse en cada procesador del sistema."
+   ],
+   "e": "Translation Lookaside Buffer."
+  },
+  {
+   "q": "Respecto de la fragmentación, la paginación:",
+   "o": [
+    "Elimina la fragmentación externa a costa de cierta fragmentación interna.",
+    "Elimina la fragmentación interna a costa de cierta fragmentación externa.",
+    "Elimina tanto la fragmentación interna como la externa.",
+    "Provoca fragmentación externa, que se corrige con compactación."
+   ],
+   "e": "La fragmentación interna es el espacio desaprovechado en la última página de cada proceso."
+  },
+  {
+   "q": "La anomalía de Belady, según la cual aumentar el número de marcos de memoria puede aumentar los fallos de página, afecta al algoritmo de reemplazo:",
+   "o": [
+    "FIFO.",
+    "LRU.",
+    "Óptimo.",
+    "Del reloj con bits de referencia."
+   ],
+   "e": "LRU y el óptimo son algoritmos de pila y no la sufren."
+  },
+  {
+   "q": "La situación en la que el sistema pasa más tiempo paginando que ejecutando procesos se denomina:",
+   "o": [
+    "Hiperpaginación (thrashing).",
+    "Interbloqueo (deadlock).",
+    "Inanición (starvation).",
+    "Fragmentación externa grave."
+   ],
+   "e": "Se combate aumentando la memoria o reduciendo la carga. El conjunto de trabajo es el conjunto de páginas que un proceso necesita residentes."
+  },
+  {
+   "q": "La técnica por la que, tras un fork, padre e hijo comparten las páginas en modo de solo lectura y solo se duplica la página que uno de ellos modifica es:",
+   "o": [
+    "Copy-on-write.",
+    "Swapping.",
+    "Paginación por demanda.",
+    "Segmentación."
+   ],
+   "e": "Abarata la creación de procesos."
+  },
+  {
+   "q": "En los sistemas de ficheros UNIX, la estructura que contiene los metadatos de un fichero y los punteros a sus bloques de datos es:",
+   "o": [
+    "El i-nodo.",
+    "El superbloque.",
+    "La entrada de directorio.",
+    "La tabla de asignación (FAT)."
+   ],
+   "e": "El superbloque guarda los metadatos del sistema de ficheros completo."
+  },
+  {
+   "q": "En la salida del comando ls -l de un sistema UNIX, la primera letra «l» indica que el fichero es:",
+   "o": [
+    "Un enlace simbólico.",
+    "Un dispositivo de bloques.",
+    "Una tubería con nombre.",
+    "Un fichero de log."
+   ],
+   "e": "- normal, d directorio, l enlace simbólico, b bloques, c caracteres, p tubería, s socket."
+  },
+  {
+   "q": "Respecto de los enlaces en sistemas UNIX, es correcto que el enlace duro:",
+   "o": [
+    "Es otro nombre para el mismo i-nodo y solo puede crearse dentro del mismo sistema de ficheros.",
+    "Es un fichero que contiene una ruta, puede cruzar sistemas de ficheros y quedar roto.",
+    "Solo puede crearse sobre directorios y requiere privilegios de administrador.",
+    "Duplica el contenido del fichero original en un nuevo i-nodo independiente."
+   ],
+   "e": "La segunda opción describe el enlace simbólico."
+  },
+  {
+   "q": "¿Cuál de los siguientes sistemas de ficheros se basa en copy-on-write, con instantáneas y sumas de verificación?",
+   "o": [
+    "Btrfs.",
+    "ext4.",
+    "FAT32.",
+    "NTFS."
+   ],
+   "e": "También ZFS y APFS. ext4, XFS y NTFS usan journaling."
+  },
+  {
+   "q": "El sistema de ficheros por defecto en Red Hat Enterprise Linux, orientado al alto rendimiento con ficheros grandes, es:",
+   "o": [
+    "XFS.",
+    "ext4.",
+    "Btrfs.",
+    "ReiserFS."
+   ],
+   "e": "ext4 es el habitual por defecto en Debian/Ubuntu."
+  },
+  {
+   "q": "La técnica de entrada/salida en la que el controlador transfiere bloques de datos directamente a la memoria sin ocupar la CPU, que solo recibe una interrupción al finalizar, es:",
+   "o": [
+    "DMA.",
+    "E/S programada (polling).",
+    "E/S por interrupciones.",
+    "Spooling."
+   ],
+   "e": "El spooling usa colas para dispositivos no compartibles, como la impresora."
+  },
+  {
+   "q": "En las distribuciones de la familia Red Hat, el gestor de paquetes actual es:",
+   "o": [
+    "DNF.",
+    "APT.",
+    "zypper.",
+    "pacman."
+   ],
+   "e": "APT es de Debian/Ubuntu y zypper de SUSE."
+  },
+  {
+   "q": "Las versiones LTS de Ubuntu se publican cada dos años y tienen un soporte estándar de:",
+   "o": [
+    "Cinco años, ampliable a diez con Ubuntu Pro.",
+    "Tres años, ampliable a cinco con Ubuntu Pro.",
+    "Diez años, sin posibilidad de ampliación.",
+    "Dos años, ampliable a cuatro con Ubuntu Pro."
+   ],
+   "e": "RHEL y SLES ofrecen 10 años por versión mayor."
+  },
+  {
+   "q": "En el arranque de un sistema Linux actual, el primer proceso de usuario (PID 1) es:",
+   "o": [
+    "systemd.",
+    "GRUB.",
+    "initramfs.",
+    "udev."
+   ],
+   "e": "GRUB es el gestor de arranque e initramfs la raíz mínima en memoria."
+  },
+  {
+   "q": "En el arranque de Linux, el initramfs es:",
+   "o": [
+    "Un sistema de ficheros raíz mínimo en memoria con los controladores necesarios para montar el disco.",
+    "El gestor de arranque que se instala en la partición de sistema EFI del disco de arranque.",
+    "El primer proceso de usuario, que activa el resto de servicios según el target por defecto.",
+    "El fichero de configuración que define el nivel de ejecución por defecto del sistema."
+   ],
+   "e": "Lo carga GRUB junto con el núcleo."
+  },
+  {
+   "q": "Según la jerarquía estándar de ficheros (FHS), el directorio que contiene los ficheros de configuración del sistema es:",
+   "o": [
+    "/etc.",
+    "/var.",
+    "/usr.",
+    "/opt."
+   ],
+   "e": "/var datos variables y logs, /usr software, /opt aplicaciones de terceros."
+  },
+  {
+   "q": "En Linux, el pseudo-sistema de ficheros que expone el estado del núcleo y de cada proceso como ficheros virtuales, como cpuinfo o meminfo, es:",
+   "o": [
+    "/proc.",
+    "/dev.",
+    "/boot.",
+    "/srv."
+   ],
+   "e": "/sys expone dispositivos, buses, módulos y firmware."
+  },
+  {
+   "q": "En bash, el operador que redirige la salida de errores de un comando es:",
+   "o": [
+    "2>",
+    ">>",
+    "&&",
+    "|"
+   ],
+   "e": "> sobrescribe, >> añade, && encadena si el anterior tuvo éxito y | crea una tubería."
+  },
+  {
+   "q": "En bash, el código de salida del último comando ejecutado se consulta con la variable:",
+   "o": [
+    "$?",
+    "$$",
+    "$!",
+    "$#"
+   ],
+   "e": "$$ es el PID de la shell, $! el del último proceso en segundo plano y $# el número de argumentos."
+  },
+  {
+   "q": "La señal que se envía por defecto con el comando kill y que solicita una terminación ordenada del proceso es:",
+   "o": [
+    "SIGTERM (15).",
+    "SIGKILL (9).",
+    "SIGHUP (1).",
+    "SIGSTOP (19)."
+   ],
+   "e": "SIGKILL termina el proceso de forma inmediata y no puede ignorarse."
+  },
+  {
+   "q": "En la expresión de cron «0 3 * * *», la tarea se ejecuta:",
+   "o": [
+    "Todos los días a las 3:00.",
+    "Cada tres horas, en punto.",
+    "El día 3 de cada mes a medianoche.",
+    "Los miércoles a las 0:03."
+   ],
+   "e": "Campos: minuto, hora, día del mes, mes y día de la semana."
+  },
+  {
+   "q": "La herramienta de gestión de configuración que funciona sin agente, operando por SSH y con playbooks YAML idempotentes, es:",
+   "o": [
+    "Ansible.",
+    "Puppet.",
+    "Chef.",
+    "SaltStack."
+   ],
+   "e": "Puppet y Chef usan agentes en los nodos gestionados."
+  },
+  {
+   "q": "En systemd, el target equivalente al antiguo nivel de ejecución 3 (multiusuario sin entorno gráfico) es:",
+   "o": [
+    "multi-user.target.",
+    "graphical.target.",
+    "rescue.target.",
+    "default.target."
+   ],
+   "e": "graphical.target equivale al runlevel 5 y rescue.target al modo monousuario."
+  },
+  {
+   "q": "El comando que habilita un servicio para el arranque y lo inicia en ese mismo momento es:",
+   "o": [
+    "systemctl enable --now nginx",
+    "systemctl start --boot nginx",
+    "service nginx enable",
+    "journalctl -u nginx --start"
+   ],
+   "e": "journalctl consulta los logs del journal."
+  },
+  {
+   "q": "En LVM, los discos o particiones se declaran como volúmenes físicos (PV), que se agrupan en:",
+   "o": [
+    "Grupos de volúmenes (VG), de los que se crean volúmenes lógicos (LV).",
+    "Volúmenes lógicos (LV), de los que se crean grupos de volúmenes (VG).",
+    "Conjuntos RAID, de los que se crean particiones primarias y extendidas.",
+    "Pools de almacenamiento, de los que se crean subvolúmenes Btrfs."
+   ],
+   "e": "Los LV pueden redimensionarse en caliente y admiten instantáneas."
+  },
+  {
+   "q": "Respecto del redimensionado de sistemas de ficheros en Linux, ¿cuál de las siguientes afirmaciones es correcta?",
+   "o": [
+    "XFS solo puede crecer, mientras que ext4 puede crecer y encoger.",
+    "ext4 solo puede crecer, mientras que XFS puede crecer y encoger.",
+    "Ni ext4 ni XFS pueden redimensionarse una vez creados.",
+    "Ambos pueden encogerse en caliente sin desmontarlos."
+   ],
+   "e": "ext4 solo puede encogerse desmontado."
+  },
+  {
+   "q": "La tabla de particiones GPT, frente a la MBR:",
+   "o": [
+    "Admite discos de más de 2 TB y hasta 128 particiones, con copia de respaldo de la tabla.",
+    "Limita los discos a 2 TB y a cuatro particiones primarias, con una partición extendida.",
+    "Solo puede utilizarse en equipos con BIOS clásica y no admite el arranque con UEFI.",
+    "Almacena la tabla en un único sector al inicio del disco, sin copia de respaldo."
+   ],
+   "e": "La segunda opción describe la MBR."
+  },
+  {
+   "q": "En Linux, las contraseñas cifradas de los usuarios se almacenan en el fichero:",
+   "o": [
+    "/etc/shadow.",
+    "/etc/passwd.",
+    "/etc/group.",
+    "/etc/sudoers."
+   ],
+   "e": "/etc/passwd contiene las cuentas, /etc/group los grupos y /etc/sudoers la configuración de sudo."
+  },
+  {
+   "q": "El permiso en octal 755 equivale a:",
+   "o": [
+    "rwxr-xr-x.",
+    "rw-r--r--.",
+    "rwxrwxr-x.",
+    "rwx------."
+   ],
+   "e": "644 = rw-r--r--; 775 = rwxrwxr-x; 700 = rwx------."
+  },
+  {
+   "q": "El bit especial que, aplicado a un directorio como /tmp, impide que un usuario borre ficheros de otros usuarios es:",
+   "o": [
+    "El sticky bit.",
+    "El bit setuid.",
+    "El bit setgid.",
+    "El bit de ejecución."
+   ],
+   "e": "setuid/setgid hacen que el programa se ejecute con los privilegios de su propietario o grupo."
+  },
+  {
+   "q": "El fichero de configuración de sudo debe editarse con el comando:",
+   "o": [
+    "visudo.",
+    "vipw.",
+    "chage.",
+    "passwd -e."
+   ],
+   "e": "visudo valida la sintaxis antes de guardar."
+  },
+  {
+   "q": "En SELinux, el modo que solo registra las infracciones de la política sin bloquearlas es:",
+   "o": [
+    "Permissive.",
+    "Enforcing.",
+    "Disabled.",
+    "Targeted."
+   ],
+   "e": "Targeted es el nombre de la política por defecto en RHEL, no un modo."
+  },
+  {
+   "q": "El sistema de control de acceso obligatorio basado en perfiles por programa, habitual en Ubuntu y SUSE, es:",
+   "o": [
+    "AppArmor.",
+    "SELinux.",
+    "PAM.",
+    "firewalld."
+   ],
+   "e": "SELinux se basa en etiquetas de contexto y es el habitual en RHEL."
+  },
+  {
+   "q": "La interfaz actual del marco netfilter del núcleo Linux, sucesora de iptables, es:",
+   "o": [
+    "nftables.",
+    "ipchains.",
+    "pf.",
+    "ufw."
+   ],
+   "e": "ufw y firewalld son herramientas de administración que se apoyan en ella."
+  },
+  {
+   "q": "En Linux, el comando que muestra los puertos en escucha y sustituye a netstat es:",
+   "o": [
+    "ss.",
+    "ip.",
+    "dig.",
+    "nmap."
+   ],
+   "e": "La suite ip sustituye a ifconfig y route; dig consulta el DNS."
+  },
+  {
+   "q": "La herramienta de Linux que traza las llamadas al sistema que realiza un proceso es:",
+   "o": [
+    "strace.",
+    "sar.",
+    "iostat.",
+    "lsof."
+   ],
+   "e": "sar guarda históricos de recursos, iostat mide la E/S y lsof lista ficheros abiertos."
+  },
+  {
+   "q": "El componente de Linux que implementa el protocolo SMB/CIFS para compartir ficheros e impresoras con clientes Windows es:",
+   "o": [
+    "Samba.",
+    "NFS.",
+    "CUPS.",
+    "BIND."
+   ],
+   "e": "NFS es el sistema de ficheros en red nativo de UNIX; CUPS gestiona la impresión y BIND es un servidor DNS."
+  },
+  {
+   "q": "En NFS, un montaje de tipo «hard»:",
+   "o": [
+    "Reintenta indefinidamente si el servidor cae, garantizando la coherencia a costa de bloqueos.",
+    "Devuelve un error a la aplicación tras varios reintentos si el servidor no responde.",
+    "Monta el sistema remoto en modo de solo lectura para evitar corrupciones.",
+    "Exige autenticación Kerberos para cada operación de lectura o escritura."
+   ],
+   "e": "La segunda opción describe el montaje «soft»."
+  },
+  {
+   "q": "El componente que permite a un servidor Linux unirse a un dominio de Directorio Activo y actuar como cliente de identidad, con autenticación Kerberos y caché offline, es:",
+   "o": [
+    "SSSD, junto con realmd.",
+    "OpenLDAP, junto con NIS.",
+    "CUPS, junto con IPP.",
+    "chrony, junto con NTP."
+   ],
+   "e": "La vía clásica alternativa es winbind (Samba)."
+  },
+  {
+   "q": "En Windows Server, el modo de instalación sin interfaz gráfica, con menor superficie de ataque y recomendado para infraestructuras, es:",
+   "o": [
+    "Server Core.",
+    "Nano Server con escritorio.",
+    "Experiencia de escritorio.",
+    "WinPE."
+   ],
+   "e": "WinPE es el entorno de preinstalación."
+  },
+  {
+   "q": "La herramienta de Windows que generaliza una imagen de referencia, eliminando entre otros el SID, antes de desplegarla en otros equipos es:",
+   "o": [
+    "sysprep.",
+    "DISM.",
+    "wbadmin.",
+    "robocopy."
+   ],
+   "e": "Se combina con un fichero de respuestas unattend.xml."
+  },
+  {
+   "q": "En el Directorio Activo, la frontera de seguridad real, con un esquema y un catálogo global comunes, es:",
+   "o": [
+    "El bosque.",
+    "El dominio.",
+    "La unidad organizativa.",
+    "El sitio."
+   ],
+   "e": "Los dominios con espacio de nombres contiguo forman un árbol y los árboles se agrupan en un bosque."
+  },
+  {
+   "q": "En el Directorio Activo, los contenedores jerárquicos dentro del dominio que sirven para ordenar usuarios y equipos, delegar la administración y vincular directivas de grupo son:",
+   "o": [
+    "Las unidades organizativas.",
+    "Los sitios.",
+    "Los grupos de seguridad.",
+    "Las particiones de aplicación."
+   ],
+   "e": "Los sitios modelan la topología física de la red."
+  },
+  {
+   "q": "La base de datos del Directorio Activo se almacena en cada controlador de dominio en el fichero:",
+   "o": [
+    "NTDS.dit.",
+    "SAM.",
+    "SYSVOL.",
+    "NETLOGON."
+   ],
+   "e": "SYSVOL replica los scripts y las plantillas de las GPO."
+  },
+  {
+   "q": "En el Directorio Activo, los grupos que pueden contener cuentas y grupos globales de cualquier dominio y se replican al catálogo global son los grupos de ámbito:",
+   "o": [
+    "Universal.",
+    "Global.",
+    "Local de dominio.",
+    "Local del equipo."
+   ],
+   "e": "Patrón recomendado AGDLP: cuentas en grupos globales, globales en locales de dominio y permisos a los locales de dominio."
+  },
+  {
+   "q": "En el Directorio Activo, los controladores de dominio de solo lectura que se utilizan en sedes con seguridad física limitada se denominan:",
+   "o": [
+    "RODC.",
+    "PDC.",
+    "BDC.",
+    "GC."
+   ],
+   "e": "La replicación de AD es multimaestro; PDC y BDC son conceptos de los antiguos dominios NT."
+  },
+  {
+   "q": "En el Directorio Activo, el componente que calcula y mantiene automáticamente la topología de replicación en cada controlador es:",
+   "o": [
+    "El KCC (Knowledge Consistency Checker).",
+    "El maestro de operaciones de infraestructura.",
+    "El servidor cabeza de puente (bridgehead).",
+    "El catálogo global del bosque."
+   ],
+   "e": "La replicación entre sitios se canaliza por servidores cabeza de puente (bridgehead)."
+  },
+  {
+   "q": "¿Cuántos roles FSMO existen en un bosque de Directorio Activo con un único dominio?",
+   "o": [
+    "Cinco.",
+    "Tres.",
+    "Dos.",
+    "Siete."
+   ],
+   "e": "Maestro de esquema y de nombres de dominio (bosque); maestro RID, emulador PDC y maestro de infraestructura (dominio)."
+  },
+  {
+   "q": "¿Cuál de los siguientes roles FSMO tiene ámbito de bosque?",
+   "o": [
+    "El maestro de nombres de dominio.",
+    "El maestro RID.",
+    "El emulador PDC.",
+    "El maestro de infraestructura."
+   ],
+   "e": "Junto con el maestro de esquema."
+  },
+  {
+   "q": "El rol FSMO que actúa como referencia horaria del dominio y procesa los cambios de contraseña urgentes es:",
+   "o": [
+    "El emulador PDC.",
+    "El maestro RID.",
+    "El maestro de esquema.",
+    "El maestro de infraestructura."
+   ],
+   "e": "El maestro RID reparte bloques de identificadores para los nuevos objetos."
+  },
+  {
+   "q": "Si el controlador que tenía un rol FSMO se ha perdido definitivamente, el rol:",
+   "o": [
+    "Se captura (seize) con ntdsutil, y el controlador antiguo no debe volver a la red.",
+    "Se transfiere automáticamente al controlador con más antigüedad del dominio.",
+    "Se recupera restaurando la copia de seguridad del controlador perdido.",
+    "Queda vacante hasta que se reinstale un controlador con el mismo nombre."
+   ],
+   "e": "En condiciones normales los roles se transfieren en caliente entre controladores."
+  },
+  {
+   "q": "En el protocolo Kerberos utilizado por el Directorio Activo, el cliente obtiene primero del KDC:",
+   "o": [
+    "Un TGT (ticket de concesión de tickets).",
+    "Un ticket de servicio para cada recurso.",
+    "Un hash NTLM de su contraseña.",
+    "Un certificado de usuario X.509."
+   ],
+   "e": "Con el TGT solicita después los tickets de servicio (TGS) sin reenviar la contraseña."
+  },
+  {
+   "q": "El desfase horario máximo que tolera por defecto Kerberos en un dominio de Directorio Activo es de:",
+   "o": [
+    "Cinco minutos.",
+    "Treinta segundos.",
+    "Una hora.",
+    "Quince minutos."
+   ],
+   "e": "Por eso es crítica la sincronización horaria, encabezada por el emulador PDC."
+  },
+  {
+   "q": "El puerto por defecto para consultar el catálogo global del Directorio Activo mediante LDAP sin cifrar es el:",
+   "o": [
+    "3268.",
+    "389.",
+    "636.",
+    "88."
+   ],
+   "e": "389 es LDAP, 636 LDAP sobre TLS, 3269 el catálogo global sobre TLS y 88 Kerberos."
+  },
+  {
+   "q": "Los clientes de un dominio de Directorio Activo localizan los controladores de dominio mediante registros DNS de tipo:",
+   "o": [
+    "SRV.",
+    "MX.",
+    "PTR.",
+    "CNAME."
+   ],
+   "e": "Por ejemplo, _ldap._tcp.dominio."
+  },
+  {
+   "q": "Las directivas de grupo (GPO) se aplican en el orden:",
+   "o": [
+    "Local, sitio, dominio y unidad organizativa.",
+    "Dominio, sitio, unidad organizativa y local.",
+    "Unidad organizativa, dominio, sitio y local.",
+    "Sitio, local, unidad organizativa y dominio."
+   ],
+   "e": "LSDOU: prevalece la más cercana al objeto, salvo vínculos forzados o bloqueo de herencia."
+  },
+  {
+   "q": "La directiva de grupo predefinida que contiene la política de contraseñas y de bloqueo de cuentas del dominio es:",
+   "o": [
+    "Default Domain Policy.",
+    "Default Domain Controllers Policy.",
+    "Local Security Policy.",
+    "Default Site Policy."
+   ],
+   "e": "La Default Domain Controllers Policy define los derechos de usuario en los controladores."
+  },
+  {
+   "q": "Por defecto, los equipos de un dominio refrescan las directivas de grupo cada:",
+   "o": [
+    "90 minutos, con un desfase aleatorio.",
+    "15 minutos exactos.",
+    "24 horas, al iniciar sesión.",
+    "5 minutos, con un desfase aleatorio."
+   ],
+   "e": "Se puede forzar con gpupdate /force y consultar con gpresult /r."
+  },
+  {
+   "q": "La solución de Microsoft que establece contraseñas únicas y rotadas para la cuenta de administrador local de cada equipo del dominio es:",
+   "o": [
+    "LAPS.",
+    "gMSA.",
+    "AppLocker.",
+    "BitLocker."
+   ],
+   "e": "gMSA son cuentas de servicio administradas con contraseña automática."
+  },
+  {
+   "q": "Para restaurar el Directorio Activo, el controlador de dominio debe arrancarse en el modo:",
+   "o": [
+    "DSRM (Directory Services Restore Mode).",
+    "WinRE (entorno de recuperación).",
+    "Modo seguro con funciones de red de Windows.",
+    "WinPE (entorno de preinstalación)."
+   ],
+   "e": "Con la contraseña propia fijada al promover el controlador."
+  },
+  {
+   "q": "La restauración del Directorio Activo que marca los objetos restaurados para que la replicación no los vuelva a borrar es la restauración:",
+   "o": [
+    "Autoritativa.",
+    "No autoritativa.",
+    "Incremental.",
+    "Diferencial."
+   ],
+   "e": "En la no autoritativa el controlador se pone al día replicando desde los demás."
+  },
+  {
+   "q": "Tras un compromiso del Directorio Activo, para invalidar los tickets Kerberos robados (golden tickets) se recomienda:",
+   "o": [
+    "Restablecer dos veces la contraseña de la cuenta krbtgt.",
+    "Reiniciar todos los controladores de dominio del bosque.",
+    "Elevar el nivel funcional del bosque a la última versión.",
+    "Deshabilitar el catálogo global."
+   ],
+   "e": "Además de rotar las credenciales privilegiadas."
+  },
+  {
+   "q": "En PowerShell, los cmdlets:",
+   "o": [
+    "Siguen la nomenclatura verbo-sustantivo y devuelven objetos.",
+    "Siguen la nomenclatura sustantivo-verbo y devuelven texto plano.",
+    "Solo pueden ejecutarse en el equipo local, sin administración remota.",
+    "Requieren compilación previa antes de su ejecución."
+   ],
+   "e": "Por ejemplo, Get-Service o New-ADUser."
+  },
+  {
+   "q": "El parámetro de PowerShell que simula el efecto de un comando sin llegar a ejecutarlo es:",
+   "o": [
+    "-WhatIf.",
+    "-Confirm.",
+    "-Verbose.",
+    "-Force."
+   ],
+   "e": "-Confirm pide confirmación antes de ejecutar."
+  },
+  {
+   "q": "Respecto de Microsoft Entra ID (antes Azure AD), es correcto que:",
+   "o": [
+    "Usa protocolos web como OAuth 2.0, OpenID Connect y SAML, y no directivas de grupo.",
+    "Es un Directorio Activo en la nube que usa Kerberos, LDAP y directivas de grupo.",
+    "Solo puede utilizarse si existe un Directorio Activo local sincronizado.",
+    "Sustituye a Intune en la gestión de los dispositivos móviles."
+   ],
+   "e": "La gestión de dispositivos se hace con Intune."
+  },
+  {
+   "q": "La herramienta que sincroniza las identidades del Directorio Activo local con Microsoft Entra ID es:",
+   "o": [
+    "Entra Connect.",
+    "Entra Domain Services.",
+    "AD FS.",
+    "ADMT."
+   ],
+   "e": "Mediante sincronización de hash de contraseña o autenticación federada."
+  },
+  {
+   "q": "El núcleo de macOS e iOS es:",
+   "o": [
+    "XNU, de tipo híbrido, que combina el microkernel Mach con componentes de BSD.",
+    "Linux, de tipo monolítico con módulos cargables y capas propias de Apple.",
+    "NT, de tipo híbrido, compartido con Windows desde la versión 10.",
+    "MINIX, de tipo microkernel puro, sobre una base de FreeBSD."
+   ],
+   "e": "Sobre la base de código abierto Darwin."
+  },
+  {
+   "q": "En Android, las actualizaciones del sistema por particiones A/B consisten en:",
+   "o": [
+    "Instalar la actualización en la copia inactiva del sistema y conmutar a ella al reiniciar.",
+    "Descargar la actualización en dos partes que se instalan en reinicios consecutivos.",
+    "Mantener una partición para el sistema y otra para las aplicaciones del usuario.",
+    "Alternar entre dos versiones del sistema según el nivel de batería del dispositivo."
+   ],
+   "e": "Reduce el riesgo de dejar el dispositivo inutilizable."
+  },
+  {
+   "q": "En iOS, las claves criptográficas del dispositivo están protegidas por el coprocesador:",
+   "o": [
+    "Secure Enclave.",
+    "ARM TrustZone.",
+    "Titan M2.",
+    "TPM 2.0 discreto."
+   ],
+   "e": "TrustZone es la tecnología de ARM y Titan M el chip de seguridad de los Google Pixel."
+  },
+  {
+   "q": "El sistema operativo de los mainframes IBM Z es:",
+   "o": [
+    "z/OS.",
+    "AIX.",
+    "OS/400.",
+    "Solaris."
+   ],
+   "e": "AIX es el UNIX de IBM para Power y Solaris el de Oracle/Sun."
+  },
+  {
+   "q": "En el mainframe, el sistema de procesamiento transaccional en línea de IBM es:",
+   "o": [
+    "CICS.",
+    "JCL.",
+    "LPAR.",
+    "TSO."
+   ],
+   "e": "JCL describe los trabajos por lotes y las LPAR son particiones lógicas."
+  },
+  {
+   "q": "En el entorno mainframe, las particiones lógicas que permiten ejecutar varios sistemas operativos aislados en el mismo equipo se denominan:",
+   "o": [
+    "LPAR.",
+    "VLAN.",
+    "LUN.",
+    "CICS."
+   ],
+   "e": "Con virtualización nativa mediante z/VM."
+  },
+  {
+   "q": "La funcionalidad de Windows que permite ejecutar un entorno Linux sin necesidad de una máquina virtual tradicional es:",
+   "o": [
+    "WSL (Windows Subsystem for Linux).",
+    "WinRM (Windows Remote Management).",
+    "WDS (Windows Deployment Services).",
+    "WinPE (Windows Preinstallation Environment)."
+   ],
+   "e": "WinRM es la administración remota y WDS el despliegue por red."
+  }
+ ]
+}

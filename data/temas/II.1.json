@@ -1,0 +1,915 @@
+{
+ "tema": "II.1",
+ "preguntas": [
+  {
+   "q": "Un clúster en el que nodos redundantes asumen el servicio cuando otro nodo falla (failover), eliminando puntos únicos de fallo, es un clúster de:",
+   "o": [
+    "Alta disponibilidad (HA).",
+    "Alto rendimiento (HPC).",
+    "Balanceo de carga.",
+    "Computación en malla (grid)."
+   ],
+   "e": "El de alto rendimiento paraleliza el cálculo y el de balanceo reparte peticiones entre nodos."
+  },
+  {
+   "q": "¿Cuál de las siguientes características corresponde a la computación grid frente al clúster?",
+   "o": [
+    "Conecta recursos heterogéneos y distribuidos de organizaciones distintas, sin control centralizado.",
+    "Agrupa nodos homogéneos situados en la misma ubicación física y coordinados por un gestor central.",
+    "Consolida los recursos en grandes centros de datos del proveedor y los ofrece mediante autoservicio.",
+    "Exige que todos los nodos ejecuten el mismo sistema operativo y estén dedicados en exclusiva al grid de cálculo."
+   ],
+   "e": "La tercera opción describe la nube."
+  },
+  {
+   "q": "La malla de computación del CERN para el análisis de los datos del Gran Colisionador de Hadrones es un ejemplo de:",
+   "o": [
+    "Computación grid.",
+    "Computación serverless.",
+    "Clúster de alta disponibilidad.",
+    "Computación en el borde (edge)."
+   ],
+   "e": "WLCG (Worldwide LHC Computing Grid). BOINC es la plataforma de computación voluntaria."
+  },
+  {
+   "q": "El rendimiento de los sistemas de computación de altas prestaciones se mide en:",
+   "o": [
+    "FLOPS.",
+    "MIPS por vatio.",
+    "IOPS.",
+    "Transacciones por minuto."
+   ],
+   "e": "Operaciones de coma flotante por segundo."
+  },
+  {
+   "q": "En la programación paralela de sistemas HPC, la interfaz estándar de paso de mensajes entre nodos con memoria distribuida es:",
+   "o": [
+    "MPI.",
+    "OpenMP.",
+    "CUDA.",
+    "Slurm."
+   ],
+   "e": "OpenMP se usa para memoria compartida dentro del nodo, CUDA para GPU y Slurm es un gestor de colas de trabajos."
+  },
+  {
+   "q": "En un supercomputador, Slurm es:",
+   "o": [
+    "Un gestor de colas de trabajos.",
+    "Un sistema de ficheros paralelo.",
+    "Una red de interconexión de baja latencia.",
+    "Una biblioteca de paso de mensajes."
+   ],
+   "e": "Lustre y GPFS son sistemas de ficheros paralelos; InfiniBand es una red de interconexión; MPI es la biblioteca de paso de mensajes."
+  },
+  {
+   "q": "La red de interconexión de baja latencia más habitual en los clústeres de computación de altas prestaciones es:",
+   "o": [
+    "InfiniBand.",
+    "Fibre Channel.",
+    "Token Ring.",
+    "FDDI."
+   ],
+   "e": "Fibre Channel se usa sobre todo en las redes de almacenamiento (SAN)."
+  },
+  {
+   "q": "La escala exascale de la computación de altas prestaciones corresponde a:",
+   "o": [
+    "10^18 operaciones de coma flotante por segundo.",
+    "10^15 operaciones de coma flotante por segundo.",
+    "10^12 operaciones de coma flotante por segundo.",
+    "10^21 operaciones de coma flotante por segundo."
+   ],
+   "e": "Terascale 10^12, petascale 10^15 (2008) y exascale 10^18, superada por primera vez en 2022 por Frontier."
+  },
+  {
+   "q": "¿Qué sistema superó por primera vez la barrera del exaflop en la lista TOP500, en 2022?",
+   "o": [
+    "Frontier.",
+    "Fugaku.",
+    "MareNostrum 5.",
+    "Summit."
+   ],
+   "e": "Frontier (Oak Ridge, EE. UU.)."
+  },
+  {
+   "q": "La lista TOP500 de los supercomputadores más potentes se actualiza:",
+   "o": [
+    "Dos veces al año, en junio y en noviembre.",
+    "Una vez al año, en el mes de diciembre.",
+    "Cuatro veces al año, al final de cada trimestre.",
+    "Dos veces al año, en enero y en julio."
+   ],
+   "e": "Se basa en el benchmark HPL (LINPACK)."
+  },
+  {
+   "q": "El benchmark en que se basa la clasificación de la lista TOP500 es:",
+   "o": [
+    "HPL (LINPACK).",
+    "SPECint 2017.",
+    "TPC-C (OLTP).",
+    "Geekbench 6."
+   ],
+   "e": "Da el rendimiento sostenido (Rmax) frente al pico teórico (Rpeak). TPC-C mide transacciones de bases de datos."
+  },
+  {
+   "q": "La lista que clasifica los supercomputadores según su eficiencia energética, medida en FLOPS por vatio, es:",
+   "o": [
+    "Green500.",
+    "Graph500.",
+    "HPCG.",
+    "TOP500."
+   ],
+   "e": "Graph500 mide el procesamiento de grafos y HPCG es otro benchmark complementario."
+  },
+  {
+   "q": "En la lista TOP500 de junio de 2025, el sistema que ocupa el primer puesto es:",
+   "o": [
+    "El Capitan.",
+    "Frontier (ORNL).",
+    "Aurora (ANL).",
+    "JUPITER."
+   ],
+   "e": "El Capitan (LLNL), con un Rmax de 1,742 exaflops; los tres primeros puestos son sistemas exascale de EE. UU."
+  },
+  {
+   "q": "El supercomputador MareNostrum 5 lo opera:",
+   "o": [
+    "El Barcelona Supercomputing Center (BSC-CNS).",
+    "El Centro de Supercomputación de Galicia (CESGA).",
+    "El Consejo Superior de Investigaciones Científicas.",
+    "La Universitat de València."
+   ],
+   "e": "El CESGA opera Finisterrae y la Universitat de València, Tirant."
+  },
+  {
+   "q": "La Empresa Común Europea de Informática de Alto Rendimiento que financia y opera la red europea de supercomputación es:",
+   "o": [
+    "EuroHPC JU.",
+    "PRACE AISBL.",
+    "ENISA.",
+    "GÉANT."
+   ],
+   "e": "Creada en 2018. JUPITER, en Alemania, es el primer sistema exascale europeo (2025)."
+  },
+  {
+   "q": "La infraestructura científica y técnica singular coordinada por el BSC que da acceso competitivo a los supercomputadores españoles es:",
+   "o": [
+    "La Red Española de Supercomputación (RES).",
+    "La Red Académica y de Investigación Española (RedIRIS).",
+    "La Red SARA de las Administraciones Públicas.",
+    "La Infraestructura Europea de Datos Abiertos."
+   ],
+   "e": "Incluye MareNostrum, Finisterrae, Picasso o Tirant, entre otros."
+  },
+  {
+   "q": "Según la taxonomía de Flynn, la arquitectura en la que una única instrucción opera sobre múltiples datos, como los procesadores vectoriales, es:",
+   "o": [
+    "SIMD.",
+    "SISD.",
+    "MISD.",
+    "MIMD."
+   ],
+   "e": "Las instrucciones multimedia SSE o MMX también son SIMD."
+  },
+  {
+   "q": "Según la taxonomía de Flynn, un procesador multinúcleo en el que cada núcleo ejecuta sus propias instrucciones sobre datos distintos corresponde a:",
+   "o": [
+    "MIMD.",
+    "SIMD.",
+    "MISD.",
+    "SISD."
+   ],
+   "e": "MIMD incluye los sistemas multiprocesador o distribuidos, con memoria compartida o distribuida."
+  },
+  {
+   "q": "Según la taxonomía de Flynn, la arquitectura poco habitual que aplica múltiples instrucciones sobre un único flujo de datos, usada generalmente para tolerancia a fallos, es:",
+   "o": [
+    "MISD.",
+    "MIMD.",
+    "SIMD.",
+    "SPMD."
+   ],
+   "e": "SISD es la arquitectura monoprocesador tradicional."
+  },
+  {
+   "q": "En los multiprocesadores de memoria compartida, la arquitectura en la que todos los procesadores acceden a la memoria con el mismo tiempo de acceso es:",
+   "o": [
+    "UMA.",
+    "NUMA.",
+    "COMA.",
+    "NORMA."
+   ],
+   "e": "Uniform Memory Access. En NUMA el tiempo de acceso depende de la posición de la memoria respecto del procesador."
+  },
+  {
+   "q": "Según el NIST (SP 800-145), ¿cuál de las siguientes NO es una característica esencial de la computación en la nube?",
+   "o": [
+    "Localización de los datos en el país del cliente.",
+    "Autoservicio bajo demanda, sin intervención del proveedor.",
+    "Elasticidad rápida de los recursos asignados.",
+    "Servicio medido, con pago por el uso realizado."
+   ],
+   "e": "Las cinco características: autoservicio bajo demanda, amplio acceso a la red, agrupación de recursos, elasticidad rápida y servicio medido."
+  },
+  {
+   "q": "La característica de la nube según la cual los recursos del proveedor se comparten entre múltiples clientes y se asignan dinámicamente se denomina:",
+   "o": [
+    "Agrupación de recursos (pooling).",
+    "Elasticidad rápida de la capacidad.",
+    "Autoservicio bajo demanda del cliente.",
+    "Amplio acceso a través de la red."
+   ],
+   "e": "También se conoce como multitenencia."
+  },
+  {
+   "q": "¿Cuántos modelos de despliegue de la computación en la nube define el NIST?",
+   "o": [
+    "Cuatro: pública, privada, comunitaria e híbrida.",
+    "Tres: pública, privada e híbrida.",
+    "Cinco: pública, privada, comunitaria, híbrida y multicloud.",
+    "Dos: pública y privada."
+   ],
+   "e": "NIST SP 800-145."
+  },
+  {
+   "q": "El modelo de despliegue en la nube cuya infraestructura comparten varias organizaciones con requisitos comunes, como un conjunto de Administraciones Públicas, es la nube:",
+   "o": [
+    "Comunitaria.",
+    "Híbrida.",
+    "Pública multicliente.",
+    "Privada virtual."
+   ],
+   "e": "La híbrida combina dos o más de los otros modelos."
+  },
+  {
+   "q": "En el modelo de servicio IaaS, el cliente gestiona:",
+   "o": [
+    "El sistema operativo, el middleware y las aplicaciones.",
+    "Solo las aplicaciones y los datos que estas tratan.",
+    "Únicamente los datos y su clasificación de seguridad.",
+    "La virtualización, los servidores físicos y la red."
+   ],
+   "e": "En IaaS el proveedor gestiona la virtualización, los servidores, el almacenamiento y la red."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un ejemplo de PaaS?",
+   "o": [
+    "Google App Engine.",
+    "Amazon EC2.",
+    "Microsoft 365.",
+    "Azure Virtual Machines."
+   ],
+   "e": "EC2 y Azure VM son IaaS; Microsoft 365 es SaaS."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un ejemplo de IaaS?",
+   "o": [
+    "Google Compute Engine.",
+    "Heroku.",
+    "Salesforce.",
+    "AWS Elastic Beanstalk."
+   ],
+   "e": "Heroku y Elastic Beanstalk son PaaS; Salesforce es SaaS."
+  },
+  {
+   "q": "Según el modelo de responsabilidad compartida de la nube, los datos, su clasificación y el control de accesos son responsabilidad:",
+   "o": [
+    "Del cliente, sea cual sea el modelo de servicio.",
+    "Del proveedor, sea cual sea el modelo de servicio.",
+    "Del cliente en IaaS y del proveedor en PaaS y SaaS.",
+    "Del proveedor en SaaS y del cliente en IaaS y PaaS."
+   ],
+   "e": "Es la única capa que nunca se traslada al proveedor."
+  },
+  {
+   "q": "El paso de la inversión en infraestructura propia a un gasto proporcional al consumo en la nube se describe como el paso de:",
+   "o": [
+    "CAPEX a OPEX.",
+    "OPEX a CAPEX.",
+    "TCO a ROI.",
+    "SLA a OLA."
+   ],
+   "e": "La comparación correcta debe hacerse sobre el coste total de propiedad (TCO) a varios años."
+  },
+  {
+   "q": "La dependencia de un proveedor de nube que dificulta cambiar a otro se conoce como:",
+   "o": [
+    "Lock-in.",
+    "Multitenencia.",
+    "Rightsizing.",
+    "Egress."
+   ],
+   "e": "Se mitiga con contenedores, estándares abiertos y cláusulas de reversibilidad."
+  },
+  {
+   "q": "El modelo de servicio en la nube basado en la ejecución de funciones dirigida por eventos, base de la computación serverless, es:",
+   "o": [
+    "FaaS.",
+    "CaaS.",
+    "DBaaS.",
+    "DRaaS."
+   ],
+   "e": "Ejemplos: AWS Lambda, Azure Functions, Google Cloud Functions."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un inconveniente característico de la computación serverless?",
+   "o": [
+    "La latencia de arranque en frío.",
+    "La necesidad de reservar capacidad fija.",
+    "La administración de los servidores por el cliente.",
+    "El pago por capacidad aunque no se use."
+   ],
+   "e": "También los límites de tiempo y memoria por ejecución y la dependencia del proveedor."
+  },
+  {
+   "q": "En la nube, el tipo de almacenamiento considerado nativo por su escalabilidad, del que son ejemplo Amazon S3 o Azure Blob Storage, es el almacenamiento:",
+   "o": [
+    "De objetos.",
+    "De bloques.",
+    "De ficheros.",
+    "En cinta."
+   ],
+   "e": "El de bloques se usa como disco de las máquinas virtuales y el de ficheros como carpetas compartidas."
+  },
+  {
+   "q": "El centro de datos en el que computación, red, almacenamiento y seguridad se virtualizan y se entregan como servicio, con gestión automatizada por software, se denomina:",
+   "o": [
+    "SDDC.",
+    "SDN.",
+    "SDS.",
+    "SD-WAN."
+   ],
+   "e": "Software-Defined Data Center. SDN y SDS son dos de sus pilares (red y almacenamiento definidos por software)."
+  },
+  {
+   "q": "Las redes definidas por software (SDN) se caracterizan por:",
+   "o": [
+    "Separar el plano de control del plano de datos.",
+    "Unir el plano de control y el de datos en cada conmutador.",
+    "Sustituir el protocolo IP por un protocolo propietario.",
+    "Eliminar la necesidad de conmutadores físicos."
+   ],
+   "e": "Permiten crear y configurar redes por software de forma centralizada."
+  },
+  {
+   "q": "La computación que lleva el procesamiento y el almacenamiento cerca de donde se generan los datos, reduciendo la latencia y el consumo de ancho de banda, es:",
+   "o": [
+    "Edge computing.",
+    "Grid computing.",
+    "Serverless computing.",
+    "Mainframe computing."
+   ],
+   "e": "El fog computing es la capa intermedia que conecta el borde con la nube."
+  },
+  {
+   "q": "Según el Esquema Nacional de Seguridad, la medida del Anexo II dedicada a la protección de los servicios en la nube es:",
+   "o": [
+    "op.nub.1.",
+    "mp.com.1.",
+    "op.ext.1.",
+    "mp.s.1."
+   ],
+   "e": "Con el refuerzo R1 (certificación) para categorías media y alta y el R2 (configuración según guías CCN-STIC) para categoría alta."
+  },
+  {
+   "q": "La guía del Centro Criptológico Nacional sobre la utilización de servicios en la nube es la:",
+   "o": [
+    "CCN-STIC 823.",
+    "CCN-STIC 817.",
+    "CCN-STIC 803.",
+    "CCN-STIC 836."
+   ],
+   "e": "Incluye un decálogo de recomendaciones para la contratación y supervisión de servicios en la nube."
+  },
+  {
+   "q": "Cuando un organismo contrata un servicio en la nube que trata datos personales, el proveedor actúa respecto de esos datos como:",
+   "o": [
+    "Encargado del tratamiento.",
+    "Responsable del tratamiento.",
+    "Corresponsable del tratamiento.",
+    "Tercero sin relación con el tratamiento."
+   ],
+   "e": "Debe formalizarse el contrato del art. 28 RGPD."
+  },
+  {
+   "q": "Según su prestación, el ordenador grande, potente y costoso, dedicado al procesamiento de grandes volúmenes de datos y que prioriza la capacidad de entrada/salida frente a la de CPU, es:",
+   "o": [
+    "El ordenador central (mainframe).",
+    "El superordenador (HPC).",
+    "La estación de trabajo.",
+    "El miniordenador departamental."
+   ],
+   "e": "El superordenador prioriza la capacidad de cálculo."
+  },
+  {
+   "q": "La memoria RAM con detección y corrección de errores, habitual en los servidores, se denomina memoria:",
+   "o": [
+    "ECC.",
+    "SRAM.",
+    "LPDDR.",
+    "VRAM."
+   ],
+   "e": "Error Correcting Code, por ejemplo mediante códigos de Hamming."
+  },
+  {
+   "q": "Los servidores que se integran en un chasis común y comparten elementos como las fuentes de alimentación, ocupando el mínimo espacio físico, son los servidores:",
+   "o": [
+    "Blade.",
+    "Torre.",
+    "Enracables de 1U.",
+    "Hiperconvergentes."
+   ],
+   "e": "Los hiperconvergentes agrupan cómputo, almacenamiento y red usando virtualización."
+  },
+  {
+   "q": "La unidad de medida normalizada de la altura de los servidores enracables es:",
+   "o": [
+    "La unidad rack (U), de 1,75 pulgadas.",
+    "La unidad rack (U), de 2,5 pulgadas.",
+    "El slot, de 19 pulgadas.",
+    "La bahía, de 3,5 pulgadas."
+   ],
+   "e": "1U = 1,75 pulgadas (44,45 mm). El ancho estándar del rack es de 19 pulgadas."
+  },
+  {
+   "q": "La diferencia entre los sistemas convergentes y los hiperconvergentes es que estos últimos:",
+   "o": [
+    "Utilizan la virtualización para ofrecer una infraestructura definida por software.",
+    "Agrupan en un único equipo físico el cómputo, el almacenamiento y las comunicaciones.",
+    "Se integran en un chasis que comparte las fuentes de alimentación y la refrigeración.",
+    "Prescinden del almacenamiento local y dependen siempre de una red SAN externa."
+   ],
+   "e": "Ambos agrupan cómputo, almacenamiento y comunicaciones; el hiperconvergente lo hace mediante software."
+  },
+  {
+   "q": "La norma que especifica los requisitos de la infraestructura de telecomunicaciones de los centros de datos es:",
+   "o": [
+    "ANSI/TIA-942.",
+    "ISO/IEC 27001.",
+    "IEEE 802.3.",
+    "NFPA 75."
+   ],
+   "e": "NFPA 75 trata la protección contra el fuego de los equipos de tecnología de la información."
+  },
+  {
+   "q": "Según la norma TIA-942, ¿cuál de los siguientes NO es uno de los cuatro subsistemas de la infraestructura de soporte de un CPD?",
+   "o": [
+    "Software.",
+    "Telecomunicaciones.",
+    "Arquitectura.",
+    "Sistema mecánico."
+   ],
+   "e": "Telecomunicaciones, arquitectura, sistema eléctrico y sistema mecánico."
+  },
+  {
+   "q": "Según la clasificación por niveles (tiers) de la norma TIA-942, el CPD concurrentemente mantenible, que permite planificar el mantenimiento sin afectar al servicio, es el:",
+   "o": [
+    "Tier 3.",
+    "Tier 2.",
+    "Tier 4.",
+    "Tier 1."
+   ],
+   "e": "Disponibilidad del 99,982 %: varias líneas de distribución, pero solo una activa."
+  },
+  {
+   "q": "Según la norma TIA-942, el CPD tolerante a fallos (Tier 4) ofrece una disponibilidad máxima del:",
+   "o": [
+    "99,995 %.",
+    "99,982 %.",
+    "99,741 %.",
+    "99,671 %."
+   ],
+   "e": "Tier 1: 99,671 %; Tier 2: 99,741 %; Tier 3: 99,982 %; Tier 4: 99,995 % (unos 26 minutos de parada al año)."
+  },
+  {
+   "q": "Según la norma TIA-942, el CPD básico (Tier 1) tiene una disponibilidad máxima del 99,671 %, que equivale aproximadamente a una parada anual de:",
+   "o": [
+    "28,8 horas.",
+    "22,7 horas.",
+    "1,6 horas.",
+    "26 minutos."
+   ],
+   "e": "22,7 horas corresponde al Tier 2; 1,6 horas al Tier 3 y 26 minutos al Tier 4."
+  },
+  {
+   "q": "El centro de respaldo que dispone de toda la infraestructura necesaria pero debe restaurar los sistemas a partir de copias de seguridad, siendo la opción más barata y lenta, es:",
+   "o": [
+    "La sala fría.",
+    "La sala caliente.",
+    "El centro espejo.",
+    "El respaldo mutuo."
+   ],
+   "e": "La sala caliente replica los datos del principal y el centro espejo lo hace en tiempo real."
+  },
+  {
+   "q": "El centro de respaldo que replica los datos del CPD principal en tiempo real, siendo la opción más rápida y fiable pero también la más cara, es:",
+   "o": [
+    "El centro espejo.",
+    "La sala caliente.",
+    "La sala fría.",
+    "El respaldo mutuo (mutual backup)."
+   ],
+   "e": "Exige redes de alta velocidad."
+  },
+  {
+   "q": "La métrica de eficiencia energética de los centros de datos que se calcula dividiendo el consumo total entre el consumo del equipamiento TI es:",
+   "o": [
+    "PUE.",
+    "CUE.",
+    "WUE.",
+    "DCiE."
+   ],
+   "e": "Power Usage Effectiveness. El DCiE es su inversa, expresada en porcentaje."
+  },
+  {
+   "q": "Respecto del PUE de un centro de datos, ¿cuál de las siguientes afirmaciones es correcta?",
+   "o": [
+    "Su valor ideal es 1,0 y un CPD de nueva construcción debería situarse por debajo de 1,2.",
+    "Su valor ideal es 0,0 y mide las emisiones de carbono del centro de datos.",
+    "Su valor ideal es 2,0, y valores inferiores indican infrautilización de los servidores.",
+    "Su valor ideal es 100 y se expresa como porcentaje del consumo del equipamiento TI."
+   ],
+   "e": "La segunda opción describe el CUE."
+  },
+  {
+   "q": "En la climatización de la sala de servidores de un CPD, el rango de temperatura habitualmente recomendado (ASHRAE) se sitúa entre:",
+   "o": [
+    "18 °C y 27 °C.",
+    "10 °C y 15 °C.",
+    "25 °C y 35 °C.",
+    "15 °C y 20 °C."
+   ],
+   "e": "Las recomendaciones habituales sitúan la temperatura de entrada a los equipos entre 18 °C y 27 °C."
+  },
+  {
+   "q": "La técnica de refrigeración de CPD que aprovecha el aire exterior cuando su temperatura lo permite se denomina:",
+   "o": [
+    "Free-cooling.",
+    "Expansión directa.",
+    "Pasillo caliente.",
+    "Cerramiento de bastidores."
+   ],
+   "e": "Reduce el consumo eléctrico de la climatización."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un agente habitual de extinción de incendios por gas en un CPD?",
+   "o": [
+    "Agua mediante rociadores convencionales.",
+    "Novec 1230 (fluorocetona FK-5-1-12).",
+    "FM-200 (heptafluoropropano HFC-227ea).",
+    "Gases inertes, como el IG-541 (Inergen)."
+   ],
+   "e": "En un CPD se usan gases (Novec 1230, FM-200, FE-13, gases inertes) o agua nebulizada."
+  },
+  {
+   "q": "El sistema de corte de emergencia de la alimentación eléctrica de un CPD se conoce por las siglas:",
+   "o": [
+    "EPO.",
+    "UPS.",
+    "PDU.",
+    "ATS."
+   ],
+   "e": "Emergency Power Off. UPS es el SAI, PDU la unidad de distribución de energía y ATS el conmutador de transferencia automática."
+  },
+  {
+   "q": "La potencia de un sistema de alimentación ininterrumpida (SAI) se expresa habitualmente en:",
+   "o": [
+    "kVA.",
+    "kWh.",
+    "Ah.",
+    "dBm."
+   ],
+   "e": "Kilovoltiamperios."
+  },
+  {
+   "q": "¿Qué firmware ha sustituido a la BIOS clásica, aportando el arranque seguro (Secure Boot) y el soporte de tablas de particiones GPT?",
+   "o": [
+    "UEFI.",
+    "ACPI.",
+    "CMOS.",
+    "TPM."
+   ],
+   "e": "El TPM es un chip criptográfico; ACPI gestiona la energía."
+  },
+  {
+   "q": "En un microprocesador, la unidad que busca las instrucciones en memoria, las decodifica y gobierna su ejecución es:",
+   "o": [
+    "La unidad de control.",
+    "La unidad aritmético-lógica.",
+    "La memoria caché.",
+    "La unidad de coma flotante."
+   ],
+   "e": "La ALU ejecuta las operaciones aritméticas y lógicas."
+  },
+  {
+   "q": "¿Cuál de las siguientes características corresponde a una arquitectura RISC?",
+   "o": [
+    "Instrucciones de longitud fija y acceso a memoria solo mediante instrucciones de carga y almacenamiento.",
+    "Instrucciones de longitud variable que pueden combinar operaciones aritméticas y accesos a memoria.",
+    "Pocos registros de propósito general y uso intensivo de la microprogramación.",
+    "Instrucciones complejas que requieren múltiples ciclos de reloj para ejecutarse."
+   ],
+   "e": "Las otras tres describen la arquitectura CISC (x86)."
+  },
+  {
+   "q": "¿Cuál de las siguientes arquitecturas de procesador es de tipo RISC?",
+   "o": [
+    "ARM.",
+    "x86.",
+    "x86-64.",
+    "IA-32."
+   ],
+   "e": "También RISC-V, PowerPC y MIPS."
+  },
+  {
+   "q": "La memoria RAM que retiene la información sin necesidad de refresco mientras tenga alimentación, y que se utiliza en las memorias caché, es:",
+   "o": [
+    "SRAM.",
+    "DRAM.",
+    "SDRAM DDR5.",
+    "LPDDR5."
+   ],
+   "e": "La DRAM requiere refresco periódico, pero usa un solo transistor por celda y permite mayor densidad."
+  },
+  {
+   "q": "Los módulos de memoria DDR4 y DDR5 de los ordenadores de sobremesa utilizan el formato físico:",
+   "o": [
+    "DIMM de 288 pines.",
+    "SO-DIMM de 200 pines.",
+    "SIMM de 72 pines.",
+    "DIMM de 168 pines."
+   ],
+   "e": "El SO-DIMM es la versión compacta para portátiles."
+  },
+  {
+   "q": "El bus serie interno que sustituyó a PCI, PCI-X y AGP, y que establece un canal dedicado full duplex para cada dispositivo, es:",
+   "o": [
+    "PCI Express.",
+    "Serial ATA.",
+    "SAS (SCSI).",
+    "USB 3.2."
+   ],
+   "e": "Permite agrupar entre 1 y 32 líneas."
+  },
+  {
+   "q": "La velocidad de transferencia de la interfaz SATA 3.0 es de:",
+   "o": [
+    "6 Gbit/s.",
+    "3 Gbit/s.",
+    "1,5 Gbit/s.",
+    "12 Gbit/s."
+   ],
+   "e": "SATA 1.0: 1,5 Gbit/s; 2.0: 3 Gbit/s; 3.0: 6 Gbit/s."
+  },
+  {
+   "q": "El protocolo diseñado específicamente para que las unidades de estado sólido se conecten directamente a la CPU a través de la interfaz PCIe es:",
+   "o": [
+    "NVMe.",
+    "AHCI.",
+    "SAS.",
+    "eSATA."
+   ],
+   "e": "Non-Volatile Memory Express."
+  },
+  {
+   "q": "La velocidad máxima de transferencia de USB 2.0 es de:",
+   "o": [
+    "480 Mbit/s.",
+    "12 Mbit/s.",
+    "5 Gbit/s.",
+    "1,5 Mbit/s."
+   ],
+   "e": "USB 1.0: 1,5 Mbit/s; 2.0: 480 Mbit/s; 3.0: 5 Gbit/s; USB4: 40 Gbit/s."
+  },
+  {
+   "q": "La versión de USB compatible con Thunderbolt 3, con una velocidad de hasta 40 Gbit/s, es:",
+   "o": [
+    "USB4.",
+    "USB 3.0.",
+    "USB 3.1 Gen 1.",
+    "USB 2.0."
+   ],
+   "e": "USB 3.0 alcanza 5 Gbit/s."
+  },
+  {
+   "q": "En las unidades de estado sólido (SSD), el comando que informa al dispositivo de los bloques que ya no están en uso para mantener su rendimiento es:",
+   "o": [
+    "TRIM.",
+    "SMART.",
+    "FLUSH.",
+    "DEFRAG."
+   ],
+   "e": "Los SSD tienen un número máximo de ciclos de escritura, por lo que el controlador reparte las escrituras (wear leveling)."
+  },
+  {
+   "q": "La unidad de procesamiento especializada integrada habitualmente en los SoC de móviles y PC modernos, optimizada para la inferencia de IA con bajo consumo, es la:",
+   "o": [
+    "NPU.",
+    "GPU.",
+    "TPU.",
+    "FPU."
+   ],
+   "e": "La TPU está orientada a la nube y al entrenamiento masivo; la GPU, a entrenamiento e inferencia en centros de datos."
+  },
+  {
+   "q": "La unidad de procesamiento especializada en operaciones con tensores, orientada principalmente a entornos cloud para el entrenamiento masivo de modelos de IA, es la:",
+   "o": [
+    "TPU.",
+    "NPU.",
+    "DSP.",
+    "APU."
+   ],
+   "e": "Tensor Processing Unit."
+  },
+  {
+   "q": "En los dispositivos móviles, el chip que integra en un único circuito la CPU, la GPU, la memoria y los controladores se denomina:",
+   "o": [
+    "SoC (System on a Chip).",
+    "ASIC (Application-Specific Integrated Circuit).",
+    "FPGA (Field-Programmable Gate Array).",
+    "MCM (Multi-Chip Module)."
+   ],
+   "e": "La arquitectura de procesador más habitual en móviles es ARM."
+  },
+  {
+   "q": "La memoria de bajo consumo habitual en los dispositivos móviles es la:",
+   "o": [
+    "LPDDR.",
+    "GDDR6.",
+    "HBM3.",
+    "DDR3L."
+   ],
+   "e": "Low-Power Double Data Rate. GDDR y HBM se usan en tarjetas gráficas y aceleradores."
+  },
+  {
+   "q": "En el sistema operativo Android, las aplicaciones se ejecutan sobre el entorno:",
+   "o": [
+    "ART, que sustituyó a Dalvik a partir de la versión 5.0.",
+    "Dalvik, que sustituyó a ART a partir de la versión 5.0.",
+    "La máquina virtual Java estándar de Oracle.",
+    "El entorno .NET de Microsoft adaptado a ARM."
+   ],
+   "e": "Las aplicaciones se empaquetan en ficheros APK y el lenguaje principal es Kotlin."
+  },
+  {
+   "q": "Las aplicaciones de iOS se empaquetan en ficheros:",
+   "o": [
+    "IPA.",
+    "APK.",
+    "AAB.",
+    "XAP."
+   ],
+   "e": "Se desarrollan con Xcode en Swift u Objective-C. APK y AAB son formatos de Android."
+  },
+  {
+   "q": "La tecnología Bluetooth está estandarizada en la norma:",
+   "o": [
+    "IEEE 802.15.",
+    "IEEE 802.11.",
+    "IEEE 802.16.",
+    "IEEE 802.3."
+   ],
+   "e": "802.11 es Wi-Fi, 802.16 WiMAX y 802.3 Ethernet."
+  },
+  {
+   "q": "En Bluetooth, una piconet está formada por un dispositivo maestro y hasta:",
+   "o": [
+    "Siete esclavos activos.",
+    "Tres esclavos activos.",
+    "Quince esclavos activos.",
+    "Doscientos cincuenta y cinco esclavos activos."
+   ],
+   "e": "Un dispositivo que participa en varias piconets forma una scatternet."
+  },
+  {
+   "q": "La red formada por un dispositivo Bluetooth que participa en dos o más piconets se denomina:",
+   "o": [
+    "Scatternet.",
+    "Mesh.",
+    "Piconet extendida.",
+    "WPAN híbrida."
+   ],
+   "e": "El dispositivo puede actuar como maestro o esclavo en cada piconet."
+  },
+  {
+   "q": "La tecnología NFC opera en un rango de proximidad aproximado de:",
+   "o": [
+    "4 centímetros.",
+    "1 metro.",
+    "10 metros.",
+    "Unos 100 metros."
+   ],
+   "e": "Con una velocidad baja, de unos 424 kbit/s."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un modo de funcionamiento de NFC?",
+   "o": [
+    "Difusión de balizas a larga distancia.",
+    "Emulación de tarjeta inteligente (pagos).",
+    "Lectura y escritura de etiquetas.",
+    "Igual a igual (peer-to-peer) entre dispositivos."
+   ],
+   "e": "Las balizas (beacons) son propias de Bluetooth Low Energy."
+  },
+  {
+   "q": "El estándar que permite la conexión directa entre dos dispositivos Wi-Fi sin necesidad de un punto de acceso es:",
+   "o": [
+    "Wi-Fi Direct.",
+    "Wi-Fi Protected Setup.",
+    "Wi-Fi Mesh.",
+    "Miracast."
+   ],
+   "e": "Ejemplo: imprimir desde el móvil directamente en una impresora."
+  },
+  {
+   "q": "Las herramientas de gestión de movilidad empresarial que incorporan todos los tipos de dispositivos finales (móviles, portátiles y equipos de escritorio) en una única consola son las:",
+   "o": [
+    "UEM (Unified Endpoint Management).",
+    "MDM (Mobile Device Management).",
+    "EMM (Enterprise Mobility Management).",
+    "MAM (Mobile Application Management)."
+   ],
+   "e": "MDM se centra en el dispositivo y EMM en la información y las aplicaciones corporativas."
+  },
+  {
+   "q": "El modelo de despliegue de dispositivos en el que la organización facilita un dispositivo corporativo que puede utilizarse también para fines personales es:",
+   "o": [
+    "COPE.",
+    "COBO.",
+    "COSU.",
+    "BYOD."
+   ],
+   "e": "Corporate Owned, Personally Enabled. COBO es de uso exclusivamente profesional."
+  },
+  {
+   "q": "El modelo de despliegue en el que un dispositivo corporativo se configura para ejecutar una sola aplicación o un conjunto muy limitado, como un quiosco, es:",
+   "o": [
+    "COSU.",
+    "CYOD.",
+    "COPE.",
+    "COBO."
+   ],
+   "e": "Corporate Owned, Single Use."
+  },
+  {
+   "q": "El modelo de despliegue en el que el empleado elige su dispositivo entre una lista de modelos aprobados por la organización es:",
+   "o": [
+    "CYOD.",
+    "BYOD.",
+    "COPE.",
+    "COSU."
+   ],
+   "e": "Choose Your Own Device. En BYOD el empleado usa su dispositivo personal."
+  },
+  {
+   "q": "La eliminación de las restricciones de seguridad del sistema operativo de un dispositivo iOS para obtener privilegios de administración se conoce como:",
+   "o": [
+    "Jailbreak.",
+    "Rooting.",
+    "Sideloading.",
+    "Bricking."
+   ],
+   "e": "En Android se denomina rooting. Ambos son un riesgo para la seguridad corporativa."
+  },
+  {
+   "q": "¿Cuál de las siguientes funcionalidades NO es propia de una solución de gestión de dispositivos móviles (MDM)?",
+   "o": [
+    "La compilación del código fuente de las aplicaciones.",
+    "El borrado remoto de los datos en caso de robo o pérdida.",
+    "La localización geográfica del dispositivo.",
+    "El inventario y registro de los dispositivos."
+   ],
+   "e": "También restricciones de hardware y software, cifrado, actualizaciones y copias de seguridad."
+  },
+  {
+   "q": "La pantalla de los dispositivos móviles capaz de apagar completamente los píxeles no iluminados, ofreciendo un contraste excelente, es la de tecnología:",
+   "o": [
+    "OLED.",
+    "IPS.",
+    "TFT.",
+    "LCD con retroiluminación LED."
+   ],
+   "e": "IPS es una variante de LCD con mayor ángulo de visión."
+  },
+  {
+   "q": "El sensor de un dispositivo móvil que detecta la rotación es:",
+   "o": [
+    "El giroscopio.",
+    "El acelerómetro.",
+    "El magnetómetro.",
+    "El sensor de proximidad."
+   ],
+   "e": "El acelerómetro detecta la inclinación y las caídas; el magnetómetro hace de brújula."
+  },
+  {
+   "q": "En la ejecución de una instrucción por el procesador, la fase en la que se determina qué instrucción es y qué debe hacerse es la de:",
+   "o": [
+    "Decodificación.",
+    "Búsqueda (fetch).",
+    "Ejecución.",
+    "Escritura de resultados."
+   ],
+   "e": "Fases: prelectura, búsqueda, decodificación, lectura de operandos y ejecución con escritura de resultados."
+  }
+ ]
+}
