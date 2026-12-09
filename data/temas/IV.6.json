@@ -1,0 +1,615 @@
+{
+ "tema": "IV.6",
+ "preguntas": [
+  {
+   "q": "El objetivo clásico de disponibilidad de un CPD conocido como «cinco nueves» equivale a:",
+   "o": [
+    "99,999 %.",
+    "99,99 %.",
+    "99,9 %.",
+    "99,995 %."
+   ],
+   "e": "Unos 5,26 minutos de indisponibilidad al año."
+  },
+  {
+   "q": "En el diseño físico de un CPD, es recomendable que el edificio:",
+   "o": [
+    "No sea identificable como CPD.",
+    "Tenga varias plantas para separar las salas TIC.",
+    "Esté situado junto a un río para la refrigeración natural.",
+    "Comparta la climatización con el resto del edificio."
+   ],
+   "e": "Discreción frente a robos y sabotajes; preferiblemente en una sola planta."
+  },
+  {
+   "q": "El suelo técnico de un CPD sirve para:",
+   "o": [
+    "Alojar el cableado y distribuir el aire frío.",
+    "Soportar exclusivamente el peso de los SAI y de las baterías del centro.",
+    "Aislar acústicamente la sala de los ruidos exteriores del edificio.",
+    "Instalar los grupos electrógenos y los depósitos de combustible."
+   ],
+   "e": "También llamado falso suelo."
+  },
+  {
+   "q": "Según la TIA-942, el área del CPD que aloja los routers y switches de núcleo y es el centro del cableado troncal es la:",
+   "o": [
+    "MDA.",
+    "HDA.",
+    "EDA.",
+    "ZDA."
+   ],
+   "e": "Main Distribution Area."
+  },
+  {
+   "q": "Según la TIA-942, el área que contiene los racks con los servidores y el almacenamiento es la:",
+   "o": [
+    "EDA.",
+    "MDA.",
+    "HDA.",
+    "IDA."
+   ],
+   "e": "Equipment Distribution Area."
+  },
+  {
+   "q": "La topología de cableado que sitúa un switch en la parte superior de cada rack se denomina:",
+   "o": [
+    "Top of the Rack (ToR).",
+    "End of the Row (EoR).",
+    "Middle of the Row (MoR).",
+    "Spine-leaf."
+   ],
+   "e": "Acorta el cableado y facilita el crecimiento rack a rack."
+  },
+  {
+   "q": "La arquitectura de red de CPD en la que cada switch de acceso se conecta a todos los switches troncales es la:",
+   "o": [
+    "Spine-leaf.",
+    "Jerárquica de tres niveles.",
+    "En anillo.",
+    "En estrella simple."
+   ],
+   "e": "Topología Clos de dos niveles."
+  },
+  {
+   "q": "La arquitectura spine-leaf es el estándar actual del CPD porque:",
+   "o": [
+    "Ofrece latencia uniforme y soporta mejor el tráfico este-oeste.",
+    "Está optimizada exclusivamente para el tráfico norte-sur de cliente a servidor.",
+    "Reduce a la mitad el número de switches necesarios en cualquier CPD.",
+    "Elimina la necesidad de cortafuegos internos en la red del centro."
+   ],
+   "e": "Generado por la virtualización y los microservicios."
+  },
+  {
+   "q": "El tipo de SAI que aísla por completo la carga de la red con rectificador e inversor permanentes es el:",
+   "o": [
+    "On-line de doble conversión.",
+    "Standby u offline.",
+    "De línea interactiva.",
+    "Ferrorresonante de reserva."
+   ],
+   "e": "La protección total, habitual en CPD."
+  },
+  {
+   "q": "El SAI de un CPD debe tener autonomía suficiente para:",
+   "o": [
+    "Cubrir el arranque del grupo electrógeno.",
+    "Mantener el CPD durante varios días.",
+    "Sustituir de forma permanente a la red.",
+    "Alimentar la climatización durante una semana."
+   ],
+   "e": "El grupo prolonga la autonomía en cortes largos."
+  },
+  {
+   "q": "La redundancia 2N en la infraestructura de un CPD significa:",
+   "o": [
+    "Un sistema completo duplicado.",
+    "Un componente de reserva sobre lo necesario.",
+    "Dos componentes de reserva por cada rama.",
+    "La mitad de la capacidad necesaria."
+   ],
+   "e": "N+1 añade un componente de reserva; 2(N+1) duplica con reserva en cada rama."
+  },
+  {
+   "q": "El tetraedro del fuego está formado por:",
+   "o": [
+    "Combustible, comburente, energía de activación y reacción en cadena.",
+    "Combustible, agua, oxígeno y temperatura ambiente de la sala técnica.",
+    "Calor, humo, llama y residuos sólidos de la combustión.",
+    "Detección, alarma, extinción y evacuación del personal."
+   ],
+   "e": "La extinción actúa eliminando alguno de los cuatro."
+  },
+  {
+   "q": "El sistema de detección de incendios que toma muestras continuas de aire para una detección muy temprana es el de:",
+   "o": [
+    "Aspiración.",
+    "Detectores iónicos.",
+    "Detectores termovelocimétricos.",
+    "Pulsadores manuales."
+   ],
+   "e": "Detección precoz."
+  },
+  {
+   "q": "El agente extintor prohibido por dañar la capa de ozono es el:",
+   "o": [
+    "Halón.",
+    "IG-541.",
+    "HFC-227ea.",
+    "Agua nebulizada."
+   ],
+   "e": "Sustituido por halocarburos y gases inertes."
+  },
+  {
+   "q": "Los gases inertes como el IG-541 extinguen el fuego:",
+   "o": [
+    "Reduciendo la concentración de oxígeno, sin dañar los equipos.",
+    "Enfriando los equipos mediante una niebla de agua a presión.",
+    "Formando una película de espuma sobre los materiales combustibles.",
+    "Reaccionando químicamente con el combustible para neutralizarlo."
+   ],
+   "e": "Mezcla de nitrógeno, argón y CO₂."
+  },
+  {
+   "q": "El CO₂ como agente extintor en un CPD presenta el inconveniente de que:",
+   "o": [
+    "Es asfixiante para las personas.",
+    "Deja residuos corrosivos en los equipos.",
+    "Es conductor de la electricidad.",
+    "Daña la capa de ozono."
+   ],
+   "e": "Solo apto para espacios no ocupados."
+  },
+  {
+   "q": "El rango de temperatura recomendado por ASHRAE en la entrada de aire de los equipos de un CPD es de:",
+   "o": [
+    "18 a 27 °C.",
+    "10 a 15 °C.",
+    "25 a 35 °C.",
+    "15 a 18 °C."
+   ],
+   "e": "Medido en la entrada de aire de los equipos."
+  },
+  {
+   "q": "Una humedad relativa demasiado baja en un CPD favorece:",
+   "o": [
+    "La electricidad estática.",
+    "La condensación en los equipos.",
+    "La corrosión de los conectores.",
+    "El crecimiento de moho."
+   ],
+   "e": "El exceso de humedad provoca condensación."
+  },
+  {
+   "q": "El free-cooling consiste en:",
+   "o": [
+    "Aprovechar el aire o el agua exteriores fríos para refrigerar.",
+    "Distribuir gratuitamente el aire frío sobrante a otros edificios.",
+    "Refrigerar los equipos sumergiéndolos en líquido dieléctrico.",
+    "Apagar la climatización durante la noche para ahorrar energía."
+   ],
+   "e": "Gran ahorro energético."
+  },
+  {
+   "q": "La disposición en pasillo frío y pasillo caliente consiste en:",
+   "o": [
+    "Enfrentar los racks para separar las tomas de aire frío y las expulsiones de aire caliente.",
+    "Alternar racks de servidores y racks de climatización en una misma fila de la sala técnica.",
+    "Situar los equipos que más calor generan en el pasillo más próximo a las ventanas.",
+    "Mantener todos los pasillos a la misma temperatura mediante ventiladores de techo."
+   ],
+   "e": "El confinamiento de un pasillo evita la mezcla de aire."
+  },
+  {
+   "q": "La refrigeración por aire deja de ser suficiente a partir de densidades de aproximadamente:",
+   "o": [
+    "20-30 kW por rack.",
+    "2-3 kW por rack.",
+    "5-8 kW por rack.",
+    "100 kW por rack."
+   ],
+   "e": "Habituales en los racks con GPU."
+  },
+  {
+   "q": "La refrigeración direct-to-chip consiste en:",
+   "o": [
+    "Colocar placas frías líquidas sobre CPU y GPU, alimentadas por una CDU.",
+    "Sumergir los servidores completos en un líquido dieléctrico.",
+    "Instalar un radiador agua-aire en la puerta trasera del rack.",
+    "Insuflar aire frío por el suelo técnico hacia las tomas frontales de los equipos."
+   ],
+   "e": "Captura el 70-80 % del calor."
+  },
+  {
+   "q": "La anchura normalizada de un rack es de:",
+   "o": [
+    "19 pulgadas.",
+    "21 pulgadas.",
+    "24 pulgadas.",
+    "17 pulgadas."
+   ],
+   "e": "482,6 mm."
+  },
+  {
+   "q": "Una unidad rack (1 U) equivale a:",
+   "o": [
+    "1,75 pulgadas (44,45 mm).",
+    "1 pulgada (25,4 mm).",
+    "2 pulgadas (50,8 mm).",
+    "19 pulgadas (482,6 mm)."
+   ],
+   "e": "La altura del equipamiento se mide en U."
+  },
+  {
+   "q": "Los servidores blade se caracterizan por:",
+   "o": [
+    "Compartir un chasis con alimentación y red comunes, con máxima densidad.",
+    "Funcionar de forma autónoma en formato torre, con mejor refrigeración y fácil acceso.",
+    "Ocupar siempre 2 U en el rack y disponer de fuentes propias.",
+    "No poder virtualizarse por limitaciones de su arquitectura."
+   ],
+   "e": "Mayor coste, mayor eficiencia."
+  },
+  {
+   "q": "La familia de medidas del ENS dedicada a la protección de las instalaciones e infraestructuras es:",
+   "o": [
+    "mp.if.",
+    "mp.eq.",
+    "op.cont.",
+    "mp.com."
+   ],
+   "e": "Anexo II del RD 311/2022."
+  },
+  {
+   "q": "La medida mp.if.7 del ENS exige:",
+   "o": [
+    "Registrar todo movimiento de equipamiento esencial y quién lo autoriza.",
+    "Proteger el CPD frente a los incidentes causados por el agua.",
+    "Garantizar el suministro eléctrico y las luces de emergencia.",
+    "Identificar a quien accede a los locales y registrar todas las entradas y salidas."
+   ],
+   "e": "Aplica en todas las categorías."
+  },
+  {
+   "q": "En el ENS vigente, la disponibilidad de medios alternativos (instalaciones de respaldo) se regula en la medida:",
+   "o": [
+    "op.cont.4.",
+    "mp.if.7.",
+    "mp.info.6.",
+    "op.exp.9."
+   ],
+   "e": "Exigible en nivel ALTO."
+  },
+  {
+   "q": "Un centro de respaldo de tipo sala caliente (hot site) se caracteriza por:",
+   "o": [
+    "Estar equipado con los datos replicados y ser operativo en horas.",
+    "Disponer solo del local acondicionado, sin ningún equipamiento instalado.",
+    "Tener equipamiento parcial que exige restaurar las copias durante días.",
+    "Funcionar como réplica activa y sincronizada en modo activo-activo."
+   ],
+   "e": "La última opción es el centro espejo."
+  },
+  {
+   "q": "Un centro de respaldo de tipo sala fría (cold site):",
+   "o": [
+    "Solo dispone del local acondicionado y hay que instalar el equipamiento.",
+    "Está completamente equipado y sincronizado con el CPD principal en tiempo real.",
+    "Tiene los servidores instalados y los datos replicados cada hora.",
+    "Funciona como un segundo CPD activo que comparte la carga de trabajo."
+   ],
+   "e": "La recuperación lleva semanas."
+  },
+  {
+   "q": "La recuperación ante desastres ofrecida como servicio en la nube se conoce por las siglas:",
+   "o": [
+    "DRaaS.",
+    "BaaS.",
+    "DCIM.",
+    "SDDC."
+   ],
+   "e": "Disaster Recovery as a Service."
+  },
+  {
+   "q": "La clasificación Tier de los CPD (I a IV) es propiedad de:",
+   "o": [
+    "El Uptime Institute.",
+    "La TIA (Telecommunications Industry Association).",
+    "CENELEC.",
+    "ASHRAE."
+   ],
+   "e": "La TIA-942 usa Rated 1 a 4."
+  },
+  {
+   "q": "El nivel Tier que permite el mantenimiento concurrente sin interrumpir el servicio es el:",
+   "o": [
+    "Tier III.",
+    "Tier II.",
+    "Tier I.",
+    "Tier IV."
+   ],
+   "e": "Dos líneas de distribución, una activa."
+  },
+  {
+   "q": "El nivel Tier IV se caracteriza por:",
+   "o": [
+    "Ser tolerante a fallos, con dos líneas de distribución activas simultáneamente.",
+    "Tener componentes redundantes N+1 con una única línea de distribución.",
+    "Permitir el mantenimiento concurrente con una línea de distribución activa y otra inactiva.",
+    "Carecer de redundancia, de suelo técnico y de grupo electrógeno."
+   ],
+   "e": "2N o 2(N+1) y compartimentación."
+  },
+  {
+   "q": "La disponibilidad orientativa de un CPD Tier III es del:",
+   "o": [
+    "99,982 %.",
+    "99,671 %.",
+    "99,741 %.",
+    "99,995 %."
+   ],
+   "e": "Regla 6-7-8-9: 99,671 / 99,741 / 99,982 / 99,995."
+  },
+  {
+   "q": "La parada anual máxima orientativa de un CPD Tier IV es de:",
+   "o": [
+    "26,28 minutos.",
+    "1,57 horas.",
+    "22,68 horas.",
+    "28,82 horas."
+   ],
+   "e": "Disponibilidad del 99,995 %."
+  },
+  {
+   "q": "La norma TIA-942 dejó de utilizar el término «tier» en 2014 y lo sustituyó por:",
+   "o": [
+    "Rated 1 a 4.",
+    "Class 1 a 4.",
+    "Level A a D.",
+    "Grade I a IV."
+   ],
+   "e": "A petición del Uptime Institute."
+  },
+  {
+   "q": "La serie de normas europeas sobre el diseño y la operación de los CPD es la:",
+   "o": [
+    "EN 50600.",
+    "EN 301 549.",
+    "EN 62040.",
+    "EN 1047."
+   ],
+   "e": "Adoptada como ISO/IEC 22237; define clases de disponibilidad 1 a 4."
+  },
+  {
+   "q": "La infraestructura hiperconvergente (HCI) se caracteriza por:",
+   "o": [
+    "Virtualizar computación, almacenamiento y red sobre nodos x86 con una consola única.",
+    "Empaquetar servidores, almacenamiento y red de hardware dedicado ya validados por el fabricante.",
+    "Separar físicamente el almacenamiento en una SAN de Fibre Channel.",
+    "Ejecutar las cargas exclusivamente en la nube pública del fabricante."
+   ],
+   "e": "Escala añadiendo nodos."
+  },
+  {
+   "q": "Una desventaja de la infraestructura hiperconvergente es:",
+   "o": [
+    "El crecimiento conjunto de los recursos y la dependencia del fabricante.",
+    "La imposibilidad de escalar añadiendo nuevos nodos al clúster existente.",
+    "La necesidad de administrar cada componente desde una consola distinta.",
+    "El uso obligatorio de hardware propietario no estándar."
+   ],
+   "e": "Puede sobredimensionarse."
+  },
+  {
+   "q": "El software que monitoriza de forma integrada la energía, la climatización, la ocupación de racks y el inventario de un CPD es el:",
+   "o": [
+    "DCIM.",
+    "SIEM.",
+    "CMDB.",
+    "SCADA."
+   ],
+   "e": "Data Center Infrastructure Management."
+  },
+  {
+   "q": "Las interfaces de gestión fuera de banda de los servidores son, por ejemplo:",
+   "o": [
+    "IPMI y Redfish.",
+    "SNMP y Syslog.",
+    "SSH y RDP.",
+    "NFS y SMB."
+   ],
+   "e": "Permiten gestionar el servidor aunque el sistema operativo no responda."
+  },
+  {
+   "q": "El PUE de un CPD se calcula como:",
+   "o": [
+    "La energía total de la instalación entre la energía de los equipos TI.",
+    "La energía de los equipos TI entre la energía total de la instalación.",
+    "La energía de la climatización entre la energía de los servidores.",
+    "El consumo anual de agua entre la energía de los equipos TI."
+   ],
+   "e": "La segunda opción es el DCiE."
+  },
+  {
+   "q": "Un CPD consume 1.400 kW en total, de los que 1.000 kW corresponden a los equipos TI. Su PUE es:",
+   "o": [
+    "1,4.",
+    "0,71.",
+    "2,4.",
+    "1,0."
+   ],
+   "e": "1.400 / 1.000."
+  },
+  {
+   "q": "El valor ideal teórico del PUE es:",
+   "o": [
+    "1,0.",
+    "0.",
+    "2,0.",
+    "100."
+   ],
+   "e": "Toda la energía iría a los equipos TI."
+  },
+  {
+   "q": "El Reglamento Delegado (UE) 2024/1364 obliga a comunicar sus indicadores energéticos a los CPD con una demanda eléctrica TI de al menos:",
+   "o": [
+    "500 kW.",
+    "100 kW.",
+    "1 MW.",
+    "50 kW."
+   ],
+   "e": "Desarrolla la Directiva (UE) 2023/1791."
+  },
+  {
+   "q": "La consolidación de servidores mediante virtualización permite:",
+   "o": [
+    "Reducir el número de servidores físicos y aumentar su utilización.",
+    "Aumentar el número de servidores físicos para repartir mejor la carga de trabajo.",
+    "Eliminar la necesidad de copias de seguridad de las máquinas.",
+    "Ejecutar cada aplicación en su propio servidor dedicado."
+   ],
+   "e": "Ahorro de espacio, energía y gestión."
+  },
+  {
+   "q": "Un hipervisor de tipo 1 (bare-metal) se caracteriza por:",
+   "o": [
+    "Ejecutarse directamente sobre el hardware.",
+    "Ejecutarse sobre un sistema operativo anfitrión.",
+    "Compartir el núcleo del sistema entre contenedores.",
+    "Emular el hardware mediante interpretación."
+   ],
+   "e": "Ejemplos: ESXi, Hyper-V, KVM. Tipo 2: VirtualBox."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un hipervisor de tipo 2?",
+   "o": [
+    "VirtualBox.",
+    "VMware ESXi.",
+    "Microsoft Hyper-V.",
+    "Xen."
+   ],
+   "e": "Se ejecuta sobre un sistema operativo anfitrión."
+  },
+  {
+   "q": "La migración en caliente de máquinas virtuales permite:",
+   "o": [
+    "Moverlas entre servidores físicos sin detener su ejecución.",
+    "Convertir una máquina física en virtual sin reiniciarla.",
+    "Copiar el disco de una máquina virtual a otra cabina.",
+    "Clonar una máquina virtual a partir de una plantilla."
+   ],
+   "e": "Por ejemplo, vMotion o Live Migration."
+  },
+  {
+   "q": "Los contenedores se diferencian de las máquinas virtuales en que:",
+   "o": [
+    "Comparten el núcleo del sistema operativo anfitrión.",
+    "Incluyen cada uno su propio sistema operativo completo.",
+    "Necesitan un hipervisor de tipo 1 para funcionar.",
+    "No pueden ejecutarse en servidores Linux."
+   ],
+   "e": "Son más ligeros y arrancan más rápido."
+  },
+  {
+   "q": "Un clúster de alta disponibilidad activo-pasivo se caracteriza por:",
+   "o": [
+    "Un nodo atiende el servicio y otro espera para asumirlo si el primero falla.",
+    "Todos los nodos atienden el servicio a la vez y se reparten la carga de trabajo entre ellos.",
+    "Los nodos se sitúan en continentes distintos para evitar desastres.",
+    "El servicio se reparte por turnos horarios entre los nodos."
+   ],
+   "e": "En activo-activo todos atienden a la vez."
+  },
+  {
+   "q": "La conmutación automática del servicio a un nodo de reserva cuando falla el principal se denomina:",
+   "o": [
+    "Failover.",
+    "Failback.",
+    "Load balancing.",
+    "Sharding."
+   ],
+   "e": "El failback es la vuelta al nodo original."
+  },
+  {
+   "q": "El fenómeno en el que los dos nodos de un clúster creen ser el activo tras perder la comunicación entre ellos se denomina:",
+   "o": [
+    "Split-brain.",
+    "Failover.",
+    "Heartbeat.",
+    "Quorum."
+   ],
+   "e": "Se evita con mecanismos de quórum y fencing."
+  },
+  {
+   "q": "En un clúster, el mecanismo de quórum sirve para:",
+   "o": [
+    "Decidir qué parte del clúster sigue operando tras una partición.",
+    "Repartir la carga de trabajo entre todos los nodos activos.",
+    "Sincronizar los relojes de todos los nodos del clúster.",
+    "Cifrar las comunicaciones entre los nodos del clúster."
+   ],
+   "e": "Evita el split-brain."
+  },
+  {
+   "q": "El análisis de impacto en el negocio (op.cont.1 del ENS) es exigible a partir del nivel:",
+   "o": [
+    "MEDIO de disponibilidad.",
+    "BÁSICO de disponibilidad.",
+    "ALTO de confidencialidad.",
+    "BÁSICO de integridad."
+   ],
+   "e": "Identifica servicios críticos y fija RTO y RPO."
+  },
+  {
+   "q": "La vulnerabilidad de un CPD consistente en un componente cuyo fallo detiene todo el servicio se denomina:",
+   "o": [
+    "Punto único de fallo (SPOF).",
+    "Cuello de botella del sistema.",
+    "Deriva de configuración.",
+    "Split-brain."
+   ],
+   "e": "Se evita con redundancia."
+  },
+  {
+   "q": "Un plan de recuperación ante desastres debe ensayarse periódicamente porque:",
+   "o": [
+    "Solo las pruebas demuestran que puede ejecutarse en los tiempos previstos.",
+    "La normativa obliga a renovar todo el equipamiento del centro de respaldo tras cada ensayo.",
+    "Así se reduce el consumo energético del CPD principal.",
+    "Los ensayos sustituyen a las copias de seguridad."
+   ],
+   "e": "Se valida el RTO real."
+  },
+  {
+   "q": "El housing de servidores consiste en:",
+   "o": [
+    "Alquilar espacio, energía y conectividad en un CPD ajeno para equipos propios.",
+    "Alquilar servidores propiedad del proveedor y administrados por el propio proveedor del servicio.",
+    "Contratar máquinas virtuales en la nube pública con pago por uso.",
+    "Contratar el desarrollo de aplicaciones a un proveedor externo."
+   ],
+   "e": "En el hosting el equipo es del proveedor."
+  },
+  {
+   "q": "La compartimentación en un CPD Tier IV se refiere a:",
+   "o": [
+    "El aislamiento físico de los sistemas complementarios y las redes de distribución.",
+    "La división de la sala TIC en jaulas cerradas que se alquilan a distintos clientes del centro.",
+    "La separación lógica de las redes mediante VLAN y cortafuegos.",
+    "La asignación de cada servicio a un rack diferente del CPD."
+   ],
+   "e": "Un incidente en un compartimento no afecta al otro."
+  },
+  {
+   "q": "La red de interconexión entre GPU para cargas de IA en un CPD suele utilizar:",
+   "o": [
+    "InfiniBand o Ethernet de alta velocidad con RoCE.",
+    "Wi-Fi 6 con canales de 160 MHz y MU-MIMO.",
+    "Cableado de par trenzado de categoría 5e.",
+    "Enlaces serie RS-232 dedicados de baja velocidad."
+   ],
+   "e": "Fabric dedicado al tráfico este-oeste."
+  }
+ ]
+}

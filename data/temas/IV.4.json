@@ -1,0 +1,615 @@
+{
+ "tema": "IV.4",
+ "preguntas": [
+  {
+   "q": "La edición de ITIL que sustituye el ciclo de vida del servicio por el sistema de valor del servicio y los procesos por prácticas es:",
+   "o": [
+    "ITIL 4.",
+    "ITIL v3.",
+    "ITIL v2.",
+    "ITIL 2011."
+   ],
+   "e": "Publicada por AXELOS en febrero de 2019."
+  },
+  {
+   "q": "ITIL 4 organiza las buenas prácticas en un total de:",
+   "o": [
+    "34 prácticas.",
+    "26 procesos.",
+    "5 fases.",
+    "40 objetivos."
+   ],
+   "e": "ITIL v3 tenía 26 procesos en 5 fases."
+  },
+  {
+   "q": "ITIL v3 organizaba la gestión en el ciclo de vida del servicio con:",
+   "o": [
+    "5 fases y 26 procesos.",
+    "4 dimensiones y 34 prácticas.",
+    "6 actividades y 7 principios.",
+    "3 grupos y 14 prácticas."
+   ],
+   "e": "Estrategia, diseño, transición, operación y mejora continua."
+  },
+  {
+   "q": "Según ITIL 4, la utilidad de un servicio se describe como:",
+   "o": [
+    "Apto para el propósito (fit for purpose).",
+    "Apto para el uso (fit for use) en producción.",
+    "Disponible cuando se necesita.",
+    "Seguro frente a amenazas."
+   ],
+   "e": "La garantía es «apto para el uso»."
+  },
+  {
+   "q": "Según ITIL 4, la garantía de un servicio incluye aspectos como:",
+   "o": [
+    "Disponibilidad, capacidad, continuidad y seguridad.",
+    "La funcionalidad que satisface una necesidad concreta.",
+    "El precio del servicio y su forma de pago.",
+    "El número de usuarios que pueden utilizarlo."
+   ],
+   "e": "Aseguramiento de que rendirá según lo acordado."
+  },
+  {
+   "q": "En ITIL 4, el rol del consumidor que autoriza el presupuesto para el consumo del servicio es el:",
+   "o": [
+    "Patrocinador.",
+    "Cliente.",
+    "Usuario.",
+    "Proveedor externo."
+   ],
+   "e": "El cliente define requisitos; el usuario utiliza el servicio."
+  },
+  {
+   "q": "La norma internacional certificable de sistemas de gestión de servicios, alineada con ITIL, es la:",
+   "o": [
+    "ISO/IEC 20000-1.",
+    "ISO/IEC 27001.",
+    "ISO 9001.",
+    "ISO/IEC 38500."
+   ],
+   "e": "ITIL no es certificable para organizaciones, solo para personas."
+  },
+  {
+   "q": "Las entradas del sistema de valor del servicio (SVS) de ITIL 4 son:",
+   "o": [
+    "La oportunidad y la demanda.",
+    "Los requisitos y el presupuesto.",
+    "Las incidencias y los problemas.",
+    "Los activos y las configuraciones."
+   ],
+   "e": "Su salida es el valor."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un componente del sistema de valor del servicio de ITIL 4?",
+   "o": [
+    "El catálogo de servicios.",
+    "Los siete principios guía.",
+    "La gobernanza.",
+    "La mejora continua."
+   ],
+   "e": "Los 5: principios guía, gobernanza, cadena de valor, prácticas y mejora continua."
+  },
+  {
+   "q": "ITIL 4 define:",
+   "o": [
+    "7 principios guía.",
+    "5 principios guía.",
+    "10 principios guía.",
+    "12 principios guía."
+   ],
+   "e": "Enfocarse en el valor, comenzar donde se está, progresar iterativamente, colaborar, pensar holísticamente, simplicidad, optimizar y automatizar."
+  },
+  {
+   "q": "El principio guía de ITIL 4 que recomienda no partir de cero y aprovechar lo existente es:",
+   "o": [
+    "Comenzar donde se está.",
+    "Enfocarse en el valor.",
+    "Mantenerlo simple y práctico.",
+    "Pensar y trabajar holísticamente."
+   ],
+   "e": "Evaluar objetivamente lo existente."
+  },
+  {
+   "q": "Según el principio «optimizar y automatizar» de ITIL 4:",
+   "o": [
+    "Primero se optimiza y después se automatiza.",
+    "Primero se automatiza y después se optimiza.",
+    "Todo debe automatizarse sin excepción.",
+    "La optimización corresponde solo a la dirección."
+   ],
+   "e": "La intervención humana se reserva para lo que la necesita."
+  },
+  {
+   "q": "Las cuatro dimensiones de la gestión de servicios de ITIL 4 son:",
+   "o": [
+    "Organizaciones y personas; información y tecnología; socios y proveedores; flujos de valor y procesos.",
+    "Estrategia del servicio; diseño del servicio; transición del servicio y operación del servicio en producción.",
+    "Personas; procesos; productos y partners externos de la organización.",
+    "Planificar; mejorar; involucrar; diseñar y entregar el servicio a los clientes."
+   ],
+   "e": "Sustituyen a las «4 P» de v3."
+  },
+  {
+   "q": "En ITIL 4, los factores externos que condicionan las cuatro dimensiones se analizan con el modelo:",
+   "o": [
+    "PESTLE.",
+    "DAFO.",
+    "RACI.",
+    "SMART."
+   ],
+   "e": "Políticos, económicos, sociales, tecnológicos, legales y ambientales."
+  },
+  {
+   "q": "La cadena de valor del servicio de ITIL 4 se compone de:",
+   "o": [
+    "6 actividades.",
+    "5 fases.",
+    "4 dimensiones.",
+    "7 pasos."
+   ],
+   "e": "Planificar, mejorar, involucrar, diseño y transición, obtener/construir, entregar y soportar."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una actividad de la cadena de valor del servicio de ITIL 4?",
+   "o": [
+    "Involucrar (engage).",
+    "Operación del servicio.",
+    "Estrategia del servicio.",
+    "Gobernanza."
+   ],
+   "e": "Las otras eran fases de v3 o un componente del SVS."
+  },
+  {
+   "q": "En ITIL 4, las prácticas se agrupan en:",
+   "o": [
+    "Gestión general, gestión de servicios y gestión técnica.",
+    "Estrategia, diseño, transición, operación y mejora continua.",
+    "Planificación, ejecución, control y cierre.",
+    "Soporte del servicio y provisión del servicio."
+   ],
+   "e": "14, 17 y 3 prácticas."
+  },
+  {
+   "q": "En ITIL 4, la gestión de despliegues pertenece al grupo de prácticas de gestión:",
+   "o": [
+    "Técnica.",
+    "General.",
+    "De servicios.",
+    "De proyectos."
+   ],
+   "e": "Junto a infraestructura y plataforma y desarrollo de software."
+  },
+  {
+   "q": "Según ITIL 4, el centro de servicios (service desk) es:",
+   "o": [
+    "El punto único de contacto entre el proveedor y los usuarios.",
+    "El órgano que autoriza los cambios normales de la infraestructura.",
+    "La base de datos de los elementos de configuración.",
+    "El equipo que elimina la causa raíz de los problemas."
+   ],
+   "e": "SPOC."
+  },
+  {
+   "q": "En ITIL 4, la prioridad de un incidente se determina como:",
+   "o": [
+    "Impacto × urgencia.",
+    "Coste × riesgo.",
+    "Usuarios × duración.",
+    "Severidad + categoría."
+   ],
+   "e": "Determina los tiempos objetivo de resolución."
+  },
+  {
+   "q": "La técnica de colaboración en la que varios especialistas trabajan a la vez sobre un incidente grave se denomina:",
+   "o": [
+    "Swarming.",
+    "Escalado funcional.",
+    "Triaje.",
+    "Workaround."
+   ],
+   "e": "Habitual en los incidentes graves."
+  },
+  {
+   "q": "Según ITIL 4, las fases de la gestión de problemas son:",
+   "o": [
+    "Identificación, control del problema y control de errores.",
+    "Registro, clasificación, priorización y cierre del problema.",
+    "Detección, contención, erradicación y recuperación.",
+    "Análisis, diseño, implementación y revisión."
+   ],
+   "e": "La tercera es el ciclo de respuesta a incidentes de seguridad."
+  },
+  {
+   "q": "Según ITIL 4, un error conocido es:",
+   "o": [
+    "Un problema que ha sido analizado pero aún no resuelto.",
+    "Un incidente que se ha repetido más de tres veces.",
+    "Un cambio que ha fallado y se ha revertido.",
+    "Un defecto de software notificado por el fabricante."
+   ],
+   "e": "Se documenta con su solución temporal."
+  },
+  {
+   "q": "La gestión de problemas proactiva consiste en:",
+   "o": [
+    "Identificar riesgos y debilidades para prevenir incidentes futuros.",
+    "Analizar los incidentes ya ocurridos para encontrar su causa raíz.",
+    "Resolver los incidentes antes de que el usuario los notifique.",
+    "Escalar los problemas a la dirección antes de que expire el SLA."
+   ],
+   "e": "La reactiva parte de incidentes ocurridos."
+  },
+  {
+   "q": "Según ITIL 4, un cambio estándar es:",
+   "o": [
+    "Un cambio preautorizado, de bajo riesgo y bien documentado.",
+    "Un cambio que requiere una autorización formal según su nivel de riesgo y su impacto.",
+    "Un cambio urgente con autoridad propia.",
+    "Un cambio que modifica el catálogo de servicios."
+   ],
+   "e": "Por ejemplo, la creación de un buzón de correo."
+  },
+  {
+   "q": "Los cambios de emergencia en ITIL se caracterizan por:",
+   "o": [
+    "Implantarse lo antes posible con una autoridad de cambio propia.",
+    "Estar preautorizados por su bajo riesgo y alta frecuencia.",
+    "No requerir ningún tipo de análisis de riesgos previo.",
+    "Autorizarse siempre en la reunión periódica del CAB."
+   ],
+   "e": "La documentación puede diferirse; en v3, el ECAB."
+  },
+  {
+   "q": "En ITIL 4, respecto a la autoridad de cambio:",
+   "o": [
+    "Se descentraliza y el CAB deja de ser el único órgano autorizador.",
+    "El CAB es el único órgano que puede autorizar cualquier tipo de cambio.",
+    "Todos los cambios los autoriza el director de TI.",
+    "Los cambios no requieren ninguna autorización."
+   ],
+   "e": "La persona o grupo que autoriza cada tipo de cambio."
+  },
+  {
+   "q": "Las «7 R» de la gestión de cambios son:",
+   "o": [
+    "Quién lo solicitó, razón, retorno, riesgos, recursos, responsable y relación con otros cambios.",
+    "Registro, revisión, reparación, recuperación, retirada, rotación y retención de los elementos.",
+    "Requisitos, recursos, roles, reglas, revisiones, riesgos y resultados del proyecto.",
+    "Rendimiento, redundancia, réplica, resiliencia, restauración, respaldo y reinicio."
+   ],
+   "e": "Lista de comprobación heredada de v3."
+  },
+  {
+   "q": "Los acuerdos de nivel operativo (OLA) se establecen entre:",
+   "o": [
+    "El proveedor del servicio y sus grupos internos.",
+    "El proveedor del servicio y el cliente final del servicio.",
+    "El cliente y sus usuarios finales.",
+    "Dos proveedores externos del mismo cliente."
+   ],
+   "e": "Los contratos regulan la relación con proveedores externos."
+  },
+  {
+   "q": "El efecto sandía (watermelon SLA) describe la situación en la que:",
+   "o": [
+    "Todas las métricas del SLA se cumplen, pero el cliente está insatisfecho.",
+    "El SLA se incumple en todas sus métricas, pero el cliente está satisfecho.",
+    "Las métricas del SLA cambian de color según el horario de servicio.",
+    "El SLA solo se revisa una vez al año en la reunión con el cliente."
+   ],
+   "e": "Se evita midiendo también la experiencia y los resultados."
+  },
+  {
+   "q": "En ITIL 4, la mejora continua es a la vez:",
+   "o": [
+    "Un componente del SVS, una actividad de la cadena de valor y una práctica.",
+    "Un principio guía, una de las cuatro dimensiones y un proceso de la operación del servicio.",
+    "Una fase del ciclo de vida y un proceso de transición.",
+    "Una función del centro de servicios y una métrica del SLA."
+   ],
+   "e": "Responsabilidad de todos los niveles."
+  },
+  {
+   "q": "El primer paso del modelo de mejora continua de ITIL 4 responde a la pregunta:",
+   "o": [
+    "¿Cuál es la visión?",
+    "¿Dónde estamos ahora?",
+    "¿Cómo llegamos allí?",
+    "¿Hemos llegado?"
+   ],
+   "e": "Modelo de 7 pasos."
+  },
+  {
+   "q": "El documento donde se registran, priorizan y siguen las ideas de mejora en ITIL 4 es el:",
+   "o": [
+    "CIR (registro de mejora continua).",
+    "CMDB (base de datos de la configuración).",
+    "KEDB (base de errores conocidos).",
+    "DML (biblioteca de medios definitivos)."
+   ],
+   "e": "Puede haber varios."
+  },
+  {
+   "q": "La versión ITIL 5, lanzada en 2026, incorpora entre otras novedades:",
+   "o": [
+    "Un ciclo de vida de producto y servicio de 8 etapas y la gobernanza de la IA.",
+    "La sustitución completa del sistema de valor por el ciclo de vida de v3.",
+    "La eliminación de los principios guía y de las prácticas de gestión.",
+    "La certificación de organizaciones en lugar de la de personas."
+   ],
+   "e": "Evolución, no ruptura, respecto de ITIL 4."
+  },
+  {
+   "q": "En Métrica v3, la gestión de cambios de requisitos posteriores al análisis se realiza en la actividad de:",
+   "o": [
+    "Seguimiento y control (GPS) de la interfaz de Gestión de Proyectos.",
+    "Definición del plan de gestión de la configuración (EVS-GC 2) del Estudio de Viabilidad.",
+    "Registro de la petición del proceso de mantenimiento.",
+    "Aseguramiento de la calidad del diseño del sistema."
+   ],
+   "e": "Tareas GPS 5 a GPS 9."
+  },
+  {
+   "q": "En la numeración de versiones, una versión 2.0 respecto a la 1.x es una versión:",
+   "o": [
+    "Mayor.",
+    "Menor.",
+    "De emergencia.",
+    "De parche."
+   ],
+   "e": "Menores: 1.1, 1.2; emergencia: 1.1.1."
+  },
+  {
+   "q": "Según ITIL, una versión de emergencia:",
+   "o": [
+    "Repara de forma rápida un error conocido.",
+    "Introduce modificaciones importantes de funcionalidad.",
+    "Agrupa varias mejoras planificadas para el semestre.",
+    "Cambia la arquitectura tecnológica del sistema."
+   ],
+   "e": "Numeración 1.1.1, 1.1.2…"
+  },
+  {
+   "q": "La diferencia entre despliegue y liberación (release) es que:",
+   "o": [
+    "El despliegue incorpora la versión a producción y la liberación activa las funciones para los usuarios.",
+    "El despliegue activa las funciones para los usuarios y la liberación instala la nueva versión en producción.",
+    "Ambos términos son sinónimos en ITIL 4 y en la gestión de versiones.",
+    "La liberación solo se refiere a las versiones mayores del software."
+   ],
+   "e": "Los feature flags permiten separarlos."
+  },
+  {
+   "q": "En un despliegue de tipo pull:",
+   "o": [
+    "Un proceso del entorno de producción detecta y obtiene las nuevas versiones publicadas.",
+    "El servidor de integración continua envía los cambios al entorno de producción.",
+    "Todos los cambios se implantan en un único despliegue de una sola vez.",
+    "Se redirige un pequeño porcentaje del tráfico a la nueva versión."
+   ],
+   "e": "En push los cambios se propagan desde el servidor de integración."
+  },
+  {
+   "q": "El entorno con configuración técnica idéntica a producción, que sirve para probar las actualizaciones antes de promocionarlas, es el de:",
+   "o": [
+    "Preproducción (staging).",
+    "Integración continua.",
+    "Desarrollo.",
+    "Local."
+   ],
+   "e": "El único entorno obligatorio es producción."
+  },
+  {
+   "q": "¿Cuál de las siguientes herramientas se utiliza para la automatización de la configuración de servidores?",
+   "o": [
+    "Ansible.",
+    "Nagios.",
+    "Jira.",
+    "Grafana."
+   ],
+   "e": "También Puppet, Chef y SaltStack."
+  },
+  {
+   "q": "Ansible se diferencia de Puppet y Chef en que:",
+   "o": [
+    "No necesita agentes en los nodos gestionados y usa SSH.",
+    "Requiere instalar un agente en cada servidor gestionado.",
+    "Solo puede gestionar sistemas Windows.",
+    "Está escrito en Ruby y usa recetas."
+   ],
+   "e": "Sus playbooks se escriben en YAML."
+  },
+  {
+   "q": "La herramienta de infraestructura como código de HashiCorp, declarativa y multinube, es:",
+   "o": [
+    "Terraform.",
+    "CloudFormation.",
+    "Ansible.",
+    "Vagrant."
+   ],
+   "e": "CloudFormation es específica de AWS."
+  },
+  {
+   "q": "En la gestión de la configuración automatizada, la idempotencia significa que:",
+   "o": [
+    "Aplicar varias veces la misma configuración produce el mismo resultado.",
+    "Cada ejecución de la configuración genera una versión distinta del servidor.",
+    "La configuración solo puede aplicarse una vez sobre cada servidor.",
+    "Los cambios se aplican en todos los servidores exactamente a la vez."
+   ],
+   "e": "Propiedad clave de Ansible, Puppet o Terraform."
+  },
+  {
+   "q": "La deriva de la configuración (configuration drift) se produce cuando:",
+   "o": [
+    "Los sistemas se apartan de su configuración definida por cambios manuales no controlados.",
+    "Los servidores físicos se trasladan de un centro de datos a otro sin aviso previo ni registro en la CMDB.",
+    "La CMDB registra más elementos de configuración de los existentes.",
+    "El sistema de monitorización deja de recibir datos de algunos servidores."
+   ],
+   "e": "La IaC y la automatización la reducen."
+  },
+  {
+   "q": "En ITIL, la gestión de la capacidad tiene como objetivo:",
+   "o": [
+    "Garantizar el rendimiento y la capacidad acordados a un coste razonable.",
+    "Restaurar los servicios interrumpidos en el menor tiempo posible tras una incidencia.",
+    "Asegurar la continuidad de los servicios críticos ante un desastre grave.",
+    "Gestionar las relaciones con los proveedores externos de capacidad."
+   ],
+   "e": "Atiende la demanda actual y futura."
+  },
+  {
+   "q": "En la gestión de la capacidad de ITIL v3, las tres subáreas son:",
+   "o": [
+    "Capacidad del negocio, del servicio y de los componentes.",
+    "Capacidad de CPU, de memoria, de red y de almacenamiento.",
+    "Capacidad actual, prevista y máxima.",
+    "Capacidad interna, externa y en la nube."
+   ],
+   "e": "Del negocio a los componentes técnicos."
+  },
+  {
+   "q": "El documento que recoge la capacidad actual, las previsiones de demanda y las recomendaciones de ampliación es el:",
+   "o": [
+    "Plan de capacidad.",
+    "Plan de continuidad.",
+    "Catálogo de servicios.",
+    "Registro de riesgos."
+   ],
+   "e": "Producto central de la gestión de la capacidad."
+  },
+  {
+   "q": "El análisis de tendencias en la gestión de la capacidad permite:",
+   "o": [
+    "Prever cuándo se agotarán los recursos y planificar ampliaciones.",
+    "Identificar la causa raíz de los incidentes de rendimiento.",
+    "Calcular la disponibilidad pactada en el SLA.",
+    "Determinar el coste de los servicios para su facturación."
+   ],
+   "e": "Basado en series históricas de uso."
+  },
+  {
+   "q": "La gestión de la demanda, en relación con la capacidad, busca:",
+   "o": [
+    "Influir en el uso de los servicios para ajustarlo a la capacidad disponible.",
+    "Comprar siempre más capacidad de la necesaria para evitar saturaciones.",
+    "Reducir el número de servicios incluidos en el catálogo.",
+    "Eliminar los picos de uso desactivando servicios en horas punta."
+   ],
+   "e": "Por ejemplo, desplazar procesos por lotes a horas valle."
+  },
+  {
+   "q": "En la evaluación del rendimiento, la utilización de un recurso es:",
+   "o": [
+    "La proporción del tiempo en que el recurso está ocupado.",
+    "El tiempo que tarda el sistema en responder a una petición.",
+    "El número de peticiones atendidas por unidad de tiempo.",
+    "La cola de peticiones pendientes de ser atendidas."
+   ],
+   "e": "La segunda es el tiempo de respuesta y la tercera la productividad (throughput)."
+  },
+  {
+   "q": "La productividad (throughput) de un sistema mide:",
+   "o": [
+    "El número de trabajos completados por unidad de tiempo.",
+    "El tiempo transcurrido entre una petición y su respuesta.",
+    "El porcentaje de tiempo en que el recurso está ocupado.",
+    "La memoria libre disponible en cada momento."
+   ],
+   "e": "Por ejemplo, transacciones por segundo."
+  },
+  {
+   "q": "La ley de Little relaciona:",
+   "o": [
+    "El número medio de elementos en el sistema con la tasa de llegada y el tiempo medio de permanencia.",
+    "La disponibilidad de un sistema con su tiempo medio entre fallos y su tiempo medio de reparación de averías.",
+    "El rendimiento de un programa paralelo con la fracción de código que no puede paralelizarse.",
+    "El coste de corregir un defecto con la fase del ciclo de vida en que se detecta."
+   ],
+   "e": "L = λ × W. La tercera es la ley de Amdahl."
+  },
+  {
+   "q": "La ley de Amdahl establece que:",
+   "o": [
+    "La mejora de rendimiento al paralelizar está limitada por la parte secuencial del programa.",
+    "El número de transistores de un circuito integrado se duplica cada dos años.",
+    "El número medio de elementos en una cola es la tasa de llegada por el tiempo de espera.",
+    "El tiempo de respuesta crece linealmente con el número de usuarios concurrentes."
+   ],
+   "e": "La segunda es la ley de Moore."
+  },
+  {
+   "q": "En la gestión de la capacidad, un cuello de botella es:",
+   "o": [
+    "El recurso que limita el rendimiento global del sistema.",
+    "El recurso con menor utilización media de todo el sistema.",
+    "El servidor con mayor capacidad de almacenamiento.",
+    "El tiempo de inactividad planificado del servicio."
+   ],
+   "e": "Mejorar otros recursos no aumenta el rendimiento."
+  },
+  {
+   "q": "Un benchmark es:",
+   "o": [
+    "Una prueba normalizada para medir y comparar el rendimiento de sistemas.",
+    "Un acuerdo de nivel de servicio entre dos departamentos internos.",
+    "Una herramienta para registrar las incidencias de los usuarios.",
+    "Un plan de ampliación de la capacidad a cinco años."
+   ],
+   "e": "Por ejemplo, SPEC o TPC."
+  },
+  {
+   "q": "Los benchmarks del consorcio TPC están orientados a medir el rendimiento de:",
+   "o": [
+    "Sistemas de procesamiento de transacciones y bases de datos.",
+    "Tarjetas gráficas en aplicaciones de videojuegos y diseño 3D.",
+    "Redes inalámbricas en entornos domésticos.",
+    "Baterías de dispositivos móviles."
+   ],
+   "e": "Por ejemplo, TPC-C o TPC-H."
+  },
+  {
+   "q": "La monitorización de eventos en ITIL distingue entre eventos:",
+   "o": [
+    "Informativos, de advertencia y de excepción.",
+    "Críticos, graves, leves y triviales.",
+    "Internos, externos, mixtos y de seguridad.",
+    "Planificados y no planificados."
+   ],
+   "e": "Los de excepción suelen generar incidentes."
+  },
+  {
+   "q": "Las herramientas de monitorización APM (Application Performance Monitoring) permiten:",
+   "o": [
+    "Seguir el rendimiento de las aplicaciones y trazar sus transacciones.",
+    "Gestionar los acuerdos de nivel de servicio con los proveedores externos.",
+    "Automatizar la instalación del sistema operativo en los servidores.",
+    "Registrar los elementos de configuración y sus relaciones en la CMDB."
+   ],
+   "e": "Ejemplos: Dynatrace, AppDynamics, Elastic APM."
+  },
+  {
+   "q": "La biblioteca de medios definitivos (DML) en ITIL es:",
+   "o": [
+    "El repositorio seguro de las versiones autorizadas del software.",
+    "El registro de los elementos de configuración y sus relaciones.",
+    "La base de datos de los errores conocidos y sus soluciones temporales.",
+    "El catálogo de los servicios ofrecidos a los clientes."
+   ],
+   "e": "Definitive Media Library."
+  },
+  {
+   "q": "La auditoría de la configuración en ITIL tiene como fin:",
+   "o": [
+    "Verificar que los registros de configuración se corresponden con la realidad.",
+    "Evaluar el rendimiento real de los servicios frente a los objetivos de los SLA acordados.",
+    "Comprobar que los proveedores cumplen sus contratos.",
+    "Revisar el presupuesto de TI de la organización."
+   ],
+   "e": "Detecta elementos no documentados."
+  }
+ ]
+}

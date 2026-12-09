@@ -1,0 +1,605 @@
+{
+ "tema": "IV.5",
+ "preguntas": [
+  {
+   "q": "El acceso al almacenamiento a nivel de bloque es el propio de:",
+   "o": [
+    "DAS y SAN.",
+    "NAS.",
+    "El almacenamiento de objetos.",
+    "NAS y SAN."
+   ],
+   "e": "El NAS ofrece acceso a nivel de fichero."
+  },
+  {
+   "q": "El almacenamiento de objetos se caracteriza por:",
+   "o": [
+    "Guardar los datos como objetos con metadatos en un espacio plano, accesibles por API HTTP.",
+    "Presentar al servidor discos en crudo sobre los que el servidor crea su propio sistema de ficheros.",
+    "Compartir carpetas de un sistema de ficheros remoto mediante NFS o SMB.",
+    "Conectar directamente los discos al servidor sin ninguna red intermedia."
+   ],
+   "e": "El modelo de Amazon S3."
+  },
+  {
+   "q": "La interfaz para unidades SSD sobre el bus PCIe, sin la sobrecarga del protocolo SCSI, es:",
+   "o": [
+    "NVMe.",
+    "SAS.",
+    "SATA.",
+    "iSCSI."
+   ],
+   "e": "Non-Volatile Memory Express."
+  },
+  {
+   "q": "La interfaz de disco habitual en servidores, derivada de SCSI, es:",
+   "o": [
+    "SAS.",
+    "SATA.",
+    "USB.",
+    "IDE."
+   ],
+   "e": "Serial Attached SCSI."
+  },
+  {
+   "q": "Un inconveniente del almacenamiento DAS es que:",
+   "o": [
+    "La capacidad queda aislada en cada servidor y no se comparte.",
+    "Tiene la latencia más alta de todas las arquitecturas de almacenamiento.",
+    "Depende completamente de la red local de la organización.",
+    "Requiere una red dedicada de Fibre Channel."
+   ],
+   "e": "Es económico y sencillo, pero poco escalable."
+  },
+  {
+   "q": "Un NAS ofrece almacenamiento:",
+   "o": [
+    "A nivel de fichero a través de la red local TCP/IP.",
+    "A nivel de bloque a través de una red dedicada de fibra.",
+    "A nivel de bloque conectado directamente al servidor.",
+    "A nivel de objeto a través de una API en la nube."
+   ],
+   "e": "Los clientes montan carpetas compartidas."
+  },
+  {
+   "q": "Los protocolos de acceso a ficheros propios de un NAS son:",
+   "o": [
+    "NFS y SMB.",
+    "Fibre Channel e iSCSI.",
+    "NVMe-oF y FCoE.",
+    "SAS y SATA."
+   ],
+   "e": "NFS en Unix/Linux; SMB en Windows."
+  },
+  {
+   "q": "La denominación CIFS corresponde a:",
+   "o": [
+    "El dialecto antiguo SMB 1.0, retirado por inseguro.",
+    "La versión actual de SMB con cifrado de extremo a extremo.",
+    "El protocolo de acceso a bloques sobre Ethernet.",
+    "La implementación libre de SMB para Linux."
+   ],
+   "e": "La implementación libre de SMB es Samba."
+  },
+  {
+   "q": "Samba es:",
+   "o": [
+    "La implementación libre del protocolo SMB para Unix/Linux.",
+    "Un sistema de ficheros distribuido para los clústeres Hadoop y Spark.",
+    "Una herramienta de copias de seguridad en cinta LTO.",
+    "Un gestor de volúmenes lógicos para Linux."
+   ],
+   "e": "Permite compartir ficheros con clientes Windows."
+  },
+  {
+   "q": "Una SAN es:",
+   "o": [
+    "Una red dedicada que conecta servidores y cabinas a nivel de bloque.",
+    "Un dispositivo que comparte carpetas por la red local mediante NFS.",
+    "Un disco conectado directamente al servidor mediante SAS.",
+    "Un servicio de almacenamiento de objetos en la nube pública."
+   ],
+   "e": "Separada de la LAN."
+  },
+  {
+   "q": "En una SAN, cada servidor ve los volúmenes asignados por la cabina como:",
+   "o": [
+    "LUN, como si fueran discos locales.",
+    "Carpetas compartidas de red mediante SMB.",
+    "Objetos con metadatos.",
+    "Ficheros de un sistema NFS."
+   ],
+   "e": "Logical Unit Number."
+  },
+  {
+   "q": "El adaptador que conecta un servidor a una SAN Fibre Channel es la:",
+   "o": [
+    "HBA (Host Bus Adapter).",
+    "NIC (Network Interface Card).",
+    "RAID controller.",
+    "BMC (Baseboard Management Controller)."
+   ],
+   "e": "Host Bus Adapter."
+  },
+  {
+   "q": "En una SAN, el control de acceso que se configura en los conmutadores es el:",
+   "o": [
+    "Zoning.",
+    "LUN masking.",
+    "Thin provisioning.",
+    "Tiering."
+   ],
+   "e": "El LUN masking se configura en la cabina."
+  },
+  {
+   "q": "El LUN masking se configura en:",
+   "o": [
+    "La cabina de almacenamiento.",
+    "El conmutador Fibre Channel.",
+    "El sistema de ficheros del servidor.",
+    "El router de la red local."
+   ],
+   "e": "Determina qué servidores ven cada LUN."
+  },
+  {
+   "q": "El protocolo que encapsula comandos SCSI sobre TCP/IP para crear una SAN sobre Ethernet es:",
+   "o": [
+    "iSCSI.",
+    "FCoE.",
+    "NFS.",
+    "SMB."
+   ],
+   "e": "Menor coste que Fibre Channel."
+  },
+  {
+   "q": "La evolución actual de los protocolos de SAN para cabinas todo-flash, que extiende NVMe a la red, es:",
+   "o": [
+    "NVMe-oF.",
+    "FCoE.",
+    "iSCSI.",
+    "SAS-4."
+   ],
+   "e": "Sobre FC, RDMA o TCP."
+  },
+  {
+   "q": "El protocolo FCoE consiste en:",
+   "o": [
+    "Transportar Fibre Channel sobre Ethernet convergente.",
+    "Encapsular los comandos SCSI sobre la pila TCP/IP estándar.",
+    "Extender NVMe sobre redes de fibra.",
+    "Compartir ficheros sobre Fibre Channel."
+   ],
+   "e": "Su uso está en retroceso."
+  },
+  {
+   "q": "Fibre Channel de 128GFC corresponde a la generación:",
+   "o": [
+    "Gen 8.",
+    "Gen 7.",
+    "Gen 6.",
+    "Gen 5."
+   ],
+   "e": "64GFC es Gen 7."
+  },
+  {
+   "q": "La arquitectura de almacenamiento más adecuada para compartir documentos entre muchos usuarios con coste moderado es:",
+   "o": [
+    "NAS.",
+    "SAN.",
+    "DAS.",
+    "RAID 0."
+   ],
+   "e": "Administración sencilla de permisos y cuotas."
+  },
+  {
+   "q": "La arquitectura de almacenamiento preferida para bases de datos críticas y virtualización es:",
+   "o": [
+    "SAN.",
+    "NAS.",
+    "DAS externo por USB.",
+    "Almacenamiento de objetos."
+   ],
+   "e": "Máximo rendimiento y disponibilidad."
+  },
+  {
+   "q": "En LVM, los volúmenes físicos se agrupan en:",
+   "o": [
+    "Un grupo de volúmenes (VG).",
+    "Un volumen lógico (LV) extendido.",
+    "Una LUN de la cabina.",
+    "Un conjunto RAID."
+   ],
+   "e": "Del VG se crean los volúmenes lógicos."
+  },
+  {
+   "q": "En LVM, los sistemas de ficheros se crean sobre:",
+   "o": [
+    "Los volúmenes lógicos (LV).",
+    "Los volúmenes físicos (PV).",
+    "El grupo de volúmenes (VG).",
+    "Las particiones extendidas."
+   ],
+   "e": "Redimensionables en caliente."
+  },
+  {
+   "q": "El thin provisioning consiste en:",
+   "o": [
+    "Consumir el espacio físico a medida que se escribe, no al asignarlo.",
+    "Mover los datos calientes a SSD y los fríos a discos mecánicos.",
+    "Duplicar los datos en dos cabinas de almacenamiento distintas.",
+    "Comprimir los volúmenes lógicos para ahorrar espacio."
+   ],
+   "e": "La segunda opción es el tiering."
+  },
+  {
+   "q": "El tiering automático en una cabina consiste en:",
+   "o": [
+    "Ubicar los datos más usados en SSD y los menos usados en HDD.",
+    "Reservar todo el espacio en el momento de crear el volumen.",
+    "Replicar los datos de forma síncrona a otra cabina.",
+    "Repartir los datos en bandas entre varios discos."
+   ],
+   "e": "Datos calientes y fríos."
+  },
+  {
+   "q": "RAID 0 se caracteriza por:",
+   "o": [
+    "Repartir los datos entre varios discos sin ninguna redundancia.",
+    "Duplicar exactamente los mismos datos en dos discos que actúan como espejo.",
+    "Repartir datos y paridad entre todos los discos.",
+    "Usar dos bloques de paridad distribuida."
+   ],
+   "e": "Si falla un disco, se pierde todo el conjunto."
+  },
+  {
+   "q": "En un RAID 1 con dos discos de 2 TB, la capacidad útil es:",
+   "o": [
+    "2 TB.",
+    "4 TB.",
+    "1 TB.",
+    "3 TB."
+   ],
+   "e": "El 50 % de la capacidad bruta."
+  },
+  {
+   "q": "RAID 5 requiere como mínimo:",
+   "o": [
+    "3 discos.",
+    "2 discos.",
+    "4 discos.",
+    "5 discos."
+   ],
+   "e": "Capacidad útil N−1; tolera 1 fallo."
+  },
+  {
+   "q": "Un RAID 5 con cinco discos de 4 TB ofrece una capacidad útil de:",
+   "o": [
+    "16 TB.",
+    "20 TB.",
+    "12 TB.",
+    "10 TB."
+   ],
+   "e": "(5 − 1) × 4 = 16 TB."
+  },
+  {
+   "q": "Un RAID 6 con ocho discos de 16 TB ofrece una capacidad útil de:",
+   "o": [
+    "96 TB.",
+    "112 TB.",
+    "64 TB.",
+    "128 TB."
+   ],
+   "e": "(8 − 2) × 16 = 96 TB."
+  },
+  {
+   "q": "RAID 6 tolera:",
+   "o": [
+    "El fallo simultáneo de dos discos.",
+    "El fallo de un único disco.",
+    "El fallo de todos los discos menos uno.",
+    "Ningún fallo de disco."
+   ],
+   "e": "Doble paridad; mínimo 4 discos."
+  },
+  {
+   "q": "Con discos de gran capacidad se prefiere RAID 6 frente a RAID 5 porque:",
+   "o": [
+    "Su reconstrucción es larga y un segundo fallo perdería el conjunto.",
+    "RAID 5 no admite técnicamente discos de más de 4 TB de capacidad por unidad.",
+    "RAID 6 ofrece mayor rendimiento de escritura que RAID 5.",
+    "RAID 5 no puede gestionarse mediante controladora hardware."
+   ],
+   "e": "La reconstrucción puede durar horas o días."
+  },
+  {
+   "q": "El nivel RAID que usa un disco de paridad dedicado, que se convierte en cuello de botella en escritura, es:",
+   "o": [
+    "RAID 4.",
+    "RAID 5.",
+    "RAID 6.",
+    "RAID 3 distribuido."
+   ],
+   "e": "RAID 5 distribuye la paridad."
+  },
+  {
+   "q": "RAID 10 (1+0) consiste en:",
+   "o": [
+    "Crear espejos y hacer striping sobre ellos.",
+    "Crear conjuntos en striping y espejarlos entre sí.",
+    "Repartir datos con paridad simple distribuida.",
+    "Combinar dos conjuntos RAID 5 en striping."
+   ],
+   "e": "La segunda opción es RAID 0+1."
+  },
+  {
+   "q": "Frente a RAID 0+1, RAID 10 es preferible porque:",
+   "o": [
+    "Tolera varios fallos si no caen los dos discos de un mismo espejo.",
+    "Ofrece una capacidad útil del 100 % de la suma de los discos que forman el conjunto.",
+    "Requiere solo dos discos como mínimo para su configuración.",
+    "No necesita controladora ni consume CPU del servidor."
+   ],
+   "e": "En 0+1 un fallo degrada un lado entero."
+  },
+  {
+   "q": "La capacidad útil de un RAID 10 es del:",
+   "o": [
+    "50 %.",
+    "100 %.",
+    "N−1 discos.",
+    "N−2 discos."
+   ],
+   "e": "Mínimo 4 discos."
+  },
+  {
+   "q": "Un disco hot spare es:",
+   "o": [
+    "Un disco de reserva en línea que sustituye automáticamente a uno averiado.",
+    "Un disco que almacena exclusivamente la paridad de un conjunto RAID 4.",
+    "Un disco extraíble que se lleva fuera de las instalaciones cada semana para su custodia.",
+    "Un disco de estado sólido que actúa como caché de lectura."
+   ],
+   "e": "Inicia la reconstrucción sin intervención."
+  },
+  {
+   "q": "La afirmación «RAID no es copia de seguridad» se debe a que RAID:",
+   "o": [
+    "No protege frente a borrados, corrupción lógica o ransomware.",
+    "No protege frente al fallo físico de un disco del conjunto.",
+    "Solo funciona con discos de la misma capacidad y fabricante.",
+    "Reduce la disponibilidad de los datos almacenados."
+   ],
+   "e": "Protege la disponibilidad frente al fallo físico."
+  },
+  {
+   "q": "El RAID por software en Linux se gestiona habitualmente con:",
+   "o": [
+    "mdadm.",
+    "LVM.",
+    "fsck.",
+    "Storage Spaces."
+   ],
+   "e": "Storage Spaces es el equivalente de Windows."
+  },
+  {
+   "q": "Los sistemas de ficheros que integran la gestión de RAID son, por ejemplo:",
+   "o": [
+    "ZFS y Btrfs.",
+    "FAT32 y exFAT.",
+    "NTFS y ReFS.",
+    "ext3 y XFS."
+   ],
+   "e": "Gestionan volúmenes y redundancia."
+  },
+  {
+   "q": "Una controladora RAID hardware protege su memoria caché con:",
+   "o": [
+    "Batería o memoria flash.",
+    "Un segundo disco espejo.",
+    "Un SAI dedicado externo.",
+    "Cifrado de la caché."
+   ],
+   "e": "Para no perder datos en un corte."
+  },
+  {
+   "q": "En la política de copias, la copia completa se caracteriza por:",
+   "o": [
+    "La restauración más rápida, con el máximo espacio y ventana.",
+    "El mínimo espacio, con la restauración más lenta.",
+    "Copiar lo cambiado desde la última completa.",
+    "Copiar lo cambiado desde la última copia de cualquier tipo."
+   ],
+   "e": "Una sola copia para restaurar."
+  },
+  {
+   "q": "Con un esquema de completa semanal y diferenciales diarias, para restaurar el viernes se necesitan:",
+   "o": [
+    "La completa y la diferencial del viernes.",
+    "La completa y todas las diferenciales de la semana.",
+    "Solo la diferencial del viernes.",
+    "Todas las copias desde el lunes."
+   ],
+   "e": "La diferencial acumula desde la última completa."
+  },
+  {
+   "q": "Con un esquema de completa el domingo e incrementales diarias, para restaurar el jueves se necesitan:",
+   "o": [
+    "La completa y las incrementales de lunes a jueves.",
+    "La completa y solo la incremental del jueves.",
+    "Solo la incremental del jueves.",
+    "La completa del domingo exclusivamente."
+   ],
+   "e": "Toda la cadena de incrementales."
+  },
+  {
+   "q": "La cinta LTO-10 ofrece cartuchos con una capacidad nativa de:",
+   "o": [
+    "30 y 40 TB.",
+    "18 TB nativos.",
+    "12 TB.",
+    "100 TB."
+   ],
+   "e": "LTO-9 ofrece 18 TB nativos."
+  },
+  {
+   "q": "Las instantáneas (snapshots) y la replicación no sustituyen a las copias de seguridad porque:",
+   "o": [
+    "Están en la misma cabina o replican también los borrados y el cifrado.",
+    "Solo pueden realizarse con el sistema completamente detenido y sin usuarios conectados.",
+    "No permiten recuperar ningún dato tras un error humano.",
+    "Requieren cintas LTO para su almacenamiento."
+   ],
+   "e": "Reducen el RPO, pero no son backup."
+  },
+  {
+   "q": "La deduplicación en los appliances de copia sirve para:",
+   "o": [
+    "Multiplicar la capacidad efectiva almacenando una sola vez los datos repetidos.",
+    "Duplicar cada copia en dos soportes de distinta tecnología para mayor seguridad.",
+    "Eliminar las copias completas antiguas al alcanzar el periodo de retención.",
+    "Cifrar los bloques de datos antes de enviarlos al repositorio remoto."
+   ],
+   "e": "Ratios de 2:1 o superiores."
+  },
+  {
+   "q": "Según el ENS, la medida mp.info.6 (copias de seguridad) se refiere a la dimensión de:",
+   "o": [
+    "Disponibilidad.",
+    "Confidencialidad.",
+    "Integridad.",
+    "Trazabilidad."
+   ],
+   "e": "Anexo II del RD 311/2022."
+  },
+  {
+   "q": "Según el ENS, el refuerzo de mp.info.6 que exige pruebas de recuperación periódicas es aplicable desde el nivel:",
+   "o": [
+    "MEDIO.",
+    "BÁSICO.",
+    "ALTO.",
+    "Ninguno."
+   ],
+   "e": "R1. El R2 (copia en lugar diferente) es de nivel ALTO."
+  },
+  {
+   "q": "Según el ENS, el refuerzo que exige mantener al menos una copia en un lugar diferente es exigible en el nivel:",
+   "o": [
+    "ALTO.",
+    "MEDIO.",
+    "BÁSICO.",
+    "Cualquiera."
+   ],
+   "e": "Para que un incidente no afecte a la vez al original y a la copia."
+  },
+  {
+   "q": "Para conseguir un RPO de 15 minutos en una base de datos con copias diarias es necesario:",
+   "o": [
+    "Archivar continuamente el log de transacciones, por ejemplo cada 15 minutos.",
+    "Realizar una copia completa de toda la base de datos cada 15 minutos durante el horario laboral.",
+    "Configurar un RAID 10 con discos de estado sólido.",
+    "Tomar instantáneas diarias de la cabina de almacenamiento."
+   ],
+   "e": "Permite la restauración a un punto en el tiempo."
+  },
+  {
+   "q": "Una cabina unificada se caracteriza por:",
+   "o": [
+    "Servir a la vez almacenamiento de bloque y de fichero.",
+    "Contener únicamente discos de estado sólido de alto rendimiento.",
+    "Conectarse exclusivamente mediante USB.",
+    "Almacenar solo objetos accesibles por API."
+   ],
+   "e": "Combina funciones SAN y NAS."
+  },
+  {
+   "q": "La virtualización del almacenamiento separa:",
+   "o": [
+    "La vista lógica del espacio de los discos físicos que lo soportan.",
+    "El sistema operativo invitado del hardware físico del servidor anfitrión.",
+    "Los datos de usuario de las copias de seguridad.",
+    "El tráfico de almacenamiento del tráfico de la LAN."
+   ],
+   "e": "Gana flexibilidad de gestión."
+  },
+  {
+   "q": "El almacenamiento definido por software (SDS) se caracteriza por:",
+   "o": [
+    "Desacoplar las funciones de almacenamiento del hardware, que puede ser genérico.",
+    "Utilizar únicamente cabinas propietarias de un único fabricante con licencias por capacidad.",
+    "Prescindir de cualquier tipo de redundancia de los datos.",
+    "Requerir siempre una red Fibre Channel dedicada."
+   ],
+   "e": "Ejemplos: Ceph o vSAN."
+  },
+  {
+   "q": "Ceph es:",
+   "o": [
+    "Una plataforma de almacenamiento distribuido definido por software.",
+    "Un protocolo de acceso a bloques sobre Fibre Channel para cabinas de alta gama.",
+    "Una cinta magnética de alta capacidad para archivo.",
+    "Un gestor de volúmenes lógicos de Windows."
+   ],
+   "e": "Ofrece bloque, fichero y objeto."
+  },
+  {
+   "q": "La replicación síncrona entre dos cabinas:",
+   "o": [
+    "Confirma cada escritura en ambas cabinas, sin pérdida de datos pero con más latencia.",
+    "Copia los datos de forma diferida, con menor latencia y posible pérdida de datos.",
+    "Copia solo los datos modificados una vez al día durante la noche.",
+    "Solo puede realizarse entre cabinas situadas a más de 100 km."
+   ],
+   "e": "Limitada por la distancia."
+  },
+  {
+   "q": "El IOPS es una métrica del almacenamiento que mide:",
+   "o": [
+    "Las operaciones de entrada/salida por segundo.",
+    "La capacidad total en terabytes.",
+    "El ancho de banda de la red SAN.",
+    "El tiempo medio entre fallos de los discos de la cabina."
+   ],
+   "e": "Clave para bases de datos."
+  },
+  {
+   "q": "Los discos NL-SAS (nearline SAS) se caracterizan por:",
+   "o": [
+    "Gran capacidad y menor coste, con menor rendimiento que los SAS de alto giro.",
+    "Ser unidades de estado sólido de máximo rendimiento para bases de datos transaccionales.",
+    "Conectarse exclusivamente mediante interfaz USB externa.",
+    "Ofrecer la latencia más baja gracias al bus PCIe."
+   ],
+   "e": "Adecuados para pools de capacidad."
+  },
+  {
+   "q": "Una cabina todo-flash (all-flash array) utiliza exclusivamente:",
+   "o": [
+    "Unidades de estado sólido.",
+    "Discos mecánicos de alta capacidad.",
+    "Cintas magnéticas LTO.",
+    "Discos ópticos regrabables."
+   ],
+   "e": "Máximo rendimiento y mínima latencia."
+  },
+  {
+   "q": "La inmutabilidad de las copias en un almacenamiento de objetos se consigue mediante:",
+   "o": [
+    "El bloqueo de objetos (object lock) contra escritura y borrado.",
+    "La replicación síncrona de los objetos entre dos regiones distintas de la nube.",
+    "La compresión de los objetos con algoritmos sin pérdida.",
+    "El cambio periódico de las claves de acceso a la API."
+   ],
+   "e": "Protección frente al ransomware."
+  },
+  {
+   "q": "El esquema de retención GFS asigna a las copias diarias el papel de:",
+   "o": [
+    "Hijo.",
+    "Padre.",
+    "Abuelo.",
+    "Bisabuelo."
+   ],
+   "e": "Semanales: padre; mensuales: abuelo."
+  }
+ ]
+}
