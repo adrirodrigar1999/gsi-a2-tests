@@ -1,0 +1,935 @@
+{
+ "tema": "IV.13",
+ "preguntas": [
+  {
+   "q": "ARPANET, origen de Internet, apareció en el año:",
+   "o": [
+    "1969.",
+    "1983.",
+    "1957.",
+    "1989."
+   ],
+   "e": "Usaba el protocolo NCP."
+  },
+  {
+   "q": "ARPANET adoptó el protocolo TCP/IP en:",
+   "o": [
+    "1983.",
+    "1969.",
+    "1974.",
+    "1991."
+   ],
+   "e": "A partir de entonces empieza a llamarse Internet."
+  },
+  {
+   "q": "La red académica española nacida en 1988, hoy gestionada por Red.es, es:",
+   "o": [
+    "RedIRIS.",
+    "Espanix.",
+    "GÉANT.",
+    "NSFNet."
+   ],
+   "e": "Espanix es el punto neutro."
+  },
+  {
+   "q": "La red que sustituyó a ARPANET como troncal y dejó de serlo en 1995 fue:",
+   "o": [
+    "NSFNet.",
+    "MILNET.",
+    "CSNET.",
+    "BITNET."
+   ],
+   "e": "Sustituida por puntos de interconexión comerciales."
+  },
+  {
+   "q": "La organización responsable de coordinar los nombres de dominio de primer nivel, las direcciones IP y los números de protocolo es:",
+   "o": [
+    "ICANN.",
+    "IETF.",
+    "W3C.",
+    "ISOC."
+   ],
+   "e": "Ejerce sus funciones técnicas a través de la IANA."
+  },
+  {
+   "q": "La IANA gestiona directamente, entre otros, el dominio de primer nivel:",
+   "o": [
+    ".int.",
+    ".es.",
+    ".com.",
+    ".eu."
+   ],
+   "e": "También .arpa con el IAB."
+  },
+  {
+   "q": "El organismo que elabora los estándares HTML, CSS, XML y WSDL es el:",
+   "o": [
+    "W3C.",
+    "IETF.",
+    "OASIS.",
+    "ICANN."
+   ],
+   "e": "World Wide Web Consortium."
+  },
+  {
+   "q": "El estándar UDDI, registro para publicar y descubrir servicios web, es de:",
+   "o": [
+    "OASIS.",
+    "W3C.",
+    "IETF.",
+    "ISO."
+   ],
+   "e": "Páginas blancas, amarillas y verdes."
+  },
+  {
+   "q": "En UDDI, las páginas que contienen la información técnica de los servicios se denominan:",
+   "o": [
+    "Páginas verdes.",
+    "Páginas blancas.",
+    "Páginas amarillas.",
+    "Páginas azules."
+   ],
+   "e": "Blancas: contacto; amarillas: categorización."
+  },
+  {
+   "q": "El organismo responsable de definir la arquitectura de Internet, dependiente de la ISOC, es el:",
+   "o": [
+    "IAB.",
+    "IETF.",
+    "IESG.",
+    "IRTF."
+   ],
+   "e": "Supervisa y aprueba las normas."
+  },
+  {
+   "q": "La especificación de los estándares de Internet (RFC) corresponde al:",
+   "o": [
+    "IETF.",
+    "IAB.",
+    "IRTF.",
+    "W3C."
+   ],
+   "e": "Internet Engineering Task Force."
+  },
+  {
+   "q": "La investigación a largo plazo sobre protocolos y arquitecturas de Internet corresponde al:",
+   "o": [
+    "IRTF.",
+    "IESG.",
+    "IETF.",
+    "ICANN."
+   ],
+   "e": "Depende del IAB."
+  },
+  {
+   "q": "El IESG se encarga de:",
+   "o": [
+    "La revisión técnica final de los estándares y la gestión diaria del IETF.",
+    "La asignación de los bloques de direcciones IP a los cinco registros regionales de Internet.",
+    "La investigación a largo plazo sobre las tecnologías de Internet.",
+    "La elaboración de los estándares de la Web como HTML y CSS."
+   ],
+   "e": "Formado por el presidente del IETF y los directores de área."
+  },
+  {
+   "q": "Respecto a los RFC, es cierto que:",
+   "o": [
+    "Su número no se reutiliza aunque el documento quede obsoleto.",
+    "Solo pueden proponerlos los miembros del IAB.",
+    "Se eliminan cuando son sustituidos por otro RFC.",
+    "Todos tienen la categoría de estándar de Internet una vez publicados por el IETF."
+   ],
+   "e": "Hay RFC informativos, experimentales e históricos."
+  },
+  {
+   "q": "El registro regional de Internet (RIR) que atiende a Europa, Oriente Medio y Asia Central es:",
+   "o": [
+    "RIPE NCC.",
+    "ARIN.",
+    "APNIC.",
+    "LACNIC."
+   ],
+   "e": "ARIN: Norteamérica; LACNIC: Latinoamérica."
+  },
+  {
+   "q": "El punto neutro de intercambio de tráfico de Internet en España es:",
+   "o": [
+    "Espanix.",
+    "RedIRIS.",
+    "Red.es.",
+    "DE-CIX."
+   ],
+   "e": "Organización sin ánimo de lucro."
+  },
+  {
+   "q": "La entidad que gestiona el dominio de primer nivel .es es:",
+   "o": [
+    "Red.es.",
+    "RedIRIS.",
+    "Espanix.",
+    "ICANN."
+   ],
+   "e": "Entidad pública empresarial."
+  },
+  {
+   "q": "Un sistema autónomo (AS) es:",
+   "o": [
+    "Un conjunto de redes IP bajo una única administración y política de rutas.",
+    "Un router que calcula todas sus rutas de forma automática sin ninguna intervención del administrador.",
+    "Una red privada sin conexión con el resto de Internet.",
+    "Un servidor DNS que resuelve nombres sin consultar a otros."
+   ],
+   "e": "Se identifica por un ASN."
+  },
+  {
+   "q": "Los IXP (puntos de intercambio de Internet) permiten:",
+   "o": [
+    "Que los proveedores intercambien tráfico mediante acuerdos de peering.",
+    "Que los usuarios finales se conecten a su proveedor de acceso local.",
+    "Que los RIR asignen bloques de direcciones a los proveedores.",
+    "Que los servidores raíz distribuyan las zonas de primer nivel."
+   ],
+   "e": "Evitan pagar tránsito a un tier superior."
+  },
+  {
+   "q": "Los operadores Tier 1 se caracterizan por:",
+   "o": [
+    "Alcanzar toda Internet solo mediante acuerdos de peering.",
+    "Pagar tránsito a otros operadores para llegar a todo Internet.",
+    "Dar servicio solo a los usuarios finales de una región.",
+    "Ser redes corporativas de grandes organizaciones."
+   ],
+   "e": "Forman la red troncal."
+  },
+  {
+   "q": "El lugar donde un ISP ofrece la conexión a Internet a sus clientes se denomina:",
+   "o": [
+    "PoP.",
+    "IXP.",
+    "NAP.",
+    "AS."
+   ],
+   "e": "Point of Presence."
+  },
+  {
+   "q": "El protocolo DNS utiliza el puerto:",
+   "o": [
+    "53, por UDP o TCP.",
+    "53, solo por UDP.",
+    "43, por TCP.",
+    "67, por UDP."
+   ],
+   "e": "TCP para respuestas grandes y transferencias de zona."
+  },
+  {
+   "q": "En DNS, el servidor responsable de una zona, que responde con los datos de los que es fuente original, es el:",
+   "o": [
+    "Autoritativo.",
+    "Caché.",
+    "Reenviador.",
+    "Raíz."
+   ],
+   "e": "Cada dominio tiene al menos uno."
+  },
+  {
+   "q": "El registro DNS que contiene una dirección IPv6 es el:",
+   "o": [
+    "AAAA.",
+    "A.",
+    "PTR.",
+    "A6."
+   ],
+   "e": "El A contiene una IPv4."
+  },
+  {
+   "q": "El registro DNS que indica el servidor de correo de un dominio es el:",
+   "o": [
+    "MX.",
+    "NS.",
+    "CNAME.",
+    "SOA."
+   ],
+   "e": "Mail eXchanger."
+  },
+  {
+   "q": "El registro DNS que permite la resolución inversa de una dirección IP a un nombre es el:",
+   "o": [
+    "PTR.",
+    "A.",
+    "CNAME.",
+    "TXT."
+   ],
+   "e": "Pointer."
+  },
+  {
+   "q": "El registro DNS que define un alias de un nombre de dominio es el:",
+   "o": [
+    "CNAME.",
+    "PTR.",
+    "NS.",
+    "SRV."
+   ],
+   "e": "Canonical Name."
+  },
+  {
+   "q": "El registro DNS que limita las autoridades de certificación que pueden emitir certificados para un dominio es el:",
+   "o": [
+    "CAA.",
+    "SOA.",
+    "TXT.",
+    "DS."
+   ],
+   "e": "Certification Authority Authorization."
+  },
+  {
+   "q": "El registro SOA de una zona DNS contiene:",
+   "o": [
+    "La información de autoridad de la zona y los parámetros de transferencia.",
+    "La lista de servidores de correo del dominio con su prioridad y su dirección IP asociada.",
+    "Las direcciones IPv4 de todos los equipos de la zona.",
+    "Las claves públicas de firma de la zona DNSSEC."
+   ],
+   "e": "Start of Authority."
+  },
+  {
+   "q": "Antes de consultar al servidor DNS, un equipo comprueba habitualmente:",
+   "o": [
+    "El fichero hosts local.",
+    "La tabla ARP del equipo.",
+    "La tabla de rutas.",
+    "El servidor WHOIS."
+   ],
+   "e": "Después consulta sus servidores DNS configurados."
+  },
+  {
+   "q": "Los dominios genéricos de primer nivel, como .com o .org, se denominan:",
+   "o": [
+    "gTLD.",
+    "ccTLD.",
+    "SLD.",
+    "sTLD."
+   ],
+   "e": "Los de país, de dos letras, son ccTLD."
+  },
+  {
+   "q": "En el nombre red.empresa.com, el dominio de segundo nivel (SLD) es:",
+   "o": [
+    "empresa.com.",
+    "com.",
+    "red.empresa.com.",
+    "red."
+   ],
+   "e": "El SLD incluye el TLD."
+  },
+  {
+   "q": "El servicio WHOIS, que permite consultar el titular de un dominio o una dirección IP, utiliza:",
+   "o": [
+    "TCP, puerto 43.",
+    "UDP, puerto 53.",
+    "TCP, puerto 79.",
+    "TCP, puerto 113."
+   ],
+   "e": "Protocolo de petición-respuesta."
+  },
+  {
+   "q": "La extensión de seguridad que garantiza la integridad y autenticidad de las respuestas DNS es:",
+   "o": [
+    "DNSSEC.",
+    "DANE.",
+    "DoH.",
+    "TSIG."
+   ],
+   "e": "DANE la complementa vinculando certificados al DNS."
+  },
+  {
+   "q": "La resolución de nombres sin servidores en redes pequeñas se realiza mediante:",
+   "o": [
+    "Multicast DNS.",
+    "DNS dinámico.",
+    "DNS recursivo.",
+    "DNS inverso."
+   ],
+   "e": "mDNS."
+  },
+  {
+   "q": "El estándar de OASIS para la definición de políticas de control de acceso en XML es:",
+   "o": [
+    "XACML.",
+    "SAML.",
+    "KMIP.",
+    "DSS."
+   ],
+   "e": "SAML intercambia información de seguridad."
+  },
+  {
+   "q": "El World Wide Web fue desarrollado inicialmente por Tim Berners-Lee en:",
+   "o": [
+    "1989.",
+    "1969.",
+    "1995.",
+    "1983."
+   ],
+   "e": "En el CERN."
+  },
+  {
+   "q": "HTTP/2 mejora el rendimiento de HTTP/1.1 mediante:",
+   "o": [
+    "La multiplexación de solicitudes en una conexión y la compresión de cabeceras.",
+    "El uso de UDP como transporte en lugar de TCP con el protocolo QUIC.",
+    "La eliminación del cifrado para reducir la latencia de las peticiones.",
+    "La apertura de una conexión TCP independiente para cada recurso."
+   ],
+   "e": "RFC 9113."
+  },
+  {
+   "q": "HTTP/3 se diferencia de las versiones anteriores en que funciona sobre:",
+   "o": [
+    "QUIC, que a su vez usa UDP.",
+    "TCP con multiplexación de flujos.",
+    "SCTP con varios caminos.",
+    "TLS 1.2 sobre TCP."
+   ],
+   "e": "RFC 9114."
+  },
+  {
+   "q": "La autenticación HTTP básica envía las credenciales:",
+   "o": [
+    "Codificadas en Base64, sin cifrar.",
+    "Cifradas con la clave pública del servidor.",
+    "Mediante un desafío-respuesta con resumen.",
+    "Dentro de un certificado X.509 del cliente."
+   ],
+   "e": "Debe usarse solo sobre HTTPS."
+  },
+  {
+   "q": "El método HTTP que devuelve la misma respuesta que GET pero sin el cuerpo del mensaje es:",
+   "o": [
+    "HEAD.",
+    "OPTIONS.",
+    "TRACE.",
+    "PATCH."
+   ],
+   "e": "Útil para consultar metadatos."
+  },
+  {
+   "q": "El método HTTP que aplica modificaciones parciales a un recurso es:",
+   "o": [
+    "PATCH.",
+    "PUT.",
+    "POST.",
+    "UPDATE."
+   ],
+   "e": "PUT reemplaza el recurso completo."
+  },
+  {
+   "q": "El método HTTP que devuelve los métodos admitidos por el servidor para una URL es:",
+   "o": [
+    "OPTIONS.",
+    "HEAD.",
+    "CONNECT.",
+    "TRACE."
+   ],
+   "e": "Usado también en las comprobaciones previas de CORS."
+  },
+  {
+   "q": "El método HTTP CONNECT se utiliza para:",
+   "o": [
+    "Establecer un túnel a través de un proxy, normalmente para TLS.",
+    "Abrir una sesión persistente entre el cliente y el servidor web.",
+    "Comprobar si el servidor web está disponible y responde.",
+    "Autenticar al usuario antes de enviar la petición principal."
+   ],
+   "e": "El proxy reenvía el tráfico cifrado."
+  },
+  {
+   "q": "Los códigos de estado HTTP de la serie 4xx indican:",
+   "o": [
+    "Errores del cliente.",
+    "Errores del servidor.",
+    "Redirecciones.",
+    "Respuestas correctas."
+   ],
+   "e": "Por ejemplo, 404 Not Found."
+  },
+  {
+   "q": "El código de estado HTTP 301 indica:",
+   "o": [
+    "Redirección permanente.",
+    "Redirección temporal.",
+    "Recurso no encontrado.",
+    "Acceso prohibido."
+   ],
+   "e": "302 es temporal."
+  },
+  {
+   "q": "El estándar vigente de las cookies HTTP es el:",
+   "o": [
+    "RFC 6265.",
+    "RFC 2109.",
+    "RFC 2616.",
+    "RFC 7231."
+   ],
+   "e": "Dejó obsoletos los RFC 2109 y 2965."
+  },
+  {
+   "q": "En FTP, el puerto de control es el:",
+   "o": [
+    "TCP 21.",
+    "TCP 20.",
+    "TCP 22.",
+    "TCP 990."
+   ],
+   "e": "El 20 es el de datos en modo activo."
+  },
+  {
+   "q": "En el modo pasivo de FTP:",
+   "o": [
+    "El servidor indica al cliente a qué puerto conectarse y el cliente abre la conexión.",
+    "El servidor abre la conexión de datos hacia un puerto indicado por el cliente.",
+    "La conexión de datos se realiza siempre por el puerto 20 del cliente.",
+    "Los datos se transfieren por la misma conexión que los comandos."
+   ],
+   "e": "Recomendable cuando el cliente está tras un cortafuegos."
+  },
+  {
+   "q": "SFTP es un protocolo de transferencia de ficheros que funciona sobre:",
+   "o": [
+    "SSH, puerto 22.",
+    "TLS, puerto 990.",
+    "FTP, puerto 21.",
+    "HTTP, puerto 443."
+   ],
+   "e": "FTPS es FTP sobre TLS."
+  },
+  {
+   "q": "El protocolo de correo que permite mantener y gestionar los mensajes en el servidor es:",
+   "o": [
+    "IMAP.",
+    "POP3.",
+    "SMTP.",
+    "MIME."
+   ],
+   "e": "POP3 descarga los mensajes."
+  },
+  {
+   "q": "El protocolo IMAP sobre TLS utiliza el puerto:",
+   "o": [
+    "993.",
+    "143.",
+    "995.",
+    "587."
+   ],
+   "e": "POP3S: 995; IMAP sin cifrar: 143."
+  },
+  {
+   "q": "El protocolo POP3 sin cifrar utiliza el puerto:",
+   "o": [
+    "110.",
+    "143.",
+    "25.",
+    "995."
+   ],
+   "e": "POP3 sobre TLS: 995."
+  },
+  {
+   "q": "El estándar que extiende el correo electrónico para admitir juegos de caracteres no ASCII y adjuntos es:",
+   "o": [
+    "MIME.",
+    "SMTP.",
+    "IMAP.",
+    "S/MIME."
+   ],
+   "e": "S/MIME añade firma y cifrado."
+  },
+  {
+   "q": "El protocolo de las noticias de Usenet es:",
+   "o": [
+    "NNTP.",
+    "NTP.",
+    "SNMP.",
+    "IRC."
+   ],
+   "e": "NTP sincroniza relojes."
+  },
+  {
+   "q": "El protocolo de impresión IPP utiliza el puerto:",
+   "o": [
+    "TCP 631.",
+    "TCP 515.",
+    "TCP 9100.",
+    "TCP 513."
+   ],
+   "e": "Internet Printing Protocol."
+  },
+  {
+   "q": "La red Tor proporciona:",
+   "o": [
+    "Anonimato del usuario mediante encaminamiento en capas cifradas.",
+    "Aceleración de la navegación mediante cachés distribuidas.",
+    "Resolución segura de nombres mediante DNS cifrado.",
+    "Intercambio de ficheros entre pares sin servidor central."
+   ],
+   "e": "The Onion Router."
+  },
+  {
+   "q": "La UIT define el Internet de las cosas en la Recomendación:",
+   "o": [
+    "UIT-T Y.2060 (hoy Y.4000).",
+    "UIT-T Y.4900 (ciudades inteligentes).",
+    "UIT-T X.509.",
+    "UIT-T G.9959."
+   ],
+   "e": "Y.4900 define la ciudad sostenible e inteligente."
+  },
+  {
+   "q": "En la arquitectura IoT de tres capas, la capa formada por los sensores y actuadores es la de:",
+   "o": [
+    "Percepción.",
+    "Red.",
+    "Aplicación.",
+    "Soporte."
+   ],
+   "e": "Captura los datos."
+  },
+  {
+   "q": "El modelo de comunicación IoT en el que un intermediario traduce protocolos y agrega el tráfico de dispositivos sin IP es el de:",
+   "o": [
+    "Dispositivo a pasarela.",
+    "Dispositivo a dispositivo.",
+    "Dispositivo a nube.",
+    "Compartición en back-end."
+   ],
+   "e": "RFC 7452 del IAB."
+  },
+  {
+   "q": "El fog computing se caracteriza por:",
+   "o": [
+    "Procesar en una capa intermedia distribuida entre el dispositivo y la nube.",
+    "Procesar todos los datos en un único centro de datos en la nube pública del proveedor.",
+    "Procesar exclusivamente en el propio sensor sin ninguna pasarela.",
+    "Almacenar los datos en dispositivos sin capacidad de cómputo."
+   ],
+   "e": "Arquitectura OpenFog, IEEE 1934-2018."
+  },
+  {
+   "q": "El estándar global de plataforma de servicios M2M es:",
+   "o": [
+    "oneM2M.",
+    "OpenFog.",
+    "FIWARE.",
+    "Matter."
+   ],
+   "e": "FIWARE es una plataforma de ciudad inteligente."
+  },
+  {
+   "q": "Las etiquetas RFID pasivas se caracterizan por:",
+   "o": [
+    "No tener batería y alimentarse de la energía del lector.",
+    "Tener batería y transmisor propio con alcance de cientos de metros.",
+    "Usar batería solo para el circuito y responder como las activas.",
+    "Funcionar exclusivamente en la banda de 2,4 GHz."
+   ],
+   "e": "Baratas y de corto alcance."
+  },
+  {
+   "q": "La banda RFID UHF (860-960 MHz) se utiliza principalmente en:",
+   "o": [
+    "Logística y cadena de suministro.",
+    "Identificación de animales de compañía y ganado.",
+    "Pagos móviles.",
+    "Tarjetas de transporte."
+   ],
+   "e": "EPC Gen2, alcance de varios metros."
+  },
+  {
+   "q": "NFC opera en la frecuencia de:",
+   "o": [
+    "13,56 MHz, con alcance inferior a 10 cm.",
+    "2,4 GHz, con alcance de unos 10 m.",
+    "125 kHz, con alcance de varios metros.",
+    "868 MHz, con alcance de kilómetros."
+   ],
+   "e": "Hasta 424 kbps."
+  },
+  {
+   "q": "El modo NFC que permite al móvil comportarse como una tarjeta sin contacto, por ejemplo para pagar, es el de:",
+   "o": [
+    "Emulación de tarjeta.",
+    "Lectura/escritura.",
+    "Peer-to-peer.",
+    "Difusión."
+   ],
+   "e": "Pagos, transporte y control de accesos."
+  },
+  {
+   "q": "Bluetooth Low Energy (BLE) se introdujo en la versión:",
+   "o": [
+    "Bluetooth 4.0.",
+    "Bluetooth 2.0.",
+    "Bluetooth 5.0.",
+    "Bluetooth 6.0."
+   ],
+   "e": "En 2010."
+  },
+  {
+   "q": "La novedad de Bluetooth 6.0 (2024) es:",
+   "o": [
+    "Channel sounding, medición segura de distancia con precisión centimétrica.",
+    "La duplicación de la velocidad hasta 2 Mbps y la ampliación del alcance.",
+    "La introducción de BLE para dispositivos de muy bajo consumo.",
+    "La topología de malla para iluminación y domótica a gran escala."
+   ],
+   "e": "5.0 duplicó la velocidad; Mesh es de 2017."
+  },
+  {
+   "q": "Las balizas BLE que difunden un identificador para la localización en interiores se denominan:",
+   "o": [
+    "Beacons.",
+    "Motes.",
+    "Tags pasivos.",
+    "Sinks."
+   ],
+   "e": "iBeacon, Eddystone."
+  },
+  {
+   "q": "La tecnología que comprime IPv6 para dispositivos restringidos sobre IEEE 802.15.4 es:",
+   "o": [
+    "6LoWPAN.",
+    "Z-Wave.",
+    "Matter.",
+    "UWB."
+   ],
+   "e": "RFC 4944/6282."
+  },
+  {
+   "q": "Matter es:",
+   "o": [
+    "Una capa de aplicación unificada para el hogar inteligente.",
+    "Una red de área extensa de baja potencia sobre espectro libre.",
+    "Un protocolo de compresión de IPv6 para redes de sensores.",
+    "Una tecnología de localización por banda ultraancha."
+   ],
+   "e": "CSA, v1.0 en 2022."
+  },
+  {
+   "q": "La tecnología de banda ultraancha para localización de precisión centimétrica es:",
+   "o": [
+    "UWB (IEEE 802.15.4z).",
+    "ZigBee (IEEE 802.15.4).",
+    "Thread (802.15.4 y 6LoWPAN).",
+    "Z-Wave (UIT-T G.9959)."
+   ],
+   "e": "Ultra Wide Band."
+  },
+  {
+   "q": "LoRaWAN utiliza como modulación:",
+   "o": [
+    "Espectro ensanchado CSS (chirp).",
+    "Banda ultraestrecha (UNB) de 100 Hz.",
+    "OFDMA de banda estrecha.",
+    "Salto de frecuencia (FHSS)."
+   ],
+   "e": "Muy robusta frente a interferencias."
+  },
+  {
+   "q": "En LoRaWAN, los dispositivos de clase A se caracterizan por:",
+   "o": [
+    "Escuchar solo tras transmitir, con el mínimo consumo.",
+    "Escuchar de forma continua, con el máximo consumo.",
+    "Escuchar en ventanas programadas mediante balizas.",
+    "No poder recibir nunca mensajes de bajada."
+   ],
+   "e": "B: ventanas programadas; C: escucha continua."
+  },
+  {
+   "q": "Sigfox es una tecnología LPWAN:",
+   "o": [
+    "Propietaria de banda ultraestrecha, con unos 140 mensajes diarios de 12 bytes.",
+    "Abierta de la LoRa Alliance con modulación chirp y velocidad adaptativa.",
+    "Estándar del 3GPP sobre espectro licenciado de los operadores móviles.",
+    "Estándar del IEEE para redes de malla domóticas de bajo consumo."
+   ],
+   "e": "Operada hoy por UnaBiz."
+  },
+  {
+   "q": "NB-IoT es una tecnología LPWAN:",
+   "o": [
+    "Del 3GPP sobre espectro licenciado, con gran penetración en interiores.",
+    "Propietaria sobre espectro libre, con mensajes muy cortos y escasos.",
+    "Abierta sobre espectro libre, con topología en estrella de estrellas.",
+    "Del 3GPP con movilidad plena y voz sobre LTE para wearables."
+   ],
+   "e": "La cuarta opción describe LTE-M."
+  },
+  {
+   "q": "A diferencia de NB-IoT, LTE-M permite:",
+   "o": [
+    "Movilidad con traspaso y voz (VoLTE).",
+    "Mayor penetración en sótanos y arquetas.",
+    "Funcionar sobre espectro no licenciado.",
+    "Una autonomía muy superior de las baterías."
+   ],
+   "e": "Hasta ~1 Mbps con 1,4 MHz."
+  },
+  {
+   "q": "En una red de sensores inalámbrica, el nodo que recoge los datos de la red y los envía a la plataforma es el:",
+   "o": [
+    "Sumidero (sink).",
+    "Mote (nodo sensor).",
+    "Actuador.",
+    "Beacon."
+   ],
+   "e": "Suele ser la pasarela."
+  },
+  {
+   "q": "En las redes de sensores, la técnica de captar energía del entorno (solar, vibraciones) se denomina:",
+   "o": [
+    "Energy harvesting.",
+    "Duty cycling.",
+    "Data aggregation.",
+    "Beamforming."
+   ],
+   "e": "Prolonga la autonomía."
+  },
+  {
+   "q": "TinyML consiste en:",
+   "o": [
+    "Ejecutar modelos de aprendizaje automático en microcontroladores de muy bajo consumo.",
+    "Entrenar modelos de inteligencia artificial en grandes clústeres en la nube.",
+    "Comprimir los datos de los sensores antes de enviarlos a la plataforma.",
+    "Gestionar de forma remota las actualizaciones de los dispositivos IoT."
+   ],
+   "e": "Por ejemplo, TensorFlow Lite para microcontroladores."
+  },
+  {
+   "q": "La norma española sobre sistemas integrales de gestión de la ciudad inteligente es la:",
+   "o": [
+    "UNE 178104:2017.",
+    "UNE 178501.",
+    "UNE-EN ISO 9001.",
+    "UNE 139803."
+   ],
+   "e": "La 178501 trata los destinos turísticos inteligentes."
+  },
+  {
+   "q": "La Red Española de Ciudades Inteligentes se denomina:",
+   "o": [
+    "RECI.",
+    "RedIRIS.",
+    "Segittur.",
+    "FEMP."
+   ],
+   "e": "Creada en 2012."
+  },
+  {
+   "q": "En FIWARE, el componente obligatorio que gestiona la información de contexto de la ciudad es el:",
+   "o": [
+    "Context Broker (Orion).",
+    "Smart Data Model (TM Forum).",
+    "IoT Agent.",
+    "Keyrock."
+   ],
+   "e": "Publicación/suscripción del estado de las entidades."
+  },
+  {
+   "q": "La API NGSI-LD de gestión de contexto ha sido estandarizada por:",
+   "o": [
+    "El ETSI (ISG CIM).",
+    "El W3C (grupo de datos enlazados).",
+    "El IETF.",
+    "OASIS."
+   ],
+   "e": "Incorpora linked data (JSON-LD)."
+  },
+  {
+   "q": "La plataforma de ciudad del Ayuntamiento de Barcelona, de código abierto y centrada en sensores, es:",
+   "o": [
+    "Sentilo.",
+    "VLCi.",
+    "Orion.",
+    "Thinking Cities."
+   ],
+   "e": "VLCi es la de València, basada en FIWARE."
+  },
+  {
+   "q": "El protocolo MQTT se basa en el paradigma:",
+   "o": [
+    "Publicación/suscripción con un broker central.",
+    "Petición/respuesta REST sobre UDP.",
+    "Llamada a procedimiento remoto con XML.",
+    "Comunicación directa entre pares sin intermediario."
+   ],
+   "e": "Topics jerárquicos."
+  },
+  {
+   "q": "En MQTT, el nivel de calidad de servicio 2 garantiza la entrega:",
+   "o": [
+    "Exactamente una vez.",
+    "Al menos una vez.",
+    "A lo sumo una vez.",
+    "Con confirmación opcional."
+   ],
+   "e": "QoS 0: a lo sumo; QoS 1: al menos una vez."
+  },
+  {
+   "q": "MQTT sobre TLS utiliza habitualmente el puerto:",
+   "o": [
+    "8883.",
+    "1883.",
+    "5683.",
+    "5684."
+   ],
+   "e": "1883 sin cifrar."
+  },
+  {
+   "q": "En MQTT, el mensaje que el broker publica si un cliente se desconecta abruptamente es el:",
+   "o": [
+    "Testamento (Last Will and Testament).",
+    "Mensaje retenido (retained message).",
+    "Mensaje confirmable (CON).",
+    "Mensaje de observación (Observe)."
+   ],
+   "e": "LWT."
+  },
+  {
+   "q": "CoAP es un protocolo REST para dispositivos restringidos que funciona sobre:",
+   "o": [
+    "UDP, puerto 5683.",
+    "TCP, puerto 1883.",
+    "TCP, puerto 443.",
+    "UDP, puerto 161."
+   ],
+   "e": "RFC 7252; 5684 con DTLS."
+  },
+  {
+   "q": "La extensión de CoAP que permite a un cliente recibir notificaciones cuando cambia un recurso es la:",
+   "o": [
+    "Observación (Observe).",
+    "Transferencia por bloques.",
+    "Mensaje confirmable.",
+    "Suscripción con broker."
+   ],
+   "e": "RFC 7641."
+  },
+  {
+   "q": "Lo que distingue a un gemelo digital de una simulación estática o una maqueta 3D es:",
+   "o": [
+    "La sincronización continua y bidireccional con datos reales.",
+    "La representación tridimensional detallada del objeto.",
+    "El uso de técnicas de inteligencia artificial generativa.",
+    "La posibilidad de imprimirlo en 3D."
+   ],
+   "e": "Las medidas actualizan el modelo y las decisiones vuelven como actuaciones."
+  },
+  {
+   "q": "El gemelo digital de la Tierra impulsado por la Comisión Europea para el cambio climático es:",
+   "o": [
+    "Destination Earth (DestinE).",
+    "Copernicus (observación de la Tierra).",
+    "IRIS².",
+    "Galileo."
+   ],
+   "e": "Primera versión en 2024."
+  }
+ ]
+}

@@ -1,0 +1,605 @@
+{
+ "tema": "IV.14",
+ "preguntas": [
+  {
+   "q": "Una red de nueva generación (NGN) se caracteriza por:",
+   "o": [
+    "Transportar todos los servicios sobre paquetes, separando servicio y transporte.",
+    "Dedicar un circuito de 64 kbps extremo a extremo para cada llamada.",
+    "Usar una red física distinta y especializada para cada servicio de telecomunicaciones.",
+    "Depender de la tecnología de acceso para prestar cada servicio."
+   ],
+   "e": "Convergencia de servicios sobre IP con calidad de servicio."
+  },
+  {
+   "q": "Las dos iniciativas principales de normalización de las NGN son:",
+   "o": [
+    "H.323 de la UIT e IMS del 3GPP.",
+    "SS7 de la UIT y RDSI del ETSI.",
+    "MPLS del IETF y SDH de la UIT.",
+    "DOCSIS de CableLabs y GPON de la UIT."
+   ],
+   "e": "IMS se basa en SIP."
+  },
+  {
+   "q": "El IMS (IP Multimedia Subsystem) fue desarrollado originalmente por el:",
+   "o": [
+    "3GPP.",
+    "IETF.",
+    "UIT-T.",
+    "MEF."
+   ],
+   "e": "SIP es del IETF."
+  },
+  {
+   "q": "En la arquitectura IMS, el nodo central que procesa y encamina toda la señalización SIP es el:",
+   "o": [
+    "CSCF.",
+    "HSS.",
+    "MGCF.",
+    "MRFP."
+   ],
+   "e": "Call Session Control Function."
+  },
+  {
+   "q": "En IMS, la base de datos que almacena la información de los abonados es el:",
+   "o": [
+    "HSS.",
+    "CSCF.",
+    "AS.",
+    "SGW."
+   ],
+   "e": "Home Subscriber Server."
+  },
+  {
+   "q": "En IMS, los elementos que conectan con las redes de conmutación de circuitos son:",
+   "o": [
+    "MGCF, MGW y SGW.",
+    "CSCF, HSS y AS.",
+    "MRFC y MRFP.",
+    "OLT, ONT y splitter."
+   ],
+   "e": "Pasarelas de control, medios y señalización."
+  },
+  {
+   "q": "La voz sobre LTE basada en IMS se denomina:",
+   "o": [
+    "VoLTE.",
+    "VoWiFi.",
+    "CSFB.",
+    "VoNR."
+   ],
+   "e": "VoNR es la voz en 5G autónomo."
+  },
+  {
+   "q": "En la recomendación H.323, el soporte obligatorio es el de:",
+   "o": [
+    "Audio, siendo opcionales el vídeo y los datos.",
+    "Audio, vídeo y datos en todos los terminales.",
+    "Vídeo, siendo opcionales el audio y los datos.",
+    "Datos, siendo opcionales el audio y el vídeo."
+   ],
+   "e": "El códec obligatorio es G.711."
+  },
+  {
+   "q": "En H.323, el elemento que traduce direcciones, controla la admisión y gestiona el ancho de banda es el:",
+   "o": [
+    "Gatekeeper.",
+    "Gateway.",
+    "MCU.",
+    "Terminal."
+   ],
+   "e": "Opcional, pero si existe los terminales se registran en él."
+  },
+  {
+   "q": "En H.323, el elemento que soporta las multiconferencias es la:",
+   "o": [
+    "MCU.",
+    "Gatekeeper.",
+    "MGC.",
+    "SBC."
+   ],
+   "e": "Multipoint Control Unit: MC y MP."
+  },
+  {
+   "q": "En H.323, el protocolo de señalización de llamada basado en Q.931 es el:",
+   "o": [
+    "H.225.",
+    "H.245.",
+    "H.248.",
+    "T.120."
+   ],
+   "e": "H.245 es el control de la llamada."
+  },
+  {
+   "q": "En H.323, el protocolo para el control de la llamada (negociación de capacidades y canales) es el:",
+   "o": [
+    "H.245.",
+    "H.225.",
+    "H.261.",
+    "T.38."
+   ],
+   "e": "H.225 establece la llamada."
+  },
+  {
+   "q": "La comunicación entre el controlador de pasarela (MGC) y las pasarelas de medios (MG) se especifica en el protocolo:",
+   "o": [
+    "H.248 (MEGACO).",
+    "H.245 (control).",
+    "Q.931 (RDSI).",
+    "RTSP."
+   ],
+   "e": "También MGCP del IETF."
+  },
+  {
+   "q": "La recomendación de la UIT para el envío de fax sobre redes IP es la:",
+   "o": [
+    "T.38.",
+    "T.120.",
+    "T.140.",
+    "V.150."
+   ],
+   "e": "T.120: conferencia de datos; T.140: texto conversacional."
+  },
+  {
+   "q": "La recomendación H.264 de codificación de vídeo también se conoce como:",
+   "o": [
+    "MPEG-4 AVC.",
+    "MPEG-2 Video.",
+    "HEVC.",
+    "VP9."
+   ],
+   "e": "HEVC es H.265."
+  },
+  {
+   "q": "El protocolo SIP está definido en el:",
+   "o": [
+    "RFC 3261.",
+    "RFC 3550.",
+    "RFC 2616.",
+    "RFC 4103."
+   ],
+   "e": "RTP es el RFC 3550."
+  },
+  {
+   "q": "Por defecto, SIP utiliza el puerto:",
+   "o": [
+    "5060, y 5061 con TLS.",
+    "5004, y 5005 con TLS.",
+    "1720, y 1721 con TLS.",
+    "4569, y 4570 con TLS."
+   ],
+   "e": "1720 es H.225; 4569 IAX2."
+  },
+  {
+   "q": "La petición SIP que establece una sesión es:",
+   "o": [
+    "INVITE.",
+    "REGISTER.",
+    "OPTIONS.",
+    "ACK."
+   ],
+   "e": "BYE la termina."
+  },
+  {
+   "q": "La petición SIP que comunica la localización del usuario al servidor es:",
+   "o": [
+    "REGISTER.",
+    "INVITE.",
+    "OPTIONS.",
+    "NOTIFY."
+   ],
+   "e": "Al registrar."
+  },
+  {
+   "q": "La petición SIP que cancela el establecimiento de una sesión todavía no aceptada es:",
+   "o": [
+    "CANCEL.",
+    "BYE.",
+    "ACK.",
+    "PRACK."
+   ],
+   "e": "BYE finaliza una sesión establecida."
+  },
+  {
+   "q": "La respuesta SIP «180» indica:",
+   "o": [
+    "Ringing (llamando).",
+    "OK.",
+    "Ocupado (Busy Here).",
+    "No encontrado."
+   ],
+   "e": "200 OK; 486 Busy Here."
+  },
+  {
+   "q": "En SIP, los parámetros de la sesión multimedia (códecs, puertos) se negocian mediante:",
+   "o": [
+    "SDP.",
+    "RTCP.",
+    "RSVP.",
+    "RTSP."
+   ],
+   "e": "Session Description Protocol."
+  },
+  {
+   "q": "El servidor SIP que almacena la información de contacto de los usuarios que se registran es el:",
+   "o": [
+    "Registrar.",
+    "Proxy SIP.",
+    "B2BUA.",
+    "SBC."
+   ],
+   "e": "Servidor de registro."
+  },
+  {
+   "q": "El elemento SIP que mantiene el estado de las llamadas actuando como dos agentes de usuario enfrentados es el:",
+   "o": [
+    "B2BUA.",
+    "Registrar.",
+    "Proxy sin estado.",
+    "Servidor de localización."
+   ],
+   "e": "Back-to-Back User Agent."
+  },
+  {
+   "q": "El dispositivo que se coloca en la frontera entre la red de voz y el operador para la seguridad, el NAT y la interoperabilidad es el:",
+   "o": [
+    "SBC (Session Border Controller).",
+    "Gatekeeper H.323 de zona.",
+    "Registrar SIP con localización.",
+    "OLT."
+   ],
+   "e": "Funciona como un cortafuegos de VoIP."
+  },
+  {
+   "q": "Una URI SIP tiene el formato:",
+   "o": [
+    "sip:usuario@dominio.",
+    "tel:+34-dominio.",
+    "http://usuario.dominio.",
+    "h323:dominio/usuario."
+   ],
+   "e": "sips: para la variante segura."
+  },
+  {
+   "q": "En VoIP, la voz se transporta habitualmente mediante:",
+   "o": [
+    "RTP sobre UDP.",
+    "RTP sobre TCP.",
+    "SIP sobre UDP.",
+    "RTSP sobre TCP."
+   ],
+   "e": "Sin tiempo para retransmitir."
+  },
+  {
+   "q": "RTCP se utiliza para:",
+   "o": [
+    "Informar de la calidad recibida: pérdidas y jitter.",
+    "Transportar las muestras de voz y vídeo codificadas.",
+    "Establecer, modificar y terminar las sesiones de voz.",
+    "Reservar recursos de red para cada flujo."
+   ],
+   "e": "Protocolo de control de RTP."
+  },
+  {
+   "q": "El protocolo que establece y controla flujos de audio o vídeo bajo demanda (reproducir, pausar) es:",
+   "o": [
+    "RTSP.",
+    "RTCP.",
+    "RSVP.",
+    "SDP."
+   ],
+   "e": "Real Time Streaming Protocol."
+  },
+  {
+   "q": "El protocolo RSVP se utiliza para:",
+   "o": [
+    "Reservar recursos de la red para un flujo.",
+    "Describir los parámetros de una sesión.",
+    "Controlar la reproducción de un vídeo.",
+    "Cifrar los flujos de voz."
+   ],
+   "e": "Base del modelo IntServ."
+  },
+  {
+   "q": "El códec G.711 transmite la voz a:",
+   "o": [
+    "64 kbps, sin compresión.",
+    "8 kbps, comprimida.",
+    "16 kbps, en banda ancha.",
+    "32 kbps, con ADPCM."
+   ],
+   "e": "Ley A en Europa."
+  },
+  {
+   "q": "El códec G.729 transmite la voz a:",
+   "o": [
+    "8 kbps.",
+    "64 kbps.",
+    "32 kbps.",
+    "2 kbps."
+   ],
+   "e": "Comprimido."
+  },
+  {
+   "q": "El códec de voz en alta definición con banda de 7 kHz es el:",
+   "o": [
+    "G.722.",
+    "G.711.",
+    "G.729.",
+    "G.723.1."
+   ],
+   "e": "Wideband."
+  },
+  {
+   "q": "El códec de audio adaptativo de 6 a 510 kbps utilizado por WebRTC es:",
+   "o": [
+    "Opus.",
+    "AAC.",
+    "G.729.",
+    "iLBC."
+   ],
+   "e": "RFC 6716."
+  },
+  {
+   "q": "La voz telefónica se digitaliza en PCM muestreando a:",
+   "o": [
+    "8 kHz con 8 bits por muestra.",
+    "44,1 kHz con 16 bits por muestra.",
+    "16 kHz con 8 bits por muestra.",
+    "4 kHz con 16 bits por muestra."
+   ],
+   "e": "De ahí los 64 kbps; Nyquist."
+  },
+  {
+   "q": "La red telefónica tradicional utiliza la señalización por canal común:",
+   "o": [
+    "SS7.",
+    "DTMF.",
+    "SIP-T.",
+    "Q.SIG."
+   ],
+   "e": "UIT-T serie Q.700."
+  },
+  {
+   "q": "El plan de numeración internacional E.164 admite números de hasta:",
+   "o": [
+    "15 dígitos.",
+    "12 dígitos.",
+    "9 dígitos.",
+    "20 dígitos."
+   ],
+   "e": "Con prefijo de país."
+  },
+  {
+   "q": "El acceso primario de la RDSI en Europa tiene la estructura:",
+   "o": [
+    "30B+D.",
+    "2B+D.",
+    "23B+D.",
+    "24B+D."
+   ],
+   "e": "El básico es 2B+D; 23B+D es el primario norteamericano."
+  },
+  {
+   "q": "Los troncales que sustituyen a los primarios RDSI en la conexión de la centralita IP con el operador son los:",
+   "o": [
+    "Troncales SIP (SIP trunking).",
+    "Enlaces E1 con señalización Q.SIG.",
+    "Líneas analógicas FXO.",
+    "Circuitos ATM de tasa constante."
+   ],
+   "e": "Modelo en nube: telefonía como servicio."
+  },
+  {
+   "q": "La centralita telefónica de código abierto más conocida es:",
+   "o": [
+    "Asterisk.",
+    "Kamailio.",
+    "FreeRADIUS.",
+    "OpenSIPS."
+   ],
+   "e": "Kamailio y OpenSIPS son servidores SIP."
+  },
+  {
+   "q": "El protocolo IAX2 se utiliza para:",
+   "o": [
+    "Conectar servidores Asterisk entre sí y con sus clientes.",
+    "Controlar las pasarelas de medios desde un controlador.",
+    "Transmitir texto conversacional en tiempo real.",
+    "Reservar recursos de red para los flujos de voz."
+   ],
+   "e": "Inter-Asterisk eXchange."
+  },
+  {
+   "q": "Las comunicaciones unificadas consisten en:",
+   "o": [
+    "Integrar voz, mensajería, presencia y videoconferencia en una plataforma.",
+    "Unificar todas las líneas de voz de la organización en una única línea.",
+    "Sustituir la telefonía fija de los puestos por teléfonos móviles.",
+    "Concentrar todas las llamadas en un único centro de atención."
+   ],
+   "e": "UCaaS si se prestan como servicio."
+  },
+  {
+   "q": "En un centro de contacto, el sistema que distribuye las llamadas en colas hacia los agentes disponibles es el:",
+   "o": [
+    "ACD.",
+    "IVR.",
+    "CTI.",
+    "PBX."
+   ],
+   "e": "La IVR atiende con menús."
+  },
+  {
+   "q": "La integración de la telefonía con las aplicaciones informáticas, por ejemplo para mostrar la ficha del cliente, se denomina:",
+   "o": [
+    "CTI.",
+    "IVR.",
+    "DTMF.",
+    "ACD."
+   ],
+   "e": "Computer Telephony Integration."
+  },
+  {
+   "q": "La transmisión en tiempo real de texto conversacional sobre IP (ToIP) se normaliza en la recomendación:",
+   "o": [
+    "UIT-T T.140.",
+    "UIT-T T.38.",
+    "UIT-T T.120.",
+    "UIT-T H.248."
+   ],
+   "e": "Transportada en RTP (RFC 4103)."
+  },
+  {
+   "q": "Según la UIT-T G.114, el retardo boca-oído en un sentido para la voz debe ser inferior a:",
+   "o": [
+    "150 ms.",
+    "50 ms.",
+    "400 ms.",
+    "1 s."
+   ],
+   "e": "Jitter inferior a ~30 ms y pérdidas inferiores al 1 %."
+  },
+  {
+   "q": "La calidad percibida de la voz se expresa mediante el MOS, en una escala de:",
+   "o": [
+    "1 a 5.",
+    "0 a 100.",
+    "1 a 10.",
+    "0 a 1."
+   ],
+   "e": "UIT-T P.800; el factor R del modelo E va de 0 a 100."
+  },
+  {
+   "q": "El modelo E de la UIT-T (G.107) estima la calidad de la voz mediante:",
+   "o": [
+    "El factor R, de 0 a 100.",
+    "La nota MOS, de 1 a 5.",
+    "El retardo medio en milisegundos.",
+    "La tasa de pérdida de paquetes."
+   ],
+   "e": "Satisfactorio por encima de 80."
+  },
+  {
+   "q": "El valor DSCP habitual para marcar el tráfico de voz es:",
+   "o": [
+    "EF (Expedited Forwarding).",
+    "AF41 (Assured Forwarding).",
+    "CS0 (best effort).",
+    "AF11."
+   ],
+   "e": "AF4x para vídeo interactivo."
+  },
+  {
+   "q": "El modelo de calidad de servicio DiffServ se impuso a IntServ por:",
+   "o": [
+    "Su escalabilidad, al tratar el tráfico por clases salto a salto.",
+    "Su capacidad de reservar recursos para cada flujo extremo a extremo.",
+    "No requerir ningún marcado de los paquetes en la red.",
+    "Garantizar un retardo nulo para la voz en cualquier red."
+   ],
+   "e": "IntServ usa RSVP por flujo."
+  },
+  {
+   "q": "En la LAN, la separación del tráfico telefónico se realiza habitualmente mediante:",
+   "o": [
+    "Una VLAN de voz con prioridad 802.1p.",
+    "Una red física independiente de cobre.",
+    "Una VPN IPsec por cada teléfono.",
+    "Un servidor proxy por planta."
+   ],
+   "e": "Más alimentación PoE a los teléfonos."
+  },
+  {
+   "q": "Una llamada G.711 empaquetada cada 20 ms consume en la práctica, por sentido, aproximadamente:",
+   "o": [
+    "87 kbps.",
+    "64 kbps.",
+    "31 kbps.",
+    "128 kbps."
+   ],
+   "e": "Por las cabeceras RTP/UDP/IP/Ethernet; G.729: unos 31 kbps."
+  },
+  {
+   "q": "Un erlang equivale a:",
+   "o": [
+    "Un canal ocupado el 100 % del tiempo.",
+    "Una llamada de un minuto de duración.",
+    "Un canal de 64 kbps de capacidad.",
+    "Cien llamadas en la hora cargada."
+   ],
+   "e": "Unidad de intensidad de tráfico."
+  },
+  {
+   "q": "Una sede con 100 llamadas de 3 minutos en la hora cargada ofrece un tráfico de:",
+   "o": [
+    "5 erlangs.",
+    "300 erlangs.",
+    "3 erlangs.",
+    "100 erlangs."
+   ],
+   "e": "100 × 3 / 60."
+  },
+  {
+   "q": "La fórmula que dimensiona el número de agentes de un centro de contacto, considerando llamadas en espera, es:",
+   "o": [
+    "Erlang C.",
+    "Erlang B.",
+    "Little.",
+    "Shannon."
+   ],
+   "e": "Erlang B: llamadas bloqueadas que se pierden."
+  },
+  {
+   "q": "En una red GPON, el equipo situado en la central del operador es la:",
+   "o": [
+    "OLT.",
+    "ONT.",
+    "ONU.",
+    "CMTS."
+   ],
+   "e": "La ONT está en casa del cliente."
+  },
+  {
+   "q": "GPON (UIT-T G.984) ofrece unas velocidades compartidas de:",
+   "o": [
+    "2,488 Gbps de bajada y 1,244 Gbps de subida.",
+    "10 Gbps simétricos tanto en bajada como en subida.",
+    "1 Gbps de bajada y 100 Mbps de subida.",
+    "50 Gbps de bajada y 25 Gbps de subida."
+   ],
+   "e": "XGS-PON ofrece 10 Gbps simétricos."
+  },
+  {
+   "q": "En las redes de cable HFC, el equipo de cabecera que termina los datos de los cablemódems es el:",
+   "o": [
+    "CMTS.",
+    "OLT.",
+    "DSLAM.",
+    "BRAS."
+   ],
+   "e": "Estándar DOCSIS."
+  },
+  {
+   "q": "La convergencia fijo-móvil (FMC) consiste en:",
+   "o": [
+    "Prestar servicios de voz y datos indistintamente sobre accesos fijos y móviles.",
+    "Sustituir completamente la red fija del operador por la red móvil 5G.",
+    "Conectar los teléfonos fijos analógicos a la red móvil mediante pasarelas.",
+    "Unificar los planes de numeración de las redes fija y móvil en E.212."
+   ],
+   "e": "Por ejemplo, la extensión móvil de la centralita o VoWiFi."
+  },
+  {
+   "q": "La IPTV, a diferencia del vídeo OTT:",
+   "o": [
+    "Es un servicio gestionado del operador sobre su red con calidad garantizada.",
+    "Se distribuye por la Internet abierta mediante CDN sin garantías de red.",
+    "Utiliza siempre streaming adaptativo unicast sobre HTTP.",
+    "No requiere ningún equipo descodificador en el domicilio."
+   ],
+   "e": "Usa multidifusión IGMP."
+  }
+ ]
+}
