@@ -68,11 +68,11 @@ Es un script distinto del de OposTIC: guarda en la carpeta *Oposiciones GSI - co
 
 | Bloque | Temas con banco | Preguntas |
 |---|---|---|
-| I | I.1 – I.10 | 756 |
+| I | I.1 – I.10 (completo) | 756 |
 | II | II.1 – II.17 (completo) | 1198 |
 | III | III.1 – III.15 (completo) | 934 |
-| IV | IV.1 – IV.14 | 878 |
+| IV | IV.1 – IV.16 (completo) | 1028 |
 
 Exámenes oficiales: 1.047 preguntas.
 
-Objetivo: 60 preguntas por tema y 90 en los temas grandes (≈ 3.840 en total). Los tests de bloque y los simulacros se activan solos cuando hay preguntas suficientes.
+Los 58 temas tienen banco (3916 preguntas en total: 60 por tema y 90 en los temas grandes). Los tests de bloque y los 20 simulacros ya están activos.

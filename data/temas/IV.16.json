@@ -1,0 +1,605 @@
+{
+ "tema": "IV.16",
+ "preguntas": [
+  {
+   "q": "La videoconferencia se define como:",
+   "o": [
+    "La transmisión bidireccional de imagen y sonido entre dos o más interlocutores.",
+    "La difusión unidireccional de vídeo en directo a un gran número de espectadores.",
+    "El intercambio asíncrono de mensajes de vídeo grabados entre usuarios.",
+    "La edición colaborativa simultánea de documentos compartidos en la nube."
+   ],
+   "e": "Clave para el teletrabajo."
+  },
+  {
+   "q": "La ley que regula el trabajo a distancia en España es la:",
+   "o": [
+    "Ley 10/2021, de 9 de julio.",
+    "Ley 11/2022, de 28 de junio.",
+    "Ley 39/2015, de 1 de octubre.",
+    "Ley 40/2015, de 1 de octubre."
+   ],
+   "e": "Define el teletrabajo."
+  },
+  {
+   "q": "El estándar de la UIT-T para videoconferencia sobre la red telefónica conmutada es la:",
+   "o": [
+    "H.324.",
+    "H.320.",
+    "H.323.",
+    "H.310."
+   ],
+   "e": "H.320 sobre RDSI; H.323 sobre IP."
+  },
+  {
+   "q": "El estándar de la UIT-T para videoconferencia sobre RDSI es la:",
+   "o": [
+    "H.320.",
+    "H.324.",
+    "H.323.",
+    "H.264."
+   ],
+   "e": "Con codificación H.261."
+  },
+  {
+   "q": "La videoconferencia desde el navegador sin plugins se basa en:",
+   "o": [
+    "WebRTC, estandarizado por el W3C y el IETF.",
+    "H.323, estandarizado por la UIT-T.",
+    "H.324, estandarizado por la UIT-T para la red telefónica.",
+    "RTSP, estandarizado por el IETF."
+   ],
+   "e": "Recomendación W3C de enero de 2021."
+  },
+  {
+   "q": "La recomendación H.323 se considera un documento «paraguas» porque:",
+   "o": [
+    "Agrupa un conjunto de especificaciones para la conferencia multimedia sobre paquetes.",
+    "Sustituye a todas las recomendaciones anteriores de la UIT sobre telefonía y videotelefonía.",
+    "Define únicamente los códecs de vídeo que deben usar los terminales.",
+    "Solo se aplica cuando no existe ninguna otra norma disponible."
+   ],
+   "e": "Con H.225.0 y H.245 como base."
+  },
+  {
+   "q": "En H.323, la señalización RAS (Registration, Admission and Status) se utiliza para la comunicación entre:",
+   "o": [
+    "Los terminales y su gatekeeper.",
+    "Los terminales entre sí durante la llamada.",
+    "La MCU y los procesadores multipunto.",
+    "Las pasarelas y la red telefónica conmutada."
+   ],
+   "e": "Forma parte de H.225.0."
+  },
+  {
+   "q": "En H.323, los flujos de audio y vídeo se transportan normalmente mediante:",
+   "o": [
+    "RTP/RTCP sobre UDP.",
+    "H.245 sobre TCP.",
+    "H.225 sobre TCP.",
+    "T.120 sobre TCP."
+   ],
+   "e": "El control usa transporte fiable."
+  },
+  {
+   "q": "La familia de recomendaciones H.235 se ocupa en H.323 de:",
+   "o": [
+    "La seguridad.",
+    "El atravesamiento de NAT.",
+    "La codificación de vídeo.",
+    "La conferencia de datos."
+   ],
+   "e": "H.460 trata NAT y cortafuegos."
+  },
+  {
+   "q": "La familia de recomendaciones H.460 se ocupa en H.323 de:",
+   "o": [
+    "El atravesamiento de NAT y cortafuegos.",
+    "La seguridad y el cifrado de los flujos.",
+    "La señalización de llamada entre terminales.",
+    "El control de las multiconferencias."
+   ],
+   "e": "H.235 es la seguridad."
+  },
+  {
+   "q": "Entre las funciones del gatekeeper H.323 está:",
+   "o": [
+    "El control de admisión y la gestión del ancho de banda de su zona.",
+    "La mezcla de los flujos de audio y vídeo de todos los participantes.",
+    "La traducción de los formatos de audio entre la red IP y la RDSI.",
+    "La codificación y decodificación del vídeo de los terminales."
+   ],
+   "e": "También traducción de direcciones y gestión de zona."
+  },
+  {
+   "q": "La multiconferencia H.323 centralizada requiere:",
+   "o": [
+    "Una MCU.",
+    "Multicast IP.",
+    "Un gatekeeper por terminal.",
+    "Un SBC."
+   ],
+   "e": "La descentralizada puede usar multicast."
+  },
+  {
+   "q": "La MCU de H.323 se descompone en:",
+   "o": [
+    "Un controlador multipunto (MC) y cero o varios procesadores (MP).",
+    "Un gatekeeper y una o varias pasarelas de medios.",
+    "Un controlador de pasarela (MGC) y una pasarela de medios (MG).",
+    "Un servidor de registro y un servidor de redirección."
+   ],
+   "e": "El MC gestiona la señalización y el MP los medios."
+  },
+  {
+   "q": "En la arquitectura SIP, el elemento equivalente al gatekeeper de H.323 es el:",
+   "o": [
+    "Servidor de registro.",
+    "Agente de usuario.",
+    "Servidor proxy.",
+    "SBC."
+   ],
+   "e": "Base de datos de URIs y direcciones IP actuales."
+  },
+  {
+   "q": "El servidor SIP de redirección:",
+   "o": [
+    "Devuelve al cliente una URI alternativa del usuario llamado.",
+    "Encamina la petición en nombre del cliente hacia el destino.",
+    "Mantiene el estado de la llamada durante toda su duración.",
+    "Actúa como cortafuegos entre la red interna y la externa."
+   ],
+   "e": "No reenvía él la petición."
+  },
+  {
+   "q": "A diferencia de un proxy SIP, un B2BUA:",
+   "o": [
+    "Permanece como intermediario durante toda la llamada.",
+    "Solo interviene durante el establecimiento de la llamada.",
+    "No puede modificar los mensajes de señalización.",
+    "Se limita a registrar la ubicación de los usuarios."
+   ],
+   "e": "Útil para facturación y control."
+  },
+  {
+   "q": "La petición SIP que usa un agente de usuario para enviar su estado (en línea, ocupado) a un servidor de presencia es:",
+   "o": [
+    "NOTIFY.",
+    "OPTIONS.",
+    "REGISTER.",
+    "INFO."
+   ],
+   "e": "Ligada a SUBSCRIBE."
+  },
+  {
+   "q": "La petición SIP para obtener información de las capacidades de otro agente de usuario es:",
+   "o": [
+    "OPTIONS.",
+    "INVITE.",
+    "NOTIFY.",
+    "UPDATE."
+   ],
+   "e": "Códecs, métodos admitidos."
+  },
+  {
+   "q": "En SIP, una vez establecida la sesión, el flujo multimedia entre las partes es:",
+   "o": [
+    "Directo entre los extremos (peer to peer).",
+    "Siempre a través del servidor proxy.",
+    "Siempre a través del servidor de registro.",
+    "Transportado dentro de los mensajes SIP."
+   ],
+   "e": "Salvo que intervenga un B2BUA o un SBC."
+  },
+  {
+   "q": "El proceso de un códec se resume en las fases:",
+   "o": [
+    "Muestreo, cuantificación y codificación.",
+    "Compresión, cifrado y transmisión.",
+    "Captura, edición y publicación.",
+    "Filtrado, modulación y amplificación."
+   ],
+   "e": "Pueden ser con o sin pérdida."
+  },
+  {
+   "q": "La técnica de codificación de audio ADPCM se basa en:",
+   "o": [
+    "Ajustar dinámicamente la escala de cuantificación de las diferencias.",
+    "Muestrear la voz 8.000 veces por segundo sin compresión alguna.",
+    "Transmitir solo la diferencia fija entre muestras consecutivas.",
+    "Eliminar las frecuencias que el oído humano no percibe."
+   ],
+   "e": "Ejemplos: G.721, G.726."
+  },
+  {
+   "q": "La mayoría de los códecs de vídeo de la UIT-T y de MPEG utilizan la transformada:",
+   "o": [
+    "Discreta del coseno (DCT).",
+    "Rápida de Fourier (FFT).",
+    "De ondícula (wavelet).",
+    "De Laplace."
+   ],
+   "e": "Más predicción de movimiento."
+  },
+  {
+   "q": "Los códecs de vídeo eliminan la redundancia temporal mediante:",
+   "o": [
+    "Imágenes de referencia I/P/B y predicción de movimiento.",
+    "La transformada discreta del coseno aplicada a cada bloque.",
+    "La reducción de la resolución de los colores de la imagen.",
+    "La eliminación de las frecuencias inaudibles del audio."
+   ],
+   "e": "La DCT elimina la redundancia espacial."
+  },
+  {
+   "q": "El códec de vídeo H.265 también se conoce como:",
+   "o": [
+    "HEVC.",
+    "AVC.",
+    "VVC.",
+    "AV1."
+   ],
+   "e": "MPEG-H Parte 2."
+  },
+  {
+   "q": "Frente a H.264, el códec H.265/HEVC consigue a igual calidad:",
+   "o": [
+    "Aproximadamente la mitad de tasa binaria.",
+    "El doble de tasa binaria con más calidad.",
+    "La misma tasa binaria con menor latencia.",
+    "Una tasa diez veces inferior."
+   ],
+   "e": "Base de la TV 4K."
+  },
+  {
+   "q": "El códec de vídeo libre de regalías de la Alliance for Open Media es:",
+   "o": [
+    "AV1.",
+    "H.266/VVC.",
+    "H.264/AVC.",
+    "MPEG-2."
+   ],
+   "e": "Desde 2018."
+  },
+  {
+   "q": "El códec de vídeo H.266 se denomina:",
+   "o": [
+    "VVC (Versatile Video Coding).",
+    "HEVC (High Efficiency Video Coding).",
+    "AVC (Advanced Video Coding).",
+    "SVC (Scalable Video Coding)."
+   ],
+   "e": "2020, reduce de nuevo la tasa de HEVC."
+  },
+  {
+   "q": "El servicio común de reuniones virtuales de la Red SARA para las administraciones públicas es:",
+   "o": [
+    "REÚNETE.",
+    "Cl@ve.",
+    "@firma.",
+    "ORVE."
+   ],
+   "e": "Videoconferencia para todas las AAPP."
+  },
+  {
+   "q": "En WebRTC, el cifrado de los flujos multimedia es:",
+   "o": [
+    "Obligatorio, mediante DTLS-SRTP.",
+    "Opcional, mediante TLS sobre TCP.",
+    "Inexistente, por eficiencia.",
+    "Opcional, mediante IPsec."
+   ],
+   "e": "Parte de la especificación."
+  },
+  {
+   "q": "WebRTC atraviesa los NAT mediante los mecanismos:",
+   "o": [
+    "ICE, STUN y TURN.",
+    "H.460 y H.235.",
+    "SDP y RTSP.",
+    "IGMP y PIM."
+   ],
+   "e": "TURN retransmite cuando no hay conexión directa."
+  },
+  {
+   "q": "En la videoconferencia multiparte, la unidad que reenvía selectivamente los flujos sin mezclarlos se denomina:",
+   "o": [
+    "SFU.",
+    "MCU.",
+    "SBC.",
+    "MGC."
+   ],
+   "e": "La MCU mezcla de forma centralizada."
+  },
+  {
+   "q": "La ventaja de una SFU frente a una MCU clásica es:",
+   "o": [
+    "Menor carga de procesado al no decodificar ni mezclar los flujos.",
+    "Menor ancho de banda en el cliente al recibir un único flujo mezclado.",
+    "Compatibilidad exclusiva con los terminales de sala H.323.",
+    "La eliminación de la necesidad de señalización entre participantes."
+   ],
+   "e": "La MCU entrega un flujo mezclado."
+  },
+  {
+   "q": "La terminología WYSIWIS en el trabajo en grupo significa:",
+   "o": [
+    "Lo que ves es lo que veo: compartición de vistas.",
+    "Lo que ves es lo que obtienes al imprimir el documento final.",
+    "Lo que escribes es lo que se sincroniza.",
+    "Lo que guardas es lo que se comparte."
+   ],
+   "e": "What You See Is What I See."
+  },
+  {
+   "q": "Las herramientas de trabajo en grupo se clasifican, según el dominio del tiempo, en:",
+   "o": [
+    "Síncronas y asíncronas.",
+    "Locales y remotas.",
+    "Públicas y privadas.",
+    "Libres y propietarias."
+   ],
+   "e": "Según el espacio: locales o remotas."
+  },
+  {
+   "q": "En el trabajo en grupo, el término awareness (percepción) se refiere a:",
+   "o": [
+    "La información que permite saber qué está pasando: presencia, estado, ubicación.",
+    "La formación de los usuarios en el uso de las herramientas colaborativas.",
+    "La conciencia de seguridad frente a las amenazas en las comunicaciones.",
+    "La capacidad de las herramientas para funcionar sin conexión a la red."
+   ],
+   "e": "Presencia, acción, eventos."
+  },
+  {
+   "q": "El software de colaboración para el trabajo en grupo sobre medios digitales se denomina:",
+   "o": [
+    "Groupware.",
+    "Middleware.",
+    "Firmware.",
+    "Shareware."
+   ],
+   "e": "Group Collaboration Software."
+  },
+  {
+   "q": "Según la UIT, la calidad de servicio es:",
+   "o": [
+    "El efecto global de la calidad de funcionamiento que determina la satisfacción del usuario.",
+    "El ancho de banda máximo garantizado por el operador en el contrato del servicio.",
+    "El porcentaje de tiempo en que el servicio está disponible y operativo para el usuario final.",
+    "El número de llamadas que la red puede cursar simultáneamente sin bloqueo."
+   ],
+   "e": "Definición de la UIT."
+  },
+  {
+   "q": "La variación del retardo entre paquetes de un flujo se denomina:",
+   "o": [
+    "Jitter.",
+    "Latencia.",
+    "Pérdida.",
+    "Throughput."
+   ],
+   "e": "Se absorbe con un buffer en el receptor."
+  },
+  {
+   "q": "En la escala MOS, el códec PCM (G.711) obtiene una puntuación aproximada de:",
+   "o": [
+    "4,4.",
+    "3,0.",
+    "2,5.",
+    "5,0."
+   ],
+   "e": "ADPCM ronda 4,2."
+  },
+  {
+   "q": "El modelo de calidad de servicio que trata de emular la conmutación de circuitos reservando recursos con RSVP es:",
+   "o": [
+    "IntServ.",
+    "DiffServ.",
+    "Best effort.",
+    "MPLS-TE."
+   ],
+   "e": "Servicios integrados."
+  },
+  {
+   "q": "El modelo DiffServ clasifica los paquetes mediante el campo:",
+   "o": [
+    "DSCP de la cabecera IP.",
+    "VLAN ID de la etiqueta 802.1Q.",
+    "Puerto de origen de la cabecera TCP.",
+    "TTL de la cabecera IP."
+   ],
+   "e": "Servicios diferenciados por clases."
+  },
+  {
+   "q": "Una técnica de planificación de colas que reparte el ancho de banda de forma ponderada entre clases es:",
+   "o": [
+    "WFQ (Weighted Fair Queueing).",
+    "FIFO (First In, First Out).",
+    "RED (Random Early Detection).",
+    "LIFO (Last In, First Out)."
+   ],
+   "e": "También WRR."
+  },
+  {
+   "q": "Para garantizar la calidad de la voz frente a los datos, se recomienda encolar la voz con:",
+   "o": [
+    "Prioridad estricta (LLQ) con una cuota limitada.",
+    "Una cola FIFO compartida con el resto del tráfico.",
+    "La misma prioridad que las descargas de ficheros.",
+    "Una cola de mejor esfuerzo sin límite de cuota."
+   ],
+   "e": "Low Latency Queueing."
+  },
+  {
+   "q": "El marcado DSCP habitual para el vídeo interactivo (videoconferencia) es:",
+   "o": [
+    "AF41.",
+    "EF.",
+    "CS1.",
+    "AF11."
+   ],
+   "e": "EF se reserva para la voz."
+  },
+  {
+   "q": "La negociación de los parámetros de la sesión para adaptar el códec a la calidad de la red disponible es un mecanismo de:",
+   "o": [
+    "Consecución de la calidad de servicio.",
+    "Seguridad y cifrado extremo a extremo de las comunicaciones.",
+    "Gestión de la presencia.",
+    "Facturación del servicio."
+   ],
+   "e": "Junto con marcado, priorización y reserva."
+  },
+  {
+   "q": "En la iluminación de una sala de videoconferencia se recomienda:",
+   "o": [
+    "Luz indirecta y uniforme sobre los rostros.",
+    "Luz directa y puntual desde detrás de los participantes.",
+    "Ventanas sin cortinas detrás de los participantes.",
+    "Focos dirigidos hacia la cámara."
+   ],
+   "e": "Evita sombras y contraluces."
+  },
+  {
+   "q": "Las mesas de una sala de videoconferencia deben tener un acabado:",
+   "o": [
+    "De bajo brillo, sin superficies reflectantes.",
+    "Brillante, para mejorar la luminosidad.",
+    "De espejo, para ampliar visualmente la sala.",
+    "Metálico, para mejorar la acústica."
+   ],
+   "e": "Evita reflejos en la cámara."
+  },
+  {
+   "q": "En la acústica de una sala de videoconferencia se busca:",
+   "o": [
+    "Poca reverberación, con paneles de absorción.",
+    "Mucha reverberación para amplificar las voces.",
+    "Superficies duras y paralelas en las paredes.",
+    "Eliminar la cancelación de eco de los micrófonos."
+   ],
+   "e": "Junto con cancelación de eco (AEC)."
+  },
+  {
+   "q": "Las cámaras PTZ utilizadas en las salas de videoconferencia permiten:",
+   "o": [
+    "Movimiento horizontal, vertical y zoom.",
+    "Grabación en formato panorámico de 360°.",
+    "Visión nocturna por infrarrojos.",
+    "Captura en resolución 8K sin compresión."
+   ],
+   "e": "Pan-Tilt-Zoom, con encuadre automático."
+  },
+  {
+   "q": "La función PiP (Picture in Picture) de un equipo de videoconferencia permite:",
+   "o": [
+    "Mostrar la imagen local en una ventana pequeña sobre la remota.",
+    "Compartir la pantalla del ordenador con los participantes.",
+    "Grabar la reunión en un fichero de vídeo.",
+    "Encuadrar automáticamente a la persona que habla."
+   ],
+   "e": "Imagen dentro de imagen."
+  },
+  {
+   "q": "La telepresencia se diferencia de la videoconferencia convencional en que:",
+   "o": [
+    "Busca la experiencia de una reunión cara a cara, cuidando mobiliario, luz y sonido.",
+    "No requiere ninguna red de comunicaciones entre las sedes participantes.",
+    "Solo permite la comunicación de audio entre los participantes.",
+    "Utiliza exclusivamente la red telefónica conmutada como transporte entre las salas remotas."
+   ],
+   "e": "Diseño integral de la sala."
+  },
+  {
+   "q": "En el streaming de vídeo, el buffering inicial sirve para:",
+   "o": [
+    "Amortiguar la variabilidad de la tasa de transmisión.",
+    "Cifrar el contenido antes de reproducirlo en el dispositivo del usuario.",
+    "Reducir la resolución del vídeo recibido.",
+    "Autenticar al usuario ante el servidor."
+   ],
+   "e": "Precarga parcial."
+  },
+  {
+   "q": "El estándar de streaming adaptativo sobre HTTP de ISO/IEC es:",
+   "o": [
+    "MPEG-DASH.",
+    "HLS (Apple).",
+    "RTSP.",
+    "RTMP (Adobe)."
+   ],
+   "e": "HLS es de Apple (RFC 8216)."
+  },
+  {
+   "q": "En el streaming adaptativo (adaptive bitrate), el reproductor:",
+   "o": [
+    "Elige la calidad de cada segmento según el ancho de banda disponible.",
+    "Recibe siempre la máxima calidad disponible en el servidor de origen.",
+    "Descarga el vídeo completo antes de comenzar la reproducción.",
+    "Negocia una reserva de recursos con RSVP al iniciar la sesión."
+   ],
+   "e": "HLS y MPEG-DASH."
+  },
+  {
+   "q": "Los servicios OTT como YouTube o Netflix distribuyen el vídeo mediante conexiones:",
+   "o": [
+    "Unicast desde servidores y CDN.",
+    "Multicast gestionado por el operador.",
+    "Broadcast por la televisión terrestre.",
+    "Punto a punto por circuitos dedicados."
+   ],
+   "e": "La IPTV usa multicast."
+  },
+  {
+   "q": "Un protocolo de encaminamiento multicast utilizado en la IPTV es:",
+   "o": [
+    "PIM.",
+    "OSPF.",
+    "RIP.",
+    "BGP."
+   ],
+   "e": "También MOSPF y DVMRP."
+  },
+  {
+   "q": "Una CDN (red de distribución de contenidos) mejora la entrega porque:",
+   "o": [
+    "Sirve una copia del contenido lo más cerca posible del usuario.",
+    "Comprime el vídeo con un códec más eficiente que el original.",
+    "Reserva ancho de banda dedicado para cada espectador.",
+    "Cifra el contenido para evitar copias no autorizadas."
+   ],
+   "e": "Cachés distribuidas."
+  },
+  {
+   "q": "El protocolo que usan los receptores de IPTV para unirse a un grupo de multidifusión es:",
+   "o": [
+    "IGMP.",
+    "ICMP.",
+    "ARP.",
+    "DHCP."
+   ],
+   "e": "Internet Group Management Protocol."
+  },
+  {
+   "q": "Una llamada de videoconferencia a 2 Mbps por sentido, en un enlace de 20 Mbps del que se reserva el 50 % para vídeo, permite como máximo:",
+   "o": [
+    "5 llamadas simultáneas.",
+    "10 llamadas simultáneas.",
+    "20 llamadas simultáneas.",
+    "2 llamadas simultáneas."
+   ],
+   "e": "10 Mbps / 2 Mbps."
+  },
+  {
+   "q": "Para que las llamadas de una plataforma de videoconferencia en la nube no compitan con el resto del tráfico de Internet de una sede, se recomienda:",
+   "o": [
+    "Marcar y priorizar su tráfico y dimensionar el acceso a Internet.",
+    "Desactivar el cifrado de los flujos para reducir la sobrecarga.",
+    "Forzar el transporte de todos los flujos sobre TCP en lugar de UDP.",
+    "Enviar todo el tráfico de vídeo a través de la VPN corporativa central."
+   ],
+   "e": "Salida local optimizada y QoS."
+  }
+ ]
+}

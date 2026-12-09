@@ -1,0 +1,905 @@
+{
+ "tema": "IV.15",
+ "preguntas": [
+  {
+   "q": "El sistema de radiotelefonía de grupo cerrado (trunking) utilizado por policía y bomberos es:",
+   "o": [
+    "TETRA.",
+    "DECT.",
+    "PMR446.",
+    "CB-27."
+   ],
+   "e": "DMR es otro sistema trunking digital."
+  },
+  {
+   "q": "El teléfono inalámbrico doméstico se basa en el estándar:",
+   "o": [
+    "DECT.",
+    "TETRA.",
+    "GSM.",
+    "DMR."
+   ],
+   "e": "Telecomunicaciones inalámbricas de entorno local."
+  },
+  {
+   "q": "Los sistemas de radiomensajería (paging), como los buscas hospitalarios, se caracterizan por ser:",
+   "o": [
+    "Unidireccionales.",
+    "Bidireccionales.",
+    "Celulares.",
+    "Satelitales."
+   ],
+   "e": "El receptor solo escucha."
+  },
+  {
+   "q": "El sistema de satélites de telefonía Iridium utiliza órbitas:",
+   "o": [
+    "LEO.",
+    "GEO.",
+    "MEO.",
+    "HEO."
+   ],
+   "e": "Inmarsat es geoestacionario."
+  },
+  {
+   "q": "La telefonía móvil celular se basa en:",
+   "o": [
+    "Dividir el territorio en celdas, cada una con su propia antena.",
+    "Un único transmisor de gran potencia que cubre todo el territorio.",
+    "La comunicación directa entre terminales sin infraestructura.",
+    "Satélites geoestacionarios que cubren continentes enteros."
+   ],
+   "e": "Permite el traspaso entre celdas."
+  },
+  {
+   "q": "El organismo que redacta las especificaciones técnicas de 4G y 5G mediante releases es el:",
+   "o": [
+    "3GPP.",
+    "GSMA.",
+    "IEEE.",
+    "UIT-R."
+   ],
+   "e": "La UIT fija los requisitos (IMT-2020)."
+  },
+  {
+   "q": "La UIT fija los requisitos del 5G en el marco:",
+   "o": [
+    "IMT-2020.",
+    "IMT-2000.",
+    "IMT-Advanced.",
+    "IMT-2030."
+   ],
+   "e": "IMT-2000: 3G; IMT-Advanced: 4G; IMT-2030: 6G."
+  },
+  {
+   "q": "El estándar GSM fue creado por el:",
+   "o": [
+    "ETSI.",
+    "3GPP.",
+    "IEEE.",
+    "ANSI."
+   ],
+   "e": "El ETSI es socio clave del 3GPP."
+  },
+  {
+   "q": "La asociación que representa a los operadores móviles y organiza el Mobile World Congress es la:",
+   "o": [
+    "GSMA.",
+    "3GPP.",
+    "ETSI.",
+    "UIT."
+   ],
+   "e": "Parte comercial e interoperabilidad."
+  },
+  {
+   "q": "La primera generación de telefonía móvil se caracterizaba por:",
+   "o": [
+    "Ser analógica con acceso FDMA.",
+    "Ser digital con acceso TDMA.",
+    "Usar acceso CDMA de banda ancha.",
+    "Usar OFDMA con todo IP."
+   ],
+   "e": "En Europa, TACS (Moviline en España)."
+  },
+  {
+   "q": "El estándar europeo de primera generación comercializado en España como Moviline era:",
+   "o": [
+    "TACS.",
+    "NMT.",
+    "AMPS.",
+    "GSM."
+   ],
+   "e": "Banda de 900 MHz, modulación FM."
+  },
+  {
+   "q": "GSM utiliza como técnica de acceso múltiple:",
+   "o": [
+    "TDMA sobre FDMA.",
+    "CDMA de banda ancha.",
+    "OFDMA.",
+    "FDMA analógico."
+   ],
+   "e": "Canales de 200 kHz."
+  },
+  {
+   "q": "La separación entre canales en GSM es de:",
+   "o": [
+    "200 kHz.",
+    "5 MHz.",
+    "25 kHz.",
+    "1,25 MHz."
+   ],
+   "e": "5 MHz es la anchura de UMTS."
+  },
+  {
+   "q": "Los mensajes cortos (SMS) aparecieron por primera vez con la tecnología:",
+   "o": [
+    "GSM (2G).",
+    "GPRS (2,5G).",
+    "UMTS (3G).",
+    "TACS (1G)."
+   ],
+   "e": "Primeros datos y SMS."
+  },
+  {
+   "q": "En GSM, la transmisión de datos por un canal de tráfico alcanzaba:",
+   "o": [
+    "9,6 kbps.",
+    "115 kbps.",
+    "384 kbps.",
+    "2 Mbps."
+   ],
+   "e": "No permitía voz y datos a la vez."
+  },
+  {
+   "q": "La evolución de GSM que agrupaba hasta 4 canales para alcanzar 57,6 kbps se denominaba:",
+   "o": [
+    "HSCSD.",
+    "GPRS.",
+    "EDGE.",
+    "HSDPA."
+   ],
+   "e": "Por conmutación de circuitos."
+  },
+  {
+   "q": "DCS-1800 es una evolución de GSM que utiliza la banda de:",
+   "o": [
+    "1.800 MHz.",
+    "900 MHz.",
+    "2.100 MHz.",
+    "450 MHz."
+   ],
+   "e": "Microceldas en zonas densas."
+  },
+  {
+   "q": "GPRS permitió por primera vez:",
+   "o": [
+    "Usar voz y datos simultáneamente y facturar por volumen.",
+    "Realizar videollamadas por conmutación de circuitos.",
+    "Superar la velocidad de 1 Mbps en bajada.",
+    "Enviar mensajes cortos de texto entre terminales."
+   ],
+   "e": "Hasta unos 115 kbps."
+  },
+  {
+   "q": "En la arquitectura GPRS, el nodo que proporciona la salida a Internet es el:",
+   "o": [
+    "GGSN.",
+    "SGSN.",
+    "BSC.",
+    "MSC."
+   ],
+   "e": "El SGSN encamina, autentica y establece contextos PDP."
+  },
+  {
+   "q": "EDGE, considerada 2,75G, mejoró GPRS mediante:",
+   "o": [
+    "Modulación 8-PSK, hasta unos 384 kbps.",
+    "Acceso WCDMA con canales de 5 MHz.",
+    "Modulación OFDMA con MIMO 2x2.",
+    "Agregación de cuatro canales de circuitos."
+   ],
+   "e": "EGPRS."
+  },
+  {
+   "q": "UMTS utiliza como técnica de acceso múltiple:",
+   "o": [
+    "WCDMA.",
+    "TDMA.",
+    "OFDMA.",
+    "FDMA."
+   ],
+   "e": "Con canales de 5 MHz en 2,1 GHz."
+  },
+  {
+   "q": "El despliegue comercial de UMTS en España comenzó en:",
+   "o": [
+    "2004.",
+    "1995.",
+    "2013.",
+    "2000."
+   ],
+   "e": "4G en 2013."
+  },
+  {
+   "q": "En UMTS, la estación base se denomina:",
+   "o": [
+    "Nodo B.",
+    "BTS.",
+    "eNodeB.",
+    "gNodeB."
+   ],
+   "e": "BTS en GSM, eNodeB en LTE, gNodeB en 5G."
+  },
+  {
+   "q": "En UMTS, el elemento que gestiona los recursos radio, sucesor de la BSC de GSM, es la:",
+   "o": [
+    "RNC.",
+    "MME.",
+    "SGSN.",
+    "HLR."
+   ],
+   "e": "Radio Network Controller."
+  },
+  {
+   "q": "En UMTS, el núcleo de red se divide en los dominios:",
+   "o": [
+    "De circuitos (CS) y de paquetes (PS).",
+    "De control y de usuario separados.",
+    "De acceso y de transporte.",
+    "De voz y de mensajería."
+   ],
+   "e": "Interfaces Iu-CS e Iu-PS."
+  },
+  {
+   "q": "La velocidad teórica máxima de HSDPA es de:",
+   "o": [
+    "14,4 Mbps.",
+    "2 Mbps.",
+    "42 Mbps.",
+    "150 Mbps."
+   ],
+   "e": "3,5G (Release 5)."
+  },
+  {
+   "q": "HSUPA mejora respecto a HSDPA:",
+   "o": [
+    "La velocidad de subida.",
+    "La velocidad de bajada.",
+    "La latencia de la voz.",
+    "La cobertura en interiores."
+   ],
+   "e": "Release 6."
+  },
+  {
+   "q": "HSPA+ (Release 7) alcanza velocidades teóricas de:",
+   "o": [
+    "42 Mbps de bajada.",
+    "14,4 Mbps de bajada.",
+    "1 Gbps de bajada.",
+    "384 kbps de bajada."
+   ],
+   "e": "Con MIMO, 64-QAM; 84 Mbps con HSPA+ MIMO."
+  },
+  {
+   "q": "LTE utiliza como técnica de acceso múltiple en bajada:",
+   "o": [
+    "OFDMA.",
+    "WCDMA.",
+    "TDMA.",
+    "CDMA2000."
+   ],
+   "e": "SC-FDMA en subida."
+  },
+  {
+   "q": "La primera versión de LTE aparece en la Release del 3GPP:",
+   "o": [
+    "8.",
+    "5.",
+    "10.",
+    "15."
+   ],
+   "e": "LTE-Advanced en la 10."
+  },
+  {
+   "q": "LTE-Advanced (Release 10) alcanza hasta 1 Gbps de bajada gracias, entre otras técnicas, a:",
+   "o": [
+    "La agregación de portadoras.",
+    "El acceso WCDMA de banda ancha.",
+    "La modulación 8-PSK.",
+    "La conmutación de circuitos."
+   ],
+   "e": "Carrier Aggregation y MIMO 8x8."
+  },
+  {
+   "q": "En LTE, la estación base que asume las funciones de control radio de la antigua RNC es el:",
+   "o": [
+    "eNodeB.",
+    "Nodo B.",
+    "gNodeB.",
+    "BSC."
+   ],
+   "e": "Desaparece la controladora de la RAN."
+  },
+  {
+   "q": "En el núcleo EPC de LTE, la entidad que gestiona la movilidad, la autenticación y la señalización es la:",
+   "o": [
+    "MME.",
+    "SGW.",
+    "PGW.",
+    "HSS."
+   ],
+   "e": "Mobility Management Entity."
+  },
+  {
+   "q": "En el EPC de LTE, la pasarela que actúa de interfaz con Internet y las redes externas es la:",
+   "o": [
+    "PGW.",
+    "SGW.",
+    "MME.",
+    "RNC."
+   ],
+   "e": "La SGW es el anclaje de movilidad del plano de usuario."
+  },
+  {
+   "q": "El núcleo de red de LTE se denomina:",
+   "o": [
+    "EPC (Evolved Packet Core).",
+    "5GC (5G Core) de servicios.",
+    "UTRAN.",
+    "BSS."
+   ],
+   "e": "Todo IP."
+  },
+  {
+   "q": "El primer operador en lanzar servicios 4G comerciales, en diciembre de 2010, fue:",
+   "o": [
+    "NTT DoCoMo, en Japón.",
+    "Verizon, en Estados Unidos.",
+    "Telefónica, en España.",
+    "Vodafone, en Alemania."
+   ],
+   "e": "En España, 2013."
+  },
+  {
+   "q": "LTE-Advanced Pro (Release 13) incluyó:",
+   "o": [
+    "El uso de espectro no licenciado (LAA) y NB-IoT.",
+    "La primera especificación de 5G New Radio (NR) en modo NSA.",
+    "La arquitectura basada en servicios (SBA).",
+    "Las comunicaciones por satélite (NTN)."
+   ],
+   "e": "También agregación de hasta 32 portadoras."
+  },
+  {
+   "q": "NB-IoT surge en la Release del 3GPP:",
+   "o": [
+    "13.",
+    "8.",
+    "15.",
+    "18."
+   ],
+   "e": "LTE Advanced Pro, 2016."
+  },
+  {
+   "q": "NB-IoT se caracteriza por:",
+   "o": [
+    "Bajo consumo, gran cobertura en interiores y muchos dispositivos.",
+    "Alta velocidad para vídeo en movilidad y baja latencia de respuesta.",
+    "Funcionar sobre espectro no licenciado de la banda ISM.",
+    "Ofrecer voz sobre LTE para wearables con movilidad plena."
+   ],
+   "e": "Pequeñas cantidades de datos esporádicos."
+  },
+  {
+   "q": "La primera especificación de 5G (5G NR) se publicó en la Release:",
+   "o": [
+    "15.",
+    "14.",
+    "16.",
+    "18."
+   ],
+   "e": "Centrada en eMBB y con modo NSA."
+  },
+  {
+   "q": "La Release 16, o 5G fase 2, se centra en:",
+   "o": [
+    "URLLC, el 5G autónomo y el sidelink para el vehículo conectado.",
+    "La primera especificación de 5G NR centrada en la banda ancha.",
+    "El paso a 5G-Advanced con inteligencia artificial nativa.",
+    "La sustitución de OFDMA por WCDMA en la interfaz radio."
+   ],
+   "e": "También IAB y C-V2X."
+  },
+  {
+   "q": "La tecnología RedCap (capacidad reducida), para dispositivos sencillos como relojes, se introdujo en la Release:",
+   "o": [
+    "17.",
+    "15.",
+    "13.",
+    "20."
+   ],
+   "e": "Junto con las redes no terrestres (NTN)."
+  },
+  {
+   "q": "La Release que inaugura 5G-Advanced es la:",
+   "o": [
+    "18.",
+    "16.",
+    "17.",
+    "20."
+   ],
+   "e": "Con IA/ML nativos y XR."
+  },
+  {
+   "q": "La capacidad de la red de detectar objetos o personas como un radar (Integrated Sensing and Communication) se empieza a preparar en la Release:",
+   "o": [
+    "19.",
+    "15.",
+    "16.",
+    "13."
+   ],
+   "e": "Se consolida en la Release 20 hacia el 6G."
+  },
+  {
+   "q": "La Release del 3GPP que marcará el camino hacia el 6G es la:",
+   "o": [
+    "20.",
+    "18.",
+    "17.",
+    "16."
+   ],
+   "e": "6G previsto hacia 2030."
+  },
+  {
+   "q": "La UIT fijó el marco del 6G (IMT-2030) en la Recomendación:",
+   "o": [
+    "UIT-R M.2160.",
+    "UIT-R M.2083.",
+    "UIT-T Y.2060.",
+    "UIT-T G.9804."
+   ],
+   "e": "Noviembre de 2023; M.2083 es la de IMT-2020."
+  },
+  {
+   "q": "Entre las tecnologías en estudio para el 6G están:",
+   "o": [
+    "Las superficies inteligentes (RIS) y las bandas sub-terahercio.",
+    "La conmutación de circuitos y el acceso TDMA sobre FDMA.",
+    "La modulación 8-PSK y la agregación de canales de circuitos.",
+    "La sustitución de la radio por enlaces de fibra hasta el terminal."
+   ],
+   "e": "Además de ISAC e IA de segunda generación."
+  },
+  {
+   "q": "La velocidad máxima de bajada definida para el 5G en IMT-2020 es de:",
+   "o": [
+    "20 Gbps.",
+    "1 Gbps.",
+    "10 Gbps.",
+    "100 Gbps."
+   ],
+   "e": "10 Gbps de subida."
+  },
+  {
+   "q": "La latencia objetivo del 5G es de hasta:",
+   "o": [
+    "1 ms.",
+    "10 ms.",
+    "50 ms.",
+    "100 ms."
+   ],
+   "e": "En URLLC."
+  },
+  {
+   "q": "El 5G admite una densidad de dispositivos de hasta:",
+   "o": [
+    "1 millón por km².",
+    "10.000 por km².",
+    "100.000 por km².",
+    "10 millones por km²."
+   ],
+   "e": "IoT masivo (mMTC)."
+  },
+  {
+   "q": "El tipo de comunicación 5G orientado a la conducción autónoma o la cirugía remota es:",
+   "o": [
+    "URLLC.",
+    "eMBB.",
+    "mMTC.",
+    "NB-IoT."
+   ],
+   "e": "Ultra-Reliable Low-Latency Communications."
+  },
+  {
+   "q": "El tipo de comunicación 5G orientado a la banda ancha móvil mejorada (vídeo 4K/8K) es:",
+   "o": [
+    "eMBB.",
+    "URLLC.",
+    "mMTC.",
+    "V2X."
+   ],
+   "e": "Enhanced Mobile Broadband."
+  },
+  {
+   "q": "La banda de 5G de 700 MHz es adecuada para:",
+   "o": [
+    "Cobertura rural y penetración en interiores.",
+    "Máxima capacidad en estadios y estaciones.",
+    "Ondas milimétricas de muy corto alcance.",
+    "Enlaces de satélite geoestacionario."
+   ],
+   "e": "Segundo dividendo digital."
+  },
+  {
+   "q": "La banda principal del 5G urbano, con equilibrio entre capacidad y cobertura, es la de:",
+   "o": [
+    "3,5 GHz.",
+    "700 MHz.",
+    "26 GHz.",
+    "2,6 GHz."
+   ],
+   "e": "n78."
+  },
+  {
+   "q": "La banda de 26 GHz del 5G se caracteriza por:",
+   "o": [
+    "Velocidades extremas en distancias muy cortas.",
+    "Gran alcance en zonas rurales poco pobladas.",
+    "Excelente penetración en el interior de edificios.",
+    "Compartirse dinámicamente con el 4G existente."
+   ],
+   "e": "Ondas milimétricas (FR2)."
+  },
+  {
+   "q": "En 5G, el rango de frecuencias FR2 corresponde a:",
+   "o": [
+    "Las ondas milimétricas, desde 24,25 GHz.",
+    "Las bandas bajas y medias, hasta 7,125 GHz.",
+    "Las bandas por debajo de 1 GHz.",
+    "Las bandas de 2,4 y 5 GHz sin licencia."
+   ],
+   "e": "FR1: hasta 7,125 GHz."
+  },
+  {
+   "q": "La subasta de la banda de 700 MHz para el 5G en España (segundo dividendo digital) se celebró en:",
+   "o": [
+    "2021.",
+    "2018.",
+    "2022.",
+    "2016."
+   ],
+   "e": "La de 3,5 GHz en 2018 y la de 26 GHz en diciembre de 2022."
+  },
+  {
+   "q": "El modo de despliegue 5G NSA (Non Stand Alone) se caracteriza por:",
+   "o": [
+    "Usar acceso radio 5G con el núcleo de red 4G.",
+    "Usar acceso radio 4G con el núcleo de red 5G.",
+    "Disponer de acceso radio y núcleo de red 5G completos.",
+    "Compartir dinámicamente una frecuencia 4G para cursar 5G."
+   ],
+   "e": "La cuarta opción es DSS."
+  },
+  {
+   "q": "Para disponer de network slicing es necesario el despliegue 5G:",
+   "o": [
+    "SA (Stand Alone).",
+    "NSA (Non Stand Alone).",
+    "DSS.",
+    "LTE-M."
+   ],
+   "e": "Requiere el núcleo 5G."
+  },
+  {
+   "q": "La segmentación de red (network slicing) consiste en:",
+   "o": [
+    "Crear redes virtuales sobre la misma infraestructura con niveles de servicio a medida.",
+    "Dividir el territorio en celdas cada vez más pequeñas para aumentar la capacidad.",
+    "Repartir el espectro entre los operadores mediante subasta pública.",
+    "Separar físicamente la red de cada operador en infraestructuras distintas."
+   ],
+   "e": "Se apoya en SDN y NFV."
+  },
+  {
+   "q": "La arquitectura del núcleo 5G en la que cada función de red expone servicios a otras mediante interfaces basadas en servicios se denomina:",
+   "o": [
+    "SBA (Service Based Architecture).",
+    "EPC (Evolved Packet Core) de LTE.",
+    "UTRAN.",
+    "SOA de operador."
+   ],
+   "e": "Interfaces SBI."
+  },
+  {
+   "q": "En 5G, la estación base se denomina:",
+   "o": [
+    "gNodeB.",
+    "eNodeB.",
+    "Nodo B.",
+    "BTS."
+   ],
+   "e": "Next generation NodeB."
+  },
+  {
+   "q": "La tecnología MEC (Multi-access Edge Computing) consiste en:",
+   "o": [
+    "Acercar el procesado y las aplicaciones al borde de la red.",
+    "Concentrar todo el procesado en grandes centros de datos centrales.",
+    "Combinar varias bandas de frecuencia en una misma conexión.",
+    "Dirigir el haz de la antena hacia cada usuario."
+   ],
+   "e": "Logra latencias de milisegundos."
+  },
+  {
+   "q": "El beamforming en 5G consiste en:",
+   "o": [
+    "Dirigir la energía de la antena hacia cada usuario.",
+    "Combinar varias portadoras de distintas bandas en un único canal.",
+    "Dividir la red en segmentos virtuales.",
+    "Comprimir las cabeceras de los paquetes."
+   ],
+   "e": "Junto con MIMO masivo."
+  },
+  {
+   "q": "El 5G utiliza como forma de onda principal:",
+   "o": [
+    "CP-OFDM.",
+    "WCDMA.",
+    "GMSK.",
+    "8-PSK."
+   ],
+   "e": "Con modulación adaptativa hasta 256-QAM."
+  },
+  {
+   "q": "La tecnología de acceso integrado y backhaul (IAB) de la Release 16 permite:",
+   "o": [
+    "Que una estación base ofrezca acceso y retorno inalámbrico sin fibra.",
+    "Que los terminales se comuniquen entre sí sin pasar por la antena.",
+    "Que el móvil se conecte directamente a satélites de órbita baja.",
+    "Que la red apague las celdas sin tráfico para ahorrar energía."
+   ],
+   "e": "La segunda opción es sidelink."
+  },
+  {
+   "q": "La comunicación directa del móvil con satélites, para SMS y emergencias en zonas sin cobertura, se denomina:",
+   "o": [
+    "NTN (redes no terrestres).",
+    "IAB (acceso integrado).",
+    "LAA (acceso asistido).",
+    "DSS (espectro compartido)."
+   ],
+   "e": "Releases 17 y 19."
+  },
+  {
+   "q": "El primer operador en ofrecer 5G comercial en España, a mediados de 2019, fue:",
+   "o": [
+    "Vodafone.",
+    "Movistar.",
+    "Orange.",
+    "Yoigo."
+   ],
+   "e": "Los demás se unieron en septiembre de 2020."
+  },
+  {
+   "q": "El Plan Nacional 5G 2018-2020 da cumplimiento al:",
+   "o": [
+    "Plan de Acción de 5G para Europa de 2016.",
+    "Código Europeo de Comunicaciones Electrónicas.",
+    "Reglamento de itinerancia de la Unión Europea.",
+    "Plan de Recuperación, Transformación y Resiliencia."
+   ],
+   "e": "Preparó el marco regulador."
+  },
+  {
+   "q": "En el Plan de Recuperación, el despliegue del 5G se incluye en el:",
+   "o": [
+    "Componente 15.",
+    "Componente 11.",
+    "Componente 19.",
+    "Componente 1."
+   ],
+   "e": "Conectividad digital, ciberseguridad y 5G."
+  },
+  {
+   "q": "El Real Decreto-ley 7/2022 regula:",
+   "o": [
+    "Los requisitos de seguridad de las redes y servicios 5G.",
+    "La subasta de la banda de 700 MHz para el 5G rural.",
+    "La Ley General de Telecomunicaciones.",
+    "El Esquema Nacional de Seguridad."
+   ],
+   "e": "Conocido como ley de ciberseguridad 5G."
+  },
+  {
+   "q": "Según el RDL 7/2022, si un suministrador es calificado de alto riesgo:",
+   "o": [
+    "Sus equipos no podrán usarse en los elementos críticos de la red.",
+    "Deberá trasladar su sede social a territorio de la Unión Europea.",
+    "Sus equipos deberán retirarse de todas las redes en un plazo de un mes.",
+    "Solo podrá suministrar equipos a redes 5G privadas de autoprestación."
+   ],
+   "e": "Además, obligación de diversificar suministradores."
+  },
+  {
+   "q": "El RDL 7/2022 da fuerza jurídica en España a:",
+   "o": [
+    "La caja de herramientas de la UE para la ciberseguridad 5G (Toolbox).",
+    "La Directiva NIS 2 sobre medidas comunes de ciberseguridad en la Unión.",
+    "El Reglamento eIDAS de identificación electrónica.",
+    "El Reglamento de Ciberresiliencia."
+   ],
+   "e": "Actúa en sintonía con NIS 2."
+  },
+  {
+   "q": "El Esquema Nacional de Seguridad de redes y servicios 5G (ENS5G) se aprobó por el:",
+   "o": [
+    "Real Decreto 443/2024.",
+    "Real Decreto 311/2022.",
+    "Real Decreto-ley 7/2022.",
+    "Real Decreto 1150/2021."
+   ],
+   "e": "Desarrolla el RDL 7/2022."
+  },
+  {
+   "q": "La solución de gestión centrada en la gestión del dispositivo completo (políticas, cifrado, localización, borrado remoto) es el:",
+   "o": [
+    "MDM.",
+    "MAM.",
+    "EMM.",
+    "UEM."
+   ],
+   "e": "Mobile Device Management."
+  },
+  {
+   "q": "El EMM (Enterprise Mobility Management) pone el foco en:",
+   "o": [
+    "La seguridad de la información y las aplicaciones corporativas.",
+    "La protección física del dispositivo frente a los hurtos.",
+    "La gestión de los equipos de sobremesa de la red.",
+    "La facturación de las líneas móviles corporativas."
+   ],
+   "e": "Reconoce el reto del BYOD."
+  },
+  {
+   "q": "La solución que gestiona desde una única consola todos los tipos de dispositivo final (móviles, portátiles, sobremesa) es el:",
+   "o": [
+    "UEM.",
+    "MDM.",
+    "MAM.",
+    "MEC."
+   ],
+   "e": "Unified Endpoint Management."
+  },
+  {
+   "q": "El enfoque adecuado para BYOD, que gestiona solo las aplicaciones corporativas y permite el borrado selectivo, es el:",
+   "o": [
+    "MAM.",
+    "MDM.",
+    "COBO.",
+    "UEM."
+   ],
+   "e": "Contenedores o perfiles de trabajo."
+  },
+  {
+   "q": "El modelo en el que el empleado usa su dispositivo personal para el trabajo se denomina:",
+   "o": [
+    "BYOD.",
+    "CYOD.",
+    "COPE.",
+    "COBO."
+   ],
+   "e": "Bring Your Own Device."
+  },
+  {
+   "q": "El modelo de dispositivo corporativo con uso personal permitido se denomina:",
+   "o": [
+    "COPE.",
+    "COBO.",
+    "BYOD.",
+    "CYOD."
+   ],
+   "e": "Corporate-Owned, Personally Enabled."
+  },
+  {
+   "q": "El modelo en el que el empleado elige entre un catálogo de dispositivos corporativos es:",
+   "o": [
+    "CYOD.",
+    "BYOD.",
+    "COPE.",
+    "COBO."
+   ],
+   "e": "Choose Your Own Device."
+  },
+  {
+   "q": "Son ejemplos de soluciones UEM:",
+   "o": [
+    "Microsoft Intune y Workspace ONE.",
+    "Nagios y Zabbix (monitorización).",
+    "Asterisk y Kamailio.",
+    "OpenDaylight y ONOS."
+   ],
+   "e": "Jamf para el ecosistema Apple."
+  },
+  {
+   "q": "La guía del CCN sobre la gestión de dispositivos móviles MDM es la:",
+   "o": [
+    "CCN-STIC 457.",
+    "CCN-STIC 836.",
+    "CCN-STIC 807.",
+    "CCN-STIC 803."
+   ],
+   "e": "Directrices para dispositivos y sistemas MDM."
+  },
+  {
+   "q": "En el ENS, la protección de los dispositivos portátiles se recoge en la medida:",
+   "o": [
+    "mp.eq.3.",
+    "op.exp.8.",
+    "mp.info.3.",
+    "op.acc.6."
+   ],
+   "e": "Inventario, responsable y comunicación de pérdidas."
+  },
+  {
+   "q": "Un riesgo específico de los dispositivos móviles que las soluciones MDM detectan es:",
+   "o": [
+    "Que el dispositivo haya sido sometido a jailbreak o root.",
+    "Que el dispositivo utilice una red Wi-Fi con WPA3.",
+    "Que el dispositivo tenga activado el cifrado completo.",
+    "Que el dispositivo esté registrado en el inventario."
+   ],
+   "e": "Eliminan las protecciones del sistema."
+  },
+  {
+   "q": "Una funcionalidad típica de las soluciones MDM/UEM es:",
+   "o": [
+    "El borrado remoto del dispositivo perdido o robado.",
+    "La asignación de las frecuencias de la red móvil.",
+    "La reserva de recursos de red con RSVP.",
+    "La gestión de los roles FSMO del dominio."
+   ],
+   "e": "Junto con inventario, políticas y cifrado."
+  },
+  {
+   "q": "El modelo de acceso remoto por aplicación con verificación continua de usuario y dispositivo se denomina:",
+   "o": [
+    "ZTNA.",
+    "VPN SSL.",
+    "VDI.",
+    "NAC."
+   ],
+   "e": "Zero Trust Network Access."
+  },
+  {
+   "q": "El proceso de alta de un dispositivo en la solución de gestión para aplicarle las políticas corporativas se denomina:",
+   "o": [
+    "Enrolamiento (enrollment).",
+    "Aprovisionamiento de red.",
+    "Itinerancia (roaming).",
+    "Bastionado (hardening)."
+   ],
+   "e": "Registro obligatorio en el MDM/UEM."
+  },
+  {
+   "q": "En la telefonía móvil, el traspaso de una llamada de una celda a otra sin cortes se denomina:",
+   "o": [
+    "Handover.",
+    "Roaming.",
+    "Paging.",
+    "Beamforming."
+   ],
+   "e": "La itinerancia (roaming) es usar la red de otro operador."
+  },
+  {
+   "q": "La tecnología LTE-M, frente a NB-IoT, permite:",
+   "o": [
+    "Movilidad con traspaso y voz.",
+    "Mayor penetración en sótanos.",
+    "Uso de espectro no licenciado.",
+    "Mayor duración de la batería."
+   ],
+   "e": "Hasta ~1 Mbps."
+  }
+ ]
+}
