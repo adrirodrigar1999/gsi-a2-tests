@@ -70,7 +70,7 @@ Es un script distinto del de OposTIC: guarda en la carpeta *Oposiciones GSI - co
 |---|---|---|
 | I | I.1 – I.10 | 756 |
 | II | II.1 – II.17 (completo) | 1198 |
-| III | – | – |
+| III | III.1 – III.5 | 333 |
 | IV | – | – |
 
 Exámenes oficiales: 1.047 preguntas.

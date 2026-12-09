@@ -1,0 +1,615 @@
+{
+ "tema": "III.4",
+ "preguntas": [
+  {
+   "q": "En el análisis estructurado, la vista estática del sistema se modela mediante:",
+   "o": [
+    "El modelo entidad-relación.",
+    "El diagrama de flujo de datos.",
+    "El diagrama de transición de estados.",
+    "La historia de vida de las entidades."
+   ],
+   "e": "En OO se usa el diagrama de clases."
+  },
+  {
+   "q": "En el análisis estructurado, el comportamiento dinámico del sistema se modela mediante:",
+   "o": [
+    "Diagramas de transición de estados e historias de vida de las entidades.",
+    "Modelos entidad-relación, diagramas de estructura de datos y normalización.",
+    "Diagramas de flujo de datos y especificaciones de proceso.",
+    "Diagramas de casos de uso y de despliegue de UML."
+   ],
+   "e": "En OO se usan los diagramas de estados y de interacción."
+  },
+  {
+   "q": "El modelo de dominio se representa habitualmente mediante:",
+   "o": [
+    "Un diagrama de clases con clases conceptuales sin métodos.",
+    "Un diagrama de secuencia con los mensajes entre objetos.",
+    "Un diagrama de despliegue con los nodos físicos del sistema.",
+    "Un diagrama de flujo de datos de nivel cero."
+   ],
+   "e": "Representa el vocabulario y los conceptos clave del problema."
+  },
+  {
+   "q": "La versión vigente del lenguaje UML es la:",
+   "o": [
+    "2.5.1 (diciembre de 2017).",
+    "2.0 (julio de 2005, OMG).",
+    "1.5 (marzo de 2003).",
+    "3.0 (enero de 2021)."
+   ],
+   "e": "Mantenido por el OMG."
+  },
+  {
+   "q": "La metodología orientada a objetos OMT (Object Modeling Technique) fue propuesta por:",
+   "o": [
+    "James Rumbaugh.",
+    "Grady Booch (OOD).",
+    "Ivar Jacobson.",
+    "Peter Coad."
+   ],
+   "e": "Booch propuso OOD y Coad/Yourdon OOA."
+  },
+  {
+   "q": "Una clase que no puede instanciarse y que tiene al menos un método declarado pero no implementado se denomina:",
+   "o": [
+    "Clase abstracta.",
+    "Interfaz.",
+    "Clase final.",
+    "Clase estática."
+   ],
+   "e": "La interfaz es un contrato: todos sus métodos deben implementarse."
+  },
+  {
+   "q": "En UML, el modificador de visibilidad «#» indica que el atributo u operación es:",
+   "o": [
+    "Protegido.",
+    "Privado.",
+    "Público.",
+    "De paquete."
+   ],
+   "e": "+ público, − privado, # protegido, ~ paquete."
+  },
+  {
+   "q": "Un objeto se caracteriza por tener:",
+   "o": [
+    "Estado, comportamiento e identidad.",
+    "Clase, herencia y polimorfismo.",
+    "Atributos, relaciones y cardinalidad.",
+    "Entradas, procesos y salidas."
+   ],
+   "e": "El estado se representa con atributos; el comportamiento, con métodos."
+  },
+  {
+   "q": "La técnica para identificar clases a partir de un enunciado del problema, tomando los sustantivos como clases candidatas y los verbos como operaciones, es el:",
+   "o": [
+    "Análisis léxico o nominal.",
+    "Análisis de puntos de función.",
+    "Análisis de dominios de valores.",
+    "Análisis de dependencias funcionales."
+   ],
+   "e": "Otra técnica son las tarjetas CRC."
+  },
+  {
+   "q": "Las tarjetas CRC se utilizan en el diseño orientado a objetos para definir de cada clase:",
+   "o": [
+    "Sus responsabilidades y las clases con las que colabora.",
+    "Sus atributos, su tipo de dato, su longitud y su visibilidad.",
+    "Los estados por los que pasa y sus transiciones.",
+    "La tabla relacional en la que se almacena."
+   ],
+   "e": "Class-Responsibility-Collaboration."
+  },
+  {
+   "q": "El principio SOLID según el cual las clases deben estar abiertas para la extensión y cerradas para la modificación es el:",
+   "o": [
+    "Principio abierto/cerrado.",
+    "Principio de sustitución de Liskov.",
+    "Principio de responsabilidad única.",
+    "Principio de inversión de dependencias."
+   ],
+   "e": "La O de SOLID."
+  },
+  {
+   "q": "El principio de sustitución de Liskov establece que:",
+   "o": [
+    "Los objetos deben poder reemplazarse por instancias de sus subtipos sin alterar el funcionamiento.",
+    "Cada clase debe tener una única responsabilidad y, por tanto, un único motivo para cambiar.",
+    "Los módulos de alto nivel deben depender de abstracciones y no de implementaciones concretas.",
+    "Es preferible tener varias interfaces específicas que una única interfaz general."
+   ],
+   "e": "Las demás son los principios S, D e I."
+  },
+  {
+   "q": "La inyección de dependencias y la inversión de control están relacionadas con el principio SOLID de:",
+   "o": [
+    "Inversión de dependencias.",
+    "Segregación de interfaces.",
+    "Responsabilidad única.",
+    "Abierto/cerrado."
+   ],
+   "e": "Depender de abstracciones, no de implementaciones."
+  },
+  {
+   "q": "La propiedad por la que un mismo mensaje puede originar conductas diferentes al ser recibido por objetos distintos es el:",
+   "o": [
+    "Polimorfismo.",
+    "Encapsulamiento.",
+    "Herencia.",
+    "Agregación."
+   ],
+   "e": "Está fomentado por la herencia."
+  },
+  {
+   "q": "Respecto a la sobrecarga frente al polimorfismo dinámico, es correcto afirmar que la sobrecarga:",
+   "o": [
+    "Se resuelve en tiempo de compilación y afecta a una única clase.",
+    "Se resuelve en tiempo de ejecución y afecta a varias clases relacionadas.",
+    "Exige siempre una relación de herencia entre las clases implicadas.",
+    "Es menos eficiente en ejecución que la ligadura dinámica."
+   ],
+   "e": "Polimorfismo estático o ad hoc."
+  },
+  {
+   "q": "La ligadura dinámica consiste en:",
+   "o": [
+    "Determinar en ejecución, según el tipo real del objeto, qué versión del método se ejecuta.",
+    "Determinar en compilación, según el tipo declarado, qué versión del método se ejecuta.",
+    "Liberar automáticamente la memoria de los objetos que ya no tienen referencias.",
+    "Unir dos clases mediante una relación de composición fuerte."
+   ],
+   "e": "La ligadura estática se resuelve en compilación."
+  },
+  {
+   "q": "La propiedad de un objeto por la que su existencia trasciende el tiempo o el espacio en el que fue creado es la:",
+   "o": [
+    "Persistencia.",
+    "Concurrencia.",
+    "Identidad.",
+    "Extensibilidad."
+   ],
+   "e": "La concurrencia distingue un objeto activo de uno inactivo."
+  },
+  {
+   "q": "En un diagrama de clases UML, la composición se representa mediante:",
+   "o": [
+    "Un rombo relleno en el extremo de la clase todo.",
+    "Un rombo vacío en el extremo de la clase todo.",
+    "Una flecha con punta triangular vacía hacia la clase padre.",
+    "Una flecha discontinua hacia la clase de la que se depende."
+   ],
+   "e": "El rombo vacío es la agregación."
+  },
+  {
+   "q": "La diferencia entre composición y agregación en UML es que en la composición:",
+   "o": [
+    "Las partes no existen sin el todo y desaparecen con él.",
+    "Las partes pueden compartirse entre varios todos distintos.",
+    "La multiplicidad del todo puede ser distinta de uno.",
+    "No existe relación parte-todo entre las clases."
+   ],
+   "e": "La agregación es una composición débil."
+  },
+  {
+   "q": "En UML, la relación de dependencia se representa mediante:",
+   "o": [
+    "Una flecha discontinua desde la clase que necesita a la otra.",
+    "Una línea continua simple entre las dos clases relacionadas.",
+    "Una flecha continua con punta triangular hacia la superclase.",
+    "Un rombo vacío colocado junto a la clase contenedora."
+   ],
+   "e": "Una clase requiere de otra para ofrecer sus funcionalidades."
+  },
+  {
+   "q": "El diagrama UML que muestra las instancias concretas de las clases en un instante determinado es el diagrama de:",
+   "o": [
+    "Objetos.",
+    "Clases.",
+    "Componentes.",
+    "Paquetes."
+   ],
+   "e": "Caso especial del diagrama de clases."
+  },
+  {
+   "q": "En la arquitectura ANSI/SPARC de tres niveles, el modelo entidad-relación corresponde al nivel:",
+   "o": [
+    "Conceptual.",
+    "Interno.",
+    "Externo.",
+    "Físico."
+   ],
+   "e": "Es único para cada sistema de información."
+  },
+  {
+   "q": "A diferencia del modelo E/R, el diagrama de estructura de datos (modelo lógico):",
+   "o": [
+    "Depende del tipo de SGBD que se vaya a utilizar y, por tanto, no es único.",
+    "Es independiente del SGBD elegido y representa el nivel conceptual de los datos.",
+    "Representa los procesos que transforman los datos y sus flujos.",
+    "Incluye los métodos de cada entidad además de sus atributos."
+   ],
+   "e": "El E/R es independiente del entorno físico."
+  },
+  {
+   "q": "Un conjunto nominado de valores homogéneos que puede tomar un atributo se denomina:",
+   "o": [
+    "Dominio.",
+    "Tupla.",
+    "Grado.",
+    "Cardinalidad."
+   ],
+   "e": "Existe con independencia de cualquier entidad o atributo."
+  },
+  {
+   "q": "Una clave candidata es:",
+   "o": [
+    "Una superclave mínima, sin ningún subconjunto que también sea superclave.",
+    "Cualquier conjunto de atributos que identifique unívocamente las ocurrencias.",
+    "Un atributo que referencia la clave primaria de otra tabla.",
+    "La clave elegida por el diseñador entre las alternativas."
+   ],
+   "e": "La segunda es la superclave, la tercera la ajena y la cuarta la primaria."
+  },
+  {
+   "q": "El atributo cuyo valor se obtiene a partir de otros atributos, y que conviene evitar en el modelo, se denomina:",
+   "o": [
+    "Derivado.",
+    "Compuesto.",
+    "Multivaluado.",
+    "Obligatorio."
+   ],
+   "e": "En el pie del E/R se explica cómo se calcula."
+  },
+  {
+   "q": "Un atributo que puede tomar más de un valor para una misma ocurrencia, como los teléfonos de una persona, es un atributo:",
+   "o": [
+    "Multivaluado.",
+    "Compuesto.",
+    "Derivado.",
+    "Univaluado."
+   ],
+   "e": "Al pasar a tablas genera una tabla aparte."
+  },
+  {
+   "q": "El grado de una relación en el modelo E/R es:",
+   "o": [
+    "El número de tipos de entidad que participan en ella.",
+    "El número máximo de ocurrencias que intervienen en ella.",
+    "El número mínimo de ocurrencias que intervienen en ella.",
+    "El número de atributos propios de la relación."
+   ],
+   "e": "Unarias, binarias, ternarias o n-arias."
+  },
+  {
+   "q": "Una relación en la que una entidad se relaciona consigo misma, como «empleado es jefe de empleado», es una relación:",
+   "o": [
+    "Reflexiva o unaria.",
+    "Binaria simétrica (1:1).",
+    "Ternaria.",
+    "Exclusiva."
+   ],
+   "e": "Al pasar a tabla hay que renombrar la clave propagada."
+  },
+  {
+   "q": "En una relación ternaria, el tipo de correspondencia se determina:",
+   "o": [
+    "Fijando dos ocurrencias y preguntando por el número de ocurrencias de la tercera.",
+    "Sumando las cardinalidades máximas de las tres entidades participantes en la relación.",
+    "Tomando la mayor cardinalidad máxima de las tres entidades.",
+    "Descomponiéndola siempre en tres relaciones binarias equivalentes."
+   ],
+   "e": "Se repite para cada entidad."
+  },
+  {
+   "q": "En el modelo E/R, una entidad débil por dependencia en identificación es aquella que:",
+   "o": [
+    "Necesita la clave de la entidad fuerte para formar su propia clave primaria.",
+    "Tiene clave propia suficiente, pero sus ocurrencias no pueden existir sin la entidad fuerte.",
+    "Participa en una relación N:M con otra entidad débil del modelo.",
+    "No tiene atributos propios y solo almacena claves ajenas."
+   ],
+   "e": "La dependencia en existencia no implica dependencia en identificación."
+  },
+  {
+   "q": "Las relaciones en las que intervienen entidades débiles son siempre:",
+   "o": [
+    "Binarias y de tipo 1:N.",
+    "Ternarias y de tipo N:M.",
+    "Unarias y de tipo 1:1.",
+    "Binarias y de tipo N:M."
+   ],
+   "e": "En una N:M nunca hay entidades débiles."
+  },
+  {
+   "q": "Una cardinalidad mínima de 0 en una relación indica que la participación de la entidad es:",
+   "o": [
+    "Opcional.",
+    "Obligatoria.",
+    "Exclusiva.",
+    "Total."
+   ],
+   "e": "Una cardinalidad mínima de 1 indica participación obligatoria."
+  },
+  {
+   "q": "En una jerarquía de generalización, la cobertura total significa que:",
+   "o": [
+    "Cada ocurrencia del supertipo pertenece al menos a uno de los subtipos.",
+    "Cada ocurrencia del supertipo pertenece como mucho a uno de los subtipos.",
+    "Puede haber ocurrencias del supertipo que no estén en ningún subtipo.",
+    "Las ocurrencias del supertipo pueden estar en varios subtipos a la vez."
+   ],
+   "e": "La segunda opción describe una jerarquía disjunta."
+  },
+  {
+   "q": "Una jerarquía en la que cada ocurrencia del supertipo está a lo sumo en un subtipo se denomina:",
+   "o": [
+    "Disjunta o exclusiva.",
+    "Con solapamiento (no disjunta).",
+    "Total.",
+    "Parcial."
+   ],
+   "e": "En la solapada puede estar en varios subtipos."
+  },
+  {
+   "q": "La construcción del modelo E/R extendido que permite tratar una relación junto con sus entidades como una nueva entidad para relacionarla con otra es la:",
+   "o": [
+    "Agregación.",
+    "Categoría.",
+    "Especialización.",
+    "Asociación."
+   ],
+   "e": "Se usa porque no se permiten relaciones entre relaciones."
+  },
+  {
+   "q": "En el modelo E/R extendido, una categoría es:",
+   "o": [
+    "Un subtipo que resulta de la unión de varios supertipos distintos.",
+    "Un supertipo que agrupa todos los atributos comunes de sus subtipos.",
+    "Una relación entre dos entidades de dominios independientes.",
+    "Un conjunto de entidades débiles dependientes de la misma entidad."
+   ],
+   "e": "Se parece a la herencia múltiple."
+  },
+  {
+   "q": "Al transformar una relación 1:N a tablas, se:",
+   "o": [
+    "Propaga la clave de la entidad del lado 1 como clave ajena a la tabla del lado N.",
+    "Propaga la clave de la entidad del lado N como clave ajena a la tabla del lado 1.",
+    "Crea siempre una tabla nueva con las claves de ambas entidades.",
+    "Fusionan las dos entidades en una única tabla con todos sus atributos."
+   ],
+   "e": "Las N:M sí generan una tabla nueva."
+  },
+  {
+   "q": "Al transformar una relación N:M al modelo relacional:",
+   "o": [
+    "Se crea una nueva tabla cuya clave está formada, al menos, por las claves de ambas entidades.",
+    "Se propaga la clave de cualquiera de las dos entidades a la tabla de la otra como clave ajena única.",
+    "Se elimina la relación y se duplican los atributos en las dos tablas.",
+    "Se fusionan las dos entidades en una sola tabla con clave compuesta."
+   ],
+   "e": "Los atributos de la relación pasan a esa tabla."
+  },
+  {
+   "q": "Una tabla está en primera forma normal (1FN) cuando:",
+   "o": [
+    "Todos sus atributos son atómicos y no hay grupos repetitivos.",
+    "Todo atributo no clave depende de toda la clave primaria.",
+    "No existen dependencias transitivas de la clave primaria.",
+    "Todo determinante es una clave candidata de la tabla."
+   ],
+   "e": "Las demás son 2FN, 3FN y FNBC."
+  },
+  {
+   "q": "Una tabla en 1FN está en segunda forma normal (2FN) cuando:",
+   "o": [
+    "Todo atributo no clave depende funcionalmente de la clave completa y no de parte de ella.",
+    "Todos sus atributos son atómicos, de un único valor, y no contiene grupos repetitivos de datos.",
+    "Ningún atributo no clave depende de otro atributo no clave de la tabla.",
+    "No contiene dependencias multivaluadas no triviales entre sus atributos."
+   ],
+   "e": "Solo puede incumplirse con claves compuestas."
+  },
+  {
+   "q": "Una tabla en 2FN está en tercera forma normal (3FN) cuando:",
+   "o": [
+    "No existen dependencias transitivas de atributos no clave respecto de la clave.",
+    "Todos sus atributos son atómicos y no contiene grupos repetitivos de ningún tipo.",
+    "Todo atributo no clave depende de la clave completa.",
+    "No existen dependencias de reunión no implicadas por las claves."
+   ],
+   "e": "La última es la 5FN."
+  },
+  {
+   "q": "La forma normal de Boyce-Codd (FNBC) exige que:",
+   "o": [
+    "Todo determinante sea una clave candidata.",
+    "No existan dependencias multivaluadas.",
+    "Todos los atributos sean atómicos.",
+    "No existan dependencias de reunión."
+   ],
+   "e": "Es más estricta que la 3FN."
+  },
+  {
+   "q": "La cuarta forma normal (4FN) elimina:",
+   "o": [
+    "Las dependencias multivaluadas no triviales.",
+    "Las dependencias funcionales parciales.",
+    "Las dependencias funcionales transitivas.",
+    "Los grupos repetitivos de atributos."
+   ],
+   "e": "La 5FN trata las dependencias de reunión."
+  },
+  {
+   "q": "La desnormalización controlada de un esquema se realiza principalmente para:",
+   "o": [
+    "Mejorar el rendimiento de las consultas a costa de introducir redundancia.",
+    "Eliminar las anomalías de inserción, borrado y modificación de los datos almacenados.",
+    "Garantizar la integridad referencial entre las tablas.",
+    "Reducir el espacio ocupado por la base de datos."
+   ],
+   "e": "Habitual en el diseño físico y en los almacenes de datos."
+  },
+  {
+   "q": "El diseño físico de una base de datos incluye, entre otras decisiones:",
+   "o": [
+    "Los índices, el particionado y la organización del almacenamiento.",
+    "La identificación de entidades, atributos y relaciones.",
+    "La transformación del modelo E/R en tablas relacionales.",
+    "La normalización de las tablas resultantes hasta la tercera forma normal."
+   ],
+   "e": "Las demás son tareas del diseño conceptual y lógico."
+  },
+  {
+   "q": "La propiedad ACID que garantiza que una transacción se comporte como si se ejecutara sola es el:",
+   "o": [
+    "Aislamiento.",
+    "Atomicidad.",
+    "Consistencia.",
+    "Durabilidad."
+   ],
+   "e": "Es la que más afecta a la concurrencia."
+  },
+  {
+   "q": "La anomalía de concurrencia en la que una transacción lee un dato modificado por otra que todavía no ha confirmado es la:",
+   "o": [
+    "Lectura sucia.",
+    "Lectura no repetible.",
+    "Lectura fantasma.",
+    "Actualización perdida."
+   ],
+   "e": "La otra transacción podría deshacer el cambio."
+  },
+  {
+   "q": "La anomalía en la que una consulta repetida dentro de una transacción devuelve filas nuevas porque otra transacción ha insertado filas que cumplen la condición es la:",
+   "o": [
+    "Lectura fantasma.",
+    "Lectura sucia.",
+    "Lectura no repetible.",
+    "Actualización perdida."
+   ],
+   "e": "La no repetible afecta a valores de filas ya leídas."
+  },
+  {
+   "q": "El nivel de aislamiento del estándar SQL que evita las lecturas sucias y las no repetibles, pero permite las lecturas fantasma, es:",
+   "o": [
+    "REPEATABLE READ.",
+    "READ COMMITTED.",
+    "READ UNCOMMITTED.",
+    "SERIALIZABLE."
+   ],
+   "e": "SERIALIZABLE evita también las fantasma."
+  },
+  {
+   "q": "El nivel de aislamiento por defecto en Oracle, SQL Server y PostgreSQL es:",
+   "o": [
+    "READ COMMITTED.",
+    "REPEATABLE READ.",
+    "SERIALIZABLE.",
+    "READ UNCOMMITTED."
+   ],
+   "e": "En MySQL InnoDB es REPEATABLE READ."
+  },
+  {
+   "q": "Un bloqueo compartido (S) sobre un dato es:",
+   "o": [
+    "Compatible con otros bloqueos compartidos e incompatible con los exclusivos.",
+    "Incompatible con cualquier otro bloqueo, compartido o exclusivo, que solicite otra transacción.",
+    "Compatible con otros bloqueos exclusivos sobre el mismo dato.",
+    "Exigido antes de escribir el dato, no antes de leerlo."
+   ],
+   "e": "Se obtiene antes de leer; el exclusivo (X), antes de escribir."
+  },
+  {
+   "q": "El protocolo de bloqueo en dos fases (2PL) garantiza:",
+   "o": [
+    "La serializabilidad de las transacciones.",
+    "La ausencia total de interbloqueos.",
+    "La durabilidad de los cambios.",
+    "La máxima concurrencia posible entre ellas."
+   ],
+   "e": "No evita los interbloqueos."
+  },
+  {
+   "q": "En el protocolo 2PL, la fase de crecimiento se caracteriza porque la transacción:",
+   "o": [
+    "Solo adquiere bloqueos y no libera ninguno.",
+    "Solo libera bloqueos y no adquiere ninguno.",
+    "Adquiere y libera bloqueos libremente.",
+    "No utiliza bloqueos, sino marcas de tiempo."
+   ],
+   "e": "Le sigue la fase de decrecimiento."
+  },
+  {
+   "q": "En la variante estricta del protocolo 2PL, los bloqueos exclusivos se mantienen hasta:",
+   "o": [
+    "El COMMIT o ROLLBACK de la transacción.",
+    "La primera lectura del dato bloqueado.",
+    "El final de la fase de crecimiento.",
+    "El siguiente punto de control (checkpoint)."
+   ],
+   "e": "Evita lecturas sucias y rollbacks en cascada."
+  },
+  {
+   "q": "La detección de interbloqueos en un SGBD se realiza habitualmente mediante:",
+   "o": [
+    "El grafo de espera: si contiene un ciclo, se aborta una transacción víctima.",
+    "El diario de transacciones: si una transacción no confirma, se rehace.",
+    "El nivel de aislamiento SERIALIZABLE, que impide cualquier espera.",
+    "Los puntos de control periódicos, que liberan todos los bloqueos."
+   ],
+   "e": "También se previene con marcas de tiempo o se limita con timeouts."
+  },
+  {
+   "q": "En el esquema de prevención de interbloqueos wait-die:",
+   "o": [
+    "La transacción más antigua espera y la más joven se aborta.",
+    "La más antigua aborta a la más joven y la joven espera.",
+    "Ambas transacciones se abortan y se reinician.",
+    "La transacción con más bloqueos se aborta siempre."
+   ],
+   "e": "La segunda opción describe wound-wait."
+  },
+  {
+   "q": "El control de concurrencia multiversión (MVCC) permite que:",
+   "o": [
+    "Los lectores no bloqueen a los escritores ni los escritores a los lectores.",
+    "Las transacciones se ejecuten sin registrar sus cambios en el diario.",
+    "Se eviten todas las anomalías de concurrencia sin ningún coste adicional de almacenamiento.",
+    "Una sola transacción pueda acceder a la base de datos en cada momento."
+   ],
+   "e": "Guarda varias versiones de cada fila."
+  },
+  {
+   "q": "El control de concurrencia optimista es especialmente adecuado cuando:",
+   "o": [
+    "Los conflictos entre transacciones son poco frecuentes.",
+    "Los conflictos entre transacciones son muy frecuentes.",
+    "Las transacciones son muy largas y modifican muchas filas.",
+    "Se requiere el máximo nivel de aislamiento posible."
+   ],
+   "e": "Valida al final y reinicia si hay conflicto."
+  },
+  {
+   "q": "En una aplicación web, el bloqueo optimista a nivel de aplicación se implementa habitualmente:",
+   "o": [
+    "Con una columna de versión que se comprueba al guardar (UPDATE … WHERE version = ?).",
+    "Con un SELECT … FOR UPDATE que mantiene la fila bloqueada mientras el usuario edita.",
+    "Manteniendo abierta la transacción hasta que el usuario pulsa el botón de guardar.",
+    "Elevando el nivel de aislamiento de la sesión a SERIALIZABLE durante la edición."
+   ],
+   "e": "Si no se actualiza ninguna fila, otro usuario la modificó."
+  },
+  {
+   "q": "La técnica de recuperación según la cual cada cambio se escribe en el diario antes de aplicarse a los datos se denomina:",
+   "o": [
+    "WAL (write-ahead logging).",
+    "MVCC (multiversión).",
+    "2PL (bloqueo en dos fases).",
+    "Shadow paging."
+   ],
+   "e": "Tras una caída se rehace (REDO) lo confirmado y se deshace (UNDO) lo no confirmado."
+  }
+ ]
+}

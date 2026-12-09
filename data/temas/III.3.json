@@ -1,0 +1,605 @@
+{
+ "tema": "III.3",
+ "preguntas": [
+  {
+   "q": "Según la ISO 9000:2015, un proceso es:",
+   "o": [
+    "Un conjunto de actividades mutuamente relacionadas que utilizan las entradas para proporcionar un resultado previsto.",
+    "Una forma especificada y normalmente documentada por escrito de llevar a cabo una actividad concreta de la organización.",
+    "Una unidad elemental de trabajo que realiza una persona en un puesto concreto.",
+    "Una métrica que permite medir el cumplimiento de los objetivos de la organización."
+   ],
+   "e": "La segunda opción es la definición de procedimiento."
+  },
+  {
+   "q": "Según la ISO 9000, un procedimiento es:",
+   "o": [
+    "Una forma especificada de llevar a cabo una actividad o un proceso.",
+    "Un conjunto de actividades que transforman entradas en salidas.",
+    "La representación global de los procesos de una organización.",
+    "El documento que recoge los indicadores de un proceso."
+   ],
+   "e": "El proceso define el qué; el procedimiento, el cómo."
+  },
+  {
+   "q": "La jerarquía habitual de descomposición de un proceso es:",
+   "o": [
+    "Proceso, subproceso, actividad y tarea.",
+    "Proceso, tarea, actividad y subproceso.",
+    "Actividad, proceso, tarea y procedimiento.",
+    "Macroproceso, tarea, proceso y actividad."
+   ],
+   "e": "La tarea es la unidad elemental de trabajo."
+  },
+  {
+   "q": "Los procesos que materializan la actividad principal de la organización y tienen contacto directo con el cliente son los procesos:",
+   "o": [
+    "Clave u operativos.",
+    "Estratégicos.",
+    "De apoyo o soporte.",
+    "De medición y mejora."
+   ],
+   "e": "Ejemplo: tramitar una licencia."
+  },
+  {
+   "q": "La gestión informática de una organización se clasifica habitualmente como un proceso:",
+   "o": [
+    "De apoyo.",
+    "Estratégico.",
+    "Clave.",
+    "Operativo."
+   ],
+   "e": "Provee recursos y soporte a los procesos clave."
+  },
+  {
+   "q": "La planificación presupuestaria de una organización es un ejemplo de proceso:",
+   "o": [
+    "Estratégico.",
+    "Clave u operativo.",
+    "De apoyo.",
+    "Operativo."
+   ],
+   "e": "Vinculado a la dirección: estrategias, objetivos y políticas."
+  },
+  {
+   "q": "La principal limitación del mapa de procesos es que:",
+   "o": [
+    "No detalla lo que ocurre dentro de cada proceso.",
+    "No permite identificar los procesos de la organización.",
+    "No muestra las relaciones entre los distintos procesos.",
+    "Solo puede representar los procesos de apoyo."
+   ],
+   "e": "Para eso hacen falta el diagrama y la ficha de proceso."
+  },
+  {
+   "q": "La ficha de proceso suele estructurarse según:",
+   "o": [
+    "El ciclo PDCA (planear, hacer, verificar, actuar).",
+    "Los cinco grupos de procesos del PMBOK.",
+    "Las cuatro perspectivas del cuadro de mando integral.",
+    "Los niveles descriptivo, operacional y técnico de BPMN."
+   ],
+   "e": "Recoge propietario, objetivo, alcance, entradas, salidas e indicadores."
+  },
+  {
+   "q": "El ciclo de vida BPM comprende las fases de:",
+   "o": [
+    "Diseño, modelado, ejecución, monitorización y optimización.",
+    "Inicio, planificación, ejecución, monitorización, control y cierre.",
+    "Análisis, diseño, construcción, pruebas e implantación.",
+    "Concebir, especular, explorar, adaptar y cerrar."
+   ],
+   "e": "Del as-is al to-be."
+  },
+  {
+   "q": "En el ciclo BPM, el modelo que representa el proceso tal y como se realiza actualmente se denomina:",
+   "o": [
+    "As-is.",
+    "To-be.",
+    "Could-be.",
+    "Should-be."
+   ],
+   "e": "El to-be es el proceso futuro mejorado."
+  },
+  {
+   "q": "El componente de una suite BPMS que supervisa en tiempo real los indicadores de los procesos en ejecución se denomina:",
+   "o": [
+    "BAM (Business Activity Monitoring).",
+    "BRMS (Business Rules Management System).",
+    "ESB (Enterprise Service Bus).",
+    "ETL (Extract, Transform, Load)."
+   ],
+   "e": "Ejemplos de BPMS: Camunda, Bonita o Flowable."
+  },
+  {
+   "q": "La notación BPMN es mantenida por:",
+   "o": [
+    "El OMG (Object Management Group).",
+    "El W3C (World Wide Web Consortium).",
+    "La WfMC (Workflow Management Coalition).",
+    "OASIS (estándares de información)."
+   ],
+   "e": "BPMN 2.0.2 (2014)."
+  },
+  {
+   "q": "BPMN 2.0 fue adoptada como norma internacional con la referencia:",
+   "o": [
+    "ISO/IEC 19510.",
+    "ISO/IEC 19505.",
+    "ISO/IEC 25010.",
+    "ISO 9001."
+   ],
+   "e": "ISO/IEC 19505 es UML."
+  },
+  {
+   "q": "Desde la versión 2.0, BPMN incorpora:",
+   "o": [
+    "Una semántica de ejecución y un formato de intercambio XML.",
+    "La notación para modelar estructuras organizativas.",
+    "Los diagramas de clases y de secuencia de UML.",
+    "El modelado de datos mediante entidades y relaciones."
+   ],
+   "e": "Permite ejecutar los modelos en un motor de procesos."
+  },
+  {
+   "q": "¿Cuál de los siguientes elementos queda fuera del alcance del estándar BPMN?",
+   "o": [
+    "Los modelos de datos.",
+    "Las compuertas de decisión.",
+    "Los eventos.",
+    "Los carriles."
+   ],
+   "e": "También las estructuras organizativas y la estrategia."
+  },
+  {
+   "q": "En BPMN 2.0, el diagrama que modela la interacción entre dos o más participantes conectados por flujos de mensaje es el de:",
+   "o": [
+    "Colaboración.",
+    "Coreografía.",
+    "Conversación.",
+    "Orquestación."
+   ],
+   "e": "La coreografía modela el intercambio como un contrato, sin orquestador central."
+  },
+  {
+   "q": "En BPMN, los eventos se representan mediante:",
+   "o": [
+    "Círculos.",
+    "Rombos.",
+    "Rectángulos redondeados.",
+    "Líneas discontinuas."
+   ],
+   "e": "Los rombos son compuertas y los rectángulos redondeados actividades."
+  },
+  {
+   "q": "En BPMN, un evento final se representa mediante un círculo de:",
+   "o": [
+    "Trazo grueso.",
+    "Trazo fino.",
+    "Trazo doble.",
+    "Trazo discontinuo."
+   ],
+   "e": "El inicial es de trazo fino y el intermedio de trazo doble."
+  },
+  {
+   "q": "En BPMN, un evento intermedio se representa mediante un círculo de:",
+   "o": [
+    "Trazo doble.",
+    "Trazo grueso.",
+    "Trazo fino.",
+    "Trazo punteado."
+   ],
+   "e": "Puede ser de mensaje, temporizador, error, señal o condición."
+  },
+  {
+   "q": "En BPMN, un subproceso contraído se identifica por:",
+   "o": [
+    "El marcador «+» en la parte inferior.",
+    "Un borde de trazo doble.",
+    "Un asterisco en su interior.",
+    "Un círculo en la esquina superior."
+   ],
+   "e": "También puede mostrarse expandido."
+  },
+  {
+   "q": "En BPMN, la actividad que agrupa actividades que deben ejecutarse juntas como un todo, con compensación si falla, es la:",
+   "o": [
+    "Transacción.",
+    "Tarea.",
+    "Coreografía.",
+    "Llamada."
+   ],
+   "e": "Tipos de actividad: tarea, subproceso y transacción."
+  },
+  {
+   "q": "En BPMN, la compuerta que sigue una sola rama según su condición es la:",
+   "o": [
+    "Exclusiva (XOR).",
+    "Paralela (AND).",
+    "Inclusiva (OR).",
+    "Compleja."
+   ],
+   "e": "Se representa con un rombo vacío o con una «X»."
+  },
+  {
+   "q": "En BPMN, la compuerta que sigue todas las ramas a la vez y sincroniza al converger es la:",
+   "o": [
+    "Paralela (AND).",
+    "Exclusiva (XOR).",
+    "Inclusiva (OR).",
+    "Basada en eventos."
+   ],
+   "e": "Marcador: cruz «+»."
+  },
+  {
+   "q": "En BPMN, la compuerta inclusiva (OR) se identifica por:",
+   "o": [
+    "Un círculo en su interior.",
+    "Una cruz «+» en su interior.",
+    "Una «X» en su interior.",
+    "Un asterisco en su interior."
+   ],
+   "e": "Sigue una o varias ramas cuyas condiciones se cumplan."
+  },
+  {
+   "q": "En BPMN, la compuerta en la que la rama la decide el primer evento que ocurra es la:",
+   "o": [
+    "Basada en eventos.",
+    "Exclusiva (XOR) con datos.",
+    "Compleja.",
+    "Inclusiva."
+   ],
+   "e": "Marcador: pentágono en círculo doble."
+  },
+  {
+   "q": "En BPMN, el elemento que representa datos que persisten más allá de la vida del proceso es el:",
+   "o": [
+    "Almacén de datos (data store).",
+    "Objeto de datos de entrada.",
+    "Objeto de datos de salida.",
+    "Grupo de artefactos."
+   ],
+   "e": "El objeto de datos es la información que una actividad requiere o produce."
+  },
+  {
+   "q": "En BPMN, el flujo de mensaje se representa con una línea:",
+   "o": [
+    "Discontinua, y cruza las fronteras de las piscinas.",
+    "Continua, y une actividades dentro de la misma piscina.",
+    "Punteada, y vincula anotaciones con los objetos de flujo.",
+    "Doble, y une los eventos de inicio con los de fin."
+   ],
+   "e": "El flujo de secuencia es una línea continua."
+  },
+  {
+   "q": "En BPMN, el flujo de secuencia por defecto se identifica por:",
+   "o": [
+    "Una barra diagonal en su origen.",
+    "Un mini-rombo en su origen.",
+    "Una línea discontinua con flecha abierta.",
+    "Una punta de flecha hueca."
+   ],
+   "e": "El mini-rombo identifica el flujo condicional."
+  },
+  {
+   "q": "En BPMN, la piscina (pool) representa:",
+   "o": [
+    "Un participante del proceso.",
+    "Un rol dentro de un participante.",
+    "Un conjunto de datos persistentes.",
+    "Un grupo de actividades opcionales."
+   ],
+   "e": "El carril (lane) es una subdivisión por rol, función o departamento."
+  },
+  {
+   "q": "En BPMN, los artefactos son:",
+   "o": [
+    "El grupo y la anotación, que aportan información sin afectar al flujo.",
+    "Los eventos, actividades y compuertas que forman los nodos del diagrama.",
+    "Los flujos de secuencia y de mensaje que conectan los objetos de flujo.",
+    "Las piscinas y carriles que organizan a los participantes del proceso."
+   ],
+   "e": "Las demás son objetos de flujo, objetos de conexión y carriles."
+  },
+  {
+   "q": "En el modelado de procesos con BPMN, el nivel que describe solo el flujo normal del proceso (el «camino feliz») es el:",
+   "o": [
+    "Nivel I, descriptivo.",
+    "Nivel II, operacional.",
+    "Nivel III, técnico.",
+    "Nivel 0, de contexto."
+   ],
+   "e": "El nivel II incluye excepciones y reglas; el III es ejecutable."
+  },
+  {
+   "q": "El nivel de modelado BPMN que adapta el proceso a un modelo ejecutable y puede interpretarse como código fuente es el:",
+   "o": [
+    "Nivel III, técnico.",
+    "Nivel II, operacional.",
+    "Nivel I, descriptivo.",
+    "Nivel 1, superior."
+   ],
+   "e": "Refleja siempre la situación actual del proceso."
+  },
+  {
+   "q": "El diagrama de flujo de datos (DFD) es la técnica de modelado del:",
+   "o": [
+    "Análisis estructurado (DeMarco, 1979).",
+    "Análisis orientado a objetos (Booch).",
+    "Modelado de procesos de negocio (OMG).",
+    "Modelado entidad-relación (Chen)."
+   ],
+   "e": "Modela la perspectiva funcional del sistema, sin orden temporal."
+  },
+  {
+   "q": "A diferencia de BPMN, el DFD:",
+   "o": [
+    "Modela qué se hace con los datos, sin orden temporal ni flujo de control.",
+    "Modela el orden de las actividades y las condiciones de cada bifurcación.",
+    "Incorpora una semántica de ejecución para los motores de procesos.",
+    "Representa a los participantes mediante piscinas y carriles."
+   ],
+   "e": "Ambas vistas son complementarias."
+  },
+  {
+   "q": "En la notación Yourdon/DeMarco del DFD, el almacén de datos se representa mediante:",
+   "o": [
+    "Dos líneas paralelas.",
+    "Un rectángulo.",
+    "Un círculo o burbuja.",
+    "Una flecha."
+   ],
+   "e": "La entidad externa es un rectángulo y el proceso un círculo."
+  },
+  {
+   "q": "En un DFD, ¿cuál de las siguientes conexiones es válida?",
+   "o": [
+    "Proceso-almacén.",
+    "Entidad-entidad.",
+    "Entidad-almacén.",
+    "Almacén-almacén."
+   ],
+   "e": "Todo flujo de datos nace o termina en un proceso."
+  },
+  {
+   "q": "En un DFD, ¿cuál de las siguientes conexiones está prohibida?",
+   "o": [
+    "Entidad externa con almacén.",
+    "Proceso con proceso.",
+    "Entidad externa con proceso.",
+    "Proceso con almacén en lectura."
+   ],
+   "e": "También entidad-entidad y almacén-almacén."
+  },
+  {
+   "q": "En el DFD, el diagrama de contexto (nivel 0) contiene:",
+   "o": [
+    "Un único proceso que representa el sistema completo, con sus entidades externas.",
+    "Los subsistemas o funciones principales del sistema y los almacenes que comparten.",
+    "Los procesos primitivos que se describen mediante especificaciones de proceso.",
+    "Todos los almacenes de datos del sistema y los flujos que los conectan entre sí."
+   ],
+   "e": "El nivel 1 muestra los subsistemas."
+  },
+  {
+   "q": "En la descomposición de un DFD, la regla según la cual los flujos que entran y salen de un proceso deben conservarse al explotarlo en el nivel inferior es el:",
+   "o": [
+    "Equilibrado (balancing).",
+    "Refinamiento sucesivo.",
+    "Principio de abstracción.",
+    "Encapsulamiento."
+   ],
+   "e": "Garantiza la coherencia entre niveles."
+  },
+  {
+   "q": "El repositorio técnico que define con precisión todos los datos que aparecen en un DFD es el:",
+   "o": [
+    "Diccionario de datos.",
+    "Catálogo de requisitos.",
+    "Modelo entidad-relación.",
+    "Mapa de procesos."
+   ],
+   "e": "Recoge nombre, descripción, tipo, longitud, nulo y alias."
+  },
+  {
+   "q": "En el análisis estructurado, la descripción de la lógica de un proceso primitivo del DFD se realiza mediante:",
+   "o": [
+    "Una especificación de proceso (miniespecificación).",
+    "Un diagrama de clases con sus atributos y sus operaciones.",
+    "Una ficha de proceso según el ciclo PDCA.",
+    "Un diagrama de colaboración BPMN."
+   ],
+   "e": "Los procesos primitivos no se descomponen más."
+  },
+  {
+   "q": "Las tablas de decisión son especialmente útiles para especificar:",
+   "o": [
+    "Lógica con muchas combinaciones de condiciones y sus acciones.",
+    "La secuencia temporal de mensajes entre los objetos del sistema.",
+    "La estructura jerárquica de los datos almacenados.",
+    "Los estados por los que pasa un objeto durante su vida."
+   ],
+   "e": "Técnica de especificación de procesos."
+  },
+  {
+   "q": "La estrategia de determinación de requisitos que obtiene información estudiando la documentación, los ficheros y el código de la aplicación en uso se denomina:",
+   "o": [
+    "Derivación de sistemas existentes.",
+    "Prototipado evolutivo incremental.",
+    "Observación etnográfica.",
+    "Tormenta de ideas."
+   ],
+   "e": "Útil cuando se sustituye un sistema; riesgo de reproducir sus defectos."
+  },
+  {
+   "q": "Un riesgo de derivar los requisitos del sistema existente es que:",
+   "o": [
+    "Se reproduzcan sus defectos y formas de trabajo ineficientes.",
+    "Los usuarios no conozcan el funcionamiento del sistema actual.",
+    "Resulte imposible estimar el tamaño del nuevo sistema.",
+    "Se pierda la trazabilidad con la normativa aplicable."
+   ],
+   "e": "Conviene combinarla con análisis del proceso to-be."
+  },
+  {
+   "q": "La entrevista con un guion cerrado de preguntas preparadas de antemano se denomina:",
+   "o": [
+    "Estructurada.",
+    "Abierta.",
+    "Exploratoria.",
+    "Libre."
+   ],
+   "e": "La abierta es exploratoria y sin guion fijo."
+  },
+  {
+   "q": "La entrevista abierta es más adecuada que la estructurada cuando:",
+   "o": [
+    "Se está explorando un dominio poco conocido.",
+    "Se necesita comparar respuestas de muchos usuarios.",
+    "Los requisitos ya están cerrados en la línea base.",
+    "Se quiere minimizar el tiempo de cada entrevista."
+   ],
+   "e": "Permite descubrir temas no previstos."
+  },
+  {
+   "q": "En la planificación de una entrevista de requisitos, es una buena práctica:",
+   "o": [
+    "Preparar los objetivos, enviar un resumen después y validarlo con el entrevistado.",
+    "Entrevistar solo a la dirección, porque conoce mejor que nadie los procesos.",
+    "Evitar tomar notas para que el entrevistado hable con mayor libertad.",
+    "Proponer desde el principio la solución técnica para orientar las respuestas."
+   ],
+   "e": "La validación posterior reduce malentendidos."
+  },
+  {
+   "q": "La técnica de grupo en la que un panel de expertos responde de forma anónima en rondas sucesivas hasta converger es:",
+   "o": [
+    "El método Delphi.",
+    "El taller JAD.",
+    "La tormenta de ideas.",
+    "El grupo focal."
+   ],
+   "e": "También se usa en estimación."
+  },
+  {
+   "q": "El prototipado como técnica de requisitos es especialmente útil cuando:",
+   "o": [
+    "Los usuarios no saben expresar con precisión lo que necesitan de la interfaz.",
+    "Los requisitos son estables, conocidos y están fijados por la normativa.",
+    "El sistema no tiene interfaz de usuario y es un proceso por lotes.",
+    "Se dispone de un sistema anterior con documentación completa."
+   ],
+   "e": "Provoca realimentación temprana."
+  },
+  {
+   "q": "En Métrica v3, el producto del proceso ASI que recoge los requisitos del sistema es el:",
+   "o": [
+    "Catálogo de requisitos.",
+    "Plan de sistemas.",
+    "Diccionario de datos.",
+    "Manual de usuario."
+   ],
+   "e": "Se especifican en la actividad ASI 2."
+  },
+  {
+   "q": "En Métrica v3, la actividad del Análisis del Sistema de Información en la que se establecen los requisitos es:",
+   "o": [
+    "ASI 2 Establecimiento de requisitos.",
+    "ASI 1 Definición del sistema y su alcance.",
+    "ASI 9 Análisis de consistencia.",
+    "ASI 11 Aprobación del análisis."
+   ],
+   "e": "Mediante sesiones de trabajo con los usuarios y casos de uso."
+  },
+  {
+   "q": "Según la ISO/IEC/IEEE 29148, la especificación de requisitos del software (ERS) debe:",
+   "o": [
+    "Describir el comportamiento externo del sistema, separando la funcionalidad de la implementación.",
+    "Detallar las clases, algoritmos y estructuras de datos que se utilizarán en la construcción.",
+    "Incluir el código fuente de los módulos críticos para facilitar su verificación.",
+    "Limitarse a los requisitos funcionales, dejando los no funcionales para el diseño."
+   ],
+   "e": "La ERS describe el qué, no el cómo."
+  },
+  {
+   "q": "Un requisito como «el sistema deberá ser rápido» incumple principalmente la característica de:",
+   "o": [
+    "Verificable.",
+    "Trazable.",
+    "Modificable.",
+    "Priorizado."
+   ],
+   "e": "No existe un método finito y objetivo para comprobarlo."
+  },
+  {
+   "q": "Que dos requisitos de la ERS se contradigan entre sí supone incumplir la característica de:",
+   "o": [
+    "Consistencia.",
+    "Completitud.",
+    "Trazabilidad.",
+    "Corrección."
+   ],
+   "e": "Consistente: sin contradicciones internas."
+  },
+  {
+   "q": "La trazabilidad hacia atrás de un requisito relaciona el requisito con:",
+   "o": [
+    "Su origen: el interesado, la norma o el documento del que procede.",
+    "Los elementos de diseño, el código y las pruebas que lo materializan.",
+    "Los requisitos que dependen de él en la misma especificación.",
+    "La versión de la línea base en la que fue aprobado por primera vez."
+   ],
+   "e": "La trazabilidad hacia delante lo relaciona con diseño, código y pruebas."
+  },
+  {
+   "q": "La validación de requisitos tiene como objetivo:",
+   "o": [
+    "Confirmar con el cliente que los requisitos reflejan sus necesidades reales.",
+    "Comprobar que el código fuente cumple fielmente la especificación del diseño detallado.",
+    "Medir el tamaño funcional del sistema en puntos de función.",
+    "Asignar una prioridad a cada requisito según su valor."
+   ],
+   "e": "Técnicas: revisiones, prototipos y casos de prueba."
+  },
+  {
+   "q": "En la ingeniería de requisitos, una revisión formal de la ERS por un grupo de participantes con roles definidos para detectar defectos se denomina:",
+   "o": [
+    "Inspección.",
+    "Auditoría.",
+    "Prueba unitaria.",
+    "Prototipado."
+   ],
+   "e": "Técnica de validación estática."
+  },
+  {
+   "q": "Los requisitos que imponen el entorno legal, como la protección de datos o la accesibilidad, son requisitos:",
+   "o": [
+    "No funcionales de tipo normativo o legal.",
+    "Funcionales de negocio, porque los fija la organización.",
+    "De usuario, porque los solicitan los ciudadanos.",
+    "De diseño, porque condicionan la arquitectura."
+   ],
+   "e": "Restricciones externas al sistema."
+  },
+  {
+   "q": "En el diagrama de casos de uso, la frontera del sistema se representa mediante:",
+   "o": [
+    "Un rectángulo que contiene los casos de uso.",
+    "Una elipse que contiene a todos los actores del sistema.",
+    "Una línea discontinua entre actores.",
+    "Una piscina con varios carriles."
+   ],
+   "e": "Los actores quedan fuera del rectángulo."
+  },
+  {
+   "q": "Un escenario de un caso de uso es:",
+   "o": [
+    "Una instancia concreta del caso de uso, es decir, un camino particular por sus flujos.",
+    "El conjunto de actores primarios y secundarios que participan en un mismo caso de uso.",
+    "La relación de inclusión entre un caso base y el caso incluido.",
+    "El diagrama de actividades que describe el caso de uso completo."
+   ],
+   "e": "Por ejemplo, el flujo principal o un flujo alternativo."
+  }
+ ]
+}

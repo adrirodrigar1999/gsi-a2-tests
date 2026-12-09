@@ -1,0 +1,925 @@
+{
+ "tema": "III.2",
+ "preguntas": [
+  {
+   "q": "Según el PMI, un proyecto es:",
+   "o": [
+    "Un esfuerzo temporal que se lleva a cabo para crear un producto, servicio o resultado único.",
+    "Un conjunto de actividades continuas y repetitivas que mantienen en funcionamiento la organización.",
+    "Una colección de programas y operaciones gestionados para alcanzar los objetivos estratégicos.",
+    "Un grupo de iniciativas relacionadas que se gestionan de forma coordinada para obtener beneficios."
+   ],
+   "e": "La segunda opción describe las operaciones, la tercera el portafolio y la cuarta el programa."
+  },
+  {
+   "q": "Un grupo de proyectos relacionados gestionados de forma coordinada para obtener beneficios que no se lograrían gestionándolos por separado se denomina:",
+   "o": [
+    "Programa.",
+    "Portafolio.",
+    "Subproyecto.",
+    "Cartera de servicios TIC."
+   ],
+   "e": "El portafolio agrupa proyectos, programas y operaciones para los objetivos estratégicos."
+  },
+  {
+   "q": "La triple restricción clásica de la dirección de proyectos está formada por:",
+   "o": [
+    "Alcance, tiempo y coste.",
+    "Calidad, riesgo y recursos.",
+    "Alcance, calidad y riesgo.",
+    "Tiempo, recursos y comunicaciones."
+   ],
+   "e": "Las visiones ampliadas añaden calidad, riesgo y recursos."
+  },
+  {
+   "q": "El tipo de PMO que asume directamente la dirección de los proyectos es la:",
+   "o": [
+    "Directiva.",
+    "De apoyo.",
+    "De control.",
+    "Consultiva."
+   ],
+   "e": "La de control exige el cumplimiento de marcos y plantillas."
+  },
+  {
+   "q": "El estándar del PMI para medir y mejorar la madurez en la dirección organizacional de proyectos es:",
+   "o": [
+    "OPM3.",
+    "PMIS.",
+    "CMMI-DEV.",
+    "P3M3 (Axelos)."
+   ],
+   "e": "P3M3 es el modelo de madurez de Axelos."
+  },
+  {
+   "q": "En el Triángulo del Talento del PMI, las Power Skills se refieren a:",
+   "o": [
+    "Las habilidades interpersonales y de liderazgo.",
+    "Los enfoques predictivos, ágiles e híbridos.",
+    "La visión de negocio y estratégica.",
+    "Las certificaciones técnicas del profesional."
+   ],
+   "e": "Ways of Working son los enfoques; Business Acumen, la visión de negocio."
+  },
+  {
+   "q": "El ciclo de vida de proyecto con iteraciones rápidas de duración y coste fijos y alcance flexible es el:",
+   "o": [
+    "Adaptativo.",
+    "Predictivo.",
+    "En cascada.",
+    "Por fases cerradas."
+   ],
+   "e": "El predictivo fija al detalle alcance, cronograma y coste."
+  },
+  {
+   "q": "La 6.ª edición de la Guía del PMBOK (2017) organiza la dirección de proyectos en:",
+   "o": [
+    "49 procesos, 5 grupos de procesos y 10 áreas de conocimiento.",
+    "12 principios y 8 dominios de desempeño, sin procesos prescriptivos.",
+    "47 procesos, 5 grupos de procesos y 10 áreas de conocimiento.",
+    "6 principios, 7 dominios de desempeño y 40 procesos no prescriptivos."
+   ],
+   "e": "La segunda es la 7.ª edición, la tercera la 5.ª y la cuarta la 8.ª."
+  },
+  {
+   "q": "La 7.ª edición de la Guía del PMBOK (2021) sustituye los procesos por:",
+   "o": [
+    "12 principios y 8 dominios de desempeño.",
+    "10 áreas de conocimiento y 5 grupos de procesos.",
+    "6 principios y 7 dominios de desempeño.",
+    "4 pilares y un enfoque de mentalidades."
+   ],
+   "e": "Aplicables a cualquier enfoque de entrega."
+  },
+  {
+   "q": "La 8.ª edición de la Guía del PMBOK, publicada en noviembre de 2025, contiene:",
+   "o": [
+    "6 principios, 7 dominios de desempeño y 40 procesos.",
+    "12 principios y 8 dominios de desempeño, sin procesos.",
+    "49 procesos en 5 grupos y 10 áreas.",
+    "10 principios Lean-Agile y 4 configuraciones de escalado."
+   ],
+   "e": "Recombina principios y procesos no prescriptivos agrupados en 5 áreas de foco."
+  },
+  {
+   "q": "En la 6.ª edición del PMBOK, el grupo de procesos con mayor número de procesos es el de:",
+   "o": [
+    "Planificación.",
+    "Ejecución.",
+    "Monitorización y control.",
+    "Inicio."
+   ],
+   "e": "Inicio 2, planificación 24, ejecución 10, monitorización y control 12 y cierre 1."
+  },
+  {
+   "q": "En la 6.ª edición del PMBOK, el grupo de procesos de Cierre contiene:",
+   "o": [
+    "1 proceso.",
+    "2 procesos.",
+    "10 procesos.",
+    "12 procesos."
+   ],
+   "e": "Cerrar el proyecto o la fase."
+  },
+  {
+   "q": "En la 6.ª edición del PMBOK, el acta de constitución del proyecto pertenece al área de conocimiento de:",
+   "o": [
+    "Integración.",
+    "Alcance.",
+    "Interesados.",
+    "Comunicaciones."
+   ],
+   "e": "Junto con el plan para la dirección, el control integrado de cambios y el cierre."
+  },
+  {
+   "q": "En la 6.ª edición del PMBOK, la creación de la EDT/WBS pertenece al área de:",
+   "o": [
+    "Alcance.",
+    "Cronograma.",
+    "Integración.",
+    "Recursos."
+   ],
+   "e": "Junto con recopilar requisitos, definir, validar y controlar el alcance."
+  },
+  {
+   "q": "En la 6.ª edición del PMBOK, las áreas «Cronograma» y «Recursos» sustituyen a las antiguas áreas de:",
+   "o": [
+    "Tiempo y Recursos Humanos.",
+    "Plazos y Adquisiciones.",
+    "Tiempo y Costes.",
+    "Planificación y Personal."
+   ],
+   "e": "Hay 10 áreas de conocimiento."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los dominios de desempeño de la 7.ª edición del PMBOK?",
+   "o": [
+    "Integración.",
+    "Interesados.",
+    "Incertidumbre.",
+    "Medición."
+   ],
+   "e": "Los 8 son interesados, equipo, enfoque de desarrollo y ciclo de vida, planificación, trabajo del proyecto, entrega, medición e incertidumbre."
+  },
+  {
+   "q": "La metodología de gestión de proyectos de la Comisión Europea, abierta y gratuita, es:",
+   "o": [
+    "PM².",
+    "PRINCE2.",
+    "gvLOGOS.",
+    "Métrica v3."
+   ],
+   "e": "Versión vigente: Guía PM² v3.1 (2023)."
+  },
+  {
+   "q": "Los cuatro pilares de la «Casa de PM²» son:",
+   "o": [
+    "Gobernanza, ciclo de vida, procesos y artefactos.",
+    "Inicio, planificación, ejecución y cierre.",
+    "Transparencia, inspección, adaptación y valores.",
+    "Alcance, tiempo, coste y calidad."
+   ],
+   "e": "El Enfoque PM² (mentalidades) es el aglutinante."
+  },
+  {
+   "q": "El ciclo de vida de PM² tiene:",
+   "o": [
+    "Cuatro fases y una actividad transversal de seguimiento y control.",
+    "Cinco grupos de procesos con un grupo transversal de integración.",
+    "Tres fases: lanzamiento, ejecución y cierre del proyecto.",
+    "Seis fases secuenciales con una puerta al final de cada una."
+   ],
+   "e": "Inicio, planificación, ejecución y cierre."
+  },
+  {
+   "q": "En PM², la puerta de fase situada al final de la fase de Inicio es:",
+   "o": [
+    "LpP (Listo para Planificación).",
+    "LpE (Listo para Ejecución).",
+    "LpC (Listo para Cierre).",
+    "LpI (Listo para Implantación)."
+   ],
+   "e": "PM² define tres puertas de fase."
+  },
+  {
+   "q": "En PM², el agente clave de la fase de Inicio, que crea el Caso de Negocio, es:",
+   "o": [
+    "El Propietario del Proyecto (PP).",
+    "El Director de Proyecto (DP).",
+    "El Equipo Central del Proyecto (ECP).",
+    "El Proveedor de Soluciones (PS)."
+   ],
+   "e": "El DP es el agente clave de planificación y de seguimiento y control."
+  },
+  {
+   "q": "En PM², el principal órgano de decisión y resolución de incidencias del proyecto, presidido por el Propietario del Proyecto, es:",
+   "o": [
+    "El Comité de Dirección del Proyecto (CDP).",
+    "El Órgano de Gobernanza Pertinente (OGP).",
+    "El Grupo de Implementación en el Negocio (GIN).",
+    "La Oficina de Soporte a Proyectos (OSP)."
+   ],
+   "e": "El OGP aprueba el proyecto, lo dota de fondos y gestiona la cartera."
+  },
+  {
+   "q": "En la matriz RASCI, la letra A identifica a quien:",
+   "o": [
+    "Rinde cuentas de la correcta y completa realización de la tarea.",
+    "Hace el trabajo; solo hay una persona responsable por tarea.",
+    "Trabaja con el responsable ayudando a completar la tarea.",
+    "Debe ser consultado antes de completar la tarea."
+   ],
+   "e": "Aprobador. Solo hay uno por tarea."
+  },
+  {
+   "q": "En la matriz RASCI, la letra S identifica al rol que:",
+   "o": [
+    "Da soporte al responsable para completar la tarea.",
+    "Supervisa la ejecución de la tarea en nombre del aprobador.",
+    "Solicita la tarea y valida su resultado.",
+    "Sustituye al responsable en su ausencia."
+   ],
+   "e": "Responsable, Aprobador, Soporte, Consultado e Informado."
+  },
+  {
+   "q": "En la planificación de proyectos, la técnica CPM se diferencia de PERT en que:",
+   "o": [
+    "CPM es determinista, con una sola duración por actividad, y PERT es probabilista, con tres estimaciones.",
+    "CPM es probabilista, con tres estimaciones por actividad, y PERT es determinista, con una sola duración.",
+    "CPM representa las actividades en barras horizontales y PERT en un grafo de dependencias.",
+    "CPM calcula el valor ganado del proyecto y PERT calcula exclusivamente la ruta crítica."
+   ],
+   "e": "Ambas determinan la ruta crítica."
+  },
+  {
+   "q": "En PERT, la desviación típica de la duración de una actividad se calcula como:",
+   "o": [
+    "(b − a) / 6.",
+    "(a + 4m + b) / 6.",
+    "(b − a) / 2.",
+    "(a + m + b) / 3."
+   ],
+   "e": "La segunda es la duración esperada."
+  },
+  {
+   "q": "Una actividad con duración optimista 2, más probable 5 y pesimista 14 días tiene una duración esperada PERT de:",
+   "o": [
+    "6 días.",
+    "5 días.",
+    "7 días.",
+    "4 días."
+   ],
+   "e": "(2 + 20 + 14) / 6 = 6."
+  },
+  {
+   "q": "En la pasada hacia adelante del CPM, el inicio más temprano (ES) de una actividad es:",
+   "o": [
+    "El mayor de los fines más tempranos de sus predecesoras.",
+    "El menor de los fines más tempranos de sus predecesoras.",
+    "El menor de los inicios más tardíos de sus sucesoras.",
+    "El fin más tardío de la actividad menos su duración."
+   ],
+   "e": "La última opción es el LS (pasada hacia atrás)."
+  },
+  {
+   "q": "En la pasada hacia atrás del CPM, el fin más tardío (LF) de una actividad es:",
+   "o": [
+    "El menor de los inicios más tardíos de sus sucesoras.",
+    "El mayor de los inicios más tardíos de sus sucesoras.",
+    "El mayor de los fines más tempranos de sus predecesoras.",
+    "El inicio más temprano de la actividad más su duración."
+   ],
+   "e": "La última opción es el EF."
+  },
+  {
+   "q": "La holgura total de una actividad se calcula como:",
+   "o": [
+    "LS − ES (o LF − EF).",
+    "LF − ES (o LS − EF).",
+    "EF − ES.",
+    "LS − EF."
+   ],
+   "e": "Las actividades con holgura cero forman la ruta crítica."
+  },
+  {
+   "q": "Las actividades que forman la ruta crítica de un proyecto se caracterizan por:",
+   "o": [
+    "Tener holgura total cero.",
+    "Tener la mayor duración del proyecto.",
+    "Carecer de actividades predecesoras.",
+    "Tener la mayor holgura disponible."
+   ],
+   "e": "Cualquier retraso en ellas retrasa el proyecto."
+  },
+  {
+   "q": "En la gestión del valor ganado, el valor planificado (PV) es:",
+   "o": [
+    "El coste presupuestado del trabajo que debería estar hecho en la fecha de control.",
+    "El coste presupuestado del trabajo realmente hecho en la fecha de control.",
+    "Lo realmente gastado en el trabajo hecho hasta la fecha de control.",
+    "El presupuesto total del proyecto aprobado en la línea base."
+   ],
+   "e": "Las demás son EV, AC y BAC."
+  },
+  {
+   "q": "En la gestión del valor ganado, la variación del coste (CV) se calcula como:",
+   "o": [
+    "EV − AC.",
+    "EV − PV.",
+    "AC − PV.",
+    "BAC − EAC."
+   ],
+   "e": "CV negativa indica sobrecoste."
+  },
+  {
+   "q": "En la gestión del valor ganado, un SPI de 0,80 indica que el proyecto:",
+   "o": [
+    "Va retrasado: solo se ha hecho el 80 % de lo planificado.",
+    "Va adelantado: se ha hecho un 20 % más de lo planificado.",
+    "Tiene un sobrecoste del 20 % respecto a lo presupuestado.",
+    "Tiene un ahorro del 20 % respecto a lo presupuestado."
+   ],
+   "e": "SPI = EV / PV."
+  },
+  {
+   "q": "El índice TCPI (To-Complete Performance Index) para cumplir el BAC se calcula como:",
+   "o": [
+    "(BAC − EV) / (BAC − AC).",
+    "(BAC − AC) / (BAC − EV).",
+    "BAC / CPI.",
+    "EV / AC."
+   ],
+   "e": "Un TCPI > 1 indica que hay que rendir mejor que lo planificado en lo que queda."
+  },
+  {
+   "q": "En la gestión del valor ganado, la desviación al cierre (VAC) se calcula como:",
+   "o": [
+    "BAC − EAC.",
+    "EAC − BAC.",
+    "EV − AC.",
+    "BAC − EV."
+   ],
+   "e": "VAC negativa indica el sobrecoste esperado al cierre."
+  },
+  {
+   "q": "Un proyecto de 12 meses tiene un SPI de 0,8. Si se mantiene el ritmo, su duración total aproximada será de:",
+   "o": [
+    "15 meses.",
+    "14,4 meses.",
+    "9,6 meses.",
+    "13 meses."
+   ],
+   "e": "12 / 0,8 = 15 meses."
+  },
+  {
+   "q": "Según el Manifiesto Ágil, el software funcional debe entregarse con una frecuencia de:",
+   "o": [
+    "Entre dos semanas y dos meses, con preferencia por los periodos cortos.",
+    "Entre uno y seis meses, según el tamaño y la complejidad del proyecto.",
+    "Una única entrega al final, tras validar el producto completo.",
+    "Diariamente, mediante despliegue continuo en el entorno de producción."
+   ],
+   "e": "Principio 3."
+  },
+  {
+   "q": "Según los principios del Manifiesto Ágil, la medida principal de progreso es:",
+   "o": [
+    "El software funcionando.",
+    "El cumplimiento del plan.",
+    "El número de historias cerradas.",
+    "La documentación entregada."
+   ],
+   "e": "Principio 7."
+  },
+  {
+   "q": "El principio ágil «maximizar la cantidad de trabajo no realizado» se refiere a la:",
+   "o": [
+    "Simplicidad.",
+    "Excelencia técnica.",
+    "Autoorganización.",
+    "Entrega continua."
+   ],
+   "e": "Principio 10."
+  },
+  {
+   "q": "El Manifiesto Ágil fue firmado en 2001 por:",
+   "o": [
+    "17 expertos en desarrollo de software.",
+    "12 representantes de empresas de software.",
+    "4 autores de metodologías ligeras.",
+    "El Project Management Institute."
+   ],
+   "e": "Se constituyeron después como Agile Alliance."
+  },
+  {
+   "q": "Según Highsmith, el ciclo de gestión ágil de proyectos tiene cinco fases:",
+   "o": [
+    "Concebir, especular, explorar, adaptar y cerrar.",
+    "Iniciar, planificar, ejecutar, controlar y cerrar.",
+    "Visualizar, limitar, gestionar, explicitar y mejorar.",
+    "Analizar, diseñar, desarrollar, implementar y evaluar."
+   ],
+   "e": "La tercera son prácticas de Kanban y la cuarta el modelo ADDIE."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, Scrum es:",
+   "o": [
+    "Un marco de trabajo ligero y deliberadamente incompleto.",
+    "Una metodología completa que prescribe cómo programar.",
+    "Un estándar de gestión de proyectos del PMI.",
+    "Un método de gestión visual del flujo de trabajo."
+   ],
+   "e": "No es una metodología; sobre él cada organización monta sus prácticas."
+  },
+  {
+   "q": "Los tres pilares del empirismo en Scrum son:",
+   "o": [
+    "Transparencia, inspección y adaptación.",
+    "Compromiso, enfoque y apertura.",
+    "Comunicación, simplicidad y retroalimentación.",
+    "Alcance, tiempo y coste."
+   ],
+   "e": "La segunda son valores de Scrum y la tercera valores de XP."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los cinco valores de Scrum?",
+   "o": [
+    "Simplicidad.",
+    "Compromiso.",
+    "Coraje.",
+    "Respeto."
+   ],
+   "e": "Compromiso, enfoque, apertura, respeto y coraje. La simplicidad es valor de XP."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, el equipo Scrum está formado normalmente por:",
+   "o": [
+    "10 personas o menos.",
+    "Entre 3 y 9 desarrolladores.",
+    "Un máximo de 7 personas.",
+    "Entre 50 y 125 personas."
+   ],
+   "e": "La guía de 2017 hablaba de 3 a 9 desarrolladores; 50-125 es un ART de SAFe."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, el responsable único de la gestión del Product Backlog es:",
+   "o": [
+    "El Product Owner.",
+    "El Scrum Master.",
+    "Los Developers.",
+    "Los interesados."
+   ],
+   "e": "Es una persona, no un comité."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, el Scrum Master es:",
+   "o": [
+    "Un líder verdadero al servicio del equipo y de la organización, responsable de su efectividad.",
+    "El jefe del proyecto que asigna las tareas a los desarrolladores y controla su avance.",
+    "El responsable de maximizar el valor del producto y de ordenar el Product Backlog.",
+    "Un representante de los usuarios que valida los incrementos al final de cada Sprint."
+   ],
+   "e": "No es un mero facilitador ni un jefe de proyecto."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, para un Sprint de un mes la Sprint Planning tiene una duración máxima de:",
+   "o": [
+    "8 horas.",
+    "4 horas.",
+    "3 horas.",
+    "2 horas."
+   ],
+   "e": "Review 4 horas y Retrospective 3 horas."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, para un Sprint de un mes la Sprint Retrospective tiene una duración máxima de:",
+   "o": [
+    "3 horas.",
+    "4 horas.",
+    "8 horas.",
+    "1,5 horas."
+   ],
+   "e": "Cierra el Sprint."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, la Daily Scrum:",
+   "o": [
+    "Dura 15 minutos y en ella los desarrolladores inspeccionan el progreso hacia el Sprint Goal.",
+    "Dura 30 minutos y en ella el Scrum Master asigna las tareas del día a cada desarrollador.",
+    "Dura una hora y en ella el Product Owner presenta los nuevos elementos del Product Backlog.",
+    "Se celebra solo cuando el equipo detecta impedimentos que ponen en riesgo el Sprint."
+   ],
+   "e": "Adaptan su plan del día."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, el evento cuyo propósito es inspeccionar el incremento con los interesados y adaptar el Product Backlog es:",
+   "o": [
+    "La Sprint Review.",
+    "La Sprint Retrospective.",
+    "La Sprint Planning.",
+    "La Daily Scrum."
+   ],
+   "e": "Duración máxima de 4 horas para un Sprint de un mes."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, solo puede cancelar un Sprint:",
+   "o": [
+    "El Product Owner.",
+    "El Scrum Master.",
+    "Los Developers.",
+    "El patrocinador."
+   ],
+   "e": "Si el Sprint Goal queda obsoleto."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, el compromiso asociado al Product Backlog es:",
+   "o": [
+    "El Product Goal.",
+    "El Sprint Goal.",
+    "La Definition of Done.",
+    "La Definition of Ready."
+   ],
+   "e": "El Sprint Backlog tiene el Sprint Goal y el Incremento la Definition of Done."
+  },
+  {
+   "q": "Según la Guía de Scrum 2020, el compromiso asociado al Incremento es:",
+   "o": [
+    "La Definition of Done.",
+    "El Sprint Goal (objetivo).",
+    "El Product Goal.",
+    "El MVP."
+   ],
+   "e": "Descripción formal de la calidad exigida."
+  },
+  {
+   "q": "El nombre «Scrum» procede del artículo «The New New Product Development Game», publicado en 1986 por:",
+   "o": [
+    "Takeuchi y Nonaka.",
+    "Schwaber y Sutherland.",
+    "Larman y Vodde.",
+    "Mary y Tom Poppendieck."
+   ],
+   "e": "Schwaber y Sutherland formalizaron el marco (OOPSLA 1995)."
+  },
+  {
+   "q": "Lean Software Development, adaptación de la producción ajustada al software, fue formulado por:",
+   "o": [
+    "Mary y Tom Poppendieck.",
+    "David J. Anderson (2003).",
+    "Kent Beck.",
+    "Jim Highsmith."
+   ],
+   "e": "En 2003, con 7 principios."
+  },
+  {
+   "q": "¿Cuál de los siguientes es uno de los siete principios de Lean Software Development?",
+   "o": [
+    "Aplazar el compromiso.",
+    "Programar en parejas.",
+    "Limitar el trabajo en curso.",
+    "Planificar al detalle desde el inicio."
+   ],
+   "e": "Tomar las decisiones irreversibles lo más tarde posible."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los siete desperdicios del desarrollo de software según Lean?",
+   "o": [
+    "Las pruebas automatizadas.",
+    "El trabajo a medias.",
+    "Las funcionalidades extra.",
+    "Los cambios de tarea."
+   ],
+   "e": "Los 7: trabajo a medias, funcionalidades extra, reaprendizaje, traspasos, cambios de tarea, esperas y defectos."
+  },
+  {
+   "q": "El método Kanban para el trabajo del conocimiento fue formulado por:",
+   "o": [
+    "David J. Anderson.",
+    "Ken Schwaber y Jeff Sutherland.",
+    "Kent Beck.",
+    "Craig Larman."
+   ],
+   "e": "En 2010."
+  },
+  {
+   "q": "El rasgo definitorio de Kanban, que convierte el flujo en un sistema pull, es:",
+   "o": [
+    "Limitar el trabajo en curso (WIP).",
+    "Trabajar en iteraciones de duración fija.",
+    "Asignar un Product Owner único.",
+    "Estimar en puntos de historia."
+   ],
+   "e": "Se tira de nuevo trabajo solo al quedar capacidad libre."
+  },
+  {
+   "q": "En Kanban, el tiempo transcurrido desde que se empieza a trabajar en un elemento hasta que se termina se denomina:",
+   "o": [
+    "Cycle time.",
+    "Lead time.",
+    "Throughput.",
+    "Velocity."
+   ],
+   "e": "El lead time va desde la petición hasta la entrega."
+  },
+  {
+   "q": "En Kanban, el diagrama que muestra la evolución del número de elementos en cada estado a lo largo del tiempo es el:",
+   "o": [
+    "Diagrama de flujo acumulado (CFD).",
+    "Diagrama de quemado (burndown).",
+    "Diagrama de Gantt.",
+    "Diagrama de Pareto."
+   ],
+   "e": "Métrica de flujo."
+  },
+  {
+   "q": "Respecto a Kanban frente a Scrum, es correcto afirmar que Kanban:",
+   "o": [
+    "No impone iteraciones ni responsabilidades y entrega en flujo continuo.",
+    "Trabaja en sprints de duración fija con cinco eventos obligatorios.",
+    "Exige un Product Owner y un Scrum Master en cada equipo.",
+    "Prohíbe modificar el proceso actual hasta implantar el método completo."
+   ],
+   "e": "Es evolutivo y no prescriptivo."
+  },
+  {
+   "q": "El híbrido que combina la estructura de Scrum con el flujo visual y los límites WIP de Kanban se denomina:",
+   "o": [
+    "Scrumban.",
+    "ScrumXP.",
+    "Nexus.",
+    "Kanban Flow."
+   ],
+   "e": "Muy usado en equipos de mantenimiento."
+  },
+  {
+   "q": "La metodología Extreme Programming (XP) fue formulada por:",
+   "o": [
+    "Kent Beck.",
+    "Alistair Cockburn.",
+    "Jeff Sutherland.",
+    "Ivar Jacobson."
+   ],
+   "e": "Extreme Programming Explained (1999). Cockburn creó Crystal."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un valor de Extreme Programming?",
+   "o": [
+    "Simplicidad.",
+    "Enfoque.",
+    "Apertura.",
+    "Compromiso."
+   ],
+   "e": "Comunicación, simplicidad, retroalimentación, coraje y respeto."
+  },
+  {
+   "q": "En XP, la práctica en la que dos personas trabajan con un único teclado es:",
+   "o": [
+    "La programación en parejas.",
+    "La propiedad colectiva del código.",
+    "La integración continua.",
+    "El planning game."
+   ],
+   "e": "Mejora el código y difunde el conocimiento."
+  },
+  {
+   "q": "En el desarrollo dirigido por pruebas (TDD):",
+   "o": [
+    "Se escribe primero la prueba y después el código que la supera.",
+    "Se escribe primero el código y después las pruebas unitarias.",
+    "Las pruebas las escribe el cliente al final de cada entrega.",
+    "Solo se prueban las funciones marcadas como críticas."
+   ],
+   "e": "Práctica de XP."
+  },
+  {
+   "q": "En XP, la práctica del ritmo sostenible se asocia tradicionalmente a:",
+   "o": [
+    "La semana de 40 horas, sin heroicidades.",
+    "Iteraciones de duración fija de un mes.",
+    "Una entrega cada dos semanas como máximo.",
+    "Reuniones diarias de 15 minutos."
+   ],
+   "e": "Práctica de planificación."
+  },
+  {
+   "q": "En XP, el planning game es la práctica en la que:",
+   "o": [
+    "El cliente y el equipo negocian el alcance de cada entrega.",
+    "Los desarrolladores compiten por terminar antes sus tareas.",
+    "El jefe de proyecto asigna las historias a cada programador.",
+    "Se estiman las tareas mediante el método PERT de tres valores."
+   ],
+   "e": "Usa las historias de usuario como unidad de requisito."
+  },
+  {
+   "q": "El mecanismo de escalado ágil más ligero, en el que cada equipo envía un embajador a una reunión periódica de coordinación, es:",
+   "o": [
+    "Scrum of Scrums (SoS).",
+    "LeSS Huge (áreas de requisitos).",
+    "SAFe Full.",
+    "El modelo Spotify."
+   ],
+   "e": "Coste muy bajo, sin cambios estructurales."
+  },
+  {
+   "q": "En LeSS (Large-Scale Scrum), los equipos que trabajan sobre un mismo producto comparten:",
+   "o": [
+    "Un solo Product Owner, un solo Product Backlog y un Sprint común.",
+    "Un Product Owner por equipo y un Product Backlog por equipo.",
+    "Un Release Train Engineer y un PI Planning trimestral.",
+    "Squads, tribus, chapters y guilds autónomos."
+   ],
+   "e": "La tercera es SAFe y la cuarta el modelo Spotify."
+  },
+  {
+   "q": "La configuración LeSS Huge se utiliza cuando trabajan sobre el producto:",
+   "o": [
+    "Más de 8 equipos.",
+    "Entre 2 y 8 equipos.",
+    "Entre 3 y 9 equipos.",
+    "Un único equipo."
+   ],
+   "e": "Divide el producto en áreas de requisitos con Area Product Owners."
+  },
+  {
+   "q": "En SAFe, el «equipo de equipos» de larga duración, de 50 a 125 personas, que planifica, integra y entrega valor conjuntamente es el:",
+   "o": [
+    "ART (Agile Release Train).",
+    "PI (Planning Interval).",
+    "RTE (Release Train Engineer).",
+    "LPM (Lean Portfolio Management)."
+   ],
+   "e": "El RTE es quien facilita el ART."
+  },
+  {
+   "q": "En SAFe, la cadencia de planificación de 8 a 12 semanas se denomina:",
+   "o": [
+    "PI (Planning Interval).",
+    "Sprint de sistema (System Sprint).",
+    "Release.",
+    "Epic."
+   ],
+   "e": "Su evento central es la PI Planning."
+  },
+  {
+   "q": "SAFe ofrece cuatro configuraciones:",
+   "o": [
+    "Essential, Large Solution, Portfolio y Full.",
+    "Basic, Standard, Advanced y Enterprise.",
+    "Team, Program, Value Stream y Portfolio.",
+    "Lite, Core, Huge y Full."
+   ],
+   "e": "Essential es la base."
+  },
+  {
+   "q": "El framework de escalado de Scrum.org para 3 a 9 equipos sobre un único Product Backlog es:",
+   "o": [
+    "Nexus.",
+    "LeSS.",
+    "SAFe.",
+    "DAD."
+   ],
+   "e": "DAD es Disciplined Agile Delivery."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un método ágil?",
+   "o": [
+    "Métrica v3.",
+    "Crystal.",
+    "DSDM.",
+    "FDD (Feature Driven Development)."
+   ],
+   "e": "Métrica v3 es una metodología de desarrollo de la Administración española."
+  },
+  {
+   "q": "La técnica de priorización que clasifica los requisitos según la satisfacción del usuario en básicos, de desempeño y entusiasmantes es el:",
+   "o": [
+    "Modelo Kano.",
+    "Método MoSCoW.",
+    "Matriz de Eisenhower.",
+    "Análisis de Pareto."
+   ],
+   "e": "La matriz de Eisenhower cruza importancia y urgencia."
+  },
+  {
+   "q": "El marco para alinear los objetivos estratégicos con resultados medibles se conoce por las siglas:",
+   "o": [
+    "OKR.",
+    "KPI.",
+    "SLA.",
+    "MVP."
+   ],
+   "e": "Objectives and Key Results."
+  },
+  {
+   "q": "Métrica v3 es la metodología de planificación, desarrollo y mantenimiento de sistemas de información promovida por:",
+   "o": [
+    "El Consejo Superior de Administración Electrónica (antes de Informática).",
+    "La Comisión Europea, a través del Centro de Excelencia en PM² (CoEPM²).",
+    "El Project Management Institute.",
+    "La Generalitat Valenciana (DGTIC)."
+   ],
+   "e": "Elaborada por el Consejo Superior de Informática; versión 3 publicada en 2001."
+  },
+  {
+   "q": "En Métrica v3, el proceso de desarrollo que obtiene la especificación detallada del sistema que satisfaga las necesidades de los usuarios es:",
+   "o": [
+    "ASI (Análisis del Sistema de Información).",
+    "DSI (Diseño del Sistema de Información).",
+    "EVS (Estudio de Viabilidad del Sistema).",
+    "CSI (Construcción del Sistema de Información)."
+   ],
+   "e": "El DSI define la arquitectura y el entorno tecnológico."
+  },
+  {
+   "q": "En Métrica v3, la elaboración de los manuales de usuario se realiza en el proceso de:",
+   "o": [
+    "Construcción del Sistema de Información (CSI).",
+    "Implantación y Aceptación del Sistema (IAS).",
+    "Diseño del Sistema de Información (DSI).",
+    "Mantenimiento del Sistema de Información (MSI)."
+   ],
+   "e": "Actividad CSI 6; la formación se imparte en IAS 2."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una interfaz de Métrica v3?",
+   "o": [
+    "Gestión de Servicios.",
+    "Gestión de Proyectos.",
+    "Seguridad.",
+    "Aseguramiento de la Calidad."
+   ],
+   "e": "Las cuatro interfaces son Gestión de Proyectos, Seguridad, Gestión de la Configuración y Aseguramiento de la Calidad."
+  },
+  {
+   "q": "En Métrica v3, el proceso de Mantenimiento del Sistema de Información (MSI) contempla los tipos de mantenimiento:",
+   "o": [
+    "Correctivo y evolutivo.",
+    "Preventivo y perfectivo.",
+    "Correctivo, preventivo, adaptativo y perfectivo.",
+    "Adaptativo y perfectivo."
+   ],
+   "e": "Métrica v3 distingue correctivo, evolutivo, adaptativo y perfectivo, pero su proceso MSI solo contempla el correctivo y el evolutivo."
+  },
+  {
+   "q": "En la interfaz de Gestión de Proyectos de Métrica v3, las actividades se agrupan en:",
+   "o": [
+    "Inicio (GPI), seguimiento y control (GPS) y finalización (GPF).",
+    "Planificación (GPP), ejecución y supervisión (GPE) y cierre administrativo (GPC).",
+    "Estimación (GPE), calendario (GPC) y riesgos (GPR).",
+    "Viabilidad (GPV), desarrollo (GPD) e implantación (GPI)."
+   ],
+   "e": "Interfaz GP."
+  },
+  {
+   "q": "En la gestión del cronograma, la técnica que reduce la duración del proyecto añadiendo recursos a las actividades de la ruta crítica se denomina:",
+   "o": [
+    "Intensificación (crashing).",
+    "Ejecución rápida (fast tracking).",
+    "Nivelación de recursos.",
+    "Suavizado de recursos."
+   ],
+   "e": "El fast tracking realiza en paralelo actividades que estaban en secuencia."
+  },
+  {
+   "q": "La ley de Brooks advierte de que:",
+   "o": [
+    "Añadir personal a un proyecto de software retrasado lo retrasa más.",
+    "El trabajo se expande hasta ocupar todo el tiempo disponible.",
+    "El 80 % de los defectos se concentra en el 20 % de los módulos.",
+    "La estructura del sistema refleja la de la organización que lo diseña."
+   ],
+   "e": "La segunda es la ley de Parkinson, la tercera Pareto y la cuarta la ley de Conway."
+  },
+  {
+   "q": "El modelo paramétrico de estimación del esfuerzo de software creado por Barry Boehm es:",
+   "o": [
+    "COCOMO.",
+    "IFPUG.",
+    "COSMIC.",
+    "Delphi."
+   ],
+   "e": "COCOMO II: esfuerzo = a × tamaño^b × factores de coste."
+  },
+  {
+   "q": "La técnica de estimación ágil en la que los miembros del equipo muestran a la vez cartas con su estimación y discuten las diferencias es:",
+   "o": [
+    "Planning poker.",
+    "Delphi de banda ancha.",
+    "Juicio de expertos.",
+    "Estimación análoga."
+   ],
+   "e": "Habitualmente con la serie de Fibonacci modificada."
+  },
+  {
+   "q": "El gráfico que muestra el trabajo pendiente de un Sprint frente al tiempo, para ver si el equipo llegará a completarlo, es el:",
+   "o": [
+    "Burndown chart.",
+    "Diagrama de Gantt.",
+    "Diagrama de flujo acumulado.",
+    "Diagrama de Ishikawa."
+   ],
+   "e": "El burnup muestra el trabajo completado."
+  }
+ ]
+}

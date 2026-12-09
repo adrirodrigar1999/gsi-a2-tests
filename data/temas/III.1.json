@@ -1,0 +1,605 @@
+{
+ "tema": "III.1",
+ "preguntas": [
+  {
+   "q": "El estándar que normaliza los procesos del ciclo de vida del software (acuerdo, organizativos, de gestión y técnicos) es la:",
+   "o": [
+    "ISO/IEC/IEEE 12207:2017.",
+    "ISO/IEC/IEEE 29148:2018.",
+    "ISO/IEC/IEEE 14764:2022.",
+    "ISO/IEC 25010:2023 (calidad del producto)."
+   ],
+   "e": "29148 es la de requisitos y 14764 la de mantenimiento."
+  },
+  {
+   "q": "La etapa del ciclo de vida que suele concentrar la mayor parte del coste total del sistema es:",
+   "o": [
+    "El mantenimiento.",
+    "El diseño.",
+    "La implantación en producción.",
+    "El análisis de requisitos del sistema."
+   ],
+   "e": "Es además la etapa más larga."
+  },
+  {
+   "q": "El estándar ISO/IEC/IEEE 14764:2022 distingue:",
+   "o": [
+    "Cuatro tipos de mantenimiento.",
+    "Tres tipos de mantenimiento.",
+    "Cinco tipos de mantenimiento.",
+    "Dos tipos de mantenimiento, correctivo y evolutivo."
+   ],
+   "e": "Correctivo, preventivo, adaptativo y perfectivo."
+  },
+  {
+   "q": "El mantenimiento que ajusta el sistema a cambios de su entorno, como una nueva normativa o un cambio de plataforma, es el:",
+   "o": [
+    "Adaptativo.",
+    "Perfectivo.",
+    "Correctivo.",
+    "Preventivo."
+   ],
+   "e": "El perfectivo mejora o añade funcionalidad."
+  },
+  {
+   "q": "El mantenimiento que corrige defectos latentes antes de que se manifiesten como fallos es el:",
+   "o": [
+    "Preventivo.",
+    "Correctivo.",
+    "Adaptativo.",
+    "Perfectivo."
+   ],
+   "e": "Correctivo y preventivo forman el mantenimiento de corrección."
+  },
+  {
+   "q": "Añadir una nueva funcionalidad solicitada por los usuarios a una aplicación en producción es un mantenimiento:",
+   "o": [
+    "Perfectivo.",
+    "Adaptativo.",
+    "Correctivo.",
+    "Preventivo."
+   ],
+   "e": "Adaptativo y perfectivo forman el mantenimiento de evolución."
+  },
+  {
+   "q": "Según la ISO/IEC/IEEE 14764, el mantenimiento de evolución comprende los tipos:",
+   "o": [
+    "Adaptativo y perfectivo.",
+    "Correctivo y preventivo.",
+    "Preventivo y perfectivo.",
+    "Correctivo y adaptativo."
+   ],
+   "e": "Correctivo y preventivo son el mantenimiento de corrección."
+  },
+  {
+   "q": "El principal inconveniente del modelo en cascada es que:",
+   "o": [
+    "El usuario no valida hasta el final y los errores de requisitos se descubren tarde.",
+    "Resulta difícil de planificar y de documentar al no tener fases bien definidas.",
+    "Exige una gran experiencia en la evaluación de riesgos en cada iteración.",
+    "El usuario puede confundir las versiones preliminares con el producto final."
+   ],
+   "e": "La tercera es del espiral y la cuarta del prototipado."
+  },
+  {
+   "q": "El modelo en cascada es especialmente adecuado para proyectos:",
+   "o": [
+    "Con requisitos estables y bien definidos.",
+    "Con requisitos difusos y muy cambiantes.",
+    "Con alto riesgo tecnológico por resolver.",
+    "En los que el cliente quiere entregas frecuentes."
+   ],
+   "e": "Es ordenado y fácil de planificar."
+  },
+  {
+   "q": "En el modelo en V, las pruebas de aceptación se asocian a la fase de:",
+   "o": [
+    "Requisitos.",
+    "Análisis del sistema.",
+    "Diseño arquitectónico.",
+    "Diseño detallado."
+   ],
+   "e": "Análisis–sistema, diseño arquitectónico–integración, diseño detallado–unitarias."
+  },
+  {
+   "q": "En el modelo en V, las pruebas de integración se asocian a la fase de:",
+   "o": [
+    "Diseño arquitectónico.",
+    "Diseño detallado.",
+    "Requisitos.",
+    "Análisis del sistema."
+   ],
+   "e": "El diseño detallado se asocia a las pruebas unitarias."
+  },
+  {
+   "q": "En el modelo en V, el diseño detallado se corresponde con las pruebas:",
+   "o": [
+    "Unitarias.",
+    "De sistema.",
+    "De aceptación.",
+    "De integración."
+   ],
+   "e": "Cada fase de definición tiene su nivel de prueba."
+  },
+  {
+   "q": "El modelo de ciclo de vida en espiral fue propuesto por:",
+   "o": [
+    "Barry Boehm en 1988.",
+    "Winston Royce en 1970.",
+    "Ivar Jacobson en 1992.",
+    "Kent Beck y otros en 2001."
+   ],
+   "e": "Royce describió la cascada; Jacobson los casos de uso (OOSE)."
+  },
+  {
+   "q": "El modelo en espiral se caracteriza por estar dirigido por:",
+   "o": [
+    "El riesgo.",
+    "Los documentos.",
+    "Las pruebas.",
+    "Los casos de uso."
+   ],
+   "e": "Combina iteración y prototipado."
+  },
+  {
+   "q": "En el modelo en espiral, la dimensión radial representa:",
+   "o": [
+    "El coste acumulado.",
+    "El tiempo transcurrido.",
+    "El número de iteraciones.",
+    "El grado de calidad alcanzado."
+   ],
+   "e": "Cada vuelta recorre cuatro cuadrantes."
+  },
+  {
+   "q": "En cada vuelta del modelo en espiral, el segundo cuadrante consiste en:",
+   "o": [
+    "Evaluar alternativas e identificar y resolver riesgos.",
+    "Determinar los objetivos, las alternativas y las restricciones.",
+    "Desarrollar y verificar el producto del siguiente nivel.",
+    "Planificar la siguiente iteración de la espiral."
+   ],
+   "e": "Los cuadrantes 1, 3 y 4 son las otras opciones."
+  },
+  {
+   "q": "Un inconveniente del modelo en espiral es que:",
+   "o": [
+    "Es complejo de gestionar y exige experiencia en evaluación de riesgos.",
+    "El usuario no puede validar el sistema hasta el final del desarrollo.",
+    "No permite determinar la viabilidad del proyecto en fases tempranas.",
+    "No admite ningún tipo de iteración ni de prototipado durante el desarrollo."
+   ],
+   "e": "Su ventaja es integrar el análisis de riesgos en el proceso."
+  },
+  {
+   "q": "El principal riesgo del modelo de prototipado es que:",
+   "o": [
+    "El usuario confunda el prototipo con el producto final.",
+    "Los requisitos ambiguos no se aclaran hasta el final del proyecto.",
+    "No permite reducir el riesgo en productos poco conocidos.",
+    "Exige completar cada etapa antes de iniciar la siguiente."
+   ],
+   "e": "Puede consolidar aspectos no óptimos."
+  },
+  {
+   "q": "En el enfoque incremental:",
+   "o": [
+    "Se entregan bloques de funcionalidad que se van sumando al producto.",
+    "Se producen versiones completas sucesivas que se van refinando cada vez más.",
+    "Se completa cada etapa del ciclo antes de iniciar la siguiente etapa.",
+    "Se construye un prototipo que se descarta tras validar los requisitos."
+   ],
+   "e": "La segunda opción describe el enfoque iterativo."
+  },
+  {
+   "q": "El Manifiesto Ágil se publicó en:",
+   "o": [
+    "2001.",
+    "1995.",
+    "1988.",
+    "2010."
+   ],
+   "e": "Con cuatro valores y doce principios."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los cuatro valores del Manifiesto Ágil?",
+   "o": [
+    "Documentación exhaustiva sobre software funcionando.",
+    "Individuos e interacciones sobre procesos y herramientas.",
+    "Colaboración con el cliente sobre negociación contractual.",
+    "Respuesta ante el cambio sobre seguir un plan."
+   ],
+   "e": "El valor es software funcionando sobre documentación exhaustiva."
+  },
+  {
+   "q": "Los requisitos que definen atributos de calidad y restricciones del sistema, como el rendimiento o la seguridad, son los requisitos:",
+   "o": [
+    "No funcionales.",
+    "Funcionales.",
+    "De negocio.",
+    "De usuario."
+   ],
+   "e": "Definen cómo lo hace el sistema."
+  },
+  {
+   "q": "Por nivel de abstracción, los requisitos que expresan los objetivos de la organización son los requisitos:",
+   "o": [
+    "De negocio.",
+    "De usuario.",
+    "De sistema.",
+    "No funcionales."
+   ],
+   "e": "Los de sistema son la especificación detallada y verificable."
+  },
+  {
+   "q": "En el proceso de ingeniería de requisitos, la actividad transversal que controla los cambios y la trazabilidad durante todo el proyecto es la:",
+   "o": [
+    "Gestión de requisitos.",
+    "Elicitación y análisis.",
+    "Especificación.",
+    "Validación de requisitos."
+   ],
+   "e": "La validación confirma con el cliente que los requisitos reflejan sus necesidades."
+  },
+  {
+   "q": "La técnica de elicitación en la que el analista estudia el trabajo real del usuario en su contexto para descubrir requisitos implícitos es la:",
+   "o": [
+    "Observación (etnografía).",
+    "Entrevista estructurada.",
+    "Tormenta de ideas.",
+    "Encuesta o cuestionario."
+   ],
+   "e": "Descubre lo que el usuario no sabe expresar."
+  },
+  {
+   "q": "Las sesiones conjuntas de usuarios y analistas para acordar los requisitos en grupo se conocen como:",
+   "o": [
+    "JAD (Joint Application Design).",
+    "RAD (Rapid Application Development).",
+    "DSDM (Dynamic Systems Development).",
+    "JRP (Joint Requirements Planning)."
+   ],
+   "e": "Talleres de trabajo o workshops."
+  },
+  {
+   "q": "La técnica de elicitación que permite recoger información de muchos usuarios a bajo coste es:",
+   "o": [
+    "El cuestionario.",
+    "La entrevista abierta.",
+    "La observación.",
+    "El taller JAD."
+   ],
+   "e": "La entrevista es la técnica más habitual."
+  },
+  {
+   "q": "El estándar de referencia actual para la especificación de requisitos del software (ERS), que sustituyó al IEEE 830-1998, es la:",
+   "o": [
+    "ISO/IEC/IEEE 29148:2018.",
+    "ISO/IEC/IEEE 12207:2017.",
+    "ISO/IEC/IEEE 14764:2022.",
+    "ISO/IEC 20926:2009."
+   ],
+   "e": "La ISO/IEC 20926 es el método IFPUG de puntos de función."
+  },
+  {
+   "q": "Según las características de la ERS, un requisito es verificable cuando:",
+   "o": [
+    "Existe un método finito y objetivo para comprobar que se cumple.",
+    "Admite una sola interpretación por parte de todos los lectores.",
+    "Su origen y sus productos derivados pueden seguirse en ambos sentidos.",
+    "No contradice a ningún otro requisito de la especificación."
+   ],
+   "e": "Las demás son inequívoco, trazable y consistente."
+  },
+  {
+   "q": "Según las características de la ERS, un requisito es inequívoco cuando:",
+   "o": [
+    "Admite una sola interpretación.",
+    "No contiene contradicciones internas.",
+    "Refleja una necesidad real del usuario.",
+    "Está ordenado por importancia y estabilidad."
+   ],
+   "e": "Consistente, correcto y priorizado son las otras."
+  },
+  {
+   "q": "Que el origen de un requisito y los elementos que lo materializan puedan seguirse en ambos sentidos corresponde a la característica de:",
+   "o": [
+    "Trazabilidad.",
+    "Consistencia.",
+    "Completitud.",
+    "Modificabilidad."
+   ],
+   "e": "Se apoya en la matriz de trazabilidad."
+  },
+  {
+   "q": "En la gestión de requisitos, la línea base es:",
+   "o": [
+    "El conjunto de requisitos revisado y aprobado que solo cambia mediante control formal.",
+    "La primera versión de los requisitos obtenida en las entrevistas iniciales con usuarios.",
+    "El documento que enlaza cada requisito con el diseño, el código y las pruebas.",
+    "La lista de requisitos priorizados que se desarrollarán en la siguiente iteración."
+   ],
+   "e": "Sirve de referencia contractual."
+  },
+  {
+   "q": "La técnica de priorización MoSCoW clasifica los requisitos en:",
+   "o": [
+    "Must, Should, Could y Won't have.",
+    "Mandatory, Optional, Secondary y Conditional.",
+    "Major, Optional, Small y Complex.",
+    "Must, Optional, Should y Can have."
+   ],
+   "e": "Imprescindible, importante, deseable y descartado por ahora."
+  },
+  {
+   "q": "Un caso de uso describe:",
+   "o": [
+    "Una secuencia de interacciones entre el sistema y sus actores que produce un resultado de valor para un actor.",
+    "La estructura de clases del sistema con sus atributos, sus operaciones y las relaciones entre ellas.",
+    "Una funcionalidad breve contada desde la perspectiva de quien la necesita, como recordatorio para conversar.",
+    "El conjunto de pruebas que debe superar el sistema antes de su aceptación formal por el cliente."
+   ],
+   "e": "La tercera opción describe la historia de usuario."
+  },
+  {
+   "q": "En un caso de uso, el actor que inicia el caso y obtiene el valor es el actor:",
+   "o": [
+    "Primario.",
+    "Secundario.",
+    "Abstracto.",
+    "Externo."
+   ],
+   "e": "El secundario da soporte, como un sistema externo de notificaciones."
+  },
+  {
+   "q": "En el diagrama de casos de uso, la relación en la que el caso base incorpora siempre el comportamiento de otro caso, factorizando pasos comunes, es:",
+   "o": [
+    "La inclusión (include).",
+    "La extensión (extend).",
+    "La generalización.",
+    "La asociación."
+   ],
+   "e": "La extensión añade comportamiento opcional o condicional."
+  },
+  {
+   "q": "En el diagrama de casos de uso, la relación extend se caracteriza porque:",
+   "o": [
+    "Añade comportamiento opcional o condicional, y la flecha va del extensor al caso base.",
+    "El caso base incorpora siempre el comportamiento del otro caso, con la flecha hacia el incluido.",
+    "El caso hijo hereda y especializa el comportamiento del caso padre.",
+    "Vincula a un actor con los casos de uso en los que participa."
+   ],
+   "e": "La flecha discontinua apunta del caso extensor al caso base."
+  },
+  {
+   "q": "En la plantilla de descripción de un caso de uso, el estado en que debe quedar el sistema tras su ejecución se recoge en:",
+   "o": [
+    "Las postcondiciones.",
+    "Las precondiciones.",
+    "El flujo alternativo.",
+    "El resumen."
+   ],
+   "e": "Las precondiciones indican qué debe cumplirse antes."
+  },
+  {
+   "q": "Los casos de uso tienen su origen en el método OOSE de:",
+   "o": [
+    "Ivar Jacobson.",
+    "Grady Booch.",
+    "James Rumbaugh.",
+    "Barry Boehm."
+   ],
+   "e": "1992; después se integraron en el Proceso Unificado y UML."
+  },
+  {
+   "q": "El formato habitual de una historia de usuario es:",
+   "o": [
+    "«Como [rol], quiero [funcionalidad] para [beneficio]».",
+    "«Dado [contexto], cuando [acción], entonces [resultado]».",
+    "«El sistema deberá [función] cuando [condición]».",
+    "«Si [precondición], entonces [postcondición]»."
+   ],
+   "e": "Dado-Cuando-Entonces es el formato de los criterios de aceptación."
+  },
+  {
+   "q": "Las 3 C de las historias de usuario, según Ron Jeffries, son:",
+   "o": [
+    "Tarjeta, conversación y confirmación.",
+    "Cliente, código y comprobación.",
+    "Coste, calidad y calendario.",
+    "Concepción, construcción y cierre."
+   ],
+   "e": "La confirmación son los criterios de aceptación."
+  },
+  {
+   "q": "En los criterios INVEST de Bill Wake, la letra E significa que la historia debe ser:",
+   "o": [
+    "Estimable.",
+    "Específica.",
+    "Esencial.",
+    "Entregable."
+   ],
+   "e": "Independiente, Negociable, Valiosa, Estimable, pequeña y verificable."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una característica de los criterios INVEST?",
+   "o": [
+    "Inmutable.",
+    "Independiente.",
+    "Negociable.",
+    "Verificable (Testable)."
+   ],
+   "e": "Las historias deben ser negociables, no inmutables."
+  },
+  {
+   "q": "El formato Dado-Cuando-Entonces (Given-When-Then) de los criterios de aceptación corresponde a la sintaxis:",
+   "o": [
+    "Gherkin.",
+    "Markdown.",
+    "YAML.",
+    "BPMN."
+   ],
+   "e": "Base de las pruebas de aceptación automatizadas (BDD)."
+  },
+  {
+   "q": "Una historia de usuario demasiado grande para completarse en una iteración y que debe descomponerse se denomina:",
+   "o": [
+    "Épica.",
+    "Tarea.",
+    "Spike.",
+    "Tema."
+   ],
+   "e": "Vive en el product backlog priorizado."
+  },
+  {
+   "q": "Frente a los casos de uso, las historias de usuario se caracterizan por:",
+   "o": [
+    "Un detalle mínimo que se completa en conversación justo a tiempo.",
+    "Un detalle completo por adelantado, con flujos alternativos y excepciones.",
+    "Un documento estructurado acompañado de un diagrama UML.",
+    "Su uso preferente en contratos cerrados con requisitos estables."
+   ],
+   "e": "Las demás opciones describen los casos de uso."
+  },
+  {
+   "q": "El prototipo que se construye rápido para aclarar requisitos y se descarta después, sin pasar a producción, es el prototipo:",
+   "o": [
+    "Desechable.",
+    "Evolutivo.",
+    "De alta fidelidad.",
+    "Incremental."
+   ],
+   "e": "El evolutivo se refina hasta convertirse en el producto final."
+  },
+  {
+   "q": "El artefacto de prototipado que muestra la estructura de una pantalla sin estilo visual se denomina:",
+   "o": [
+    "Wireframe.",
+    "Mockup.",
+    "Sketch.",
+    "Prototipo interactivo."
+   ],
+   "e": "El mockup es el diseño visual estático."
+  },
+  {
+   "q": "El diseño visual estático de una pantalla, con apariencia cercana a la final pero sin interacción, se denomina:",
+   "o": [
+    "Mockup.",
+    "Wireframe.",
+    "Sketch.",
+    "Storyboard."
+   ],
+   "e": "El prototipo interactivo es navegable, sin lógica real."
+  },
+  {
+   "q": "Según Pressman, las dimensiones del diseño del software son:",
+   "o": [
+    "Datos, arquitectónico, de interfaz y procedimental.",
+    "Conceptual, lógico, físico y de despliegue.",
+    "Estático, dinámico, funcional y de implantación.",
+    "Análisis, construcción, pruebas e implantación."
+   ],
+   "e": "El procedimental se sitúa a nivel de componentes."
+  },
+  {
+   "q": "El principio de diseño según el cual cada módulo debe hacer una sola cosa completa y depender lo mínimo de los demás es el de:",
+   "o": [
+    "Alta cohesión y bajo acoplamiento.",
+    "Baja cohesión y alto acoplamiento.",
+    "Alta cohesión y alto acoplamiento.",
+    "Baja cohesión y bajo acoplamiento."
+   ],
+   "e": "Cohesión: una sola cosa; acoplamiento: dependencia mínima."
+  },
+  {
+   "q": "El principio de ocultación de información, según el cual cada módulo esconde sus decisiones internas tras una interfaz estable, se debe a:",
+   "o": [
+    "David Parnas.",
+    "Edsger Dijkstra.",
+    "Tom DeMarco.",
+    "Larry Constantine."
+   ],
+   "e": "Constantine formuló los conceptos de cohesión y acoplamiento."
+  },
+  {
+   "q": "El principio de diseño que sitúa la presentación, el negocio y los datos en elementos distintos es la:",
+   "o": [
+    "Separación de intereses.",
+    "Ocultación de información.",
+    "Abstracción.",
+    "Reutilización."
+   ],
+   "e": "Separation of concerns."
+  },
+  {
+   "q": "El análisis de puntos de función fue creado por:",
+   "o": [
+    "Allan Albrecht en IBM en 1979.",
+    "Barry Boehm en TRW en 1981.",
+    "Capers Jones en 1986.",
+    "Tom DeMarco en 1982."
+   ],
+   "e": "Boehm creó COCOMO en 1981."
+  },
+  {
+   "q": "El método IFPUG de puntos de función está normalizado como:",
+   "o": [
+    "ISO/IEC 20926.",
+    "ISO/IEC 19761.",
+    "ISO/IEC 24570.",
+    "ISO/IEC 29881."
+   ],
+   "e": "19761 es COSMIC, 24570 NESMA y 29881 FiSMA."
+  },
+  {
+   "q": "En el análisis de puntos de función, un grupo de datos de otra aplicación que la aplicación medida solo consulta se cuenta como:",
+   "o": [
+    "EIF (fichero de interfaz externo).",
+    "ILF (fichero lógico interno).",
+    "EQ (consulta externa sin cálculo).",
+    "EI (entrada externa)."
+   ],
+   "e": "El ILF es mantenido por la propia aplicación."
+  },
+  {
+   "q": "En el análisis de puntos de función, una salida con elaboración o cálculo, como un informe estadístico, se cuenta como:",
+   "o": [
+    "EO (salida externa).",
+    "EQ (consulta externa).",
+    "EI (entrada externa).",
+    "ILF (fichero lógico interno)."
+   ],
+   "e": "La EQ recupera datos sin cálculo."
+  },
+  {
+   "q": "En el método IFPUG, el factor de ajuste (VAF) se calcula como 0,65 + 0,01 × ΣGSC, donde las características generales del sistema son:",
+   "o": [
+    "14, valoradas de 0 a 5.",
+    "10, valoradas de 1 a 10.",
+    "17, valoradas de 0 a 3.",
+    "5, valoradas de 1 a 9."
+   ],
+   "e": "El factor queda entre 0,65 y 1,35."
+  },
+  {
+   "q": "Si la suma de las características generales del sistema es 42 y los puntos de función sin ajustar son 100, los puntos de función ajustados son:",
+   "o": [
+    "107.",
+    "142.",
+    "65.",
+    "135."
+   ],
+   "e": "VAF = 0,65 + 0,42 = 1,07; 100 × 1,07 = 107."
+  },
+  {
+   "q": "En el método IFPUG, el peso de un fichero lógico interno (ILF) de complejidad media es:",
+   "o": [
+    "10.",
+    "7.",
+    "5.",
+    "15."
+   ],
+   "e": "ILF: 7, 10 y 15; EIF: 5, 7 y 10."
+  }
+ ]
+}
