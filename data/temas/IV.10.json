@@ -1,0 +1,605 @@
+{
+ "tema": "IV.10",
+ "preguntas": [
+  {
+   "q": "En una WAN, el límite físico que separa la responsabilidad del cliente de la del operador es el:",
+   "o": [
+    "Punto de demarcación.",
+    "Bucle local.",
+    "Equipo DCE.",
+    "Punto de presencia."
+   ],
+   "e": "El bucle local es la última milla."
+  },
+  {
+   "q": "En la infraestructura WAN, los módems y las unidades CSU/DSU son equipos:",
+   "o": [
+    "DCE.",
+    "DTE.",
+    "CPE de usuario final.",
+    "PE del operador."
+   ],
+   "e": "Equipo de comunicación de datos."
+  },
+  {
+   "q": "La conmutación en la que cada nodo almacena y reenvía el mensaje completo, hoy en desuso, es la conmutación de:",
+   "o": [
+    "Mensajes.",
+    "Circuitos.",
+    "Paquetes.",
+    "Etiquetas."
+   ],
+   "e": "Store and forward del mensaje entero."
+  },
+  {
+   "q": "El protocolo de enlace para líneas punto a punto que admite autenticación PAP o CHAP es:",
+   "o": [
+    "PPP.",
+    "HDLC.",
+    "LAPD.",
+    "SLIP."
+   ],
+   "e": "CHAP usa desafío-respuesta; PAP envía la contraseña en claro."
+  },
+  {
+   "q": "En Frame Relay, cada circuito virtual se identifica mediante un:",
+   "o": [
+    "DLCI.",
+    "VPI/VCI.",
+    "LSP.",
+    "VNI."
+   ],
+   "e": "Data Link Connection Identifier, de significado local."
+  },
+  {
+   "q": "La tecnología WAN que realizaba corrección de errores salto a salto y abarcaba las capas 1 a 3 es:",
+   "o": [
+    "X.25.",
+    "Frame Relay.",
+    "ATM.",
+    "MPLS."
+   ],
+   "e": "Lenta pero robusta."
+  },
+  {
+   "q": "Una célula ATM tiene un tamaño de:",
+   "o": [
+    "53 bytes, con 5 de cabecera y 48 de datos.",
+    "64 bytes, con 4 de cabecera y 60 de datos.",
+    "48 bytes, con 5 de cabecera y 43 de datos.",
+    "128 bytes, con 8 de cabecera y 120 de datos."
+   ],
+   "e": "Tamaño fijo, conmutación por hardware."
+  },
+  {
+   "q": "En ATM, los campos de la cabecera que identifican la conexión virtual son:",
+   "o": [
+    "VPI y VCI.",
+    "DLCI y FECN.",
+    "LSP y FEC.",
+    "PTI y CLP."
+   ],
+   "e": "Camino virtual y canal virtual."
+  },
+  {
+   "q": "En la cabecera ATM, el campo CLP sirve para:",
+   "o": [
+    "Indicar qué células pueden descartarse ante congestión.",
+    "Detectar y corregir errores en la cabecera de la célula.",
+    "Identificar el tipo de carga útil transportada.",
+    "Controlar el flujo en la interfaz usuario-red."
+   ],
+   "e": "Cell Loss Priority; el HEC protege la cabecera."
+  },
+  {
+   "q": "La clase de servicio ATM sin garantías de calidad (best effort) es:",
+   "o": [
+    "UBR.",
+    "CBR.",
+    "rt-VBR.",
+    "ABR."
+   ],
+   "e": "Unspecified Bit Rate."
+  },
+  {
+   "q": "La capa de adaptación ATM más utilizada para el transporte de datos IP es la:",
+   "o": [
+    "AAL5.",
+    "AAL1.",
+    "AAL2.",
+    "AAL3/4."
+   ],
+   "e": "AAL1 para tasa constante (voz)."
+  },
+  {
+   "q": "La trama básica de SDH se denomina:",
+   "o": [
+    "STM-1, a 155,52 Mbps.",
+    "STS-1, a 51,84 Mbps.",
+    "E1, a 2,048 Mbps.",
+    "OC-48, a 2,5 Gbps."
+   ],
+   "e": "STS-1 es la de SONET."
+  },
+  {
+   "q": "La duración de una trama SDH es de:",
+   "o": [
+    "125 µs.",
+    "1 ms.",
+    "10 ms.",
+    "250 µs."
+   ],
+   "e": "8.000 tramas por segundo."
+  },
+  {
+   "q": "La trama STM-1 de SDH tiene una estructura de:",
+   "o": [
+    "270 columnas por 9 filas de octetos.",
+    "125 columnas por 8 filas de octetos.",
+    "53 columnas por 9 filas de octetos.",
+    "90 columnas por 9 filas de octetos."
+   ],
+   "e": "Los 9 primeros octetos de cada fila son tara y punteros."
+  },
+  {
+   "q": "En SDH, la velocidad de los niveles jerárquicos aumenta en múltiplos de:",
+   "o": [
+    "4.",
+    "2.",
+    "3.",
+    "8."
+   ],
+   "e": "STM-1, STM-4, STM-16, STM-64."
+  },
+  {
+   "q": "En SDH, el contenedor virtual (VC) está formado por:",
+   "o": [
+    "El contenedor más la tara de trayecto (POH).",
+    "El contenedor más el puntero de unidad tributaria.",
+    "Varias unidades tributarias de grupo.",
+    "La tara de sección más la de multiplexación."
+   ],
+   "e": "TU = VC + puntero."
+  },
+  {
+   "q": "En SDH, los punteros se utilizan para:",
+   "o": [
+    "Localizar el comienzo del VC y compensar las diferencias de fase entre relojes.",
+    "Indicar la dirección de destino de cada trama dentro de la red de transporte.",
+    "Corregir los errores de transmisión detectados en la tara de sección.",
+    "Señalizar el establecimiento y liberación de los circuitos."
+   ],
+   "e": "Facilitan la inserción y extracción de tributarios."
+  },
+  {
+   "q": "Una trama STM-1 puede transportar hasta:",
+   "o": [
+    "63 E1.",
+    "32 E1.",
+    "84 E1.",
+    "16 E1."
+   ],
+   "e": "E1 de 2 Mbps."
+  },
+  {
+   "q": "El equipo SDH que permite insertar y extraer señales tributarias sin demultiplexar toda la señal es el:",
+   "o": [
+    "ADM.",
+    "DXC.",
+    "Regenerador.",
+    "Multiplexor terminal."
+   ],
+   "e": "Add-Drop Multiplexer."
+  },
+  {
+   "q": "En la sincronización de redes SDH, el reloj de mayor nivel jerárquico se denomina:",
+   "o": [
+    "PRC.",
+    "SSU.",
+    "SEC.",
+    "NTP."
+   ],
+   "e": "Primary Reference Clock (UIT-T G.811)."
+  },
+  {
+   "q": "La tecnología WDM multiplexa varias señales sobre una misma fibra mediante:",
+   "o": [
+    "Distintas longitudes de onda.",
+    "Distintas ranuras de tiempo.",
+    "Distintos códigos ortogonales.",
+    "Distintas polarizaciones de la luz."
+   ],
+   "e": "Multiplexación por división en longitud de onda."
+  },
+  {
+   "q": "La CWDM se caracteriza por:",
+   "o": [
+    "Hasta 18 canales con separación de 20 nm y menor coste.",
+    "Hasta 160 canales con separación de 0,8 nm.",
+    "Láseres de alta precisión estabilizados en temperatura.",
+    "Alcances de miles de kilómetros con amplificación óptica."
+   ],
+   "e": "Hasta unos 80 km."
+  },
+  {
+   "q": "Frente a CWDM, la DWDM ofrece:",
+   "o": [
+    "Más canales y mayores distancias, con láseres y filtros más precisos.",
+    "Menor coste de componentes y mayor separación entre longitudes de onda.",
+    "Menos canales, pero con láseres sin necesidad de control de temperatura.",
+    "Un número fijo de 18 canales en toda la ventana de transmisión."
+   ],
+   "e": "40, 80 o 160 canales con 100, 50 o 25 GHz."
+  },
+  {
+   "q": "En DWDM, una separación entre canales de 50 GHz permite aproximadamente:",
+   "o": [
+    "80 canales.",
+    "18 canales.",
+    "40 canales.",
+    "160 canales."
+   ],
+   "e": "100 GHz: 40; 25 GHz: 160."
+  },
+  {
+   "q": "La cabecera MPLS tiene una longitud de:",
+   "o": [
+    "32 bits.",
+    "20 bits.",
+    "64 bits.",
+    "16 bits."
+   ],
+   "e": "20 de etiqueta, 3 EXP/TC, 1 S y 8 TTL."
+  },
+  {
+   "q": "En la cabecera MPLS, la etiqueta propiamente dicha ocupa:",
+   "o": [
+    "20 bits.",
+    "32 bits.",
+    "12 bits.",
+    "8 bits."
+   ],
+   "e": "El bit S indica el final de la pila de etiquetas."
+  },
+  {
+   "q": "En MPLS, el bit S de la cabecera permite:",
+   "o": [
+    "Apilar etiquetas de forma jerárquica.",
+    "Indicar la clase de servicio del paquete.",
+    "Controlar el número de saltos del paquete.",
+    "Señalizar el establecimiento del LSP."
+   ],
+   "e": "Bottom of stack."
+  },
+  {
+   "q": "MPLS se considera una tecnología de nivel:",
+   "o": [
+    "2,5, entre el enlace y la red.",
+    "3, igual que el protocolo IP.",
+    "1, en la capa física.",
+    "4, junto con TCP."
+   ],
+   "e": "Conmuta por etiquetas cortas en lugar de consultar la IP."
+  },
+  {
+   "q": "En MPLS, el conjunto de paquetes que reciben la misma etiqueta y siguen el mismo trayecto se denomina:",
+   "o": [
+    "FEC.",
+    "LSP.",
+    "LIB.",
+    "VRF."
+   ],
+   "e": "Forwarding Equivalence Class."
+  },
+  {
+   "q": "En MPLS, el camino unidireccional que siguen los paquetes de una misma FEC es el:",
+   "o": [
+    "LSP.",
+    "LDP.",
+    "LER.",
+    "PVC."
+   ],
+   "e": "Label Switched Path."
+  },
+  {
+   "q": "El router MPLS situado en el borde de la red, que pone y quita las etiquetas, es el:",
+   "o": [
+    "LER.",
+    "LSR interior.",
+    "Router P.",
+    "Router CE."
+   ],
+   "e": "Label Edge Router."
+  },
+  {
+   "q": "En el núcleo de una red MPLS, los LSR:",
+   "o": [
+    "Conmutan los paquetes intercambiando la etiqueta.",
+    "Consultan la dirección IP de destino en cada salto.",
+    "Clasifican los paquetes en FEC al entrar a la red.",
+    "Eliminan la etiqueta antes de entregar el paquete."
+   ],
+   "e": "Label swapping."
+  },
+  {
+   "q": "Los LSP con ingeniería de tráfico en MPLS se establecen con protocolos como:",
+   "o": [
+    "RSVP-TE o CR-LDP.",
+    "OSPF-TE o RIPng.",
+    "BGP o EGP.",
+    "PPP o HDLC."
+   ],
+   "e": "LDP distribuye etiquetas sin restricciones."
+  },
+  {
+   "q": "El protocolo que usan los LSR para distribuir las etiquetas MPLS es:",
+   "o": [
+    "LDP.",
+    "LMP.",
+    "LACP.",
+    "LLDP."
+   ],
+   "e": "Label Distribution Protocol."
+  },
+  {
+   "q": "Una diferencia de GMPLS respecto a MPLS es que:",
+   "o": [
+    "Admite LSP bidireccionales y conmutación en tiempo, longitud de onda o fibra.",
+    "Solo permite la conmutación de paquetes IP en el núcleo de la red.",
+    "Elimina la separación entre el plano de datos y el plano de control de red.",
+    "Sustituye las etiquetas por las direcciones IP de destino."
+   ],
+   "e": "Generalized MPLS."
+  },
+  {
+   "q": "El protocolo de GMPLS para la gestión y mantenimiento de los enlaces es:",
+   "o": [
+    "LMP, sobre UDP.",
+    "LDP, sobre TCP.",
+    "RSVP, sobre IP.",
+    "BFD, sobre UDP."
+   ],
+   "e": "Link Management Protocol."
+  },
+  {
+   "q": "Los servicios Carrier Ethernet definidos por el MEF son:",
+   "o": [
+    "E-Line, E-LAN y E-Tree.",
+    "VPLS, VPWS y VXLAN-EVPN.",
+    "CBR, VBR y UBR.",
+    "PE, P y CE."
+   ],
+   "e": "Punto a punto, multipunto y punto-multipunto."
+  },
+  {
+   "q": "El servicio Carrier Ethernet punto a multipunto es:",
+   "o": [
+    "E-Tree.",
+    "E-Line.",
+    "E-LAN.",
+    "E-Access."
+   ],
+   "e": "Ethernet Virtual Private Tree."
+  },
+  {
+   "q": "VPLS es un servicio que:",
+   "o": [
+    "Crea una VPN de nivel 2 multipunto que une LAN dispersas como si fueran una.",
+    "Establece una VPN de nivel 3 con encaminamiento IP independiente por cliente.",
+    "Conecta dos sedes mediante un único circuito virtual punto a punto.",
+    "Cifra el tráfico entre las sedes de la organización mediante IPsec."
+   ],
+   "e": "Estándar IETF sobre IP/MPLS."
+  },
+  {
+   "q": "En una red VPLS, el equipo del operador que ofrece las interfaces al cliente es el:",
+   "o": [
+    "PE.",
+    "P.",
+    "CE.",
+    "LSR interior."
+   ],
+   "e": "Provider Edge; el P es interno; el CE es del cliente."
+  },
+  {
+   "q": "La principal ventaja de H-VPLS frente a VPLS es:",
+   "o": [
+    "Mejor escalabilidad, al exigir la malla completa solo en el núcleo.",
+    "Eliminar la necesidad de MPLS en el núcleo de la red del operador.",
+    "Permitir el cifrado extremo a extremo del tráfico.",
+    "Simplificar el control de bucles en la red."
+   ],
+   "e": "U-PE y N-PE."
+  },
+  {
+   "q": "Las redes definidas por software (SDN) se basan en:",
+   "o": [
+    "Separar el plano de control del de datos y centralizar el control.",
+    "Integrar el plano de control y el de datos en cada dispositivo de red.",
+    "Sustituir los switches físicos por máquinas virtuales.",
+    "Eliminar los protocolos de encaminamiento dinámico."
+   ],
+   "e": "Controlador programable con visión global."
+  },
+  {
+   "q": "En SDN, la interfaz que comunica el controlador con los dispositivos de reenvío es la:",
+   "o": [
+    "Southbound.",
+    "Northbound.",
+    "Eastbound.",
+    "Westbound."
+   ],
+   "e": "Protocolo estándar: OpenFlow."
+  },
+  {
+   "q": "El protocolo estándar de la interfaz southbound en SDN, mantenido por la ONF, es:",
+   "o": [
+    "OpenFlow.",
+    "OpenStack.",
+    "OpenConfig.",
+    "OpenVPN."
+   ],
+   "e": "Versión 1.5.1 (2015)."
+  },
+  {
+   "q": "En SDN, la interfaz northbound expone el controlador a las aplicaciones habitualmente mediante:",
+   "o": [
+    "API REST.",
+    "OpenFlow.",
+    "OVSDB.",
+    "SNMP."
+   ],
+   "e": "Hacia arriba."
+  },
+  {
+   "q": "Son controladores SDN de código abierto:",
+   "o": [
+    "OpenDaylight y ONOS.",
+    "OpenStack y Kubernetes.",
+    "Nagios y Zabbix.",
+    "Quagga y Bird."
+   ],
+   "e": "Quagga y Bird son demonios de encaminamiento."
+  },
+  {
+   "q": "VXLAN encapsula tramas Ethernet en:",
+   "o": [
+    "UDP, puerto 4789, con un VNI de 24 bits.",
+    "TCP, puerto 443, con un VNI de 12 bits.",
+    "GRE, con un identificador de VLAN de 12 bits.",
+    "MPLS, con una etiqueta de 20 bits."
+   ],
+   "e": "Unos 16,7 millones de segmentos frente a 4094 VLAN."
+  },
+  {
+   "q": "La virtualización de funciones de red (NFV) consiste en:",
+   "o": [
+    "Ejecutar las funciones de red como software sobre servidores estándar.",
+    "Separar el plano de control del plano de datos de los switches físicos.",
+    "Crear redes de nivel 2 sobre una red IP mediante túneles VXLAN.",
+    "Dividir un switch físico en varias VLAN independientes."
+   ],
+   "e": "Impulsada por el ETSI desde 2012."
+  },
+  {
+   "q": "En la arquitectura NFV del ETSI, el bloque que gestiona la infraestructura virtualizada, como OpenStack, es el:",
+   "o": [
+    "VIM.",
+    "VNFM.",
+    "NFVO.",
+    "NFVI."
+   ],
+   "e": "Virtualised Infrastructure Manager."
+  },
+  {
+   "q": "En NFV, la función de red implementada en software, como un cortafuegos virtual, se denomina:",
+   "o": [
+    "VNF.",
+    "NFVI.",
+    "MANO.",
+    "PNF."
+   ],
+   "e": "Virtualised Network Function; PNF es la física."
+  },
+  {
+   "q": "La relación entre SDN y NFV es que:",
+   "o": [
+    "Son complementarias pero independientes.",
+    "NFV es una versión de SDN para redes móviles.",
+    "SDN es imprescindible para desplegar NFV.",
+    "Son dos nombres del mismo concepto."
+   ],
+   "e": "NFV virtualiza las funciones; SDN programa la conectividad."
+  },
+  {
+   "q": "Una característica diferencial de SD-WAN es:",
+   "o": [
+    "Encaminar cada aplicación por el enlace que cumple su SLA según la calidad medida.",
+    "Usar exclusivamente líneas MPLS dedicadas de un único operador para todas las sedes.",
+    "Llevar todo el tráfico a Internet a través del centro de datos corporativo central.",
+    "Configurar manualmente cada equipo de sede mediante consola local."
+   ],
+   "e": "Además, salida local a Internet."
+  },
+  {
+   "q": "En SD-WAN, el despliegue zero-touch consiste en que:",
+   "o": [
+    "El equipo de la sede se autoconfigura al conectarse.",
+    "No es necesario instalar ningún equipo en la sede.",
+    "El tráfico no atraviesa ningún enlace del operador.",
+    "Los usuarios no necesitan autenticarse en la red."
+   ],
+   "e": "Desde el orquestador."
+  },
+  {
+   "q": "El término SASE, acuñado por Gartner en 2019, designa:",
+   "o": [
+    "La convergencia de SD-WAN con la seguridad entregada desde la nube.",
+    "La red de superposición cifrada de SD-WAN sin servicios de seguridad.",
+    "El conjunto de servicios de seguridad en la nube sin la SD-WAN.",
+    "El estándar del MEF que define el servicio SD-WAN."
+   ],
+   "e": "La tercera opción es SSE."
+  },
+  {
+   "q": "El servicio SD-WAN está estandarizado por el:",
+   "o": [
+    "MEF, en la norma MEF 70.",
+    "IETF, en el RFC 7348.",
+    "ETSI, en la GS NFV 002.",
+    "IEEE, en la norma 802.1Q."
+   ],
+   "e": "Revisión MEF 70.1 de 2021."
+  },
+  {
+   "q": "RIP es un protocolo de encaminamiento:",
+   "o": [
+    "De vector distancia, máximo 15 saltos.",
+    "De estado de enlace, con Dijkstra.",
+    "De vector de caminos, entre AS.",
+    "Híbrido propietario de Cisco (EIGRP)."
+   ],
+   "e": "16 saltos es infinito."
+  },
+  {
+   "q": "OSPF es un protocolo de encaminamiento interior:",
+   "o": [
+    "De estado de enlace, que calcula rutas con Dijkstra.",
+    "De vector distancia, con un máximo de 15 saltos.",
+    "De vector de caminos, usado entre sistemas autónomos.",
+    "Estático, configurado manualmente por el administrador."
+   ],
+   "e": "Organizado en áreas con el área 0 como troncal."
+  },
+  {
+   "q": "En OSPF, el área troncal a la que deben conectarse todas las demás es el:",
+   "o": [
+    "Área 0.",
+    "Área 1.",
+    "Área 255.",
+    "Área stub."
+   ],
+   "e": "Backbone."
+  },
+  {
+   "q": "El protocolo de encaminamiento entre sistemas autónomos utilizado en Internet es:",
+   "o": [
+    "BGP.",
+    "OSPF.",
+    "IS-IS.",
+    "EIGRP."
+   ],
+   "e": "Protocolo de vector de caminos sobre TCP 179."
+  },
+  {
+   "q": "El protocolo BGP intercambia la información de encaminamiento sobre:",
+   "o": [
+    "TCP, puerto 179.",
+    "UDP, puerto 520.",
+    "IP, protocolo 89.",
+    "UDP, puerto 179."
+   ],
+   "e": "RIP usa UDP 520; OSPF el protocolo IP 89."
+  }
+ ]
+}

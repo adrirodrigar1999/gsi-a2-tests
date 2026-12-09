@@ -1,0 +1,605 @@
+{
+ "tema": "IV.11",
+ "preguntas": [
+  {
+   "q": "El grupo de trabajo del IEEE que normaliza las redes de área local inalámbricas es el:",
+   "o": [
+    "802.11.",
+    "802.15.",
+    "802.16.",
+    "802.3."
+   ],
+   "e": "802.15 WPAN y 802.16 WMAN."
+  },
+  {
+   "q": "Bluetooth está normalizado por el IEEE como:",
+   "o": [
+    "802.15.1.",
+    "802.15.4.",
+    "802.11b.",
+    "802.16."
+   ],
+   "e": "ZigBee funciona sobre 802.15.4."
+  },
+  {
+   "q": "La tecnología WiMAX corresponde al estándar:",
+   "o": [
+    "IEEE 802.16.",
+    "IEEE 802.11ac.",
+    "IEEE 802.15.4.",
+    "IEEE 802.20."
+   ],
+   "e": "Red metropolitana inalámbrica, hoy legado."
+  },
+  {
+   "q": "La marca Wi-Fi y la certificación de interoperabilidad de los equipos 802.11 las otorga:",
+   "o": [
+    "La Wi-Fi Alliance.",
+    "El IEEE (comité 802).",
+    "La UIT.",
+    "El ETSI europeo."
+   ],
+   "e": "El IEEE elabora los estándares."
+  },
+  {
+   "q": "En la arquitectura 802.11, el elemento que hace de puente entre el medio radio y la red cableada es el:",
+   "o": [
+    "Punto de acceso (AP).",
+    "Sistema de distribución.",
+    "BSS independiente.",
+    "SSID."
+   ],
+   "e": "Las estaciones (STA) se asocian a él."
+  },
+  {
+   "q": "Un BSS independiente (IBSS) es aquel en el que:",
+   "o": [
+    "Las estaciones se comunican directamente, sin punto de acceso.",
+    "Varios puntos de acceso se unen mediante un sistema de distribución.",
+    "Las estaciones se comunican siempre a través de un punto de acceso.",
+    "Los puntos de acceso comparten un mismo canal sin estaciones."
+   ],
+   "e": "Modo ad hoc."
+  },
+  {
+   "q": "Un ESS (Extended Service Set) está formado por:",
+   "o": [
+    "Varios BSS interconectados por un sistema de distribución.",
+    "Un único punto de acceso con todas sus estaciones.",
+    "Un grupo de estaciones que se comunican sin AP.",
+    "Los canales que no se solapan en la banda de 2,4 GHz."
+   ],
+   "e": "Permite la itinerancia."
+  },
+  {
+   "q": "El SSID es:",
+   "o": [
+    "El nombre lógico de la red inalámbrica.",
+    "La dirección MAC del punto de acceso.",
+    "El canal de radio que utiliza el AP.",
+    "La clave de cifrado compartida."
+   ],
+   "e": "Lo comparten los AP de un mismo ESS."
+  },
+  {
+   "q": "La dirección MAC del punto de acceso, que identifica a un BSS, se denomina:",
+   "o": [
+    "BSSID.",
+    "SSID.",
+    "ESSID.",
+    "DSID."
+   ],
+   "e": "El SSID es el nombre lógico."
+  },
+  {
+   "q": "El método de acceso al medio de 802.11 es:",
+   "o": [
+    "CSMA/CA.",
+    "CSMA/CD.",
+    "Paso de testigo.",
+    "TDMA puro."
+   ],
+   "e": "Prevención de colisiones con confirmación ACK."
+  },
+  {
+   "q": "Las redes 802.11 utilizan CSMA/CA en lugar de CSMA/CD porque:",
+   "o": [
+    "Una estación no puede detectar colisiones mientras transmite.",
+    "El medio radio es full-duplex y no se producen colisiones.",
+    "Las tramas inalámbricas son de tamaño fijo y pequeño.",
+    "Los puntos de acceso asignan ranuras de tiempo a cada estación."
+   ],
+   "e": "El medio es compartido y semidúplex."
+  },
+  {
+   "q": "El intercambio RTS/CTS en 802.11 permite mitigar el problema del:",
+   "o": [
+    "Nodo oculto.",
+    "Nodo expuesto a interferencias de microondas.",
+    "Desvanecimiento por multitrayecto.",
+    "Solapamiento de canales adyacentes."
+   ],
+   "e": "Reserva el medio antes de transmitir."
+  },
+  {
+   "q": "En la banda de 2,4 GHz, en Europa, los canales que no se solapan son:",
+   "o": [
+    "1, 6 y 11.",
+    "1, 2 y 3.",
+    "36, 40 y 44.",
+    "1, 7 y 14."
+   ],
+   "e": "Hay 13 canales, solo 3 sin solape en la práctica."
+  },
+  {
+   "q": "La banda de 2,4 GHz, frente a la de 5 GHz, ofrece:",
+   "o": [
+    "Mayor alcance, pero más interferencias y menos canales.",
+    "Más canales sin solape y mayor anchura de canal.",
+    "Menor alcance y mejor penetración en paredes.",
+    "Velocidades máximas superiores en todos los estándares."
+   ],
+   "e": "Es banda ISM compartida."
+  },
+  {
+   "q": "La banda de 6 GHz se abrió para Wi-Fi con las generaciones:",
+   "o": [
+    "Wi-Fi 6E y Wi-Fi 7.",
+    "Wi-Fi 4 y Wi-Fi 5.",
+    "Wi-Fi 5 y Wi-Fi 6.",
+    "802.11a y 802.11g."
+   ],
+   "e": "En Europa, 5945-6425 MHz."
+  },
+  {
+   "q": "El estándar 802.11b alcanzaba una velocidad máxima de:",
+   "o": [
+    "11 Mbps en 2,4 GHz.",
+    "54 Mbps en 5 GHz.",
+    "54 Mbps en 2,4 GHz.",
+    "2 Mbps en 5 GHz."
+   ],
+   "e": "802.11a: 54 Mbps en 5 GHz; 802.11g: 54 Mbps en 2,4 GHz."
+  },
+  {
+   "q": "La denominación comercial Wi-Fi 4 corresponde al estándar:",
+   "o": [
+    "802.11n.",
+    "802.11ac.",
+    "802.11g.",
+    "802.11ax."
+   ],
+   "e": "Introduce MIMO y canales de 40 MHz."
+  },
+  {
+   "q": "La denominación Wi-Fi 5 corresponde al estándar:",
+   "o": [
+    "802.11ac.",
+    "802.11n.",
+    "802.11ax.",
+    "802.11be."
+   ],
+   "e": "Solo 5 GHz, canales de 80/160 MHz, 256-QAM."
+  },
+  {
+   "q": "La tecnología introducida por 802.11n que utiliza varias antenas y flujos espaciales es:",
+   "o": [
+    "MIMO.",
+    "OFDMA.",
+    "MLO.",
+    "TWT."
+   ],
+   "e": "Multiple Input Multiple Output."
+  },
+  {
+   "q": "Wi-Fi 5 (802.11ac) introdujo MU-MIMO:",
+   "o": [
+    "Solo en sentido descendente.",
+    "Solo en sentido ascendente.",
+    "En ambos sentidos.",
+    "Solo en la banda de 2,4 GHz."
+   ],
+   "e": "Wi-Fi 6 lo amplía a ascendente."
+  },
+  {
+   "q": "La denominación Wi-Fi 6 corresponde al estándar:",
+   "o": [
+    "802.11ax.",
+    "802.11ac.",
+    "802.11be.",
+    "802.11ad."
+   ],
+   "e": "Eficiencia en entornos densos."
+  },
+  {
+   "q": "La técnica de Wi-Fi 6 que subdivide cada canal entre varios usuarios simultáneos es:",
+   "o": [
+    "OFDMA.",
+    "DSSS.",
+    "FHSS.",
+    "CDMA."
+   ],
+   "e": "Orthogonal Frequency Division Multiple Access."
+  },
+  {
+   "q": "La función TWT (Target Wake Time) de Wi-Fi 6 sirve para:",
+   "o": [
+    "Ahorrar batería agendando cuándo transmite cada dispositivo.",
+    "Sincronizar los relojes de todos los puntos de acceso de la red.",
+    "Reducir las interferencias entre redes vecinas del mismo canal.",
+    "Agregar varias bandas de frecuencia en una sola conexión."
+   ],
+   "e": "Útil para IoT; la coloración de BSS reduce interferencias."
+  },
+  {
+   "q": "La coloración de BSS (BSS coloring) de Wi-Fi 6 permite:",
+   "o": [
+    "Reducir las interferencias entre redes vecinas en el mismo canal.",
+    "Agrupar las estaciones de un mismo BSS en varias VLAN distintas.",
+    "Priorizar el tráfico de voz sobre el de datos en cada BSS.",
+    "Identificar visualmente los puntos de acceso en el plano."
+   ],
+   "e": "Marca las tramas de cada BSS."
+  },
+  {
+   "q": "La certificación Wi-Fi 6 exige el uso de:",
+   "o": [
+    "WPA3.",
+    "WEP.",
+    "WPA con TKIP.",
+    "WPS."
+   ],
+   "e": "WPA3 es obligatorio."
+  },
+  {
+   "q": "La denominación Wi-Fi 7 corresponde al estándar:",
+   "o": [
+    "802.11be.",
+    "802.11bn.",
+    "802.11ax.",
+    "802.11bb."
+   ],
+   "e": "Extremely High Throughput."
+  },
+  {
+   "q": "La función MLO (Multi-Link Operation) de Wi-Fi 7 consiste en:",
+   "o": [
+    "Usar varias bandas a la vez en una misma conexión.",
+    "Dividir un canal entre varios usuarios simultáneos.",
+    "Agendar las transmisiones para ahorrar energía.",
+    "Transmitir datos mediante luz visible."
+   ],
+   "e": "Junto a canales de 320 MHz y 4096-QAM."
+  },
+  {
+   "q": "Wi-Fi 7 admite canales de hasta:",
+   "o": [
+    "320 MHz.",
+    "160 MHz.",
+    "80 MHz.",
+    "640 MHz."
+   ],
+   "e": "Con 4096-QAM."
+  },
+  {
+   "q": "El estándar 802.11bn (Wi-Fi 8), en desarrollo, prioriza:",
+   "o": [
+    "La fiabilidad sobre el aumento de velocidad.",
+    "La velocidad máxima sobre cualquier otro criterio.",
+    "El uso exclusivo de la banda de 2,4 GHz.",
+    "La sustitución de OFDMA por FHSS."
+   ],
+   "e": "Ultra High Reliability, prevista hacia 2028."
+  },
+  {
+   "q": "La comunicación inalámbrica mediante luz visible (LiFi) se normalizó en el estándar:",
+   "o": [
+    "IEEE 802.11bb.",
+    "IEEE 802.11be.",
+    "IEEE 802.15.4.",
+    "IEEE 802.11ad."
+   ],
+   "e": "Publicado en 2023."
+  },
+  {
+   "q": "La técnica de espectro expandido por salto de frecuencia es:",
+   "o": [
+    "FHSS.",
+    "DSSS.",
+    "OFDM.",
+    "QAM."
+   ],
+   "e": "Usada por el 802.11 original y Bluetooth."
+  },
+  {
+   "q": "La técnica de espectro expandido por secuencia directa (DSSS) consiste en:",
+   "o": [
+    "Multiplicar cada bit por un código pseudoaleatorio de mayor velocidad.",
+    "Cambiar periódicamente de frecuencia según una secuencia conocida.",
+    "Dividir el canal en múltiples subportadoras ortogonales.",
+    "Transmitir cada bit varias veces por canales distintos."
+   ],
+   "e": "Usada por 802.11b; la segunda opción es FHSS."
+  },
+  {
+   "q": "Una ventaja de las técnicas de espectro expandido es:",
+   "o": [
+    "Su resistencia a interferencias e interceptación.",
+    "Su menor ocupación de ancho de banda.",
+    "La eliminación de la necesidad de antenas.",
+    "La posibilidad de transmitir en full-duplex."
+   ],
+   "e": "Origen militar."
+  },
+  {
+   "q": "La técnica de modulación multiportadora utilizada por 802.11a/g/n/ac es:",
+   "o": [
+    "OFDM.",
+    "FHSS.",
+    "DSSS.",
+    "GMSK."
+   ],
+   "e": "Subportadoras ortogonales."
+  },
+  {
+   "q": "Bluetooth utiliza como técnica de espectro expandido:",
+   "o": [
+    "Salto de frecuencia (FHSS).",
+    "Secuencia directa (DSSS).",
+    "Multiplexación por código (CDMA).",
+    "Multiplexación espacial (MIMO)."
+   ],
+   "e": "En la banda de 2,4 GHz."
+  },
+  {
+   "q": "El primer mecanismo de seguridad de 802.11, hoy completamente inseguro, fue:",
+   "o": [
+    "WEP.",
+    "WPA2.",
+    "WPA3.",
+    "802.1X."
+   ],
+   "e": "Basado en RC4 con vectores de inicialización cortos."
+  },
+  {
+   "q": "La enmienda de seguridad 802.11i (2004) dio lugar a:",
+   "o": [
+    "WPA2.",
+    "WEP.",
+    "WPA3.",
+    "WPS."
+   ],
+   "e": "Con AES-CCMP."
+  },
+  {
+   "q": "WPA2 utiliza como cifrado:",
+   "o": [
+    "AES con CCMP.",
+    "RC4 con TKIP.",
+    "RC4 con CRC-32.",
+    "3DES con HMAC."
+   ],
+   "e": "TKIP era el de WPA."
+  },
+  {
+   "q": "WPA3-Personal sustituye la clave precompartida de WPA2 por el intercambio:",
+   "o": [
+    "SAE (Simultaneous Authentication of Equals).",
+    "PSK (Pre-Shared Key) con negociación de cuatro vías.",
+    "WPS mediante PIN de ocho dígitos.",
+    "TKIP con vectores de inicialización."
+   ],
+   "e": "Resistente a ataques de diccionario fuera de línea."
+  },
+  {
+   "q": "La enmienda 802.11w protege:",
+   "o": [
+    "Las tramas de gestión.",
+    "Las tramas de datos.",
+    "Las tramas de control RTS/CTS.",
+    "Las balizas (beacons)."
+   ],
+   "e": "PMF, obligatorio en WPA3."
+  },
+  {
+   "q": "En una red Wi-Fi corporativa, la autenticación recomendada es:",
+   "o": [
+    "WPA3-Enterprise con 802.1X contra un servidor RADIUS.",
+    "WPA2-Personal con una clave compartida por toda la plantilla.",
+    "Una red abierta con filtrado por dirección MAC.",
+    "WEP con clave de 128 bits cambiada mensualmente."
+   ],
+   "e": "Idealmente EAP-TLS con certificados."
+  },
+  {
+   "q": "El método EAP más seguro, que autentica cliente y servidor con certificados, es:",
+   "o": [
+    "EAP-TLS.",
+    "EAP-MD5.",
+    "LEAP.",
+    "PEAP-MSCHAPv2."
+   ],
+   "e": "Requiere certificados en los dispositivos."
+  },
+  {
+   "q": "Ocultar el SSID de una red inalámbrica:",
+   "o": [
+    "No aporta seguridad real, pues se descubre fácilmente.",
+    "Impide que ningún dispositivo no autorizado se conecte.",
+    "Sustituye la necesidad de cifrar la red con WPA3.",
+    "Cifra automáticamente las tramas de gestión."
+   ],
+   "e": "Seguridad por oscuridad."
+  },
+  {
+   "q": "La red de invitados de un organismo debe:",
+   "o": [
+    "Ir en un SSID y VLAN propios con salida solo a Internet.",
+    "Compartir el SSID corporativo con una clave distinta.",
+    "Tener acceso a los servidores internos con permisos de lectura.",
+    "Usar WEP para mantener la compatibilidad con los visitantes."
+   ],
+   "e": "Con aislamiento entre clientes y portal cautivo."
+  },
+  {
+   "q": "La enmienda 802.11r permite:",
+   "o": [
+    "La transición rápida entre AP con reautenticación en milisegundos.",
+    "Informar a los clientes de los AP vecinos disponibles para itinerar.",
+    "Que la red dirija la transición de los clientes a otro AP.",
+    "Proteger las tramas de gestión frente a la suplantación."
+   ],
+   "e": "Fast Transition; 802.11k informes de vecinos; 802.11v transición dirigida."
+  },
+  {
+   "q": "La enmienda 802.11k proporciona:",
+   "o": [
+    "Informes de vecinos para facilitar la itinerancia.",
+    "La transición rápida con reautenticación abreviada.",
+    "La protección de las tramas de gestión.",
+    "La gestión de la calidad de servicio WMM."
+   ],
+   "e": "Itinerancia asistida."
+  },
+  {
+   "q": "La técnica band steering consiste en:",
+   "o": [
+    "Dirigir a los clientes compatibles hacia las bandas de 5 o 6 GHz.",
+    "Cambiar automáticamente el canal del AP según las interferencias.",
+    "Ajustar la potencia de transmisión de cada AP.",
+    "Asignar cada SSID a una banda de frecuencia distinta."
+   ],
+   "e": "Descongestiona la banda de 2,4 GHz."
+  },
+  {
+   "q": "El mecanismo de calidad de servicio de Wi-Fi que prioriza la voz y el vídeo es:",
+   "o": [
+    "WMM.",
+    "WPS.",
+    "WDS.",
+    "WEP."
+   ],
+   "e": "Wi-Fi Multimedia, basado en 802.11e."
+  },
+  {
+   "q": "Para la itinerancia de voz sobre Wi-Fi se recomienda un solape entre celdas de aproximadamente:",
+   "o": [
+    "15 a 20 %.",
+    "0 a 5 %.",
+    "50 a 60 %.",
+    "80 a 90 %."
+   ],
+   "e": "Con RSSI de al menos -67 dBm."
+  },
+  {
+   "q": "Se recomienda limitar el número de SSID por AP a 3 o 4 porque:",
+   "o": [
+    "Cada SSID añade tramas de gestión que consumen capacidad radio.",
+    "Los estándares 802.11 no permiten más de cuatro SSID por equipo.",
+    "Cada SSID requiere una antena física independiente en el AP.",
+    "Más SSID impiden el uso de la autenticación 802.1X."
+   ],
+   "e": "Balizas y sondeos."
+  },
+  {
+   "q": "La gestión automática de canales y potencias desde la controladora Wi-Fi se denomina:",
+   "o": [
+    "RRM.",
+    "RTS.",
+    "MLO.",
+    "OFDMA."
+   ],
+   "e": "Radio Resource Management."
+  },
+  {
+   "q": "El estudio de cobertura que determina el número y la posición final de los AP se denomina:",
+   "o": [
+    "Site survey.",
+    "Band steering.",
+    "Beamforming.",
+    "War driving."
+   ],
+   "e": "Predictivo y verificado sobre el terreno."
+  },
+  {
+   "q": "En la clasificación de redes inalámbricas por alcance, ZigBee y NFC pertenecen a las:",
+   "o": [
+    "WPAN.",
+    "WLAN.",
+    "WMAN.",
+    "WWAN."
+   ],
+   "e": "Área personal."
+  },
+  {
+   "q": "Los radioenlaces de microondas terrestres se utilizan habitualmente como:",
+   "o": [
+    "Backhaul entre sedes o emplazamientos donde no llega la fibra.",
+    "Red de acceso de los usuarios dentro de los edificios.",
+    "Enlace entre los satélites de una constelación LEO.",
+    "Conexión entre dispositivos personales a corta distancia."
+   ],
+   "e": "Requieren visión directa."
+  },
+  {
+   "q": "Los satélites geoestacionarios introducen una latencia de ida y vuelta aproximada de:",
+   "o": [
+    "600 ms.",
+    "20 ms.",
+    "50 ms.",
+    "5 s."
+   ],
+   "e": "Las órbitas LEO ofrecen 20-50 ms."
+  },
+  {
+   "q": "Los sistemas de navegación por satélite GPS y Galileo utilizan órbitas:",
+   "o": [
+    "MEO.",
+    "LEO.",
+    "GEO.",
+    "HEO."
+   ],
+   "e": "Órbita media."
+  },
+  {
+   "q": "IRIS² es:",
+   "o": [
+    "La constelación europea de conectividad segura para comunicaciones gubernamentales.",
+    "El sistema europeo de navegación por satélite complementario de Galileo y EGNOS.",
+    "La red de satélites de observación terrestre del programa Copernicus.",
+    "Una megaconstelación comercial de banda ancha de una empresa privada."
+   ],
+   "e": "Reglamento (UE) 2023/588."
+  },
+  {
+   "q": "La norma española que regula las telecomunicaciones y transpone el Código Europeo de Comunicaciones Electrónicas es la:",
+   "o": [
+    "Ley 11/2022, General de Telecomunicaciones.",
+    "Ley 9/2014, General de Telecomunicaciones.",
+    "Ley 34/2002, de servicios de la sociedad de la información.",
+    "Ley 40/2015, de Régimen Jurídico del Sector Público."
+   ],
+   "e": "Directiva (UE) 2018/1972."
+  },
+  {
+   "q": "La atribución de las bandas de frecuencias a los distintos servicios radioeléctricos en España se recoge en el:",
+   "o": [
+    "Cuadro Nacional de Atribución de Frecuencias (CNAF).",
+    "Registro de operadores de la CNMC.",
+    "Esquema Nacional de Seguridad de redes 5G.",
+    "Reglamento de Infraestructuras Comunes de Telecomunicación."
+   ],
+   "e": "Aprobado por orden ministerial."
+  },
+  {
+   "q": "La banda de 2,4 GHz es de uso común sin licencia porque es una banda:",
+   "o": [
+    "ISM (industrial, científica y médica).",
+    "Reservada al servicio de radiodifusión.",
+    "Atribuida en exclusiva a los operadores móviles.",
+    "De uso militar compartido con la aviación."
+   ],
+   "e": "También la usan los hornos de microondas."
+  }
+ ]
+}

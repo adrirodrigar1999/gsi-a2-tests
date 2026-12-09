@@ -1,0 +1,615 @@
+{
+ "tema": "IV.12",
+ "preguntas": [
+  {
+   "q": "El ataque en el que se reutiliza de forma maliciosa una transmisión válida capturada previamente se denomina:",
+   "o": [
+    "Repetición (replay).",
+    "Suplantación (spoofing).",
+    "Escucha (eavesdropping).",
+    "Degradación (downgrade)."
+   ],
+   "e": "Se evita con marcas de tiempo o números de secuencia."
+  },
+  {
+   "q": "El ataque que fuerza a una comunicación a usar una versión antigua y menos segura de un protocolo se denomina:",
+   "o": [
+    "Degradación (downgrade).",
+    "Repetición (replay attack).",
+    "Inserción en el IDS.",
+    "Amplificación smurf."
+   ],
+   "e": "Aprovecha la retrocompatibilidad."
+  },
+  {
+   "q": "El ataque smurf consiste en:",
+   "o": [
+    "Enviar pings a direcciones de difusión con la IP de origen de la víctima.",
+    "Saturar el servidor con peticiones SYN sin llegar a completar nunca la conexión TCP.",
+    "Interceptar el tráfico interponiéndose entre dos interlocutores.",
+    "Trocear los datagramas para ocultar la firma del ataque al IDS."
+   ],
+   "e": "Ejemplo clásico de amplificación."
+  },
+  {
+   "q": "Un cortafuegos de filtrado de paquetes sin estado decide:",
+   "o": [
+    "Paquete a paquete según direcciones IP, protocolo y puertos.",
+    "Según la tabla de conexiones establecidas en cada momento.",
+    "Según el contenido del protocolo de aplicación transportado.",
+    "Según la identidad del usuario autenticado en el dominio."
+   ],
+   "e": "Rápido pero ciego al contexto."
+  },
+  {
+   "q": "El cortafuegos de inspección de estado (stateful):",
+   "o": [
+    "Mantiene una tabla de conexiones y admite el tráfico coherente con ellas.",
+    "Analiza el contenido de cada petición HTTP para filtrar por URL.",
+    "Decide cada paquete de forma aislada sin tener en cuenta ningún contexto previo.",
+    "Se instala en el equipo del usuario para filtrar sus comunicaciones."
+   ],
+   "e": "Opera en la capa de transporte."
+  },
+  {
+   "q": "El cortafuegos que entiende el protocolo e inspecciona su contenido, actuando de intermediario, es la:",
+   "o": [
+    "Pasarela de aplicación (proxy).",
+    "Inspección de estado (stateful).",
+    "Filtrado de paquetes.",
+    "NAT de origen."
+   ],
+   "e": "El WAF es su caso particular para aplicaciones web."
+  },
+  {
+   "q": "El dispositivo que concentra cortafuegos, antivirus, antispam, IDS/IPS y filtrado de contenidos, orientado a pymes, es el:",
+   "o": [
+    "UTM.",
+    "NGFW.",
+    "WAF.",
+    "SIEM."
+   ],
+   "e": "Unified Threat Management."
+  },
+  {
+   "q": "Un cortafuegos de nueva generación (NGFW) se caracteriza por:",
+   "o": [
+    "La inspección profunda de paquetes y el control por aplicación y usuario.",
+    "El filtrado exclusivo por direcciones IP y puertos de origen y destino.",
+    "La traducción de las direcciones privadas de la red interna en direcciones públicas.",
+    "La protección exclusiva de las aplicaciones web frente a inyecciones."
+   ],
+   "e": "DPI, IPS integrado e inteligencia de amenazas."
+  },
+  {
+   "q": "La topología de cortafuegos más utilizada, que sitúa una subred intermedia entre dos niveles de filtrado, es la:",
+   "o": [
+    "Screened subnet (DMZ).",
+    "Screened host (con bastión).",
+    "Dual-homed host.",
+    "Screening router."
+   ],
+   "e": "En la DMZ se alojan los servicios públicos."
+  },
+  {
+   "q": "Un dual-homed host es:",
+   "o": [
+    "Un bastión con dos interfaces y el reenvío IP desactivado.",
+    "Un router de filtrado con dos tablas de encaminamiento.",
+    "Un servidor con dos direcciones IP en la misma red.",
+    "Un cortafuegos con dos fuentes de alimentación redundantes."
+   ],
+   "e": "Todo el tráfico pasa por sus servicios proxy."
+  },
+  {
+   "q": "La política de cortafuegos recomendada es la:",
+   "o": [
+    "Restrictiva: se deniega todo salvo lo explícitamente permitido.",
+    "Permisiva: se permite todo salvo lo explícitamente denegado.",
+    "Mixta: se permite el tráfico saliente y se deniega el entrante.",
+    "Adaptativa: se aprende el tráfico durante un periodo inicial."
+   ],
+   "e": "Denegación por defecto."
+  },
+  {
+   "q": "Además de ahorrar direcciones públicas, NAT contribuye a la seguridad porque:",
+   "o": [
+    "Oculta el direccionamiento interno al exterior.",
+    "Cifra todo el tráfico saliente hacia Internet.",
+    "Autentica a los usuarios antes de salir a Internet.",
+    "Detecta y bloquea el malware en las descargas."
+   ],
+   "e": "No sustituye a un cortafuegos."
+  },
+  {
+   "q": "Un HIDS es un sistema de detección de intrusiones que:",
+   "o": [
+    "Supervisa un equipo concreto: integridad de ficheros, rootkits y registros.",
+    "Supervisa el tráfico entrante y saliente de un segmento de red completo.",
+    "Bloquea en línea los ataques sin intervención del operador.",
+    "Analiza el espectro radioeléctrico de las redes inalámbricas."
+   ],
+   "e": "Host-based IDS."
+  },
+  {
+   "q": "La diferencia principal entre un IDS y un IPS es que el IPS:",
+   "o": [
+    "Bloquea en línea los intentos de intrusión, además de detectarlos.",
+    "Solo detecta los ataques por firmas conocidas, nunca por anomalías de comportamiento.",
+    "Se instala siempre en el equipo del usuario final.",
+    "Solo genera alertas para que actúe el operador."
+   ],
+   "e": "Intrusion Prevention System."
+  },
+  {
+   "q": "La detección de intrusiones basada en anomalías:",
+   "o": [
+    "Identifica desviaciones respecto del comportamiento normal aprendido.",
+    "Compara el tráfico con patrones de ataques conocidos actualizados.",
+    "Aplica las actividades declaradas aceptables por el administrador.",
+    "Analiza solo los ficheros de registro del sistema operativo."
+   ],
+   "e": "Puede detectar ataques nuevos, con más falsos positivos."
+  },
+  {
+   "q": "Un honeypot es:",
+   "o": [
+    "Un señuelo para atraer a los atacantes y estudiar sus técnicas.",
+    "Un cortafuegos de aplicación para servicios web.",
+    "Una lista de reputación de direcciones IP maliciosas compartida entre organizaciones.",
+    "Un centro de limpieza de tráfico frente a DDoS."
+   ],
+   "e": "Una honeynet es una red señuelo completa."
+  },
+  {
+   "q": "El ataque de denegación de servicio SYN flood es un ataque de tipo:",
+   "o": [
+    "De protocolo, que agota los recursos de conexión.",
+    "Volumétrico, que satura el ancho de banda del enlace.",
+    "De aplicación, con peticiones HTTP legítimas.",
+    "De suplantación de servidores DNS."
+   ],
+   "e": "Deja conexiones TCP a medio abrir."
+  },
+  {
+   "q": "Los centros de limpieza de tráfico (scrubbing centers) se utilizan para:",
+   "o": [
+    "Mitigar ataques de denegación de servicio distribuida.",
+    "Eliminar el malware de los equipos de los usuarios de la red.",
+    "Borrar de forma segura los datos de los soportes.",
+    "Depurar los registros de auditoría del SIEM."
+   ],
+   "e": "Junto con CDN y anycast."
+  },
+  {
+   "q": "En el modelo AAA, el accounting consiste en:",
+   "o": [
+    "Registrar los accesos y acciones para su trazabilidad.",
+    "Verificar la identidad de quien solicita el acceso.",
+    "Determinar qué recursos puede usar cada identidad.",
+    "Cobrar a los usuarios por el uso de la red."
+   ],
+   "e": "«¿Qué has hecho?»."
+  },
+  {
+   "q": "Un certificado digital en una tarjeta criptográfica es un factor de autenticación del tipo:",
+   "o": [
+    "Algo que se tiene.",
+    "Algo que se sabe (conocimiento).",
+    "Algo que se es.",
+    "Algo que se hace."
+   ],
+   "e": "La biometría es algo que se es."
+  },
+  {
+   "q": "Se considera el segundo factor de autenticación más débil:",
+   "o": [
+    "El código enviado por SMS.",
+    "La llave de seguridad FIDO2.",
+    "El certificado en tarjeta.",
+    "La aplicación TOTP."
+   ],
+   "e": "Por el riesgo de duplicado de SIM."
+  },
+  {
+   "q": "El protocolo RADIUS utiliza como transporte:",
+   "o": [
+    "UDP, puertos 1812 y 1813.",
+    "TCP, puerto 49, cifrado.",
+    "TCP, puerto 88.",
+    "UDP, puerto 389."
+   ],
+   "e": "TACACS+ usa TCP 49."
+  },
+  {
+   "q": "Una diferencia de TACACS+ respecto a RADIUS es que:",
+   "o": [
+    "Cifra todo el cuerpo del paquete y separa las tres funciones AAA.",
+    "Cifra solo el atributo de contraseña y combina autenticación y autorización.",
+    "Funciona sobre UDP y se usa sobre todo para el acceso Wi-Fi.",
+    "Es un estándar abierto del IETF sin implementaciones propietarias."
+   ],
+   "e": "Habitual para administrar dispositivos de red."
+  },
+  {
+   "q": "La evolución de RADIUS sobre TCP o SCTP, usada en redes de operador, es:",
+   "o": [
+    "DIAMETER.",
+    "TACACS+.",
+    "Kerberos.",
+    "LDAP."
+   ],
+   "e": "Muy usada en redes móviles."
+  },
+  {
+   "q": "El método de autenticación en el que la contraseña nunca viaja, mediante desafío-respuesta, es:",
+   "o": [
+    "CHAP.",
+    "PAP.",
+    "Telnet.",
+    "Basic."
+   ],
+   "e": "PAP envía la contraseña en claro."
+  },
+  {
+   "q": "Kerberos utiliza el puerto:",
+   "o": [
+    "88.",
+    "389.",
+    "636.",
+    "1812."
+   ],
+   "e": "389 LDAP; 636 LDAPS."
+  },
+  {
+   "q": "El estándar de federación de identidades basado en XML, habitual en las administraciones, es:",
+   "o": [
+    "SAML 2.0.",
+    "OAuth 2.0.",
+    "OpenID Connect.",
+    "LDAP v3."
+   ],
+   "e": "OpenID Connect es una capa de autenticación sobre OAuth 2.0."
+  },
+  {
+   "q": "OAuth 2.0 es un protocolo de:",
+   "o": [
+    "Autorización delegada.",
+    "Cifrado de canal.",
+    "Federación basada en XML.",
+    "Gestión de directorio."
+   ],
+   "e": "Concede acceso limitado sin ceder las credenciales."
+  },
+  {
+   "q": "El modelo de control de acceso en el que una política central asigna etiquetas de clasificación a sujetos y objetos es el:",
+   "o": [
+    "MAC (obligatorio).",
+    "DAC (discrecional).",
+    "RBAC (basado en roles).",
+    "ABAC (basado en atributos)."
+   ],
+   "e": "Propio de entornos de alta seguridad."
+  },
+  {
+   "q": "El modelo de control de acceso más flexible, que evalúa atributos del usuario, del recurso y del contexto, es:",
+   "o": [
+    "ABAC.",
+    "RBAC.",
+    "DAC.",
+    "MAC."
+   ],
+   "e": "Horario, ubicación, dispositivo."
+  },
+  {
+   "q": "En 802.1X, el switch o punto de acceso que bloquea o abre el puerto actúa como:",
+   "o": [
+    "Autenticador.",
+    "Suplicante.",
+    "Servidor de autenticación.",
+    "Proxy RADIUS."
+   ],
+   "e": "El suplicante es el dispositivo que pide acceso."
+  },
+  {
+   "q": "En 802.1X, los mensajes EAP en la red local se encapsulan como:",
+   "o": [
+    "EAPOL.",
+    "PPPoE.",
+    "L2TP.",
+    "GRE."
+   ],
+   "e": "EAP over LAN."
+  },
+  {
+   "q": "La implementación de NAC out-of-band se caracteriza por:",
+   "o": [
+    "No estar en el camino del tráfico, sin punto único de fallo.",
+    "Estar en el camino del tráfico, con control en tiempo real.",
+    "No necesitar ninguna integración con los switches.",
+    "Autenticar a los usuarios sin ningún servidor."
+   ],
+   "e": "In-band ofrece mejor control."
+  },
+  {
+   "q": "La vulnerabilidad KRACK, de 2017, afectaba a:",
+   "o": [
+    "WPA2 sin parchear.",
+    "WEP con claves cortas.",
+    "WPA3 con SAE.",
+    "802.1X con EAP-TLS."
+   ],
+   "e": "Reinstalación de claves en el handshake."
+  },
+  {
+   "q": "La funcionalidad de WPA3 que cifra de forma individual el tráfico en redes abiertas se denomina:",
+   "o": [
+    "Wi-Fi Enhanced Open.",
+    "Wi-Fi Protected Setup.",
+    "Wi-Fi Direct.",
+    "Wi-Fi Multimedia."
+   ],
+   "e": "Basada en OWE."
+  },
+  {
+   "q": "Entre las prácticas recomendadas por INCIBE para las redes Wi-Fi está:",
+   "o": [
+    "Desactivar WPS, UPnP y la administración remota.",
+    "Ocultar el SSID para sustituir el cifrado.",
+    "Usar WEP por compatibilidad con equipos antiguos.",
+    "Compartir la red de invitados con la interna."
+   ],
+   "e": "Y cambiar las contraseñas por defecto."
+  },
+  {
+   "q": "La guía del CCN que trata la seguridad en redes privadas virtuales es la:",
+   "o": [
+    "CCN-STIC 836.",
+    "CCN-STIC 807.",
+    "CCN-STIC 803.",
+    "CCN-STIC 817."
+   ],
+   "e": "La 807 es la de criptología de empleo en el ENS."
+  },
+  {
+   "q": "La VPN site-to-site se caracteriza por:",
+   "o": [
+    "Unir dos redes con un servidor VPN en cada extremo, sin software en los clientes.",
+    "Conectar un equipo individual con la red interna mediante un cliente VPN.",
+    "Proteger la conexión entre dos equipos concretos extremo a extremo.",
+    "Dar acceso a los recursos desplegados exclusivamente en la nube."
+   ],
+   "e": "Alternativa a una WAN dedicada."
+  },
+  {
+   "q": "La tecnología VPN de nivel de enlace que protege las tramas Ethernet es:",
+   "o": [
+    "MACsec (IEEE 802.1AE).",
+    "IPsec en modo túnel.",
+    "WireGuard.",
+    "TLS (VPN SSL)."
+   ],
+   "e": "Para LAN o entre centros de datos."
+  },
+  {
+   "q": "WireGuard es una tecnología VPN que opera en el nivel:",
+   "o": [
+    "De red.",
+    "De enlace.",
+    "De aplicación.",
+    "De transporte."
+   ],
+   "e": "Como IPsec."
+  },
+  {
+   "q": "El protocolo L2TP se combina habitualmente con IPsec porque:",
+   "o": [
+    "Carece de cifrado propio.",
+    "No admite autenticación de usuarios.",
+    "Solo funciona sobre redes ATM.",
+    "Es incompatible con NAT."
+   ],
+   "e": "L2TP/IPsec."
+  },
+  {
+   "q": "El protocolo de túnel PPTP:",
+   "o": [
+    "Se considera inseguro y descartado.",
+    "Es el recomendado por el CCN para el ENS.",
+    "Opera en el nivel de enlace con MACsec.",
+    "Ha sustituido a IPsec en los túneles corporativos."
+   ],
+   "e": "Protocolo histórico."
+  },
+  {
+   "q": "En IPsec, el protocolo AH proporciona:",
+   "o": [
+    "Integridad y autenticación del origen, sin confidencialidad.",
+    "Confidencialidad, integridad y autenticación de los paquetes.",
+    "El intercambio de claves y la negociación de las SA.",
+    "La compresión de los datos antes de cifrarlos."
+   ],
+   "e": "Protocolo IP 51."
+  },
+  {
+   "q": "En IPsec, el protocolo ESP corresponde al número de protocolo IP:",
+   "o": [
+    "50.",
+    "51.",
+    "500.",
+    "4500."
+   ],
+   "e": "AH es el 51; IKE usa UDP 500."
+  },
+  {
+   "q": "El protocolo IKE de IPsec utiliza el puerto:",
+   "o": [
+    "UDP 500, y UDP 4500 con NAT-T.",
+    "TCP 443, y TCP 8443 con NAT-T.",
+    "UDP 1194, y TCP 1194 con NAT-T.",
+    "TCP 22, y UDP 22 con NAT-T."
+   ],
+   "e": "Debe usarse IKEv2 con PFS."
+  },
+  {
+   "q": "En IPsec, el modo túnel:",
+   "o": [
+    "Cifra el paquete IP completo y lo encapsula en uno nuevo.",
+    "Cifra solo la carga útil y mantiene la cabecera original.",
+    "Solo autentica los paquetes sin cifrarlos.",
+    "Se usa exclusivamente entre equipos finales."
+   ],
+   "e": "Habitual entre pasarelas."
+  },
+  {
+   "q": "En IPsec, las asociaciones de seguridad (SA) fijan:",
+   "o": [
+    "Los parámetros de seguridad acordados para el túnel.",
+    "Las direcciones IP públicas asignadas a cada sede.",
+    "Los usuarios autorizados a utilizar la VPN.",
+    "Las reglas del cortafuegos perimetral."
+   ],
+   "e": "Las negocia IKE."
+  },
+  {
+   "q": "El protocolo RDP de escritorio remoto utiliza el puerto:",
+   "o": [
+    "TCP 3389.",
+    "TCP 5900.",
+    "TCP 22.",
+    "TCP 23."
+   ],
+   "e": "No debe exponerse directamente a Internet."
+  },
+  {
+   "q": "El principio de Kerckhoffs establece que la seguridad de un criptosistema debe residir:",
+   "o": [
+    "Solo en el secreto de la clave.",
+    "En el secreto del algoritmo.",
+    "En la longitud del mensaje.",
+    "En el canal de transmisión."
+   ],
+   "e": "La seguridad por oscuridad es mala práctica."
+  },
+  {
+   "q": "En el cifrado simétrico, con n usuarios que se comunican dos a dos, se necesitan:",
+   "o": [
+    "n(n−1)/2 claves.",
+    "2n claves (pública y privada).",
+    "n claves.",
+    "n² claves."
+   ],
+   "e": "La distribución de claves es su punto débil."
+  },
+  {
+   "q": "AES trabaja con bloques de:",
+   "o": [
+    "128 bits.",
+    "64 bits.",
+    "256 bits.",
+    "56 bits."
+   ],
+   "e": "Con claves de 128, 192 o 256 bits."
+  },
+  {
+   "q": "El modo de operación de cifrado de bloque que no debe usarse porque bloques iguales producen cifrados iguales es:",
+   "o": [
+    "ECB.",
+    "CBC.",
+    "CTR.",
+    "GCM."
+   ],
+   "e": "Filtra los patrones."
+  },
+  {
+   "q": "El modo de cifrado autenticado recomendado, que garantiza confidencialidad e integridad en una sola pasada, es:",
+   "o": [
+    "GCM.",
+    "ECB.",
+    "CBC.",
+    "OFB."
+   ],
+   "e": "AEAD; equivalente de flujo: ChaCha20-Poly1305."
+  },
+  {
+   "q": "La criptografía de curva elíptica, frente a RSA, permite:",
+   "o": [
+    "La misma seguridad con claves mucho más cortas.",
+    "Cifrar los datos más rápido que AES.",
+    "Prescindir de la clave privada del titular.",
+    "Resistir los ataques de ordenadores cuánticos."
+   ],
+   "e": "ECC-256 equivale a RSA-3072."
+  },
+  {
+   "q": "El acuerdo de claves ECDHE aporta secreto hacia adelante (PFS), lo que significa que:",
+   "o": [
+    "Comprometer la clave privada del servidor no descifra sesiones pasadas.",
+    "Las claves de sesión se reutilizan entre conexiones para mejorar el rendimiento del servidor.",
+    "El servidor no necesita disponer de un certificado digital.",
+    "Los mensajes no pueden ser modificados durante el tránsito."
+   ],
+   "e": "Claves efímeras por sesión."
+  },
+  {
+   "q": "En la firma digital, el firmante cifra el resumen del mensaje con:",
+   "o": [
+    "Su clave privada.",
+    "Su clave pública.",
+    "La clave pública del receptor.",
+    "Una clave simétrica de sesión."
+   ],
+   "e": "Se verifica con la pública."
+  },
+  {
+   "q": "A diferencia de la firma digital, un código MAC no aporta:",
+   "o": [
+    "No repudio.",
+    "Integridad.",
+    "Autenticidad.",
+    "Detección de alteraciones."
+   ],
+   "e": "Ambas partes conocen la clave."
+  },
+  {
+   "q": "La función recomendada hoy para almacenar contraseñas es:",
+   "o": [
+    "Argon2.",
+    "SHA-1.",
+    "MD5.",
+    "AES-128."
+   ],
+   "e": "Con salt; también bcrypt o scrypt."
+  },
+  {
+   "q": "El mecanismo en el que el servidor adjunta una respuesta OCSP reciente en el handshake TLS se denomina:",
+   "o": [
+    "OCSP stapling.",
+    "CRL delta.",
+    "Certificate pinning.",
+    "HSTS preload."
+   ],
+   "e": "Evita que el cliente consulte al responder OCSP."
+  },
+  {
+   "q": "TLS 1.3 elimina, entre otros mecanismos débiles:",
+   "o": [
+    "El intercambio RSA estático sin PFS y los modos CBC.",
+    "El acuerdo de claves ECDHE y el cifrado AES-GCM.",
+    "La autenticación del servidor con certificados X.509.",
+    "La derivación de claves de sesión mediante HKDF."
+   ],
+   "e": "Reduce las suites a 5, todas AEAD."
+  },
+  {
+   "q": "El estándar NIST de encapsulamiento de claves poscuántico es:",
+   "o": [
+    "ML-KEM (FIPS 203).",
+    "ML-DSA (FIPS 204).",
+    "SLH-DSA (FIPS 205).",
+    "EdDSA (FIPS 186-5)."
+   ],
+   "e": "Basado en CRYSTALS-Kyber."
+  }
+ ]
+}
