@@ -1,0 +1,605 @@
+{
+ "tema": "III.7",
+ "preguntas": [
+  {
+   "q": "El programa de estudio que sirve de marco de referencia de facto para las pruebas de software, en su versión de 2023, es el:",
+   "o": [
+    "ISTQB CTFL v4.0.",
+    "ISTQB CTFL v3.1.",
+    "TMMi nivel 2.",
+    "IEEE 829-2008."
+   ],
+   "e": "Certified Tester Foundation Level."
+  },
+  {
+   "q": "Según el ISTQB, la acción humana que produce un resultado incorrecto se denomina:",
+   "o": [
+    "Error o equivocación.",
+    "Defecto en el código fuente.",
+    "Fallo.",
+    "Incidencia."
+   ],
+   "e": "El error provoca un defecto, que puede manifestarse como fallo."
+  },
+  {
+   "q": "Según el ISTQB, el comportamiento incorrecto observable del sistema en ejecución, provocado por un defecto, se denomina:",
+   "o": [
+    "Fallo.",
+    "Error.",
+    "Defecto latente.",
+    "Causa raíz."
+   ],
+   "e": "No todo defecto llega a manifestarse como fallo."
+  },
+  {
+   "q": "Según los principios de la prueba del ISTQB:",
+   "o": [
+    "La prueba muestra la presencia de defectos, no su ausencia.",
+    "La prueba exhaustiva es posible si se automatiza la ejecución.",
+    "Los defectos se reparten de forma uniforme entre los componentes.",
+    "Las mismas pruebas repetidas detectan cada vez más defectos nuevos."
+   ],
+   "e": "Aunque no se encuentren defectos, no queda demostrada la corrección."
+  },
+  {
+   "q": "El principio de la prueba según el cual unos pocos componentes concentran la mayoría de los defectos es:",
+   "o": [
+    "Los defectos se agrupan.",
+    "La prueba depende del contexto.",
+    "La prueba temprana ahorra dinero.",
+    "Las pruebas se desgastan."
+   ],
+   "e": "Se relaciona con el principio de Pareto."
+  },
+  {
+   "q": "El principio de que las pruebas repetidas muchas veces pierden eficacia para detectar defectos nuevos, que la versión 3.1 llamaba «paradoja del pesticida», se denomina en el CTFL 4.0:",
+   "o": [
+    "Las pruebas se desgastan.",
+    "Los defectos se agrupan.",
+    "La prueba exhaustiva es imposible.",
+    "Falacia de la ausencia de defectos."
+   ],
+   "e": "La excepción útil es la regresión automatizada."
+  },
+  {
+   "q": "La «falacia de la ausencia de defectos» advierte de que:",
+   "o": [
+    "Corregir todos los defectos encontrados no garantiza que el sistema satisfaga a los usuarios.",
+    "Es imposible encontrar todos los defectos de un sistema mediante pruebas dinámicas, por muchas que se ejecuten.",
+    "Los defectos tienden a concentrarse en un pequeño número de módulos del sistema.",
+    "Las pruebas deben adaptarse siempre al contexto concreto del proyecto."
+   ],
+   "e": "Además de verificación hace falta validación."
+  },
+  {
+   "q": "En el proceso de prueba del ISTQB, la actividad que responde a «¿qué probar?» identificando las condiciones de prueba es el:",
+   "o": [
+    "Análisis.",
+    "Diseño.",
+    "Implementación.",
+    "Ejecución."
+   ],
+   "e": "El diseño responde a «¿cómo probar?»."
+  },
+  {
+   "q": "En el proceso de prueba del ISTQB, la actividad que elabora los casos de prueba y define los datos y el entorno es el:",
+   "o": [
+    "Diseño.",
+    "Análisis.",
+    "Implementación.",
+    "Compleción."
+   ],
+   "e": "La implementación prepara el testware."
+  },
+  {
+   "q": "Respecto a la independencia de la prueba, es correcto afirmar que:",
+   "o": [
+    "Más independencia detecta más defectos, pero puede reducir la colaboración.",
+    "El propio autor del código es quien mejor detecta sus defectos.",
+    "Los probadores externos siempre tienen mejor visión del producto.",
+    "La independencia elimina la necesidad de pruebas del desarrollador."
+   ],
+   "e": "Evita el sesgo del autor."
+  },
+  {
+   "q": "El CTFL 4.0 define:",
+   "o": [
+    "Cinco niveles de prueba.",
+    "Cuatro niveles de prueba.",
+    "Tres niveles de prueba.",
+    "Seis niveles de prueba."
+   ],
+   "e": "Componente, integración de componentes, sistema, integración de sistemas y aceptación."
+  },
+  {
+   "q": "La prueba de componente (unitaria) la realizan normalmente:",
+   "o": [
+    "Los desarrolladores, en su entorno, con marcos xUnit.",
+    "Los usuarios finales, en el entorno de preproducción.",
+    "Un equipo independiente, contra la especificación del sistema.",
+    "El equipo de operaciones, en el entorno de producción."
+   ],
+   "e": "Requiere arneses o marcos de prueba unitaria."
+  },
+  {
+   "q": "En las pruebas de integración descendente, los componentes inferiores aún no desarrollados se sustituyen por:",
+   "o": [
+    "Stubs (resguardos).",
+    "Drivers (controladores).",
+    "Mocks de interfaz.",
+    "Oráculos de prueba."
+   ],
+   "e": "En la integración ascendente se usan drivers que llaman a los componentes."
+  },
+  {
+   "q": "En la integración ascendente, los componentes de nivel superior aún no disponibles se simulan mediante:",
+   "o": [
+    "Drivers (controladores).",
+    "Stubs (resguardos).",
+    "Datos de prueba sintéticos.",
+    "Feature flags."
+   ],
+   "e": "Los drivers invocan a los componentes que se prueban."
+  },
+  {
+   "q": "La estrategia de integración en la que se integran todos los componentes a la vez es la:",
+   "o": [
+    "Big-bang.",
+    "Ascendente.",
+    "Descendente.",
+    "Sándwich."
+   ],
+   "e": "Dificulta localizar los defectos."
+  },
+  {
+   "q": "La prueba de sistema se caracteriza por:",
+   "o": [
+    "Probar el sistema completo, extremo a extremo, contra sus especificaciones.",
+    "Probar las interfaces e interacciones entre los componentes del sistema.",
+    "Probar los componentes de forma aislada mediante arneses de prueba.",
+    "Validar con los usuarios que el sistema satisface las necesidades del negocio."
+   ],
+   "e": "Suele hacerla un equipo independiente."
+  },
+  {
+   "q": "Las pruebas de aceptación que se realizan en las instalaciones del desarrollador con usuarios se denominan pruebas:",
+   "o": [
+    "Alfa.",
+    "Beta.",
+    "De humo.",
+    "De regresión."
+   ],
+   "e": "Las beta se realizan en las instalaciones de los usuarios."
+  },
+  {
+   "q": "La prueba de aceptación que comprueba aspectos como las copias de seguridad, la recuperación o el mantenimiento es la de aceptación:",
+   "o": [
+    "Operativa.",
+    "De usuario.",
+    "Contractual.",
+    "Beta."
+   ],
+   "e": "Formas de aceptación: de usuario, operativa, contractual y de regulación, alfa y beta."
+  },
+  {
+   "q": "La prueba que verifica que un defecto se ha corregido correctamente es la prueba de:",
+   "o": [
+    "Confirmación.",
+    "Regresión.",
+    "Humo.",
+    "Aceptación."
+   ],
+   "e": "La regresión comprueba que el cambio no ha roto nada existente."
+  },
+  {
+   "q": "La prueba de regresión tiene como objetivo:",
+   "o": [
+    "Comprobar que un cambio no ha introducido defectos en lo que ya funcionaba.",
+    "Verificar que el defecto notificado se ha corregido de forma adecuada.",
+    "Comprobar rápidamente que las funciones básicas arrancan tras un despliegue.",
+    "Medir el comportamiento del sistema con cargas superiores a las previstas."
+   ],
+   "e": "Candidata prioritaria a la automatización."
+  },
+  {
+   "q": "Las pruebas de humo (smoke tests) consisten en:",
+   "o": [
+    "Una verificación rápida de que las funciones básicas operan tras una construcción.",
+    "Someter el sistema a cargas superiores a su capacidad hasta provocar el fallo.",
+    "Ejecutar todas las pruebas de regresión antes de cada paso a producción.",
+    "Probar el sistema en las instalaciones del usuario con datos reales."
+   ],
+   "e": "Suelen usarse como criterio de entrada."
+  },
+  {
+   "q": "La prueba de caja negra se basa en:",
+   "o": [
+    "La especificación, sin conocer la estructura interna.",
+    "La estructura interna del código y su cobertura.",
+    "La experiencia del probador con sistemas similares.",
+    "Las métricas de complejidad ciclomática del código."
+   ],
+   "e": "La de caja blanca se basa en la estructura interna."
+  },
+  {
+   "q": "La prueba que examina productos de trabajo sin ejecutarlos, como las revisiones o el análisis estático, se denomina:",
+   "o": [
+    "Prueba estática.",
+    "Prueba dinámica.",
+    "Prueba exploratoria.",
+    "Prueba de humo."
+   ],
+   "e": "Encuentra defectos pronto y a bajo coste."
+  },
+  {
+   "q": "El proceso de revisión de productos de trabajo se detalla en la norma:",
+   "o": [
+    "ISO/IEC 20246.",
+    "ISO/IEC 25010.",
+    "ISO/IEC 29119-1.",
+    "ISO/IEC 12207."
+   ],
+   "e": "Planificación, inicio, revisión individual, comunicación y análisis, corrección e informe."
+  },
+  {
+   "q": "El tipo de revisión más formal, que sigue el proceso completo y recopila métricas para mejorar el proceso, es la:",
+   "o": [
+    "Inspección.",
+    "Revisión técnica.",
+    "Revisión guiada (walkthrough).",
+    "Revisión informal."
+   ],
+   "e": "El autor no puede actuar como revisor ni como escriba."
+  },
+  {
+   "q": "La revisión dirigida por el propio autor del producto, que sirve para educar y lograr consenso, es la:",
+   "o": [
+    "Revisión guiada (walkthrough).",
+    "Inspección formal con métricas.",
+    "Revisión técnica.",
+    "Auditoría."
+   ],
+   "e": "De menor a mayor formalidad: informal, guiada, técnica, inspección."
+  },
+  {
+   "q": "En una revisión, el rol que registra las anomalías y las decisiones es el de:",
+   "o": [
+    "Escriba.",
+    "Moderador.",
+    "Autor.",
+    "Gestor."
+   ],
+   "e": "El moderador asegura reuniones eficaces."
+  },
+  {
+   "q": "La técnica de caja negra que divide los datos en clases que el sistema trata de la misma forma y prueba un valor de cada clase es la:",
+   "o": [
+    "Partición de equivalencia.",
+    "Análisis del valor frontera.",
+    "Tabla de decisión.",
+    "Transición de estado."
+   ],
+   "e": "Se definen particiones válidas e inválidas."
+  },
+  {
+   "q": "Un campo admite edades de 18 a 65 años. Aplicando el análisis del valor frontera con dos valores por frontera, se probarían:",
+   "o": [
+    "17, 18, 65 y 66.",
+    "18, 40 y 65.",
+    "0, 18, 65 y 100.",
+    "17, 40 y 66."
+   ],
+   "e": "Cada frontera y su vecino del otro lado."
+  },
+  {
+   "q": "La técnica de caja negra más adecuada para probar reglas de negocio con muchas combinaciones de condiciones es la:",
+   "o": [
+    "Prueba de tabla de decisión.",
+    "Partición de equivalencia.",
+    "Análisis del valor frontera.",
+    "Prueba de sentencia."
+   ],
+   "e": "Tabula combinaciones de condiciones y sus acciones."
+  },
+  {
+   "q": "La técnica de prueba que modela los estados, eventos y transiciones del sistema es la prueba de:",
+   "o": [
+    "Transición de estado.",
+    "Tabla de decisión.",
+    "Rama.",
+    "Partición de equivalencia."
+   ],
+   "e": "Cobertura de todos los estados o de todas las transiciones válidas."
+  },
+  {
+   "q": "Respecto a la cobertura de código, es correcto afirmar que:",
+   "o": [
+    "El 100 % de cobertura de rama implica el 100 % de cobertura de sentencia.",
+    "El 100 % de cobertura de sentencia implica el 100 % de cobertura de rama.",
+    "Ambas coberturas son equivalentes en cualquier programa.",
+    "La cobertura de rama es una técnica de caja negra."
+   ],
+   "e": "La inversa no es cierta."
+  },
+  {
+   "q": "La complejidad ciclomática de McCabe de un grafo de control con E aristas, N nodos y un componente conexo es:",
+   "o": [
+    "E − N + 2.",
+    "E + N − 2.",
+    "N − E + 2.",
+    "E − N."
+   ],
+   "e": "Equivale al número de decisiones más uno y al número de caminos independientes."
+  },
+  {
+   "q": "Un método con tres sentencias if independientes y sin bucles tiene una complejidad ciclomática de:",
+   "o": [
+    "4.",
+    "3.",
+    "6.",
+    "8."
+   ],
+   "e": "Número de decisiones + 1."
+  },
+  {
+   "q": "La complejidad ciclomática de un módulo indica:",
+   "o": [
+    "El número mínimo de caminos independientes que deben probarse.",
+    "El número total de líneas de código del módulo.",
+    "El número de defectos que es esperable encontrar en las pruebas del módulo.",
+    "El porcentaje de sentencias cubiertas por las pruebas."
+   ],
+   "e": "Base de la prueba del camino básico."
+  },
+  {
+   "q": "La técnica basada en la experiencia en la que se diseñan, ejecutan y aprenden las pruebas de forma simultánea, a menudo en sesiones con objetivos, es la prueba:",
+   "o": [
+    "Exploratoria.",
+    "De predicción de errores.",
+    "Basada en lista de comprobación.",
+    "De transición de estado."
+   ],
+   "e": "Útil con especificaciones pobres o presión de tiempo."
+  },
+  {
+   "q": "El desarrollo guiado por la prueba de aceptación (ATDD o DGPA) consiste en:",
+   "o": [
+    "Escribir los casos de prueba de aceptación antes de desarrollar, a partir de los criterios de aceptación.",
+    "Ejecutar las pruebas de aceptación de usuario al final del proyecto, antes de la puesta en producción.",
+    "Automatizar todas las pruebas unitarias del código antes de cada integración en la rama principal.",
+    "Delegar las pruebas de aceptación en los usuarios finales sin intervención del equipo de desarrollo."
+   ],
+   "e": "Novedad de los enfoques colaborativos del CTFL 4.0."
+  },
+  {
+   "q": "El desarrollo guiado por el comportamiento (BDD) expresa las pruebas mediante:",
+   "o": [
+    "Escenarios Given-When-Then.",
+    "Tablas de decisión.",
+    "Diagramas de estados.",
+    "Grafos de flujo de control."
+   ],
+   "e": "Sintaxis Gherkin."
+  },
+  {
+   "q": "En el contexto ágil, los criterios de salida de una actividad de prueba equivalen a la:",
+   "o": [
+    "Definición de Hecho (Definition of Done).",
+    "Definición de Preparado (Definition of Ready).",
+    "Pila del producto (Product Backlog).",
+    "Retrospectiva del sprint."
+   ],
+   "e": "Los criterios de entrada equivalen a la Definición de Preparado."
+  },
+  {
+   "q": "Según el ISTQB, agotar el tiempo o el presupuesto puede ser un criterio de salida válido cuando:",
+   "o": [
+    "Los implicados aceptan el riesgo de no continuar probando.",
+    "Se ha alcanzado el 100 % de cobertura de sentencia.",
+    "No queda ningún defecto abierto, sea cual sea su severidad.",
+    "El jefe de proyecto lo decide sin consultar a nadie."
+   ],
+   "e": "Es una decisión basada en el riesgo."
+  },
+  {
+   "q": "La técnica de estimación del esfuerzo de prueba basada en ratios históricos de la organización, como desarrollo:prueba 3:2, es la estimación:",
+   "o": [
+    "Basada en proporciones.",
+    "Por extrapolación.",
+    "Delphi de banda ancha.",
+    "De tres puntos."
+   ],
+   "e": "La extrapolación usa medidas de las primeras iteraciones del propio proyecto."
+  },
+  {
+   "q": "La pirámide de prueba de Mike Cohn recomienda:",
+   "o": [
+    "Muchas pruebas unitarias rápidas en la base y pocas de extremo a extremo en la cúspide.",
+    "Muchas pruebas de extremo a extremo en la base y pocas unitarias en la cúspide.",
+    "El mismo número de pruebas en todos los niveles para equilibrar la cobertura.",
+    "Sustituir las pruebas unitarias por pruebas exploratorias manuales."
+   ],
+   "e": "Guía el reparto del esfuerzo de automatización."
+  },
+  {
+   "q": "En los cuadrantes de prueba de Marick, la prueba exploratoria y la de usabilidad pertenecen al cuadrante:",
+   "o": [
+    "Q3: negocio, critica el producto.",
+    "Q1: tecnología, apoya al equipo.",
+    "Q2: negocio, apoya al equipo.",
+    "Q4: tecnología, critica el producto."
+   ],
+   "e": "Normalmente manuales."
+  },
+  {
+   "q": "En los cuadrantes de prueba, las pruebas de componente automatizadas en la integración continua pertenecen al cuadrante:",
+   "o": [
+    "Q1.",
+    "Q2.",
+    "Q3.",
+    "Q4."
+   ],
+   "e": "Orientadas a la tecnología y de apoyo al equipo."
+  },
+  {
+   "q": "En los cuadrantes de prueba, las pruebas de rendimiento y seguridad pertenecen al cuadrante:",
+   "o": [
+    "Q4.",
+    "Q3.",
+    "Q2.",
+    "Q1."
+   ],
+   "e": "No funcionales salvo usabilidad; automatizadas."
+  },
+  {
+   "q": "Los riesgos que afectan a la calidad del producto, como una funcionalidad ausente o un rendimiento pobre, son riesgos:",
+   "o": [
+    "De producto.",
+    "De proyecto.",
+    "De negocio.",
+    "Operativos."
+   ],
+   "e": "Los de proyecto afectan a plazos, recursos y personas."
+  },
+  {
+   "q": "En un informe de defecto, la severidad indica:",
+   "o": [
+    "El impacto del defecto sobre el sistema.",
+    "La urgencia con que debe corregirse.",
+    "El número de veces que se ha reproducido.",
+    "El nivel de prueba en que se detectó."
+   ],
+   "e": "La prioridad indica la urgencia de corrección."
+  },
+  {
+   "q": "La prueba no funcional que somete el sistema a cargas superiores a su capacidad prevista hasta encontrar el punto de ruptura es la prueba de:",
+   "o": [
+    "Estrés.",
+    "Carga.",
+    "Volumen.",
+    "Humo."
+   ],
+   "e": "La de carga mide el comportamiento con la carga esperada."
+  },
+  {
+   "q": "La prueba que mide el comportamiento del sistema bajo la carga de trabajo esperada es la prueba de:",
+   "o": [
+    "Carga.",
+    "Estrés.",
+    "Resistencia.",
+    "Volumen."
+   ],
+   "e": "La de resistencia mantiene la carga durante mucho tiempo."
+  },
+  {
+   "q": "La herramienta de código abierto de Apache utilizada para pruebas de rendimiento y carga es:",
+   "o": [
+    "JMeter.",
+    "JUnit.",
+    "Selenium.",
+    "SonarQube."
+   ],
+   "e": "JUnit es para pruebas unitarias en Java."
+  },
+  {
+   "q": "¿Cuál de las siguientes herramientas se utiliza para automatizar pruebas de interfaz web?",
+   "o": [
+    "Selenium.",
+    "JMeter.",
+    "SonarQube.",
+    "Postman."
+   ],
+   "e": "También Playwright. Postman se usa para pruebas de API."
+  },
+  {
+   "q": "La norma ISO/IEC/IEEE que contiene las plantillas de documentación de pruebas, como el plan, los casos y los informes, es la:",
+   "o": [
+    "29119-3.",
+    "29119-1.",
+    "29119-4.",
+    "29119-5."
+   ],
+   "e": "La 29119-4 trata las técnicas de prueba."
+  },
+  {
+   "q": "Un riesgo de la automatización de pruebas señalado por el ISTQB es:",
+   "o": [
+    "Subestimar el coste de mantener los guiones de prueba.",
+    "Aumentar los errores humanos en la ejecución repetitiva.",
+    "Reducir la repetibilidad de las pruebas de regresión.",
+    "Retrasar la retroalimentación sobre los cambios."
+   ],
+   "e": "Las demás son lo contrario de sus ventajas."
+  },
+  {
+   "q": "El desplazamiento a la izquierda (shift-left) en las pruebas consiste en:",
+   "o": [
+    "Iniciar las actividades de prueba lo antes posible en el ciclo de vida.",
+    "Trasladar las pruebas al final del ciclo para probar el producto completo.",
+    "Delegar las pruebas en los usuarios durante la fase de aceptación.",
+    "Reducir el número de pruebas unitarias en favor de las de sistema."
+   ],
+   "e": "Los defectos tempranos son más baratos de corregir."
+  },
+  {
+   "q": "Los datos de prueba obtenidos de producción deben tratarse antes de usarse en entornos de prueba mediante:",
+   "o": [
+    "Anonimización o seudonimización de los datos personales.",
+    "Compresión para reducir el espacio de almacenamiento.",
+    "Cifrado con la clave pública del responsable del sistema.",
+    "Duplicación para disponer de una copia de seguridad."
+   ],
+   "e": "Exigencia del RGPD."
+  },
+  {
+   "q": "Un oráculo de prueba es:",
+   "o": [
+    "La fuente que permite determinar el resultado esperado de una prueba.",
+    "La herramienta que genera automáticamente los datos de prueba.",
+    "El componente que simula un módulo inferior no desarrollado.",
+    "El responsable de aprobar el plan de pruebas del proyecto."
+   ],
+   "e": "Puede ser la especificación, un sistema anterior o un experto."
+  },
+  {
+   "q": "La prueba del camino básico, propuesta por McCabe, es una técnica de:",
+   "o": [
+    "Caja blanca.",
+    "Caja negra.",
+    "Basada en la experiencia.",
+    "Prueba estática."
+   ],
+   "e": "Usa la complejidad ciclomática para obtener los caminos independientes."
+  },
+  {
+   "q": "La prueba de mantenimiento sobre un sistema en producción determina su alcance mediante:",
+   "o": [
+    "El análisis de impacto del cambio.",
+    "La pirámide de prueba.",
+    "La complejidad ciclomática de cada módulo.",
+    "La matriz RACI."
+   ],
+   "e": "Tras cambios correctivos o evolutivos."
+  },
+  {
+   "q": "La prueba de un procedimiento manual de recuperación ante desastres, simulando la caída del CPD principal, es un ejemplo de prueba de:",
+   "o": [
+    "Procedimientos.",
+    "Componente.",
+    "Caja blanca.",
+    "Usabilidad."
+   ],
+   "e": "El temario incluye pruebas de software, hardware, procedimientos y datos."
+  },
+  {
+   "q": "En la prueba de transición de estado, la cobertura de todas las transiciones válidas:",
+   "o": [
+    "Exige ejecutar cada transición válida al menos una vez.",
+    "Exige visitar cada estado al menos una vez sin importar las transiciones.",
+    "Exige probar todas las combinaciones posibles de estados y eventos.",
+    "Se limita a comprobar el estado inicial y el estado final."
+   ],
+   "e": "Es más exigente que la cobertura de todos los estados."
+  }
+ ]
+}

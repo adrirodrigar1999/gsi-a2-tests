@@ -814,12 +814,12 @@
   {
    "q": "Métrica v3 es la metodología de planificación, desarrollo y mantenimiento de sistemas de información promovida por:",
    "o": [
-    "El Consejo Superior de Administración Electrónica (antes de Informática).",
+    "El Ministerio de Administraciones Públicas (Consejo Superior de Informática).",
     "La Comisión Europea, a través del Centro de Excelencia en PM² (CoEPM²).",
-    "El Project Management Institute.",
+    "El Project Management Institute (PMI), en su Guía del PMBOK.",
     "La Generalitat Valenciana (DGTIC)."
    ],
-   "e": "Elaborada por el Consejo Superior de Informática; versión 3 publicada en 2001."
+   "e": "Publicada en 2001 y disponible en el PAe."
   },
   {
    "q": "En Métrica v3, el proceso de desarrollo que obtiene la especificación detallada del sistema que satisfaga las necesidades de los usuarios es:",

@@ -1,0 +1,605 @@
+{
+ "tema": "III.6",
+ "preguntas": [
+  {
+   "q": "En un sistema de control de versiones distribuido (DVCS):",
+   "o": [
+    "Cada clon es un repositorio completo con todo el historial.",
+    "Existe un único repositorio central del que se obtienen copias de trabajo.",
+    "El servidor central es imprescindible para hacer cualquier commit local.",
+    "Solo el administrador puede consultar el historial completo de cambios."
+   ],
+   "e": "Ejemplos: Git y Mercurial. CVS y Subversion son centralizados."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un sistema de control de versiones centralizado?",
+   "o": [
+    "Subversion.",
+    "Git.",
+    "Mercurial.",
+    "Bazaar distribuido."
+   ],
+   "e": "En los centralizados el servidor es un punto único de fallo."
+  },
+  {
+   "q": "Git fue creado en 2005 por:",
+   "o": [
+    "Linus Torvalds.",
+    "Richard Stallman.",
+    "Vincent Driessen.",
+    "Patrick Debois."
+   ],
+   "e": "Para el desarrollo del núcleo Linux."
+  },
+  {
+   "q": "En Git, el área intermedia donde se seleccionan los cambios que formarán parte del siguiente commit se denomina:",
+   "o": [
+    "Área de preparación (staging o índice).",
+    "Directorio de trabajo (working directory).",
+    "Repositorio remoto (origin).",
+    "Rama de seguimiento (tracking branch)."
+   ],
+   "e": "Las tres áreas: directorio de trabajo, staging y repositorio."
+  },
+  {
+   "q": "En Git, HEAD es:",
+   "o": [
+    "La referencia que señala la rama o commit activo.",
+    "La rama principal del repositorio remoto origin.",
+    "La etiqueta que marca la última versión publicada.",
+    "El primer commit de la historia del repositorio."
+   ],
+   "e": "Una rama es un puntero móvil a un commit."
+  },
+  {
+   "q": "En Git, una etiqueta (tag) se utiliza habitualmente para:",
+   "o": [
+    "Marcar de forma fija un commit, por ejemplo una versión.",
+    "Crear una rama de trabajo para una funcionalidad nueva.",
+    "Deshacer los cambios del último commit publicado.",
+    "Sincronizar el repositorio local con el remoto."
+   ],
+   "e": "A diferencia de la rama, no se mueve."
+  },
+  {
+   "q": "En Git, la operación que reaplica los commits propios sobre otra base y produce un historial lineal es:",
+   "o": [
+    "Rebase.",
+    "Merge.",
+    "Cherry-pick.",
+    "Fetch."
+   ],
+   "e": "No debe usarse sobre historia ya publicada."
+  },
+  {
+   "q": "Una fusión fast-forward en Git se produce cuando:",
+   "o": [
+    "La rama de destino no ha divergido y basta con avanzar su puntero.",
+    "Ambas ramas han modificado las mismas líneas y hay que resolver conflictos.",
+    "Se reaplican los commits de una rama sobre la punta de la otra.",
+    "Se fusionan varias ramas a la vez en un único commit de fusión."
+   ],
+   "e": "Si hay divergencia se crea un commit de fusión."
+  },
+  {
+   "q": "En Git Flow, las dos ramas permanentes son:",
+   "o": [
+    "main y develop.",
+    "main y release.",
+    "develop y feature.",
+    "trunk y hotfix."
+   ],
+   "e": "Ramas de apoyo: feature, release y hotfix."
+  },
+  {
+   "q": "En Git Flow, las ramas hotfix nacen de:",
+   "o": [
+    "main.",
+    "develop.",
+    "release.",
+    "feature."
+   ],
+   "e": "Para correcciones urgentes en producción."
+  },
+  {
+   "q": "En Git Flow, las ramas feature nacen y se integran en:",
+   "o": [
+    "develop.",
+    "main.",
+    "release.",
+    "hotfix."
+   ],
+   "e": "Las release sirven para estabilizar una versión."
+  },
+  {
+   "q": "La estrategia de ramas con una única rama principal siempre desplegable y ramas cortas que se integran mediante pull request es:",
+   "o": [
+    "GitHub Flow.",
+    "Git Flow.",
+    "GitLab Flow con entornos.",
+    "Ramas por versión mantenida."
+   ],
+   "e": "Orientada al despliegue continuo."
+  },
+  {
+   "q": "La estrategia en la que todo el equipo integra en la rama principal al menos a diario, con ramas de vida muy corta y feature flags, es:",
+   "o": [
+    "Trunk-based development.",
+    "Git Flow.",
+    "GitLab Flow con ramas de entorno.",
+    "Desarrollo por ramas de versión."
+   ],
+   "e": "Los informes DORA la asocian al alto rendimiento."
+  },
+  {
+   "q": "Según la definición habitual de CI/CD, la diferencia entre entrega continua y despliegue continuo es que:",
+   "o": [
+    "En la entrega continua el paso a producción es una decisión manual.",
+    "En el despliegue continuo las pruebas automáticas del pipeline son opcionales.",
+    "En la entrega continua no se generan artefactos desplegables.",
+    "En el despliegue continuo solo se despliega una vez por sprint."
+   ],
+   "e": "En el despliegue continuo cada cambio que supera el pipeline llega solo a producción."
+  },
+  {
+   "q": "La integración continua (CI) consiste en:",
+   "o": [
+    "Integrar el trabajo en la rama compartida con frecuencia, con compilación y pruebas automáticas.",
+    "Desplegar automáticamente en producción, sin intervención humana, cada cambio que supera todas las pruebas del pipeline.",
+    "Mantener dos entornos idénticos y conmutar el tráfico entre ellos.",
+    "Integrar los equipos de desarrollo y operaciones en uno solo."
+   ],
+   "e": "Detecta los errores de integración cuanto antes."
+  },
+  {
+   "q": "En un pipeline CI/CD, la publicación del artefacto versionado se realiza en un repositorio como:",
+   "o": [
+    "Nexus o Artifactory.",
+    "Jira o Confluence.",
+    "Prometheus o Grafana.",
+    "Ansible o Puppet."
+   ],
+   "e": "O en un registro de contenedores."
+  },
+  {
+   "q": "La práctica de definir el pipeline como un fichero versionado junto al código (Jenkinsfile, .gitlab-ci.yml) se denomina:",
+   "o": [
+    "Pipeline as code.",
+    "Infraestructura como código.",
+    "GitOps.",
+    "Feature toggling."
+   ],
+   "e": "El pipeline se revisa y versiona como el código."
+  },
+  {
+   "q": "Una buena práctica en el despliegue por entornos es:",
+   "o": [
+    "Promocionar el mismo artefacto entre desarrollo, preproducción y producción.",
+    "Compilar de nuevo el código fuente en cada uno de los entornos antes de desplegarlo.",
+    "Desplegar directamente en producción y probar después en preproducción.",
+    "Usar ramas distintas del código para cada uno de los entornos existentes."
+   ],
+   "e": "Garantiza que lo probado es lo que llega a producción."
+  },
+  {
+   "q": "La estrategia de despliegue que mantiene dos entornos idénticos y conmuta el tráfico de golpe al nuevo, con vuelta atrás inmediata, es:",
+   "o": [
+    "Blue-green.",
+    "Canary.",
+    "Rolling.",
+    "Recreate."
+   ],
+   "e": "La vuelta atrás consiste en reconmutar."
+  },
+  {
+   "q": "La estrategia de despliegue que libera la nueva versión primero a un pequeño porcentaje de usuarios y la amplía gradualmente es:",
+   "o": [
+    "Canary.",
+    "Blue-green.",
+    "Recreate.",
+    "Rolling."
+   ],
+   "e": "Se amplía si las métricas acompañan."
+  },
+  {
+   "q": "La estrategia de despliegue que sustituye la versión antigua instancia a instancia, sin parada total del servicio, es:",
+   "o": [
+    "Rolling.",
+    "Recreate.",
+    "Canary.",
+    "Blue-green."
+   ],
+   "e": "Recreate (big bang) implica ventana de corte."
+  },
+  {
+   "q": "Los feature flags permiten:",
+   "o": [
+    "Activar o desactivar funcionalidades por configuración sin redesplegar.",
+    "Marcar en el repositorio los commits que contienen funcionalidades nuevas.",
+    "Bloquear el pipeline cuando el análisis estático detecta defectos graves.",
+    "Identificar las ramas de funcionalidad pendientes de integrar."
+   ],
+   "e": "Separan el despliegue técnico del lanzamiento funcional."
+  },
+  {
+   "q": "Jenkins es:",
+   "o": [
+    "Un servidor CI/CD de código abierto escrito en Java, extensible con plugins.",
+    "Una plataforma de monitorización de métricas basada en series temporales.",
+    "Un gestor de configuración que aplica el estado deseado de los servidores mediante playbooks.",
+    "Un repositorio de artefactos binarios y dependencias de construcción."
+   ],
+   "e": "Arquitectura controller/agent."
+  },
+  {
+   "q": "El término DevOps nace en 2009 y se asocia a:",
+   "o": [
+    "Patrick Debois.",
+    "Kent Beck.",
+    "Gene Kim.",
+    "Martin Fowler."
+   ],
+   "e": "Primeras devopsdays."
+  },
+  {
+   "q": "El modelo CALMS de DevOps comprende:",
+   "o": [
+    "Cultura, automatización, Lean, medición y compartir.",
+    "Calidad, agilidad, liderazgo, métricas y seguridad.",
+    "Construcción, aseguramiento, liberación, monitorización y soporte.",
+    "Configuración, automatización, logs, métricas y servicios."
+   ],
+   "e": "Sharing: compartir conocimiento y responsabilidad."
+  },
+  {
+   "q": "Según The DevOps Handbook, las «tres vías» de DevOps son:",
+   "o": [
+    "Flujo, realimentación y aprendizaje continuo.",
+    "Planificación, construcción y operación.",
+    "Cultura, automatización y medición.",
+    "Integración continua, entrega continua y despliegue continuo."
+   ],
+   "e": "Optimizar el flujo, amplificar la realimentación y experimentar."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una de las cuatro métricas DORA?",
+   "o": [
+    "Cobertura de las pruebas unitarias.",
+    "Frecuencia de despliegue en producción.",
+    "Lead time de cambios.",
+    "Tasa de fallo de los cambios."
+   ],
+   "e": "La cuarta es el tiempo de restauración del servicio (MTTR)."
+  },
+  {
+   "q": "La métrica DORA «lead time de cambios» mide:",
+   "o": [
+    "El tiempo desde el commit hasta que el cambio está en producción.",
+    "El tiempo desde que se pide una funcionalidad hasta que se planifica.",
+    "El tiempo que tarda en restaurarse el servicio tras un fallo.",
+    "El tiempo medio entre dos despliegues consecutivos en producción."
+   ],
+   "e": "Mide la velocidad del flujo de entrega."
+  },
+  {
+   "q": "La infraestructura como código (IaC) consiste en:",
+   "o": [
+    "Describir la infraestructura en ficheros declarativos versionados y aprovisionarla automáticamente.",
+    "Documentar la infraestructura en la CMDB a partir de un descubrimiento automático periódico.",
+    "Programar las aplicaciones de forma que no dependan en absoluto de la infraestructura en la que se ejecutan.",
+    "Sustituir los servidores físicos por máquinas virtuales gestionadas desde una consola web."
+   ],
+   "e": "Hace los entornos reproducibles y auditables."
+  },
+  {
+   "q": "¿Cuál de las siguientes herramientas se utiliza para infraestructura como código?",
+   "o": [
+    "Terraform.",
+    "Prometheus.",
+    "SonarQube.",
+    "Selenium."
+   ],
+   "e": "Prometheus monitoriza, SonarQube analiza código y Selenium automatiza pruebas web."
+  },
+  {
+   "q": "En SRE (Site Reliability Engineering), el margen de fallo tolerado que se deriva de un SLO se denomina:",
+   "o": [
+    "Presupuesto de error.",
+    "Indicador de nivel de servicio.",
+    "Acuerdo de nivel de servicio.",
+    "Tiempo medio de reparación."
+   ],
+   "e": "Los SLO se definen sobre SLI."
+  },
+  {
+   "q": "En SRE, un SLI (Service Level Indicator) es:",
+   "o": [
+    "Una medida cuantitativa de un aspecto del servicio, como la latencia o la disponibilidad.",
+    "El objetivo de calidad que se fija para un aspecto del servicio en un periodo dado.",
+    "El contrato con el cliente que establece penalizaciones económicas por incumplimiento del servicio.",
+    "El margen de fallos tolerado antes de congelar los despliegues de nuevas versiones."
+   ],
+   "e": "El SLO es el objetivo; el SLA, el contrato."
+  },
+  {
+   "q": "En la cadena de herramientas DevOps, Prometheus y Grafana pertenecen a la fase de:",
+   "o": [
+    "Monitorización.",
+    "Construcción.",
+    "Pruebas.",
+    "Planificación."
+   ],
+   "e": "Observabilidad y alertas."
+  },
+  {
+   "q": "En la cadena de herramientas DevOps, Maven y Gradle se usan para:",
+   "o": [
+    "Compilar y empaquetar.",
+    "Monitorizar servicios.",
+    "Gestionar el backlog.",
+    "Orquestar contenedores."
+   ],
+   "e": "Fase de construcción."
+  },
+  {
+   "q": "El enfoque DevSecOps se caracteriza por:",
+   "o": [
+    "Integrar la seguridad en todo el ciclo DevOps como responsabilidad compartida.",
+    "Realizar una auditoría de seguridad completa justo antes del paso a producción.",
+    "Delegar toda la seguridad en un equipo especializado separado del de desarrollo.",
+    "Sustituir las pruebas funcionales por pruebas de penetración automatizadas."
+   ],
+   "e": "Desplaza la seguridad a la izquierda (shift-left)."
+  },
+  {
+   "q": "En un pipeline DevSecOps, el análisis que detecta vulnerabilidades y problemas de licencia en las dependencias de terceros es el:",
+   "o": [
+    "SCA.",
+    "SAST.",
+    "DAST.",
+    "IAST."
+   ],
+   "e": "Software Composition Analysis."
+  },
+  {
+   "q": "En un pipeline DevSecOps, las pruebas dinámicas contra la aplicación desplegada en un entorno de prueba se denominan:",
+   "o": [
+    "DAST.",
+    "SAST.",
+    "SCA.",
+    "SBOM."
+   ],
+   "e": "El SAST analiza el código fuente sin ejecutarlo."
+  },
+  {
+   "q": "El estándar IEEE de gestión de la configuración en la ingeniería de sistemas y software es el:",
+   "o": [
+    "IEEE 828-2012.",
+    "IEEE 830-1998.",
+    "IEEE 829-2008.",
+    "IEEE 1016-2009."
+   ],
+   "e": "830 es la ERS, 829 la documentación de pruebas y 1016 el diseño."
+  },
+  {
+   "q": "Según el IEEE 828, la auditoría de configuración que verifica que lo entregado se corresponde con lo especificado es la auditoría:",
+   "o": [
+    "Funcional.",
+    "Física.",
+    "Financiera.",
+    "De seguridad."
+   ],
+   "e": "La física comprueba que los elementos entregados son los registrados."
+  },
+  {
+   "q": "En la gestión de la configuración del software, el órgano que aprueba los cambios sobre una línea base es el:",
+   "o": [
+    "Comité de control de cambios (CCB).",
+    "Comité de dirección del proyecto.",
+    "Comité de seguridad de la información.",
+    "Grupo de aseguramiento de la calidad."
+   ],
+   "e": "Change Control Board."
+  },
+  {
+   "q": "En ITIL, una CMDB es:",
+   "o": [
+    "Una base de datos de los elementos de configuración, con sus atributos y relaciones.",
+    "El catálogo de servicios que se ofrecen a los usuarios con sus niveles de servicio.",
+    "El registro de todas las incidencias abiertas por los usuarios en el centro de atención.",
+    "El repositorio de los artefactos binarios generados por el pipeline de integración."
+   ],
+   "e": "Permite el análisis de impacto de cambios e incidencias."
+  },
+  {
+   "q": "El enfoque que usa el repositorio Git como única fuente de verdad del estado deseado, reconciliado continuamente con el real por herramientas como Argo CD, es:",
+   "o": [
+    "GitOps.",
+    "DevSecOps.",
+    "ChatOps.",
+    "FinOps."
+   ],
+   "e": "Converge con la gestión de la configuración."
+  },
+  {
+   "q": "La documentación del sistema se divide en:",
+   "o": [
+    "Técnica, para quien desarrolla, opera y mantiene, y de usuario, para quien lo utiliza.",
+    "Funcional, dirigida a los analistas, y orgánica, dirigida a los responsables de la organización.",
+    "Interna, para la propia Administración, y externa, para los ciudadanos.",
+    "Previa, antes de la construcción, y posterior, tras la implantación del sistema."
+   ],
+   "e": "Cada una con sus propios estándares."
+  },
+  {
+   "q": "El estándar que regula la descripción de la arquitectura de un sistema mediante vistas y puntos de vista es la:",
+   "o": [
+    "ISO/IEC/IEEE 42010.",
+    "ISO/IEC/IEEE 29148.",
+    "ISO/IEC/IEEE 29119-3.",
+    "ISO/IEC/IEEE 26514."
+   ],
+   "e": "Antes IEEE 1471."
+  },
+  {
+   "q": "La documentación de pruebas (plan, casos, procedimientos e informes) se normaliza actualmente en la:",
+   "o": [
+    "ISO/IEC/IEEE 29119-3.",
+    "ISO/IEC/IEEE 42010.",
+    "ISO/IEC/IEEE 15289.",
+    "ISO/IEC/IEEE 26515."
+   ],
+   "e": "Sustituye a IEEE 829."
+  },
+  {
+   "q": "La norma ISO/IEC/IEEE 26514, que sustituye a la IEEE 1063, trata:",
+   "o": [
+    "El diseño y desarrollo de la información para usuarios.",
+    "La descripción de la arquitectura del sistema por vistas.",
+    "La especificación de requisitos del software.",
+    "El contenido de los productos del ciclo de vida."
+   ],
+   "e": "Familia 26511 a 26515; la 26515 la adapta a entornos ágiles."
+  },
+  {
+   "q": "La norma ISO/IEC/IEEE 15289 define:",
+   "o": [
+    "El contenido de los productos de información del ciclo de vida.",
+    "Los procesos del ciclo de vida del software y sus resultados.",
+    "La documentación de usuario en entornos de desarrollo ágil.",
+    "El modelo de calidad del producto software y sus métricas."
+   ],
+   "e": "Complementa a la 12207."
+  },
+  {
+   "q": "La práctica de escribir la documentación en formatos ligeros, guardarla en el repositorio del código y publicarla con la integración continua se denomina:",
+   "o": [
+    "Docs as code.",
+    "Literate programming.",
+    "Living documentation.",
+    "Model-driven docs."
+   ],
+   "e": "Formatos como Markdown o AsciiDoc."
+  },
+  {
+   "q": "¿Cuál de las siguientes herramientas genera documentación a partir de los comentarios del código fuente?",
+   "o": [
+    "Javadoc.",
+    "Jenkins.",
+    "Maven.",
+    "Nexus."
+   ],
+   "e": "También Doxygen o los comentarios XML de .NET."
+  },
+  {
+   "q": "Un manual de usuario debe organizarse preferentemente por:",
+   "o": [
+    "Tareas que realiza el usuario.",
+    "Pantallas de la aplicación.",
+    "Módulos del código fuente.",
+    "Tablas de la base de datos."
+   ],
+   "e": "Con lenguaje claro y adaptado a cada perfil."
+  },
+  {
+   "q": "El manual que describe el arranque y parada del sistema, las tareas periódicas, las copias y los procedimientos ante incidencias es el manual de:",
+   "o": [
+    "Explotación u operación.",
+    "Usuario final.",
+    "Instalación y despliegue.",
+    "Mantenimiento o del programador."
+   ],
+   "e": "Es uno de los manuales técnicos."
+  },
+  {
+   "q": "El manual que describe la arquitectura, el modelo de datos y las convenciones de código para quien evoluciona el sistema es el de:",
+   "o": [
+    "Mantenimiento o del programador.",
+    "Explotación u operación del sistema.",
+    "Usuario final.",
+    "Instalación y despliegue."
+   ],
+   "e": "Incluye cómo compilar y probar."
+  },
+  {
+   "q": "En Métrica v3, la actividad en la que se elaboran los manuales de usuario es la:",
+   "o": [
+    "CSI 6.",
+    "CSI 7.",
+    "IAS 2.",
+    "DSI 6."
+   ],
+   "e": "La CSI 7 define la formación de usuarios finales."
+  },
+  {
+   "q": "En Métrica v3, la formación necesaria para la implantación se imparte en la actividad:",
+   "o": [
+    "IAS 2.",
+    "CSI 7.",
+    "CSI 6.",
+    "MSI 2."
+   ],
+   "e": "Al equipo de implantación y a los usuarios."
+  },
+  {
+   "q": "El modelo clásico de diseño instruccional para planificar la formación es ADDIE, cuyas fases son:",
+   "o": [
+    "Análisis, diseño, desarrollo, implementación y evaluación.",
+    "Adquisición, desarrollo, difusión, integración y evolución.",
+    "Acceso, demostración, documentación, instrucción y examen.",
+    "Análisis, decisión, despliegue, inspección y explotación."
+   ],
+   "e": "Muy usado en la formación de usuarios."
+  },
+  {
+   "q": "La formación de formadores consiste en:",
+   "o": [
+    "Capacitar a usuarios clave que después forman y apoyan a sus compañeros.",
+    "Contratar formadores externos especializados en cada herramienta concreta.",
+    "Impartir la formación exclusivamente a los técnicos de soporte del sistema.",
+    "Sustituir la formación presencial por cursos de e-learning autoguiados."
+   ],
+   "e": "Multiplica el alcance de la formación."
+  },
+  {
+   "q": "La formación que combina sesiones presenciales con aprendizaje en línea se denomina:",
+   "o": [
+    "Blended (mixta).",
+    "E-learning asíncrono.",
+    "Webinar.",
+    "On the job."
+   ],
+   "e": "Mezcla lo mejor de ambos formatos."
+  },
+  {
+   "q": "El modelo de Kirkpatrick evalúa la eficacia de la formación en cuatro niveles:",
+   "o": [
+    "Reacción, aprendizaje, comportamiento y resultados.",
+    "Análisis, diseño, desarrollo y evaluación.",
+    "Asistencia, participación, examen y certificación.",
+    "Conocimiento, comprensión, aplicación y síntesis."
+   ],
+   "e": "El último mide el efecto en la organización."
+  },
+  {
+   "q": "En el modelo de Kirkpatrick, el nivel que mide si lo aprendido se aplica en el puesto de trabajo es el de:",
+   "o": [
+    "Comportamiento.",
+    "Reacción.",
+    "Aprendizaje.",
+    "Resultados."
+   ],
+   "e": "El nivel de reacción mide la satisfacción."
+  },
+  {
+   "q": "Un recurso recomendable para la formación práctica de los usuarios de un sistema nuevo es:",
+   "o": [
+    "Un entorno de formación separado con datos ficticios.",
+    "El entorno de producción con los datos reales de los ciudadanos.",
+    "El entorno de desarrollo con el código en construcción.",
+    "Una copia de producción sin anonimizar los datos personales."
+   ],
+   "e": "Evita riesgos sobre los datos reales."
+  }
+ ]
+}

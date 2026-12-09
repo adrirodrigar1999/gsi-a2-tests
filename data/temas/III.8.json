@@ -1,0 +1,605 @@
+{
+ "tema": "III.8",
+ "preguntas": [
+  {
+   "q": "La estrategia de sustitución de un sistema en la que el sistema antiguo se desconecta y el nuevo entra en funcionamiento en un momento dado, sin convivencia, es la:",
+   "o": [
+    "Conversión directa (big bang).",
+    "Conversión en paralelo controlada.",
+    "Implantación piloto.",
+    "Implantación por fases."
+   ],
+   "e": "Es la más barata y la más arriesgada."
+  },
+  {
+   "q": "La estrategia de sustitución en la que el sistema antiguo y el nuevo funcionan a la vez durante un periodo, comparando sus resultados, es la conversión:",
+   "o": [
+    "En paralelo.",
+    "Directa.",
+    "Piloto.",
+    "Por fases o módulos sucesivos."
+   ],
+   "e": "Es la más segura, pero la más costosa."
+  },
+  {
+   "q": "El principal inconveniente de la conversión en paralelo es:",
+   "o": [
+    "El coste y la carga de trabajo de mantener dos sistemas a la vez.",
+    "El alto riesgo de interrupción si el sistema nuevo falla al arrancar.",
+    "La imposibilidad de comparar los resultados de ambos sistemas.",
+    "La necesidad de implantar primero en una sola unidad organizativa."
+   ],
+   "e": "Los usuarios duplican el trabajo."
+  },
+  {
+   "q": "La implantación piloto consiste en:",
+   "o": [
+    "Implantar primero el sistema nuevo en una unidad o sede y extenderlo después al resto.",
+    "Implantar el sistema completo en toda la organización en un único momento.",
+    "Mantener los dos sistemas funcionando a la vez en toda la organización.",
+    "Implantar sucesivamente los módulos del sistema, uno tras otro, en toda la organización."
+   ],
+   "e": "La última opción es la implantación por fases o módulos."
+  },
+  {
+   "q": "La implantación por fases (gradual) se caracteriza por:",
+   "o": [
+    "Sustituir el sistema por módulos o funcionalidades de forma escalonada.",
+    "Desconectar el sistema antiguo y conectar el nuevo en un mismo momento.",
+    "Probar el sistema en una única sede antes de extenderlo al resto.",
+    "Ejecutar ambos sistemas a la vez hasta validar los resultados."
+   ],
+   "e": "Reduce el riesgo, pero obliga a convivir e integrar ambos sistemas."
+  },
+  {
+   "q": "En Métrica v3, el proceso que realiza la entrega y aceptación del sistema en su totalidad y su paso a producción es:",
+   "o": [
+    "IAS (Implantación y Aceptación del Sistema).",
+    "CSI (Construcción del Sistema de Información).",
+    "MSI (Mantenimiento del Sistema de Información).",
+    "DSI (Diseño del Sistema de Información)."
+   ],
+   "e": "Incluye las pruebas de implantación y de aceptación."
+  },
+  {
+   "q": "En Métrica v3, las pruebas de aceptación del sistema dentro del proceso IAS las realizan:",
+   "o": [
+    "Los usuarios, para validar que el sistema cumple sus requisitos.",
+    "Los desarrolladores, para verificar los componentes del código.",
+    "El equipo de operación, para comprobar el entorno de producción.",
+    "El jefe de proyecto, para cerrar administrativamente el proyecto."
+   ],
+   "e": "Las pruebas de implantación las realiza el equipo de operación."
+  },
+  {
+   "q": "En Métrica v3, las pruebas de implantación del proceso IAS tienen como objetivo:",
+   "o": [
+    "Comprobar el funcionamiento del sistema en el entorno de operación.",
+    "Validar con los usuarios finales los requisitos funcionales del sistema.",
+    "Verificar cada componente del código de forma aislada.",
+    "Medir el tamaño funcional del sistema en puntos de función."
+   ],
+   "e": "Incluyen pruebas de rendimiento, seguridad y operación."
+  },
+  {
+   "q": "En el proceso IAS de Métrica v3, el nivel de servicio que se ofrecerá una vez en producción se establece mediante:",
+   "o": [
+    "El acuerdo de nivel de servicio.",
+    "El plan de pruebas de regresión.",
+    "El catálogo de requisitos.",
+    "El plan de sistemas."
+   ],
+   "e": "Actividad IAS 9."
+  },
+  {
+   "q": "La evaluación post-implementación de un sistema tiene como objetivo:",
+   "o": [
+    "Comprobar si el sistema implantado alcanza los objetivos y beneficios previstos.",
+    "Verificar todos los componentes del sistema de forma aislada antes de su integración final.",
+    "Medir el tamaño funcional del sistema para estimar su coste.",
+    "Elegir la estrategia de sustitución del sistema anterior."
+   ],
+   "e": "Aporta lecciones aprendidas."
+  },
+  {
+   "q": "El ajuste dimensional (downsizing) consiste en:",
+   "o": [
+    "Trasladar aplicaciones de un mainframe a plataformas de menor coste.",
+    "Integrar en red aplicaciones y ordenadores que estaban aislados.",
+    "Elegir la plataforma más adecuada para cada actividad informática.",
+    "Aumentar la capacidad de un servidor añadiendo procesadores."
+   ],
+   "e": "La segunda es upsizing y la tercera rightsizing."
+  },
+  {
+   "q": "La integración en red de aplicaciones y bases de datos que estaban aisladas, para compartir datos, se denomina:",
+   "o": [
+    "Upsizing.",
+    "Downsizing.",
+    "Rightsizing.",
+    "Rehosting."
+   ],
+   "e": "Ejemplo: integrar BBDD aisladas en un servidor único."
+  },
+  {
+   "q": "El rightsizing consiste en:",
+   "o": [
+    "Elegir la plataforma más apropiada para cada actividad informática de la organización.",
+    "Trasladar siempre todas las aplicaciones del mainframe a servidores distribuidos de menor coste.",
+    "Concentrar todas las aplicaciones en un único mainframe de gran capacidad.",
+    "Sustituir el software propietario por software libre equivalente."
+   ],
+   "e": "Mainframe, cliente-servidor, nube…"
+  },
+  {
+   "q": "Un inconveniente del downsizing es:",
+   "o": [
+    "La mayor heterogeneidad del equipamiento y la necesidad de monitorizar más servidores.",
+    "La dependencia de un único sistema central como punto único de fallo.",
+    "La dificultad para implantar alta disponibilidad y balanceo de carga en los entornos distribuidos.",
+    "El aumento del espacio físico que requieren los equipos."
+   ],
+   "e": "Entre sus ventajas está la reducción de costes y de espacio."
+  },
+  {
+   "q": "La modalidad de migración que modifica únicamente la interfaz gráfica de una aplicación sin reescribirla es el:",
+   "o": [
+    "Refronting o refacing.",
+    "Rehosting (lift and shift).",
+    "Rearchitecting.",
+    "Replacement."
+   ],
+   "e": "Se renueva la capa de presentación."
+  },
+  {
+   "q": "La modalidad de migración que traslada la aplicación a un entorno hardware moderno sin modificar su código ni su arquitectura es el:",
+   "o": [
+    "Rehosting.",
+    "Refronting.",
+    "Rearchitecting.",
+    "Wrapping."
+   ],
+   "e": "Por ejemplo, el «lift and shift» a la nube."
+  },
+  {
+   "q": "La modalidad de migración que encapsula la aplicación o sus componentes para que los usen otras aplicaciones con tecnología más moderna es:",
+   "o": [
+    "El wrapping o interoperación.",
+    "El rehosting en la nube pública.",
+    "El refronting.",
+    "La sustitución."
+   ],
+   "e": "Es una modernización de caja negra."
+  },
+  {
+   "q": "Desarrollar de nuevo una aplicación heredada utilizando nuevos paradigmas, como la orientación a objetos o el desarrollo web, se denomina:",
+   "o": [
+    "Rearchitecting o reescritura.",
+    "Rehosting o realojamiento.",
+    "Refronting o refacing.",
+    "Wrapping o interoperación."
+   ],
+   "e": "Es la opción de mayor coste y riesgo."
+  },
+  {
+   "q": "Las aplicaciones obsoletas o con riesgo de obsolescencia se denominan:",
+   "o": [
+    "Legacy o heredadas.",
+    "Legadas en la nube.",
+    "Aplicaciones COTS.",
+    "Aplicaciones nativas."
+   ],
+   "e": "Pueden requerir migración."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una causa habitual de obsolescencia que lleva a migrar una aplicación?",
+   "o": [
+    "El final del soporte del fabricante.",
+    "El aumento del número de usuarios.",
+    "La aprobación de un nuevo plan de sistemas.",
+    "La implantación de la integración continua."
+   ],
+   "e": "También la obsolescencia del hardware o un código no adaptable."
+  },
+  {
+   "q": "En Métrica v3, el objetivo de la interfaz de Gestión de la Configuración es:",
+   "o": [
+    "Mantener la integridad de los productos, evitando cambios incontrolados.",
+    "Garantizar la calidad de los productos mediante revisiones y auditorías.",
+    "Planificar y controlar el avance y los costes del proyecto.",
+    "Proteger la información del sistema frente a accesos indebidos."
+   ],
+   "e": "Las demás son las interfaces CAL, GP y SEG."
+  },
+  {
+   "q": "En Métrica v3, el Plan de Gestión de la Configuración se establece durante el proceso:",
+   "o": [
+    "EVS (Estudio de Viabilidad del Sistema).",
+    "ASI (Análisis del Sistema de Información).",
+    "CSI (Construcción del Sistema de Información).",
+    "IAS (Implantación y Aceptación del Sistema)."
+   ],
+   "e": "Actividad EVS-GC 2, tras la selección de la solución."
+  },
+  {
+   "q": "En Métrica v3, durante el Mantenimiento del Sistema de Información, la actividad de gestión de la configuración es:",
+   "o": [
+    "MSI-GC 1 Registro del cambio en el sistema de gestión de la configuración.",
+    "EVS-GC 1 Definición de los requisitos de gestión de la configuración.",
+    "GC 2 Identificación y registro del producto global.",
+    "EVS-GC 2 Establecimiento del plan de gestión de la configuración."
+   ],
+   "e": "Registra la nueva versión del producto modificado."
+  },
+  {
+   "q": "En ITIL 4, la gestión de la configuración del servicio pertenece a la categoría de prácticas de:",
+   "o": [
+    "Gestión de servicios.",
+    "Gestión general.",
+    "Gestión técnica.",
+    "Gestión de proyectos."
+   ],
+   "e": "ITIL 4 incluye 34 prácticas."
+  },
+  {
+   "q": "En ITIL 4, un elemento de configuración (CI) es:",
+   "o": [
+    "Cualquier componente que deba gestionarse para proporcionar un servicio de TI.",
+    "Únicamente el hardware y el software instalado en los servidores del CPD.",
+    "El registro de cada incidencia notificada por los usuarios al service desk.",
+    "El conjunto de herramientas que sostienen la práctica de configuración."
+   ],
+   "e": "Incluye documentación, personas y los propios servicios."
+  },
+  {
+   "q": "En ITIL, el conjunto de herramientas, datos e información que apoya la gestión de la configuración y puede integrar varias CMDB se denomina:",
+   "o": [
+    "CMS.",
+    "CMDB.",
+    "DML.",
+    "KEDB."
+   ],
+   "e": "Configuration Management System."
+  },
+  {
+   "q": "La norma ISO que contiene las directrices para la gestión de la configuración en el ámbito de la gestión de la calidad es la:",
+   "o": [
+    "ISO 10007.",
+    "ISO 9001.",
+    "ISO 19011.",
+    "ISO 31000."
+   ],
+   "e": "Versión de 2017."
+  },
+  {
+   "q": "En ITIL 4, el propósito de la práctica de gestión de liberaciones (release management) es:",
+   "o": [
+    "Hacer disponibles para su uso los servicios nuevos y modificados.",
+    "Mover el hardware y el software a los entornos de producción.",
+    "Controlar los cambios en el código durante el desarrollo.",
+    "Registrar los elementos de configuración y sus relaciones."
+   ],
+   "e": "La segunda es la gestión del despliegue."
+  },
+  {
+   "q": "En la gestión de versiones, la técnica que almacena en el repositorio solo las diferencias entre versiones para ahorrar espacio se denomina:",
+   "o": [
+    "Delta compression.",
+    "Branching (ramificación).",
+    "Fork.",
+    "Check-out."
+   ],
+   "e": "El diff es la diferencia entre dos versiones."
+  },
+  {
+   "q": "En la gestión de versiones, un fork se diferencia de una rama en que:",
+   "o": [
+    "Crea una línea de evolución que no se volverá a fusionar con la principal.",
+    "Se fusiona automáticamente con el tronco al final de cada iteración.",
+    "Solo puede crearse en sistemas de control de versiones centralizados.",
+    "Descarga el código del servidor sin sustituir la copia local."
+   ],
+   "e": "Por ejemplo, para crear un producto distinto."
+  },
+  {
+   "q": "En Git, la operación que descarga los cambios del servidor remoto sin integrarlos en la copia local es:",
+   "o": [
+    "Fetch.",
+    "Pull.",
+    "Push.",
+    "Merge."
+   ],
+   "e": "Pull descarga e integra."
+  },
+  {
+   "q": "¿Cuál de los siguientes sistemas de control de versiones permite tanto el modo distribuido como el cliente-servidor?",
+   "o": [
+    "GNU Bazaar.",
+    "CVS.",
+    "Subversion.",
+    "Perforce Helix."
+   ],
+   "e": "Git y Mercurial son distribuidos; CVS y SVN, centralizados."
+  },
+  {
+   "q": "El entorno que debe ser lo más parecido posible al de producción y se usa normalmente para las pruebas de los usuarios es el de:",
+   "o": [
+    "Preproducción (staging).",
+    "Integración continua.",
+    "Desarrollo compartido.",
+    "Local."
+   ],
+   "e": "En el de integración se fusionan las copias del código."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una actividad típica de la gestión de entornos?",
+   "o": [
+    "Mantener la coherencia entre los entornos.",
+    "Elaborar el catálogo de requisitos del sistema.",
+    "Redactar los manuales de usuario.",
+    "Calcular los puntos de función."
+   ],
+   "e": "También la reserva, limpieza y gestión de capacidad."
+  },
+  {
+   "q": "Según el IEEE, el mantenimiento del software es:",
+   "o": [
+    "La modificación de un producto software después de su entrega para corregirlo, mejorarlo o adaptarlo.",
+    "El conjunto de pruebas que se realizan antes de entregar el producto al cliente o al usuario final para su aceptación.",
+    "La reconstrucción completa del sistema con nuevas tecnologías y paradigmas.",
+    "La gestión de las incidencias de los usuarios a través del centro de atención."
+   ],
+   "e": "Definición del IEEE 1219 / 610.12."
+  },
+  {
+   "q": "La característica de mantenibilidad que mide la capacidad del software de minimizar los efectos inesperados de las modificaciones es la:",
+   "o": [
+    "Estabilidad.",
+    "Analizabilidad.",
+    "Cambiabilidad.",
+    "Comprobabilidad."
+   ],
+   "e": "Resistencia al efecto dominó."
+  },
+  {
+   "q": "La característica de mantenibilidad que mide la capacidad de diagnosticar las deficiencias o identificar las partes que deben modificarse es la:",
+   "o": [
+    "Analizabilidad.",
+    "Estabilidad.",
+    "Conformidad.",
+    "Portabilidad."
+   ],
+   "e": "Subcaracterística de la mantenibilidad."
+  },
+  {
+   "q": "El efecto dominó (ripple effect) en el mantenimiento consiste en que:",
+   "o": [
+    "Un cambio obliga a realizar otros cambios adicionales en el sistema.",
+    "Los defectos se concentran en unos pocos módulos del sistema.",
+    "El coste de corregir un error crece con el avance del ciclo de vida.",
+    "Los usuarios solicitan nuevas funciones tras cada entrega."
+   ],
+   "e": "Es una de las dificultades del mantenimiento."
+  },
+  {
+   "q": "La norma ISO/IEC 14764 se considera una revisión de la:",
+   "o": [
+    "IEEE 1219.",
+    "IEEE 830.",
+    "IEEE 828.",
+    "IEEE 829."
+   ],
+   "e": "Desarrolla el proceso de mantenimiento de la ISO/IEC 12207."
+  },
+  {
+   "q": "En Métrica v3, el mantenimiento que incorpora, modifica o elimina funciones para cubrir la expansión o el cambio de las necesidades del usuario es el:",
+   "o": [
+    "Evolutivo.",
+    "Adaptativo.",
+    "Perfectivo.",
+    "Correctivo."
+   ],
+   "e": "Métrica distingue correctivo, evolutivo, adaptativo y perfectivo."
+  },
+  {
+   "q": "En Métrica v3, el mantenimiento perfectivo comprende:",
+   "o": [
+    "Las acciones para mejorar la calidad interna, como reestructurar el código u optimizar el rendimiento.",
+    "Las modificaciones necesarias para corregir los errores detectados en el producto software.",
+    "Las incorporaciones necesarias para cubrir los cambios en las necesidades del usuario.",
+    "Los cambios debidos a modificaciones en el hardware, el software de base o las comunicaciones."
+   ],
+   "e": "Las demás son correctivo, evolutivo y adaptativo."
+  },
+  {
+   "q": "En la clasificación de Bennet, el mantenimiento perfectivo es consecuencia de:",
+   "o": [
+    "Cambios en los requisitos de los usuarios.",
+    "Cambios en el entorno externo del sistema.",
+    "La corrección de errores del producto.",
+    "La anticipación a problemas futuros."
+   ],
+   "e": "El preventivo se anticipa a problemas futuros."
+  },
+  {
+   "q": "Según Boehm, el esfuerzo de mantenimiento anual (EMA) se calcula como:",
+   "o": [
+    "TCA × E, siendo TCA el tráfico de cambio anual y E el esfuerzo de desarrollo.",
+    "E / TCA, siendo E el esfuerzo de desarrollo y TCA el tráfico de cambio anual.",
+    "Las líneas modificadas al año multiplicadas por el coste medio de cada línea.",
+    "El número de peticiones anuales multiplicado por la duración media de cada una."
+   ],
+   "e": "Ejemplo: 0,10 × 10 personas/mes = 1 persona/mes."
+  },
+  {
+   "q": "Si se prevé modificar en un año 2.000 de las 20.000 líneas de un sistema cuyo desarrollo costó 30 personas-mes, el esfuerzo de mantenimiento anual según Boehm es:",
+   "o": [
+    "3 personas-mes.",
+    "10 personas-mes.",
+    "0,3 personas-mes.",
+    "6 personas-mes."
+   ],
+   "e": "TCA = 10 %; EMA = 0,10 × 30 = 3."
+  },
+  {
+   "q": "¿Cuál de los siguientes factores ajenos al propio software influye en el coste del mantenimiento?",
+   "o": [
+    "La rotación del personal.",
+    "La cohesión de los módulos.",
+    "La calidad de la documentación.",
+    "El lenguaje de programación."
+   ],
+   "e": "También la dependencia del entorno de desarrollo y del hardware."
+  },
+  {
+   "q": "La ingeniería inversa es el proceso de:",
+   "o": [
+    "Analizar un sistema para crear representaciones de un nivel de abstracción superior.",
+    "Transformar una representación en otra del mismo nivel sin cambiar su comportamiento.",
+    "Pasar de un alto nivel de abstracción a la implementación física del sistema.",
+    "Sustituir la interfaz gráfica de una aplicación sin modificar su lógica."
+   ],
+   "e": "La segunda es la reestructuración y la tercera la ingeniería hacia delante."
+  },
+  {
+   "q": "La reestructuración (restructuring) de un sistema consiste en:",
+   "o": [
+    "Transformar una representación en otra del mismo nivel de abstracción sin cambiar su comportamiento externo.",
+    "Analizar el código existente para obtener modelos de diseño y de requisitos de un nivel de abstracción superior.",
+    "Examinar y modificar el sistema para reconstruirlo de una forma nueva e implantarlo.",
+    "Trasladar la aplicación a un nuevo entorno hardware sin modificar su código fuente."
+   ],
+   "e": "Ejemplo: la refactorización del código."
+  },
+  {
+   "q": "La reingeniería se define como:",
+   "o": [
+    "El examen y modificación de un sistema para reconstruirlo de una forma nueva e implantarlo.",
+    "El análisis de un sistema existente para identificar sus componentes y las relaciones entre ellos.",
+    "El paso de un modelo abstracto a la implementación física del sistema.",
+    "La transformación de una representación en otra del mismo nivel."
+   ],
+   "e": "Combina ingeniería inversa e ingeniería hacia delante."
+  },
+  {
+   "q": "La modernización de caja negra (wrapping) se caracteriza porque:",
+   "o": [
+    "Solo requiere conocer las interfaces del sistema, ignorando sus detalles internos.",
+    "Requiere un conocimiento profundo del código fuente y de las estructuras de datos del sistema heredado.",
+    "Sustituye por completo el sistema heredado por un producto comercial.",
+    "Reescribe el sistema con nuevos paradigmas de programación."
+   ],
+   "e": "La de caja blanca requiere conocer el código."
+  },
+  {
+   "q": "En Métrica v3, el proceso MSI comienza con la actividad:",
+   "o": [
+    "MSI 1 Registro de la petición.",
+    "MSI 2 Análisis de la petición.",
+    "MSI 3 Preparación de la implementación de la modificación.",
+    "MSI 4 Seguimiento y evaluación de los cambios hasta la aceptación."
+   ],
+   "e": "Incluye el registro y la asignación de la petición."
+  },
+  {
+   "q": "En Métrica v3, la especificación del plan de pruebas de regresión se realiza en la actividad:",
+   "o": [
+    "MSI 3.",
+    "MSI 1.",
+    "MSI 2.",
+    "MSI 4."
+   ],
+   "e": "MSI 3 Preparación de la implementación de la modificación."
+  },
+  {
+   "q": "En Métrica v3, la aprobación y cierre de la petición de mantenimiento se realiza en la actividad:",
+   "o": [
+    "MSI 4.",
+    "MSI 3.",
+    "MSI 2.",
+    "MSI 1."
+   ],
+   "e": "Tras realizar las pruebas de regresión."
+  },
+  {
+   "q": "Antes de la puesta en producción, el plan de vuelta atrás (rollback) debe:",
+   "o": [
+    "Definir los pasos para restaurar la versión anterior si la implantación falla.",
+    "Describir cómo formar a los usuarios en el uso del sistema nuevo.",
+    "Detallar las pruebas unitarias de cada componente modificado.",
+    "Recoger las lecciones aprendidas tras la evaluación post-implantación."
+   ],
+   "e": "Incluye la restauración de datos."
+  },
+  {
+   "q": "En una migración de datos, la carga inicial en el nuevo sistema debe ir acompañada de:",
+   "o": [
+    "La validación y conciliación de los datos migrados frente al origen.",
+    "La eliminación inmediata de los datos del sistema antiguo.",
+    "La desactivación de las copias de seguridad durante la carga.",
+    "La reducción del nivel de aislamiento de la base de datos."
+   ],
+   "e": "Se comprueban recuentos, totales y muestras."
+  },
+  {
+   "q": "La recepción formal de un sistema por parte de la organización suele documentarse mediante:",
+   "o": [
+    "Un acta de aceptación firmada tras superar las pruebas de aceptación.",
+    "El informe final de pruebas unitarias y de integración elaborado por el equipo de desarrollo.",
+    "El plan de gestión de la configuración del proyecto.",
+    "El catálogo de requisitos aprobado en el análisis."
+   ],
+   "e": "Marca el inicio de la garantía y del mantenimiento."
+  },
+  {
+   "q": "Las herramientas de ingeniería inversa a especificaciones:",
+   "o": [
+    "Toman el código fuente y generan modelos de diseño y análisis.",
+    "Generan el código fuente a partir de los modelos de diseño.",
+    "Ejecutan las pruebas de regresión tras cada cambio.",
+    "Registran los elementos de configuración en la CMDB."
+   ],
+   "e": "La segunda es la ingeniería hacia delante (generación de código)."
+  },
+  {
+   "q": "La retirada de un sistema de información al final de su vida útil debe contemplar:",
+   "o": [
+    "La conservación o migración de los datos y la baja de los elementos de configuración.",
+    "La reutilización inmediata de todos sus servidores sin borrado seguro de los soportes.",
+    "La eliminación de toda la documentación del sistema para evitar confusiones.",
+    "La desactivación del sistema sin informar a los usuarios para evitar resistencias."
+   ],
+   "e": "Con borrado seguro de los soportes."
+  },
+  {
+   "q": "Según ITIL 4, la información de configuración:",
+   "o": [
+    "Puede estar en una sola CMDB, aunque es más frecuente que esté distribuida.",
+    "Debe almacenarse obligatoriamente en una única CMDB para toda la organización.",
+    "Solo incluye los elementos de hardware ubicados en el centro de datos.",
+    "Debe registrarse con el máximo detalle posible, sea cual sea su coste."
+   ],
+   "e": "El detalle debe basarse en el valor y en el coste de mantenerla."
+  },
+  {
+   "q": "La resistencia al cambio de los usuarios ante la implantación de un sistema nuevo se mitiga principalmente con:",
+   "o": [
+    "La comunicación, la formación y la participación de los usuarios clave.",
+    "La conversión directa, para que no exista la posibilidad de volver atrás.",
+    "La reducción de las pruebas de aceptación para acelerar la implantación.",
+    "La implantación del sistema sin informar previamente a los usuarios."
+   ],
+   "e": "La gestión del cambio es parte del plan de implantación."
+  },
+  {
+   "q": "Las herramientas de gestión de la configuración orientadas al gobierno de TI, como ServiceNow o BMC Remedy, forman parte de:",
+   "o": [
+    "Suites de gestión de servicios TI (ITSM).",
+    "Sistemas de control de versiones distribuidos.",
+    "Entornos integrados de desarrollo (IDE).",
+    "Plataformas de integración continua."
+   ],
+   "e": "Incluyen CMDB, incidencias y cambios."
+  }
+ ]
+}

@@ -1,0 +1,615 @@
+{
+ "tema": "III.9",
+ "preguntas": [
+  {
+   "q": "El Proceso Unificado de Desarrollo de Software fue publicado en 1999 por:",
+   "o": [
+    "Jacobson, Booch y Rumbaugh.",
+    "Gamma, Helm, Johnson y Vlissides.",
+    "Schwaber y Sutherland.",
+    "Kruchten y Royce."
+   ],
+   "e": "Los «tres amigos». Gamma y otros son la «banda de los cuatro» (GoF)."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una característica del Proceso Unificado?",
+   "o": [
+    "Dirigido por la documentación.",
+    "Dirigido por casos de uso.",
+    "Centrado en la arquitectura.",
+    "Iterativo e incremental."
+   ],
+   "e": "Sus tres rasgos son los otros tres."
+  },
+  {
+   "q": "En el Proceso Unificado, la arquitectura se representa mediante:",
+   "o": [
+    "Las vistas 4+1 de Kruchten.",
+    "Los diagramas de flujo de datos.",
+    "El modelo entidad-relación.",
+    "El mapa de procesos BPMN."
+   ],
+   "e": "Cuatro vistas más los escenarios."
+  },
+  {
+   "q": "En el Proceso Unificado, el producto de trabajo tangible como un modelo, un documento o el código fuente se denomina:",
+   "o": [
+    "Artefacto.",
+    "Disciplina.",
+    "Trabajador.",
+    "Hito."
+   ],
+   "e": "El artefacto más importante es el modelo."
+  },
+  {
+   "q": "El modelo de análisis del Proceso Unificado, frente al modelo de casos de uso:",
+   "o": [
+    "Se describe en el lenguaje del desarrollador y no debe contener redundancias.",
+    "Se describe en el lenguaje del cliente y puede contener redundancias.",
+    "Es la vista externa del sistema, estructurada por los casos de uso.",
+    "Constituye el contrato con el cliente sobre qué debe hacer el sistema."
+   ],
+   "e": "Las demás opciones describen el modelo de casos de uso."
+  },
+  {
+   "q": "En el modelo de análisis del Proceso Unificado, los tres estereotipos de clase son:",
+   "o": [
+    "Entidad, control e interfaz.",
+    "Modelo, vista y controlador.",
+    "Actor, caso de uso y sistema.",
+    "Componente, nodo y artefacto."
+   ],
+   "e": "El modelo de diseño admite cualquier número de estereotipos físicos."
+  },
+  {
+   "q": "Frente al modelo de análisis, el modelo de diseño del Proceso Unificado es:",
+   "o": [
+    "Físico, específico de una implementación y debe mantenerse durante todo el ciclo de vida.",
+    "Conceptual, genérico respecto al diseño y puede no mantenerse durante todo el ciclo.",
+    "Descrito en el lenguaje del cliente y estructurado por casos de uso.",
+    "Menos formal, más barato de desarrollar y con pocas capas."
+   ],
+   "e": "Se crea como programación visual (ingeniería de ida y vuelta)."
+  },
+  {
+   "q": "Las cuatro fases del Proceso Unificado son:",
+   "o": [
+    "Inicio, elaboración, construcción y transición.",
+    "Análisis, diseño, construcción e implantación.",
+    "Inicio, planificación, ejecución y cierre.",
+    "Requisitos, análisis, diseño y pruebas."
+   ],
+   "e": "Cada fase termina en un hito."
+  },
+  {
+   "q": "En el Proceso Unificado, el hito que cierra la fase de elaboración es:",
+   "o": [
+    "La arquitectura del ciclo de vida.",
+    "Los objetivos del ciclo de vida.",
+    "La capacidad operacional inicial.",
+    "El lanzamiento del producto."
+   ],
+   "e": "Inicio: objetivos; construcción: capacidad operacional inicial; transición: lanzamiento."
+  },
+  {
+   "q": "En el Proceso Unificado, la fase en la que se elaboran el documento de visión, el caso de negocio y los casos de uso iniciales es la de:",
+   "o": [
+    "Inicio.",
+    "Elaboración.",
+    "Construcción.",
+    "Transición."
+   ],
+   "e": "Termina en el hito de objetivos del ciclo de vida."
+  },
+  {
+   "q": "En el Proceso Unificado, la fase en la que se realizan las pruebas de aceptación y la puesta en producción es la de:",
+   "o": [
+    "Transición.",
+    "Construcción.",
+    "Elaboración.",
+    "Inicio."
+   ],
+   "e": "Hito: lanzamiento del producto."
+  },
+  {
+   "q": "El Proceso Unificado define cinco flujos de trabajo fundamentales:",
+   "o": [
+    "Requisitos, análisis, diseño, implementación y prueba.",
+    "Inicio, elaboración, construcción, transición y producción.",
+    "Negocio, requisitos, diseño, despliegue y entorno.",
+    "Planificación, ejecución, control, cierre y mejora."
+   ],
+   "e": "RUP los amplía a nueve disciplinas."
+  },
+  {
+   "q": "En RUP, ¿cuál de las siguientes es una disciplina de soporte?",
+   "o": [
+    "Gestión del cambio y configuraciones.",
+    "Modelado del negocio y de sus procesos.",
+    "Análisis y diseño.",
+    "Despliegue."
+   ],
+   "e": "Las de soporte son gestión del cambio y configuraciones, gestión del proyecto y entorno."
+  },
+  {
+   "q": "RUP contempla un total de:",
+   "o": [
+    "Nueve disciplinas: seis del proceso y tres de soporte.",
+    "Cinco flujos de trabajo y cuatro fases.",
+    "Seis disciplinas: cuatro del proceso y dos de soporte.",
+    "Doce disciplinas agrupadas en cuatro fases."
+   ],
+   "e": "El diagrama de «jorobas» muestra su esfuerzo por fase."
+  },
+  {
+   "q": "El diagrama de «jorobas» de RUP representa:",
+   "o": [
+    "El esfuerzo dedicado a cada disciplina a lo largo de las fases.",
+    "La secuencia de mensajes entre los objetos del sistema.",
+    "La correspondencia entre el software y los nodos hardware.",
+    "La evolución del coste acumulado en cada vuelta de la espiral."
+   ],
+   "e": "Eje dinámico (fases) frente a eje estático (disciplinas)."
+  },
+  {
+   "q": "RUP pertenece desde 2003 a:",
+   "o": [
+    "IBM.",
+    "Microsoft.",
+    "Oracle.",
+    "El OMG."
+   ],
+   "e": "Lo desarrolló Rational Software."
+  },
+  {
+   "q": "La variante ligera y abierta del Proceso Unificado, dentro del Eclipse Process Framework, es:",
+   "o": [
+    "OpenUP.",
+    "AUP.",
+    "EUP.",
+    "DSDM."
+   ],
+   "e": "AUP es el Agile Unified Process."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una de las seis buenas prácticas de RUP?",
+   "o": [
+    "Modelado visual.",
+    "Programación en parejas.",
+    "Limitar el trabajo en curso.",
+    "Propiedad colectiva del código."
+   ],
+   "e": "Las otras son de XP y Kanban."
+  },
+  {
+   "q": "En el Proceso Unificado, el trabajador responsable de las realizaciones de los casos de uso es el:",
+   "o": [
+    "Ingeniero de casos de uso.",
+    "Especificador de casos de uso.",
+    "Analista de sistemas.",
+    "Ingeniero de componentes."
+   ],
+   "e": "El analista de sistemas elabora el modelo de casos de uso y el glosario."
+  },
+  {
+   "q": "UML 2.5.1 define:",
+   "o": [
+    "14 tipos de diagramas: 7 estructurales y 7 de comportamiento.",
+    "13 tipos de diagramas: 6 estructurales y 7 de comportamiento.",
+    "9 tipos de diagramas: 4 estructurales y 5 de comportamiento.",
+    "12 tipos de diagramas: 6 estructurales y 6 de comportamiento."
+   ],
+   "e": "Mantenido por el OMG."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un diagrama estructural de UML?",
+   "o": [
+    "El diagrama de despliegue.",
+    "El diagrama de secuencia.",
+    "El diagrama de actividades.",
+    "El diagrama de casos de uso."
+   ],
+   "e": "Los demás son de comportamiento."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un diagrama de comportamiento de UML?",
+   "o": [
+    "El diagrama de máquina de estados.",
+    "El diagrama de componentes y sus interfaces.",
+    "El diagrama de paquetes.",
+    "El diagrama de perfil."
+   ],
+   "e": "Los otros son estructurales."
+  },
+  {
+   "q": "El diagrama UML que representa la disposición física de los artefactos software sobre los nodos hardware es el de:",
+   "o": [
+    "Despliegue.",
+    "Componentes.",
+    "Paquetes.",
+    "Estructura compuesta."
+   ],
+   "e": "Muestra la topología."
+  },
+  {
+   "q": "El diagrama UML que personaliza el lenguaje para un dominio mediante estereotipos, valores etiquetados y restricciones es el de:",
+   "o": [
+    "Perfil.",
+    "Paquetes.",
+    "Objetos.",
+    "Componentes."
+   ],
+   "e": "Diagrama estructural."
+  },
+  {
+   "q": "El diagrama UML que muestra la estructura interna de una clase y las colaboraciones que hace posibles es el de:",
+   "o": [
+    "Estructura compuesta.",
+    "Clases.",
+    "Objetos.",
+    "Componentes y conectores."
+   ],
+   "e": "Es uno de los 7 diagramas estructurales."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un diagrama de interacción de UML?",
+   "o": [
+    "El diagrama de actividades.",
+    "El diagrama de secuencia.",
+    "El diagrama de comunicación.",
+    "El diagrama de tiempos."
+   ],
+   "e": "Los cuatro de interacción son secuencia, comunicación, tiempos y global de interacciones."
+  },
+  {
+   "q": "El diagrama UML que muestra el intercambio de mensajes entre objetos ordenado en el tiempo, sobre líneas de vida, es el de:",
+   "o": [
+    "Secuencia.",
+    "Comunicación.",
+    "Tiempos.",
+    "Actividades."
+   ],
+   "e": "El de comunicación se centra en los enlaces entre objetos."
+  },
+  {
+   "q": "El diagrama UML de interacción centrado en los enlaces entre objetos, con los mensajes numerados en secuencia, es el de:",
+   "o": [
+    "Comunicación.",
+    "Secuencia.",
+    "Tiempos.",
+    "Objetos."
+   ],
+   "e": "En UML 1.x se llamaba diagrama de colaboración."
+  },
+  {
+   "q": "El diagrama UML que muestra la evolución del estado de uno o varios objetos a lo largo de un eje temporal, en forma de ondas, es el de:",
+   "o": [
+    "Tiempos.",
+    "Secuencia.",
+    "Máquina de estados.",
+    "Global de interacciones."
+   ],
+   "e": "Diagrama de interacción."
+  },
+  {
+   "q": "El diagrama UML que combina el diagrama de actividades con diagramas de interacción anidados es el:",
+   "o": [
+    "Global de interacciones.",
+    "De estructura compuesta.",
+    "De comunicación.",
+    "De perfil."
+   ],
+   "e": "Interaction overview diagram."
+  },
+  {
+   "q": "En UML, la barra (/) delante del nombre de un atributo indica que es:",
+   "o": [
+    "Derivado.",
+    "Estático.",
+    "Privado.",
+    "Abstracto."
+   ],
+   "e": "Los miembros estáticos se representan subrayados."
+  },
+  {
+   "q": "En UML, un miembro estático (de clase) se representa:",
+   "o": [
+    "Subrayado.",
+    "En cursiva.",
+    "Con el prefijo #.",
+    "Entre corchetes."
+   ],
+   "e": "Las clases y operaciones abstractas se escriben en cursiva."
+  },
+  {
+   "q": "En UML, la visibilidad de paquete se representa con el símbolo:",
+   "o": [
+    "~",
+    "#",
+    "-",
+    "+"
+   ],
+   "e": "+ público, − privado, # protegido."
+  },
+  {
+   "q": "En UML, la relación de realización entre una clase y la interfaz que implementa se representa con:",
+   "o": [
+    "Una flecha discontinua con punta de triángulo hueco.",
+    "Una flecha continua con punta de triángulo hueco.",
+    "Una línea continua con un rombo relleno.",
+    "Una flecha discontinua con punta abierta."
+   ],
+   "e": "La flecha continua con triángulo hueco es la generalización."
+  },
+  {
+   "q": "En UML, la generalización (herencia) se representa con:",
+   "o": [
+    "Una flecha continua con triángulo hueco hacia la superclase.",
+    "Una flecha discontinua con triángulo hueco hacia la interfaz.",
+    "Una línea continua con un rombo hueco en el todo.",
+    "Una flecha discontinua con punta abierta hacia el proveedor."
+   ],
+   "e": "Las subclases heredan estructura y comportamiento."
+  },
+  {
+   "q": "En UML, la multiplicidad «1..*» en un extremo de una asociación significa:",
+   "o": [
+    "Uno o más.",
+    "Cero o más.",
+    "Cero o uno.",
+    "Exactamente uno."
+   ],
+   "e": "0..* (o *) significa cero o más."
+  },
+  {
+   "q": "En UML, las restricciones {complete, disjoint} sobre una generalización indican que:",
+   "o": [
+    "Toda instancia de la superclase pertenece a una subclase y solo a una.",
+    "Puede haber instancias de la superclase que no pertenezcan a ninguna subclase.",
+    "Una instancia puede pertenecer a varias subclases a la vez.",
+    "La superclase es abstracta y no tiene atributos propios."
+   ],
+   "e": "Incomplete y overlapping son las alternativas."
+  },
+  {
+   "q": "En el modelo de vistas 4+1 de Kruchten, la vista que modela la concurrencia, la sincronización y el rendimiento es la vista:",
+   "o": [
+    "De proceso.",
+    "Lógica.",
+    "De desarrollo.",
+    "Física."
+   ],
+   "e": "Destinada a los integradores de sistemas."
+  },
+  {
+   "q": "En el modelo 4+1, la vista de desarrollo representa:",
+   "o": [
+    "La organización del software en el entorno de desarrollo.",
+    "La correspondencia entre el software y el hardware.",
+    "La funcionalidad que el sistema ofrece al usuario.",
+    "La concurrencia y la sincronización de los procesos."
+   ],
+   "e": "Diagramas de componentes y de paquetes; destinada a los programadores."
+  },
+  {
+   "q": "En el modelo 4+1, el «+1» corresponde a:",
+   "o": [
+    "Los escenarios o casos de uso, que validan las otras cuatro vistas.",
+    "La vista de seguridad, que se añadió en la versión 2.0 del modelo.",
+    "La vista de datos, que describe el modelo de información persistente.",
+    "La vista de negocio, destinada a los directivos de la organización."
+   ],
+   "e": "Interesa a todos los implicados."
+  },
+  {
+   "q": "En el modelo 4+1, la vista física se modela principalmente con diagramas de:",
+   "o": [
+    "Despliegue.",
+    "Clases.",
+    "Casos de uso.",
+    "Actividades."
+   ],
+   "e": "Correspondencia software-hardware."
+  },
+  {
+   "q": "El catálogo de referencia de patrones de diseño, de la llamada «banda de los cuatro» (GoF), contiene:",
+   "o": [
+    "23 patrones en tres categorías.",
+    "24 patrones en cuatro categorías.",
+    "12 patrones en dos categorías.",
+    "30 patrones en cinco categorías."
+   ],
+   "e": "Creacionales, estructurales y de comportamiento."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un patrón creacional?",
+   "o": [
+    "Builder.",
+    "Adapter.",
+    "Observer.",
+    "Composite."
+   ],
+   "e": "Abstract Factory, Builder, Factory Method, Prototype y Singleton."
+  },
+  {
+   "q": "El patrón que garantiza que una clase tiene una única instancia con un punto de acceso global es el:",
+   "o": [
+    "Singleton.",
+    "Prototype.",
+    "Flyweight.",
+    "Facade."
+   ],
+   "e": "Patrón creacional."
+  },
+  {
+   "q": "El patrón que delega en las subclases la decisión de qué clase concreta instanciar es el:",
+   "o": [
+    "Factory Method.",
+    "Abstract Factory.",
+    "Template Method.",
+    "Prototype."
+   ],
+   "e": "Abstract Factory crea familias de objetos relacionados."
+  },
+  {
+   "q": "El patrón que crea objetos nuevos clonando una instancia existente es el:",
+   "o": [
+    "Prototype.",
+    "Builder.",
+    "Memento.",
+    "Singleton."
+   ],
+   "e": "Patrón creacional."
+  },
+  {
+   "q": "El patrón que hace compatibles dos interfaces que no lo son, envolviendo una en otra, es el:",
+   "o": [
+    "Adapter.",
+    "Bridge.",
+    "Proxy.",
+    "Decorator."
+   ],
+   "e": "Patrón estructural."
+  },
+  {
+   "q": "El patrón que añade responsabilidades a un objeto dinámicamente, sin modificar su clase, es el:",
+   "o": [
+    "Decorator.",
+    "Adapter.",
+    "Composite.",
+    "Strategy."
+   ],
+   "e": "Alternativa flexible a la herencia."
+  },
+  {
+   "q": "El patrón que ofrece una interfaz unificada y simple sobre un subsistema complejo es el:",
+   "o": [
+    "Facade.",
+    "Proxy.",
+    "Mediator.",
+    "Bridge."
+   ],
+   "e": "Patrón estructural."
+  },
+  {
+   "q": "El patrón que permite tratar igual a los objetos simples y a los compuestos, organizándolos en árboles parte-todo, es el:",
+   "o": [
+    "Composite.",
+    "Decorator.",
+    "Iterator.",
+    "Visitor."
+   ],
+   "e": "Patrón estructural."
+  },
+  {
+   "q": "El patrón en el que un representante controla el acceso a otro objeto remoto, costoso o protegido es el:",
+   "o": [
+    "Proxy.",
+    "Facade.",
+    "Adapter.",
+    "Flyweight."
+   ],
+   "e": "Patrón estructural."
+  },
+  {
+   "q": "El patrón que comparte el estado común de multitud de objetos similares para ahorrar memoria es el:",
+   "o": [
+    "Flyweight.",
+    "Prototype.",
+    "Singleton.",
+    "Memento."
+   ],
+   "e": "Patrón estructural."
+  },
+  {
+   "q": "El patrón que define una dependencia uno a muchos para que, cuando el sujeto cambia, se notifique a sus dependientes es el:",
+   "o": [
+    "Observer.",
+    "Mediator.",
+    "Command.",
+    "State."
+   ],
+   "e": "Patrón de comportamiento."
+  },
+  {
+   "q": "El patrón que encapsula una familia de algoritmos intercambiables tras una misma interfaz es el:",
+   "o": [
+    "Strategy.",
+    "Template Method.",
+    "State.",
+    "Visitor."
+   ],
+   "e": "Template Method fija el esqueleto en la superclase."
+  },
+  {
+   "q": "El patrón que encapsula una orden como objeto, lo que permite encolarla, registrarla o deshacerla, es el:",
+   "o": [
+    "Command.",
+    "Memento.",
+    "Chain of Responsibility.",
+    "Interpreter."
+   ],
+   "e": "Patrón de comportamiento."
+  },
+  {
+   "q": "El patrón que captura el estado interno de un objeto para poder restaurarlo sin violar su encapsulación es el:",
+   "o": [
+    "Memento.",
+    "Prototype.",
+    "State.",
+    "Command."
+   ],
+   "e": "Útil para implementar el deshacer."
+  },
+  {
+   "q": "El patrón en el que una petición recorre una cadena de receptores hasta que uno la atiende es el:",
+   "o": [
+    "Chain of Responsibility.",
+    "Mediator (mediador central).",
+    "Observer.",
+    "Iterator."
+   ],
+   "e": "Patrón de comportamiento."
+  },
+  {
+   "q": "El patrón que añade operaciones nuevas a una jerarquía de objetos sin modificar sus clases es el:",
+   "o": [
+    "Visitor.",
+    "Decorator.",
+    "Strategy.",
+    "Bridge."
+   ],
+   "e": "Patrón de comportamiento."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un patrón arquitectónico y no uno de los 23 patrones GoF?",
+   "o": [
+    "Modelo-Vista-Controlador (MVC).",
+    "Abstract Factory (fábrica abstracta).",
+    "Mediator.",
+    "Template Method."
+   ],
+   "e": "También la arquitectura en capas o los microservicios."
+  },
+  {
+   "q": "El antipatrón que describe un objeto que sabe o hace demasiado y del que depende todo es el:",
+   "o": [
+    "God Object.",
+    "Lava Flow.",
+    "Poltergeist.",
+    "Golden Hammer."
+   ],
+   "e": "Relacionado con The Blob."
+  },
+  {
+   "q": "El antipatrón que consiste en aplicar la tecnología o el patrón favorito a cualquier problema es el:",
+   "o": [
+    "Golden Hammer.",
+    "Spaghetti Code.",
+    "Lava Flow.",
+    "God Object."
+   ],
+   "e": "«Para un martillo, todo son clavos»."
+  }
+ ]
+}
