@@ -1,0 +1,605 @@
+{
+ "tema": "III.13",
+ "preguntas": [
+  {
+   "q": "Según la ISO 9000:2015, la calidad es:",
+   "o": [
+    "El grado en que un conjunto de características inherentes de un objeto cumple con los requisitos.",
+    "La ausencia total de defectos en el producto entregado al cliente al final del proyecto.",
+    "El cumplimiento del plazo y del presupuesto aprobados en la línea base del proyecto.",
+    "La satisfacción del cliente medida mediante encuestas periódicas tras la entrega."
+   ],
+   "e": "Vocabulario de ISO 9000."
+  },
+  {
+   "q": "El aseguramiento de la calidad (QA) se caracteriza por ser:",
+   "o": [
+    "Preventivo y orientado al proceso.",
+    "Detectivo y orientado al producto.",
+    "Correctivo y orientado al cliente.",
+    "Reactivo y orientado a los defectos."
+   ],
+   "e": "El control de calidad (QC) es detectivo y orientado al producto."
+  },
+  {
+   "q": "El control de la calidad (QC) consiste en:",
+   "o": [
+    "Verificar productos de trabajo concretos contra sus requisitos.",
+    "Definir la política, los objetivos y las responsabilidades de calidad de la organización.",
+    "Dar confianza en que el proceso de desarrollo cumplirá los requisitos de calidad.",
+    "Certificar el sistema de gestión de la organización conforme a una norma."
+   ],
+   "e": "Es detectivo y orientado al producto."
+  },
+  {
+   "q": "La certificación ISO 9001 se otorga:",
+   "o": [
+    "Al sistema de gestión de la calidad de la organización.",
+    "A cada producto software que desarrolla la organización.",
+    "Al jefe de proyecto que dirige el desarrollo del software.",
+    "A cada versión del software que supera las pruebas de aceptación."
+   ],
+   "e": "No se certifica el software en sí."
+  },
+  {
+   "q": "La verificación responde a la pregunta:",
+   "o": [
+    "¿Estamos construyendo el producto correctamente?",
+    "¿Estamos construyendo el producto correcto?",
+    "¿Está el usuario satisfecho con el producto?",
+    "¿Se ha entregado en plazo y presupuesto?"
+   ],
+   "e": "La validación responde a «¿estamos construyendo el producto correcto?»."
+  },
+  {
+   "q": "La validación del software consiste en comprobar que:",
+   "o": [
+    "Satisface las necesidades reales del usuario.",
+    "Cada producto cumple su especificación previa.",
+    "El código sigue las normas de estilo de la organización.",
+    "La documentación técnica está completa y actualizada."
+   ],
+   "e": "Usa técnicas dinámicas como las pruebas."
+  },
+  {
+   "q": "El método formal de inspección de software con roles definidos y listas de comprobación se atribuye a:",
+   "o": [
+    "Michael Fagan.",
+    "Thomas McCabe.",
+    "Maurice Halstead.",
+    "Barry Boehm."
+   ],
+   "e": "Técnica estática de verificación."
+  },
+  {
+   "q": "Actualmente el modelo CMMI es propiedad de:",
+   "o": [
+    "ISACA.",
+    "El Software Engineering Institute (SEI).",
+    "La ISO.",
+    "El PMI."
+   ],
+   "e": "Versión vigente CMMI V3.0 (2023). Lo desarrolló originalmente el SEI."
+  },
+  {
+   "q": "En CMMI, el nivel de madurez en el que la organización dispone de procesos estándar definidos y proactivos es el:",
+   "o": [
+    "Nivel 3, Definido.",
+    "Nivel 2, Gestionado.",
+    "Nivel 4, Gestionado cuantitativamente.",
+    "Nivel 5, En optimización."
+   ],
+   "e": "En el nivel 2 los procesos se gestionan por proyecto."
+  },
+  {
+   "q": "En CMMI, el nivel de madurez en el que los procesos se miden y controlan estadísticamente es el:",
+   "o": [
+    "Nivel 4.",
+    "Nivel 3.",
+    "Nivel 5.",
+    "Nivel 2."
+   ],
+   "e": "Gestionado cuantitativamente."
+  },
+  {
+   "q": "En CMMI, el nivel 1 se denomina:",
+   "o": [
+    "Inicial.",
+    "Gestionado.",
+    "Definido.",
+    "Básico."
+   ],
+   "e": "Procesos impredecibles y reactivos."
+  },
+  {
+   "q": "La familia de normas sucesora de la ISO/IEC 15504 (SPICE) para la evaluación de la capacidad de los procesos es la:",
+   "o": [
+    "ISO/IEC 330xx.",
+    "ISO/IEC 250xx.",
+    "ISO/IEC 270xx.",
+    "ISO/IEC 200xx."
+   ],
+   "e": "Niveles de capacidad de 0 (incompleto) a 5 (innovador)."
+  },
+  {
+   "q": "El modelo de calidad de McCall (1977) agrupa sus factores en tres ejes:",
+   "o": [
+    "Operación, revisión y transición del producto.",
+    "Funcionalidad, fiabilidad, usabilidad y eficiencia.",
+    "Utilidad, mantenibilidad y portabilidad.",
+    "Proceso, producto y proyecto."
+   ],
+   "e": "Con 11 factores de calidad."
+  },
+  {
+   "q": "En el modelo de McCall, la portabilidad, la reusabilidad y la interoperabilidad pertenecen al eje de:",
+   "o": [
+    "Transición del producto.",
+    "Operación del producto.",
+    "Revisión del producto.",
+    "Calidad en uso."
+   ],
+   "e": "La revisión incluye mantenibilidad, flexibilidad y capacidad de prueba."
+  },
+  {
+   "q": "La norma ISO/IEC 9126, antecedente de la 25010, definía:",
+   "o": [
+    "Seis características de calidad.",
+    "Ocho características de calidad.",
+    "Once factores de calidad.",
+    "Nueve características de calidad."
+   ],
+   "e": "Funcionalidad, fiabilidad, usabilidad, eficiencia, mantenibilidad y portabilidad."
+  },
+  {
+   "q": "La familia ISO/IEC 25000 se conoce como:",
+   "o": [
+    "SQuaRE.",
+    "SPICE.",
+    "SWEBOK.",
+    "CMMI."
+   ],
+   "e": "System and Software Quality Requirements and Evaluation."
+  },
+  {
+   "q": "La familia SQuaRE sustituye a las antiguas normas:",
+   "o": [
+    "ISO/IEC 9126 e ISO/IEC 14598.",
+    "ISO/IEC 15504 e ISO/IEC 12207.",
+    "ISO 9001 e ISO 9004.",
+    "IEEE 830 e IEEE 829."
+   ],
+   "e": "9126 era el modelo de calidad y 14598 la evaluación."
+  },
+  {
+   "q": "En la familia SQuaRE, la división ISO/IEC 2501n corresponde a:",
+   "o": [
+    "El modelo de calidad.",
+    "La gestión de la calidad.",
+    "La medición de la calidad.",
+    "La evaluación de la calidad."
+   ],
+   "e": "Incluye las normas 25010, 25012 y 25019."
+  },
+  {
+   "q": "En la familia SQuaRE, la división de evaluación de la calidad es la:",
+   "o": [
+    "ISO/IEC 2504n.",
+    "ISO/IEC 2502n.",
+    "ISO/IEC 2503n.",
+    "ISO/IEC 2500n."
+   ],
+   "e": "2502n es medición y 2503n requisitos."
+  },
+  {
+   "q": "La norma ISO/IEC 25010:2011 define un modelo de calidad del producto con:",
+   "o": [
+    "8 características.",
+    "6 características.",
+    "9 características.",
+    "11 características."
+   ],
+   "e": "La revisión de 2023 pasa a 9."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una característica de calidad del producto según la ISO/IEC 25010:2011?",
+   "o": [
+    "Rentabilidad.",
+    "Compatibilidad.",
+    "Mantenibilidad.",
+    "Seguridad."
+   ],
+   "e": "Las 8: adecuación funcional, eficiencia de desempeño, compatibilidad, usabilidad, fiabilidad, seguridad, mantenibilidad y portabilidad."
+  },
+  {
+   "q": "Según la ISO/IEC 25010:2011, la característica que incluye la coexistencia y la interoperabilidad es la:",
+   "o": [
+    "Compatibilidad.",
+    "Portabilidad.",
+    "Usabilidad.",
+    "Adecuación funcional."
+   ],
+   "e": "Dos subcaracterísticas."
+  },
+  {
+   "q": "Según la ISO/IEC 25010:2011, la madurez, la disponibilidad, la tolerancia a fallos y la capacidad de recuperación son subcaracterísticas de la:",
+   "o": [
+    "Fiabilidad.",
+    "Seguridad.",
+    "Eficiencia de desempeño.",
+    "Mantenibilidad."
+   ],
+   "e": "Característica fiabilidad."
+  },
+  {
+   "q": "Según la ISO/IEC 25010:2011, el no repudio y la autenticidad son subcaracterísticas de la:",
+   "o": [
+    "Seguridad.",
+    "Fiabilidad.",
+    "Compatibilidad.",
+    "Adecuación funcional."
+   ],
+   "e": "Junto a confidencialidad, integridad y responsabilidad."
+  },
+  {
+   "q": "Según la ISO/IEC 25010:2011, la modularidad y la capacidad de ser probado son subcaracterísticas de la:",
+   "o": [
+    "Mantenibilidad.",
+    "Portabilidad.",
+    "Usabilidad.",
+    "Fiabilidad."
+   ],
+   "e": "Junto a reusabilidad, analizabilidad y modificabilidad."
+  },
+  {
+   "q": "Según la ISO/IEC 25010:2011, la accesibilidad es una subcaracterística de la:",
+   "o": [
+    "Usabilidad.",
+    "Compatibilidad.",
+    "Portabilidad.",
+    "Adecuación funcional."
+   ],
+   "e": "También inteligibilidad, aprendizabilidad, operabilidad, protección frente a errores y estética."
+  },
+  {
+   "q": "Según la ISO/IEC 25010:2011, la adaptabilidad y la facilidad de instalación son subcaracterísticas de la:",
+   "o": [
+    "Portabilidad.",
+    "Mantenibilidad.",
+    "Compatibilidad.",
+    "Usabilidad."
+   ],
+   "e": "Y la capacidad de ser reemplazado."
+  },
+  {
+   "q": "Según la ISO/IEC 25010:2011, el comportamiento temporal y la utilización de recursos son subcaracterísticas de la:",
+   "o": [
+    "Eficiencia de desempeño.",
+    "Fiabilidad.",
+    "Adecuación funcional.",
+    "Compatibilidad."
+   ],
+   "e": "Y la capacidad."
+  },
+  {
+   "q": "La revisión ISO/IEC 25010:2023 introduce, entre otros cambios:",
+   "o": [
+    "Una novena característica: la seguridad física (safety).",
+    "La sustitución de la mantenibilidad por la flexibilidad.",
+    "La eliminación de la característica de compatibilidad.",
+    "La inclusión de la calidad en uso dentro del modelo de producto."
+   ],
+   "e": "Renombra usabilidad (capacidad de interacción) y portabilidad (flexibilidad)."
+  },
+  {
+   "q": "En la revisión ISO/IEC 25010:2023, la antigua usabilidad pasa a denominarse:",
+   "o": [
+    "Capacidad de interacción.",
+    "Facilidad de uso.",
+    "Experiencia de usuario.",
+    "Operabilidad."
+   ],
+   "e": "Y la portabilidad pasa a llamarse flexibilidad."
+  },
+  {
+   "q": "Tras la revisión de 2023, el modelo de calidad en uso se recoge en la norma:",
+   "o": [
+    "ISO/IEC 25019.",
+    "ISO/IEC 25012.",
+    "ISO/IEC 25022.",
+    "ISO/IEC 25059."
+   ],
+   "e": "25012 es calidad de datos y 25059 sistemas de IA."
+  },
+  {
+   "q": "En la ISO/IEC 25010:2011, ¿cuál de las siguientes es una característica del modelo de calidad en uso?",
+   "o": [
+    "Ausencia de riesgo.",
+    "Fiabilidad del sistema.",
+    "Portabilidad.",
+    "Compatibilidad."
+   ],
+   "e": "Efectividad, eficiencia, satisfacción, ausencia de riesgo y cobertura de contexto."
+  },
+  {
+   "q": "La norma de la familia SQuaRE que define el modelo de calidad de los datos es la:",
+   "o": [
+    "ISO/IEC 25012.",
+    "ISO/IEC 25010.",
+    "ISO/IEC 25024.",
+    "ISO/IEC 25040."
+   ],
+   "e": "15 características en tres grupos."
+  },
+  {
+   "q": "La ISO/IEC 25012 define un total de:",
+   "o": [
+    "15 características de calidad de los datos.",
+    "8 características de calidad de los datos.",
+    "12 características de calidad de los datos.",
+    "5 características de calidad de los datos."
+   ],
+   "e": "Inherentes (5), inherentes y dependientes del sistema (7) y dependientes del sistema (3)."
+  },
+  {
+   "q": "Según la ISO/IEC 25012, ¿cuál de las siguientes es una característica inherente de la calidad de los datos?",
+   "o": [
+    "Exactitud.",
+    "Disponibilidad.",
+    "Portabilidad.",
+    "Recuperabilidad."
+   ],
+   "e": "Las inherentes: exactitud, completitud, consistencia, credibilidad y actualidad."
+  },
+  {
+   "q": "Según la ISO/IEC 25012, la disponibilidad de los datos es una característica:",
+   "o": [
+    "Dependiente del sistema.",
+    "Inherente.",
+    "Inherente y dependiente del sistema.",
+    "De calidad en uso."
+   ],
+   "e": "Junto a portabilidad y recuperabilidad."
+  },
+  {
+   "q": "La norma que extiende el modelo de calidad SQuaRE a los sistemas de inteligencia artificial es la:",
+   "o": [
+    "ISO/IEC 25059.",
+    "ISO/IEC 25051.",
+    "ISO/IEC 42001.",
+    "ISO/IEC 25030."
+   ],
+   "e": "ISO/IEC 42001 es el sistema de gestión de la IA."
+  },
+  {
+   "q": "La norma ISO/IEC 25051 trata:",
+   "o": [
+    "Los requisitos de calidad del software comercial (RUSP/COTS).",
+    "La especificación de requisitos de calidad del producto.",
+    "El modelo de referencia de medición de la calidad.",
+    "El proceso de evaluación de la calidad del producto."
+   ],
+   "e": "Ready to Use Software Product."
+  },
+  {
+   "q": "Según la ISO/IEC 25040, la primera actividad del proceso de evaluación de la calidad es:",
+   "o": [
+    "Establecer los requisitos de la evaluación.",
+    "Especificar las medidas de la evaluación.",
+    "Diseñar la evaluación.",
+    "Ejecutar la evaluación."
+   ],
+   "e": "Cinco actividades: establecer, especificar, diseñar, ejecutar y concluir."
+  },
+  {
+   "q": "Un valor obtenido por medición directa de un atributo, como «12.000 líneas de código», es una:",
+   "o": [
+    "Medida.",
+    "Métrica.",
+    "Indicador.",
+    "Referencia."
+   ],
+   "e": "La métrica relaciona medidas (defectos por KLOC)."
+  },
+  {
+   "q": "La densidad de defectos expresada en defectos por cada mil líneas de código (KLOC) es un ejemplo de:",
+   "o": [
+    "Métrica.",
+    "Medida directa.",
+    "Indicador.",
+    "Umbral."
+   ],
+   "e": "El indicador añade un criterio de interpretación para decidir."
+  },
+  {
+   "q": "Un inconveniente de las métricas basadas en líneas de código es que:",
+   "o": [
+    "Dependen del lenguaje y penalizan el código conciso.",
+    "Son muy difíciles de obtener de forma automática.",
+    "Solo pueden calcularse antes de empezar a programar.",
+    "No permiten calcular la densidad de defectos."
+   ],
+   "e": "Los puntos de función son independientes del lenguaje."
+  },
+  {
+   "q": "Los puntos de función se caracterizan por:",
+   "o": [
+    "Medir el tamaño funcional desde los requisitos, con independencia del lenguaje.",
+    "Medir el número de líneas de código fuente sin contar comentarios ni líneas en blanco.",
+    "Medir la complejidad del flujo de control de cada módulo del programa.",
+    "Medir la proporción del código ejercitada por las pruebas automatizadas."
+   ],
+   "e": "Permiten estimar el esfuerzo en fases tempranas."
+  },
+  {
+   "q": "En el método IFPUG, el factor de ajuste de los puntos de función permite variar el valor sin ajustar en un:",
+   "o": [
+    "±35 %.",
+    "±10 %.",
+    "±50 %.",
+    "±25 %."
+   ],
+   "e": "Entre 0,65 y 1,35."
+  },
+  {
+   "q": "Las métricas de Halstead (1977) se basan en el recuento de:",
+   "o": [
+    "Operadores y operandos del programa.",
+    "Nodos y aristas del grafo de control.",
+    "Entradas, salidas y ficheros del sistema.",
+    "Líneas de código y de comentarios."
+   ],
+   "e": "Calculan volumen, dificultad y esfuerzo."
+  },
+  {
+   "q": "COCOMO II es:",
+   "o": [
+    "Un modelo algorítmico de estimación del esfuerzo y el plazo.",
+    "Un modelo de madurez de los procesos de desarrollo de software.",
+    "Una norma de calidad del producto software.",
+    "Una herramienta de análisis estático del código."
+   ],
+   "e": "De Boehm (2000), actualiza el COCOMO de 1981."
+  },
+  {
+   "q": "La metáfora de la deuda técnica, que expresa el coste futuro de los atajos tomados en el desarrollo, se debe a:",
+   "o": [
+    "Ward Cunningham.",
+    "Martin Fowler.",
+    "Robert C. Martin.",
+    "Kent Beck."
+   ],
+   "e": "Se gestiona con herramientas como SonarQube."
+  },
+  {
+   "q": "El índice de mantenibilidad combina:",
+   "o": [
+    "Las métricas de Halstead, la complejidad ciclomática y las líneas de código.",
+    "Los puntos de función ajustados, el esfuerzo dedicado y la productividad del equipo.",
+    "La cobertura de las pruebas, la densidad de defectos y el MTTR.",
+    "La disponibilidad, la fiabilidad y la capacidad de recuperación."
+   ],
+   "e": "Un valor único de facilidad de mantenimiento."
+  },
+  {
+   "q": "La herramienta de análisis estático que calcula el ratio de deuda técnica y la calificación del proyecto es:",
+   "o": [
+    "SonarQube.",
+    "JMeter.",
+    "Jenkins.",
+    "Selenium."
+   ],
+   "e": "Usa quality gates en el pipeline."
+  },
+  {
+   "q": "La complejidad ciclomática V(G) puede calcularse como:",
+   "o": [
+    "El número de nodos predicado más uno.",
+    "El número de nodos menos el de aristas.",
+    "El número de aristas más el de nodos.",
+    "El número de regiones menos uno."
+   ],
+   "e": "También E − N + 2 o el número de regiones (incluida la exterior)."
+  },
+  {
+   "q": "Un grafo de flujo de control con 9 aristas y 7 nodos tiene una complejidad ciclomática de:",
+   "o": [
+    "4.",
+    "2.",
+    "16.",
+    "3."
+   ],
+   "e": "V(G) = E − N + 2 = 9 − 7 + 2 = 4."
+  },
+  {
+   "q": "Al calcular la complejidad ciclomática, una condición compuesta como «if (a && b)» cuenta como:",
+   "o": [
+    "Dos nodos de decisión.",
+    "Un único nodo de decisión.",
+    "Ningún nodo de decisión.",
+    "Tres nodos de decisión."
+   ],
+   "e": "Cada operando de una condición compuesta es una decisión propia."
+  },
+  {
+   "q": "McCabe recomendó mantener la complejidad ciclomática de cada módulo por debajo de:",
+   "o": [
+    "10.",
+    "5.",
+    "20.",
+    "50."
+   ],
+   "e": "1-10: programa simple, riesgo bajo."
+  },
+  {
+   "q": "Un módulo con una complejidad ciclomática superior a 50 se considera:",
+   "o": [
+    "Prácticamente intestable, de riesgo muy alto.",
+    "Un programa sencillo y de riesgo bajo, fácil de probar.",
+    "De complejidad moderada.",
+    "Un programa complejo de riesgo medio."
+   ],
+   "e": "21-50 es complejo y de riesgo alto."
+  },
+  {
+   "q": "La complejidad ciclomática equivale al número mínimo de:",
+   "o": [
+    "Casos de prueba para cubrir los caminos independientes.",
+    "Líneas de código necesarias para implementar el módulo.",
+    "Defectos que es esperable encontrar en el módulo.",
+    "Programadores necesarios para mantener el módulo."
+   ],
+   "e": "Base de la prueba del camino básico."
+  },
+  {
+   "q": "Las métricas que miden la eficacia del desarrollo, como la eficiencia de eliminación de defectos, son métricas de:",
+   "o": [
+    "Proceso.",
+    "Producto.",
+    "Proyecto.",
+    "Calidad en uso."
+   ],
+   "e": "Las de proyecto miden esfuerzo, coste y plazos."
+  },
+  {
+   "q": "La cobertura de código mide:",
+   "o": [
+    "La proporción del código ejercitada por las pruebas.",
+    "La proporción de requisitos con caso de uso asociado.",
+    "El porcentaje de comentarios sobre el total de líneas.",
+    "El número de módulos con documentación técnica."
+   ],
+   "e": "Por sentencias, ramas o caminos."
+  },
+  {
+   "q": "En la organización, el plan de calidad de un proyecto recoge:",
+   "o": [
+    "Los estándares aplicables, las revisiones y auditorías previstas, las métricas y los responsables.",
+    "El presupuesto detallado del proyecto, el calendario de pagos al proveedor y las penalizaciones aplicables.",
+    "Los manuales de usuario y de explotación que se entregarán al finalizar el proyecto.",
+    "El inventario de los elementos de configuración y sus relaciones con los servicios."
+   ],
+   "e": "Nivel de gestión de la calidad."
+  },
+  {
+   "q": "Una auditoría de calidad del software es:",
+   "o": [
+    "Una evaluación independiente del cumplimiento de procesos y estándares.",
+    "Una prueba dinámica de los requisitos funcionales realizada con usuarios reales.",
+    "Una revisión informal del código por el propio programador.",
+    "Una estimación del tamaño funcional del sistema."
+   ],
+   "e": "Verifica el cumplimiento normativo."
+  },
+  {
+   "q": "En la interfaz de Aseguramiento de la Calidad de Métrica v3, las revisiones de calidad las realiza:",
+   "o": [
+    "Un grupo de calidad independiente de los responsables de los productos.",
+    "El propio equipo de desarrollo que ha elaborado los productos revisados.",
+    "El usuario final del sistema durante las pruebas de aceptación.",
+    "El jefe de proyecto del proveedor al cierre de cada fase."
+   ],
+   "e": "Garantiza la independencia de la revisión."
+  }
+ ]
+}

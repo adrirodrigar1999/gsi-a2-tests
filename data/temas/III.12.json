@@ -1,0 +1,605 @@
+{
+ "tema": "III.12",
+ "preguntas": [
+  {
+   "q": "HTTP se considera un protocolo sin estado porque:",
+   "o": [
+    "Cada petición es independiente; el estado requiere cookies o tokens.",
+    "No admite el envío de datos del cliente al servidor en el cuerpo de las peticiones.",
+    "No garantiza la entrega ordenada de los paquetes de la respuesta.",
+    "Cierra la conexión TCP tras cada respuesta en todas sus versiones."
+   ],
+   "e": "Cookies, tokens o almacenamiento en servidor."
+  },
+  {
+   "q": "El término AJAX, acuñado en 2005, se refiere a:",
+   "o": [
+    "Pedir datos al servidor en segundo plano y actualizar partes de la página sin recargarla.",
+    "Generar en el servidor el HTML completo de la página en cada petición del navegador.",
+    "Generar las páginas en el momento de la construcción y servirlas como ficheros estáticos.",
+    "Ejecutar el código de la aplicación en el servidor con un motor JavaScript."
+   ],
+   "e": "Hoy con fetch en lugar de XMLHttpRequest."
+  },
+  {
+   "q": "En la arquitectura de aplicaciones, la diferencia entre capa (layer) y nivel (tier) es que:",
+   "o": [
+    "La capa es una separación lógica del código y el nivel una separación física en máquinas.",
+    "La capa es una separación física en máquinas y el nivel una separación lógica del código.",
+    "Ambos términos son sinónimos y se refieren a la separación lógica del código.",
+    "La capa se refiere al front-end y el nivel al back-end de la aplicación."
+   ],
+   "e": "Tres capas pueden desplegarse en uno, dos o tres niveles."
+  },
+  {
+   "q": "En la arquitectura de tres capas, la capa que contiene las reglas y procesos de la aplicación es la de:",
+   "o": [
+    "Lógica de negocio.",
+    "Presentación.",
+    "Acceso a datos.",
+    "Integración."
+   ],
+   "e": "Se ejecuta en el servidor de aplicaciones."
+  },
+  {
+   "q": "El patrón de presentación con enlace de datos bidireccional entre la vista y un modelo de vista es:",
+   "o": [
+    "MVVM.",
+    "MVC.",
+    "MVP.",
+    "MVU."
+   ],
+   "e": "Habitual en frameworks de cliente y móviles."
+  },
+  {
+   "q": "Un servidor web, frente a un servidor de aplicaciones:",
+   "o": [
+    "Atiende peticiones HTTP y sirve contenido estático, actuando a menudo como proxy inverso.",
+    "Ejecuta la lógica de negocio con gestión de transacciones y pools de conexiones.",
+    "Almacena los datos persistentes de la aplicación en tablas relacionales.",
+    "Compila el código fuente de la aplicación antes de cada despliegue."
+   ],
+   "e": "Ejemplos: Apache HTTP Server y Nginx."
+  },
+  {
+   "q": "Una SPA (Single Page Application) se caracteriza por:",
+   "o": [
+    "Cargar una única página y pedir después al servidor solo datos a través de una API.",
+    "Solicitar al servidor una página completa ya renderizada en cada navegación.",
+    "Generar todas sus páginas en el momento de la construcción como ficheros estáticos.",
+    "Ejecutarse exclusivamente en el servidor sin código JavaScript en el cliente."
+   ],
+   "e": "Su carga inicial es mayor y el SEO exige más trabajo."
+  },
+  {
+   "q": "El proceso por el que, tras un renderizado en servidor, el JavaScript del cliente toma el control del HTML recibido adjuntando manejadores y estado se denomina:",
+   "o": [
+    "Hidratación.",
+    "Transpilación.",
+    "Minificación.",
+    "Tree shaking."
+   ],
+   "e": "Convierte la página inicial en una SPA interactiva."
+  },
+  {
+   "q": "La generación estática de sitios (SSG) consiste en:",
+   "o": [
+    "Generar las páginas en la construcción (build) y servirlas como ficheros estáticos.",
+    "Generar el HTML en el servidor en cada petición a partir de plantillas.",
+    "Construir la interfaz en el navegador mediante JavaScript a partir de datos.",
+    "Generar las páginas bajo demanda en una CDN según el usuario."
+   ],
+   "e": "Solo apto para contenido poco dinámico."
+  },
+  {
+   "q": "React, la biblioteca de interfaces de usuario más extendida, fue creada por:",
+   "o": [
+    "Meta (Facebook).",
+    "Google.",
+    "Microsoft.",
+    "La Fundación OpenJS."
+   ],
+   "e": "Componentes, DOM virtual y JSX."
+  },
+  {
+   "q": "El framework de front-end de Google, sucesor de AngularJS, que obliga a usar TypeScript es:",
+   "o": [
+    "Angular.",
+    "Vue.",
+    "React.",
+    "Svelte."
+   ],
+   "e": "Muy usado en entornos corporativos."
+  },
+  {
+   "q": "TypeScript es:",
+   "o": [
+    "Un superconjunto de JavaScript con tipado estático que se transpila a JavaScript.",
+    "Un motor de ejecución de JavaScript en el servidor basado en el motor V8.",
+    "Un framework de componentes para construir interfaces de usuario declarativas.",
+    "Un lenguaje de hojas de estilo que se compila a CSS estándar."
+   ],
+   "e": "Creado por Microsoft en 2012."
+  },
+  {
+   "q": "El empaquetador (bundler) considerado el estándar actual por su velocidad es:",
+   "o": [
+    "Vite.",
+    "Webpack.",
+    "Gulp.",
+    "Grunt."
+   ],
+   "e": "Webpack pervive en proyectos existentes."
+  },
+  {
+   "q": "Node.js es:",
+   "o": [
+    "Un entorno de ejecución de JavaScript en servidor sobre el motor V8, asíncrono y orientado a eventos.",
+    "Un framework de front-end basado en componentes para construir aplicaciones de una sola página.",
+    "Un servidor de aplicaciones Java EE optimizado para la ejecución de microservicios.",
+    "Un gestor de bases de datos documentales que almacena la información en formato JSON."
+   ],
+   "e": "Frameworks: Express y NestJS."
+  },
+  {
+   "q": "En el acceso a bases de datos desde una aplicación web, un pool de conexiones sirve para:",
+   "o": [
+    "Reutilizar conexiones ya abiertas, porque abrir una conexión es costoso.",
+    "Repartir las consultas entre varios servidores de bases de datos.",
+    "Cifrar las comunicaciones entre la aplicación y la base de datos.",
+    "Traducir automáticamente los objetos del lenguaje a tablas relacionales."
+   ],
+   "e": "Imprescindible para rendir bajo carga."
+  },
+  {
+   "q": "Un riesgo clásico de los ORM es:",
+   "o": [
+    "El problema de las consultas N+1.",
+    "La imposibilidad de usar transacciones.",
+    "La pérdida de portabilidad entre gestores.",
+    "La necesidad de escribir todo el SQL a mano."
+   ],
+   "e": "También la pérdida de control sobre el SQL generado."
+  },
+  {
+   "q": "Para escalar horizontalmente una aplicación web, el estado de sesión debe:",
+   "o": [
+    "Externalizarse a un almacén compartido, como Redis.",
+    "Guardarse en la memoria de cada instancia del servidor.",
+    "Almacenarse en ficheros locales del disco de cada servidor.",
+    "Eliminarse por completo de la aplicación."
+   ],
+   "e": "Así cualquier instancia atiende a cualquier usuario."
+  },
+  {
+   "q": "GraphQL se caracteriza por:",
+   "o": [
+    "Ofrecer un único punto de entrada donde el cliente elige los campos.",
+    "Utilizar HTTP/2 y serialización binaria con Protocol Buffers para las llamadas remotas.",
+    "Mantener un canal bidireccional persistente entre el navegador y el servidor.",
+    "Invocar una URL del consumidor cuando se produce un evento en el proveedor."
+   ],
+   "e": "Las demás son gRPC, WebSocket y webhooks."
+  },
+  {
+   "q": "El framework RPC de Google sobre HTTP/2 con serialización binaria Protocol Buffers es:",
+   "o": [
+    "gRPC.",
+    "GraphQL.",
+    "SOAP.",
+    "JSON-RPC."
+   ],
+   "e": "Habitual en la comunicación entre microservicios."
+  },
+  {
+   "q": "El protocolo que establece un canal bidireccional persistente entre navegador y servidor, definido en el RFC 6455, es:",
+   "o": [
+    "WebSocket.",
+    "Server-Sent Events.",
+    "HTTP/2 Server Push.",
+    "Long polling."
+   ],
+   "e": "Server-Sent Events es unidireccional."
+  },
+  {
+   "q": "Un webhook es:",
+   "o": [
+    "Una llamada HTTP del proveedor a una URL del consumidor cuando ocurre un evento.",
+    "Una consulta periódica del consumidor al proveedor para comprobar si hay cambios.",
+    "Un componente de interfaz reutilizable que se inserta en otras páginas web.",
+    "Un script que actúa como proxy entre la aplicación web y la red."
+   ],
+   "e": "Evita el polling."
+  },
+  {
+   "q": "Apache Kafka se caracteriza por ser:",
+   "o": [
+    "Un registro de eventos distribuido para gran volumen y streaming.",
+    "Un broker de colas de mensajes basado en el protocolo AMQP 0-9-1.",
+    "Un almacén clave-valor en memoria para caché.",
+    "Un servidor web y proxy inverso de alto rendimiento."
+   ],
+   "e": "RabbitMQ es el broker de colas AMQP."
+  },
+  {
+   "q": "OAuth 2.0 (RFC 6749) es:",
+   "o": [
+    "Un marco de autorización delegada sin entregar la contraseña del usuario.",
+    "Una capa de identidad que estandariza el inicio de sesión federado mediante un ID token firmado.",
+    "Un formato de token autocontenido y firmado con las declaraciones del usuario.",
+    "Un estándar de federación de identidad basado en aserciones XML."
+   ],
+   "e": "Las demás son OIDC, JWT y SAML."
+  },
+  {
+   "q": "OpenID Connect (OIDC) añade sobre OAuth 2.0:",
+   "o": [
+    "Una capa de identidad con el ID token para la autenticación.",
+    "El cifrado obligatorio de extremo a extremo de todos los tokens de acceso.",
+    "Un formato de aserciones XML firmadas.",
+    "Un directorio corporativo de usuarios y grupos."
+   ],
+   "e": "Estandariza el «entrar con» un proveedor de identidad."
+  },
+  {
+   "q": "Un JWT (JSON Web Token, RFC 7519) es:",
+   "o": [
+    "Un token autocontenido y firmado con las declaraciones (claims) del usuario.",
+    "Un protocolo de autorización delegada entre aplicaciones distintas sin compartir contraseñas.",
+    "Un estándar de federación de identidad basado en XML.",
+    "Un certificado electrónico cualificado de autenticación."
+   ],
+   "e": "El servidor lo valida sin consultar estado."
+  },
+  {
+   "q": "El estándar de federación de identidad basado en XML, habitual en el single sign-on corporativo, es:",
+   "o": [
+    "SAML 2.0.",
+    "OAuth 2.0.",
+    "OpenID Connect.",
+    "JWT."
+   ],
+   "e": "Security Assertion Markup Language."
+  },
+  {
+   "q": "Una CDN (red de distribución de contenido):",
+   "o": [
+    "Sirve el contenido estático desde réplicas cercanas al usuario, reduciendo la latencia.",
+    "Reparte las peticiones dinámicas entre las instancias de la aplicación en un CPD.",
+    "Cifra las comunicaciones entre el navegador y el servidor de origen.",
+    "Almacena las sesiones de los usuarios para escalar horizontalmente."
+   ],
+   "e": "Descarga el servidor de origen."
+  },
+  {
+   "q": "HTTP/3 se diferencia de HTTP/2 en que:",
+   "o": [
+    "Utiliza QUIC sobre UDP como transporte.",
+    "Introduce por primera vez la multiplexación.",
+    "Elimina el cifrado del canal por rendimiento.",
+    "Utiliza un formato de texto en lugar de binario."
+   ],
+   "e": "HTTP/2 ya multiplexaba sobre TCP."
+  },
+  {
+   "q": "En un servicio web SOAP, el documento XML que describe la interfaz del servicio, sus operaciones y mensajes es el:",
+   "o": [
+    "WSDL.",
+    "UDDI.",
+    "XSD.",
+    "WS-Policy."
+   ],
+   "e": "Web Services Description Language."
+  },
+  {
+   "q": "El registro clásico para publicar y descubrir servicios web SOAP es:",
+   "o": [
+    "UDDI.",
+    "WSDL.",
+    "SAML.",
+    "WS-Addressing."
+   ],
+   "e": "Universal Description, Discovery and Integration."
+  },
+  {
+   "q": "Un mensaje SOAP se estructura en:",
+   "o": [
+    "Un sobre (Envelope) con cabecera opcional y cuerpo obligatorio.",
+    "Una línea de petición, unas cabeceras HTTP y un cuerpo JSON opcional.",
+    "Un documento WSDL con tipos, mensajes, operaciones y enlaces.",
+    "Un token firmado con cabecera, carga útil y firma separadas por puntos."
+   ],
+   "e": "Puede incluir un elemento Fault para los errores."
+  },
+  {
+   "q": "La especificación de OASIS para la seguridad de los mensajes SOAP mediante firma, cifrado y tokens en la cabecera es:",
+   "o": [
+    "WS-Security.",
+    "WS-Addressing.",
+    "WS-ReliableMessaging.",
+    "WS-Policy."
+   ],
+   "e": "Seguridad a nivel de mensaje, frente a TLS a nivel de transporte."
+  },
+  {
+   "q": "El estilo arquitectónico REST fue definido por Roy Fielding en:",
+   "o": [
+    "Su tesis doctoral del año 2000.",
+    "El RFC 2616 de HTTP/1.1 de 1999.",
+    "La especificación SOAP 1.2 del W3C.",
+    "El estándar OpenAPI 3.0 de 2017."
+   ],
+   "e": "Representational State Transfer."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una restricción del estilo REST?",
+   "o": [
+    "La comunicación sin estado entre cliente y servidor.",
+    "El uso obligatorio de XML como formato de representación.",
+    "La descripción obligatoria del servicio mediante WSDL.",
+    "El uso exclusivo del método POST para todas las operaciones."
+   ],
+   "e": "Otras: interfaz uniforme, cacheable, sistema en capas."
+  },
+  {
+   "q": "En una API REST, el método HTTP idempotente que sustituye por completo un recurso existente es:",
+   "o": [
+    "PUT.",
+    "POST.",
+    "PATCH.",
+    "GET."
+   ],
+   "e": "PATCH modifica parcialmente; POST no es idempotente."
+  },
+  {
+   "q": "En una API REST, el código de estado HTTP que indica que un recurso se ha creado correctamente es:",
+   "o": [
+    "201 Created.",
+    "200 OK.",
+    "204 No Content.",
+    "202 Accepted."
+   ],
+   "e": "Suele acompañarse de la cabecera Location."
+  },
+  {
+   "q": "El estándar para describir de forma legible por máquinas las API REST, antes conocido como Swagger, es:",
+   "o": [
+    "OpenAPI.",
+    "WSDL.",
+    "RAML.",
+    "WADL."
+   ],
+   "e": "Sirve a la vez de documentación y de contrato."
+  },
+  {
+   "q": "El principio HATEOAS de REST establece que:",
+   "o": [
+    "Las respuestas incluyan enlaces que permitan al cliente navegar por los recursos y acciones disponibles.",
+    "Todas las operaciones deban realizarse mediante el método POST sobre un único punto de entrada.",
+    "El servidor deba mantener el estado de la sesión del cliente entre peticiones.",
+    "Las representaciones de los recursos deban estar siempre en formato XML."
+   ],
+   "e": "Hypermedia As The Engine Of Application State."
+  },
+  {
+   "q": "Una aplicación móvil nativa se caracteriza por:",
+   "o": [
+    "Usar los lenguajes y SDK oficiales de cada plataforma, con todo el hardware.",
+    "Ser una aplicación web empaquetada en un contenedor nativo que la muestra en un WebView.",
+    "Compilar un único código base para varias plataformas con un motor de renderizado propio.",
+    "Instalarse desde el navegador sin pasar por las tiendas y funcionar sin conexión."
+   ],
+   "e": "Las demás son híbrida, multiplataforma y PWA."
+  },
+  {
+   "q": "Una aplicación móvil híbrida es:",
+   "o": [
+    "Una aplicación web empaquetada en un contenedor nativo que la muestra en un WebView.",
+    "Una aplicación compilada a código nativo desde un único código base en Dart.",
+    "Una aplicación desarrollada con el SDK oficial de cada plataforma.",
+    "Un sitio web adaptativo que se usa únicamente desde el navegador."
+   ],
+   "e": "Ejemplos: Cordova, Capacitor e Ionic."
+  },
+  {
+   "q": "El lenguaje oficial y preferente para el desarrollo nativo en Android es:",
+   "o": [
+    "Kotlin.",
+    "Swift.",
+    "Dart.",
+    "C#."
+   ],
+   "e": "Oficial desde 2017 y preferente desde 2019."
+  },
+  {
+   "q": "El entorno de ejecución de Android que ejecuta el bytecode DEX y que sustituyó a Dalvik es:",
+   "o": [
+    "ART (Android Runtime).",
+    "JVM (Java Virtual Machine).",
+    "CLR (Common Language Runtime).",
+    "V8."
+   ],
+   "e": "Combina compilación AOT y JIT guiada por perfiles."
+  },
+  {
+   "q": "En Android, el componente que representa una pantalla con interfaz de usuario es la:",
+   "o": [
+    "Activity.",
+    "Service.",
+    "Broadcast receiver.",
+    "Content provider."
+   ],
+   "e": "Los cuatro componentes se activan mediante intents."
+  },
+  {
+   "q": "En Android, el componente que expone los datos de una aplicación a otras mediante una interfaz estándar es el:",
+   "o": [
+    "Content provider.",
+    "Broadcast receiver.",
+    "Service.",
+    "Intent."
+   ],
+   "e": "Por ejemplo, los contactos."
+  },
+  {
+   "q": "En Android, el fichero que declara los componentes y los permisos de la aplicación es:",
+   "o": [
+    "AndroidManifest.xml.",
+    "build.gradle.kts.",
+    "Info.plist.",
+    "settings.gradle."
+   ],
+   "e": "Info.plist es el equivalente en iOS."
+  },
+  {
+   "q": "Para publicar en Google Play es obligatorio desde 2021 el formato:",
+   "o": [
+    "AAB (Android App Bundle).",
+    "APK universal firmado.",
+    "IPA.",
+    "XAP."
+   ],
+   "e": "La tienda genera APK optimizados por dispositivo."
+  },
+  {
+   "q": "El toolkit declarativo de interfaces en Kotlin recomendado para el desarrollo Android nuevo es:",
+   "o": [
+    "Jetpack Compose.",
+    "SwiftUI declarativo.",
+    "UIKit.",
+    "Room."
+   ],
+   "e": "Room es la biblioteca de persistencia de Jetpack."
+  },
+  {
+   "q": "El lenguaje de Apple para el desarrollo en iOS, de código abierto, presentado en 2014 es:",
+   "o": [
+    "Swift.",
+    "Objective-C.",
+    "Kotlin.",
+    "Dart."
+   ],
+   "e": "Objective-C es hoy código heredado."
+  },
+  {
+   "q": "El IDE oficial para el desarrollo de aplicaciones iOS, disponible solo en macOS, es:",
+   "o": [
+    "Xcode.",
+    "Android Studio.",
+    "Visual Studio.",
+    "IntelliJ IDEA."
+   ],
+   "e": "Con simulador y Swift Package Manager."
+  },
+  {
+   "q": "En aplicación del Reglamento de Mercados Digitales (DMA), Apple debe permitir en la UE:",
+   "o": [
+    "Tiendas de aplicaciones alternativas y la distribución fuera de la App Store.",
+    "La instalación directa de aplicaciones Android sin modificar el sistema en los iPhone.",
+    "El acceso de los gobiernos al código fuente de iOS.",
+    "La eliminación de la revisión previa en la App Store."
+   ],
+   "e": "Desde marzo de 2024 (iOS 17.4)."
+  },
+  {
+   "q": "El framework multiplataforma de Google que usa el lenguaje Dart y un motor de renderizado propio es:",
+   "o": [
+    "Flutter.",
+    "React Native.",
+    "Kotlin Multiplatform.",
+    ".NET MAUI."
+   ],
+   "e": "Dibuja toda la interfaz con idéntico resultado en cada plataforma."
+  },
+  {
+   "q": "React Native se diferencia de Flutter en que:",
+   "o": [
+    "Renderiza componentes nativos reales a partir de código JavaScript o TypeScript.",
+    "Usa el lenguaje Dart y dibuja la interfaz con su propio motor de renderizado.",
+    "Solo comparte la lógica de negocio y mantiene interfaces nativas separadas.",
+    "Ejecuta la aplicación dentro de un WebView como una página web."
+   ],
+   "e": "La tercera opción describe Kotlin Multiplatform."
+  },
+  {
+   "q": "La tecnología multiplataforma que comparte la lógica de negocio entre Android e iOS manteniendo interfaces nativas es:",
+   "o": [
+    "Kotlin Multiplatform.",
+    "Flutter con Dart.",
+    "Ionic.",
+    "Apache Cordova (PhoneGap)."
+   ],
+   "e": "De JetBrains, estable desde 2023."
+  },
+  {
+   "q": "Una aplicación web progresiva (PWA) requiere, entre otros elementos:",
+   "o": [
+    "HTTPS, un Web App Manifest y un service worker.",
+    "Un SDK nativo, un fichero AAB y la publicación en tiendas.",
+    "Un WebView, un contenedor nativo y plugins de hardware.",
+    "Un servidor de aplicaciones Java EE y un fichero WAR."
+   ],
+   "e": "Los tres pilares de una PWA."
+  },
+  {
+   "q": "En una PWA, el service worker:",
+   "o": [
+    "Hace de proxy entre la aplicación y la red: caché, modo offline y push.",
+    "Define el nombre, los iconos y el modo de presentación de la aplicación al instalarla.",
+    "Empaqueta la aplicación web en un contenedor nativo para publicarla en las tiendas.",
+    "Compila el código JavaScript a código nativo para mejorar el rendimiento."
+   ],
+   "e": "La segunda opción describe el Web App Manifest."
+  },
+  {
+   "q": "La abreviatura i18n se refiere a:",
+   "o": [
+    "La internacionalización: preparar la aplicación para varios idiomas.",
+    "La localización: traducir textos y adaptar formatos a un mercado concreto.",
+    "La globalización: suma de la internacionalización y la localización.",
+    "La identificación de la configuración regional del usuario por su navegador."
+   ],
+   "e": "Entre la i y la n hay 18 letras. La localización es l10n."
+  },
+  {
+   "q": "Las etiquetas de idioma como «es-ES» o «ca-ES», que combinan el código de idioma y el de país, siguen el estándar:",
+   "o": [
+    "BCP 47.",
+    "ISO 8601.",
+    "RFC 3339.",
+    "ISO 4217."
+   ],
+   "e": "Combina ISO 639 (idioma) e ISO 3166 (país)."
+  },
+  {
+   "q": "Para mostrar correctamente textos en idiomas que se escriben de derecha a izquierda en HTML se utiliza:",
+   "o": [
+    "El atributo dir=\"rtl\".",
+    "El atributo lang=\"rtl\".",
+    "La cabecera Accept-Language.",
+    "El atributo hreflang."
+   ],
+   "e": "hreflang enlaza las versiones de idioma para los buscadores."
+  },
+  {
+   "q": "En una aplicación internacionalizada, las fechas y horas deben almacenarse preferentemente:",
+   "o": [
+    "En UTC, convirtiéndolas a la zona horaria del usuario al mostrarlas.",
+    "En la hora local del servidor, sin información de zona horaria.",
+    "Como texto formateado según el idioma del usuario que las introduce.",
+    "En la zona horaria del país donde se desarrolló la aplicación."
+   ],
+   "e": "Evita ambigüedades entre zonas y cambios de hora."
+  },
+  {
+   "q": "En la Administración española, la lengua de los procedimientos administrativos se regula en el artículo 15 de la:",
+   "o": [
+    "Ley 39/2015.",
+    "Ley 40/2015.",
+    "Ley 19/2013.",
+    "Ley Orgánica 3/2018."
+   ],
+   "e": "Las sedes deben ofrecerse en las lenguas cooficiales cuando corresponda."
+  }
+ ]
+}

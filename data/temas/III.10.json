@@ -1,0 +1,605 @@
+{
+ "tema": "III.10",
+ "preguntas": [
+  {
+   "q": "Java fue creado en 1995 por:",
+   "o": [
+    "Sun Microsystems.",
+    "Oracle Corporation.",
+    "IBM.",
+    "Microsoft."
+   ],
+   "e": "Oracle adquirió Sun en 2010."
+  },
+  {
+   "q": "El organismo formal que aprueba los cambios que se incluyen en cada versión de Java es el:",
+   "o": [
+    "JCP (Java Community Process).",
+    "OMG (Object Management Group).",
+    "W3C (World Wide Web Consortium).",
+    "ECMA International."
+   ],
+   "e": "Formado por empresas y desarrolladores individuales."
+  },
+  {
+   "q": "El compilador de Java transforma el código fuente (.java) en:",
+   "o": [
+    "Bytecode (.class), independiente de la plataforma.",
+    "Código máquina nativo del procesador de destino (x86, ARM).",
+    "Código intermedio MSIL ejecutado por el CLR.",
+    "Código JavaScript interpretado por el navegador."
+   ],
+   "e": "La JVM ejecuta el bytecode: «Write Once, Run Anywhere»."
+  },
+  {
+   "q": "La diferencia entre el JDK y el JRE es que:",
+   "o": [
+    "El JDK sirve para desarrollar y el JRE es lo mínimo necesario para ejecutar.",
+    "El JRE incluye el compilador javac y el JDK contiene únicamente la máquina virtual.",
+    "El JDK es de pago y el JRE es gratuito y de código abierto.",
+    "El JRE se usa en servidores y el JDK en ordenadores de escritorio."
+   ],
+   "e": "El JRE contiene la JVM."
+  },
+  {
+   "q": "La implementación de referencia de código abierto de Java SE, bajo licencia GPL, es:",
+   "o": [
+    "OpenJDK.",
+    "GraalVM.",
+    "Oracle JDK.",
+    "Amazon Corretto."
+   ],
+   "e": "Las distribuciones comerciales se construyen sobre OpenJDK."
+  },
+  {
+   "q": "La edición de Java destinada a dispositivos con recursos limitados es:",
+   "o": [
+    "Java ME (Micro Edition).",
+    "Java SE (Standard Edition).",
+    "Jakarta EE (Enterprise Edition).",
+    "Java Card Edition."
+   ],
+   "e": "Java SE es la base de la plataforma."
+  },
+  {
+   "q": "GraalVM permite, además de funcionar como JVM con compilador JIT:",
+   "o": [
+    "Compilar el bytecode a un binario nativo mediante compilación AOT.",
+    "Ejecutar código C# directamente sobre la máquina virtual de Java.",
+    "Traducir automáticamente el código Java a Kotlin para Android.",
+    "Desplegar aplicaciones Java EE sin necesidad de un servidor de aplicaciones."
+   ],
+   "e": "Arranque instantáneo y consumo de memoria mínimo."
+  },
+  {
+   "q": "Las expresiones lambda y la API de streams se introdujeron en la versión de Java:",
+   "o": [
+    "8.",
+    "11.",
+    "17.",
+    "21."
+   ],
+   "e": "Java 8 (2014), versión LTS."
+  },
+  {
+   "q": "Los hilos virtuales (Virtual Threads, proyecto Loom) se incorporaron como característica definitiva en la versión LTS de Java:",
+   "o": [
+    "21.",
+    "17.",
+    "11.",
+    "25."
+   ],
+   "e": "Publicada en septiembre de 2023."
+  },
+  {
+   "q": "La versión LTS de Java publicada en septiembre de 2025 es la:",
+   "o": [
+    "25.",
+    "21.",
+    "23.",
+    "24."
+   ],
+   "e": "Entre sus novedades, los Compact Object Headers."
+  },
+  {
+   "q": "En 2017, Oracle donó Java EE a:",
+   "o": [
+    "La Eclipse Foundation.",
+    "La Apache Software Foundation.",
+    "La Linux Foundation.",
+    "El Java Community Process."
+   ],
+   "e": "Por restricciones de marca pasó a llamarse Jakarta EE."
+  },
+  {
+   "q": "La versión de Jakarta EE en la que todos los paquetes pasaron de javax.* a jakarta.* es la:",
+   "o": [
+    "Jakarta EE 9.",
+    "Jakarta EE 8.",
+    "Jakarta EE 10.",
+    "Jakarta EE 11."
+   ],
+   "e": "Rompió la retrocompatibilidad."
+  },
+  {
+   "q": "El Core Profile de Jakarta EE, orientado a microservicios, se introdujo en:",
+   "o": [
+    "Jakarta EE 10.",
+    "Jakarta EE 9.",
+    "Jakarta EE 8.",
+    "Java EE 8."
+   ],
+   "e": "Incluye Jakarta REST, CDI, JSON-P y JSON-B."
+  },
+  {
+   "q": "Jakarta EE 8, respecto a Java EE 8, supuso principalmente:",
+   "o": [
+    "Un cambio de gobernanza, siendo funcionalmente idéntica.",
+    "El cambio de los paquetes javax.* por jakarta.*.",
+    "La introducción del Core Profile para microservicios.",
+    "La alineación completa con Java 21 y los hilos virtuales."
+   ],
+   "e": "El código pasó a ser abierto bajo la Eclipse Foundation."
+  },
+  {
+   "q": "¿Cuál de los siguientes perfiles de Jakarta EE 10 es el más ligero?",
+   "o": [
+    "Core Profile.",
+    "Web Profile.",
+    "Full Platform.",
+    "Enterprise Profile."
+   ],
+   "e": "El Full Platform incluye todo."
+  },
+  {
+   "q": "La especificación de Jakarta EE para crear servicios REST mediante anotaciones sobre clases Java es:",
+   "o": [
+    "Jakarta RESTful Web Services (JAX-RS).",
+    "Jakarta Persistence (JPA) con JPQL.",
+    "Jakarta Server Faces (JSF).",
+    "Jakarta Messaging (JMS)."
+   ],
+   "e": "Se anotan POJOs con @Path, @GET, etc."
+  },
+  {
+   "q": "La especificación de Jakarta EE que gestiona el ciclo de vida de los objetos y los inyecta donde se necesitan es:",
+   "o": [
+    "CDI (Contexts and Dependency Injection).",
+    "JNDI (Java Naming and Directory Interface).",
+    "JTA (Jakarta Transactions).",
+    "JAAS (Authentication and Authorization)."
+   ],
+   "e": "Inyección de dependencias."
+  },
+  {
+   "q": "La especificación estándar de Java para el mapeo objeto-relacional y la persistencia es:",
+   "o": [
+    "JPA (Jakarta Persistence).",
+    "JDBC (Java Database Connectivity).",
+    "JTA (Jakarta Transactions).",
+    "JMS (Jakarta Messaging)."
+   ],
+   "e": "Hibernate es una implementación de JPA."
+  },
+  {
+   "q": "Hibernate es:",
+   "o": [
+    "Una implementación de JPA para el mapeo objeto-relacional.",
+    "Un servidor de aplicaciones Jakarta EE de Red Hat.",
+    "Un framework de construcción y gestión de las dependencias del proyecto.",
+    "Una librería para el registro de eventos (logs)."
+   ],
+   "e": "Maven gestiona dependencias; Log4j registra eventos."
+  },
+  {
+   "q": "La API de bajo nivel de Java para conectar con bases de datos y ejecutar sentencias SQL es:",
+   "o": [
+    "JDBC.",
+    "JPA.",
+    "JNDI.",
+    "JMS."
+   ],
+   "e": "JPA se construye sobre JDBC."
+  },
+  {
+   "q": "En JPA, la anotación que marca una clase como entidad persistente es:",
+   "o": [
+    "@Entity.",
+    "@Table.",
+    "@Id.",
+    "@Column."
+   ],
+   "e": "@Id marca la clave primaria."
+  },
+  {
+   "q": "En JPA, el componente que gestiona el ciclo de vida de las entidades y sus operaciones de persistencia es el:",
+   "o": [
+    "EntityManager.",
+    "SessionFactory.",
+    "DataSource.",
+    "Connection."
+   ],
+   "e": "SessionFactory es propio de Hibernate."
+  },
+  {
+   "q": "El lenguaje de consultas orientado a objetos de JPA, que opera sobre entidades en lugar de tablas, es:",
+   "o": [
+    "JPQL.",
+    "SQL.",
+    "HQL.",
+    "OQL."
+   ],
+   "e": "HQL es el equivalente propio de Hibernate."
+  },
+  {
+   "q": "La especificación de Jakarta EE que valida datos mediante anotaciones como @NotNull o @Size es:",
+   "o": [
+    "Jakarta Bean Validation.",
+    "Jakarta Persistence (JPA).",
+    "Jakarta Faces.",
+    "Jakarta Security."
+   ],
+   "e": "Útil para validar formularios y APIs."
+  },
+  {
+   "q": "Un servlet es:",
+   "o": [
+    "Un componente Java del servidor que recibe peticiones HTTP y genera respuestas.",
+    "Una página HTML con código Java incrustado que se compila y ejecuta en el cliente.",
+    "Un componente de negocio transaccional gestionado por el contenedor EJB.",
+    "Una librería JavaScript para crear interfaces web dinámicas."
+   ],
+   "e": "Se ejecuta en el contenedor web."
+  },
+  {
+   "q": "Las páginas JSP (Jakarta Server Pages) se caracterizan porque:",
+   "o": [
+    "Se traducen a servlets y se compilan en el servidor.",
+    "Se ejecutan en el navegador del cliente como applets.",
+    "Se interpretan directamente por la JVM sin compilar.",
+    "Solo pueden contener HTML estático sin lógica."
+   ],
+   "e": "Mezclan HTML y código o etiquetas Java."
+  },
+  {
+   "q": "Jakarta Faces (JSF) es:",
+   "o": [
+    "Un framework de interfaz de usuario web basado en componentes del lado del servidor.",
+    "Una especificación para crear servicios REST mediante anotaciones sobre clases Java simples.",
+    "Una API de mensajería asíncrona entre aplicaciones distribuidas.",
+    "Un servidor de aplicaciones de código abierto de la Eclipse Foundation."
+   ],
+   "e": "Basado en el patrón MVC."
+  },
+  {
+   "q": "Los Enterprise JavaBeans (EJB) se ejecutan en:",
+   "o": [
+    "El contenedor EJB del servidor de aplicaciones.",
+    "El contenedor web del servidor, junto a los servlets.",
+    "El navegador del cliente.",
+    "La base de datos relacional."
+   ],
+   "e": "El contenedor proporciona transacciones, seguridad y concurrencia."
+  },
+  {
+   "q": "El tipo de EJB de sesión que no conserva estado entre llamadas del cliente es el:",
+   "o": [
+    "Stateless.",
+    "Stateful.",
+    "Singleton.",
+    "Message-driven."
+   ],
+   "e": "El stateful mantiene el estado conversacional con un cliente."
+  },
+  {
+   "q": "El EJB que consume mensajes de forma asíncrona, normalmente de una cola JMS, es el:",
+   "o": [
+    "Message-Driven Bean (MDB).",
+    "Stateless Session Bean con temporizador.",
+    "Stateful Session Bean.",
+    "Entity Bean."
+   ],
+   "e": "Los entity beans fueron sustituidos por JPA."
+  },
+  {
+   "q": "En Java EE 5 y posteriores, los antiguos Entity Beans de EJB fueron sustituidos por:",
+   "o": [
+    "Las entidades JPA.",
+    "Los Message-Driven Beans.",
+    "Los servlets.",
+    "Los managed beans de JSF."
+   ],
+   "e": "Más ligeras y basadas en POJOs."
+  },
+  {
+   "q": "La API de Jakarta EE para la mensajería asíncrona entre aplicaciones mediante colas y temas es:",
+   "o": [
+    "JMS (Jakarta Messaging).",
+    "JNDI (servicio de nombres).",
+    "JTA.",
+    "JAX-WS."
+   ],
+   "e": "Modelos punto a punto (colas) y publicación-suscripción (temas)."
+  },
+  {
+   "q": "En JMS, el modelo de publicación-suscripción utiliza:",
+   "o": [
+    "Temas (topics).",
+    "Colas (queues).",
+    "Sesiones con estado.",
+    "Pools de conexiones."
+   ],
+   "e": "Las colas implementan el modelo punto a punto."
+  },
+  {
+   "q": "La API de Java para localizar recursos y objetos por nombre en un servicio de directorio es:",
+   "o": [
+    "JNDI.",
+    "JDBC.",
+    "JMS.",
+    "JCA."
+   ],
+   "e": "Por ejemplo, para obtener un DataSource."
+  },
+  {
+   "q": "La especificación de Jakarta EE que gestiona las transacciones distribuidas es:",
+   "o": [
+    "JTA (Jakarta Transactions).",
+    "JPA (Jakarta Persistence).",
+    "JMS (Jakarta Messaging).",
+    "JCA (Jakarta Connectors)."
+   ],
+   "e": "Admite el protocolo de confirmación en dos fases."
+  },
+  {
+   "q": "La especificación que permite conectar servidores Jakarta EE con sistemas de información empresarial heredados (EIS) es:",
+   "o": [
+    "JCA (Jakarta Connectors).",
+    "JNDI (Naming and Directory).",
+    "JAX-RS.",
+    "CDI."
+   ],
+   "e": "Java EE Connector Architecture."
+  },
+  {
+   "q": "La especificación clásica de Java EE para crear servicios web SOAP es:",
+   "o": [
+    "JAX-WS.",
+    "JAX-RS.",
+    "JSON-B.",
+    "JSF."
+   ],
+   "e": "JAX-RS es para REST."
+  },
+  {
+   "q": "La especificación de Jakarta EE que convierte objetos Java en JSON y viceversa mediante binding es:",
+   "o": [
+    "JSON-B.",
+    "JSON-P.",
+    "JAX-B.",
+    "JPA."
+   ],
+   "e": "JSON-P es la API de procesamiento de bajo nivel; JAXB hace lo mismo con XML."
+  },
+  {
+   "q": "En Java, el servicio que proporciona autenticación y autorización de usuarios es:",
+   "o": [
+    "JAAS (Java Authentication and Authorization Service).",
+    "JNDI (Java Naming and Directory Interface) con LDAP.",
+    "JCE (Java Cryptography Extension).",
+    "JSSE (Java Secure Socket Extension)."
+   ],
+   "e": "JCE ofrece criptografía y JSSE SSL/TLS."
+  },
+  {
+   "q": "La seguridad declarativa en una aplicación Jakarta EE se configura mediante:",
+   "o": [
+    "Anotaciones como @RolesAllowed o restricciones en el descriptor de despliegue.",
+    "Código Java que comprueba manualmente las credenciales en cada método.",
+    "Reglas del cortafuegos perimetral que filtran las peticiones por puerto.",
+    "Permisos del sistema de ficheros sobre los JAR desplegados en el servidor."
+   ],
+   "e": "Frente a la seguridad programática."
+  },
+  {
+   "q": "La extensión de Java que proporciona comunicaciones seguras SSL/TLS es:",
+   "o": [
+    "JSSE.",
+    "JCE.",
+    "JAAS.",
+    "JASPIC."
+   ],
+   "e": "Java Secure Socket Extension."
+  },
+  {
+   "q": "El paquete de despliegue de una aplicación web Java, con servlets, JSP y recursos estáticos, es el fichero:",
+   "o": [
+    "WAR.",
+    "EAR.",
+    "JAR.",
+    "RAR."
+   ],
+   "e": "El EAR agrupa módulos web y EJB; el RAR, adaptadores de recursos."
+  },
+  {
+   "q": "El fichero EAR (Enterprise Archive) se utiliza para:",
+   "o": [
+    "Empaquetar una aplicación empresarial con varios módulos, como WAR y JAR de EJB.",
+    "Empaquetar únicamente una aplicación web con sus servlets y páginas JSP.",
+    "Distribuir una librería de clases Java reutilizable entre varios proyectos.",
+    "Desplegar un adaptador de recursos para conectar con sistemas heredados."
+   ],
+   "e": "La segunda es el WAR, la tercera el JAR y la cuarta el RAR."
+  },
+  {
+   "q": "El descriptor de despliegue clásico de una aplicación web Java es el fichero:",
+   "o": [
+    "web.xml.",
+    "pom.xml.",
+    "persistence.xml.",
+    "application.properties."
+   ],
+   "e": "persistence.xml configura JPA; pom.xml es de Maven."
+  },
+  {
+   "q": "La implementación de referencia de Jakarta EE, mantenida por la Eclipse Foundation, es:",
+   "o": [
+    "GlassFish.",
+    "WildFly.",
+    "Open Liberty.",
+    "WebLogic."
+   ],
+   "e": "WildFly es de Red Hat."
+  },
+  {
+   "q": "El servidor de aplicaciones de código abierto de Red Hat, base de JBoss EAP, es:",
+   "o": [
+    "WildFly.",
+    "GlassFish.",
+    "TomEE.",
+    "Helidon."
+   ],
+   "e": "JBoss EAP es su versión comercial."
+  },
+  {
+   "q": "Apache Tomcat se considera:",
+   "o": [
+    "Un contenedor de servlets, no un servidor Jakarta EE completo.",
+    "Un servidor Jakarta EE completo con soporte de EJB y JMS.",
+    "La implementación de referencia de Jakarta EE.",
+    "Un framework de inyección de dependencias."
+   ],
+   "e": "Carece de CDI, JPA o JAX-RS integrados; TomEE los añade."
+  },
+  {
+   "q": "Apache TomEE es:",
+   "o": [
+    "Tomcat ampliado con CDI, JPA y REST para cumplir el Web Profile.",
+    "La versión comercial y con soporte de WildFly que mantiene Red Hat.",
+    "Un compilador AOT que genera binarios nativos de Java.",
+    "Un gestor de dependencias alternativo a Maven y Gradle."
+   ],
+   "e": "De la Apache Software Foundation."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un servidor de aplicaciones comercial de Oracle?",
+   "o": [
+    "WebLogic.",
+    "WildFly.",
+    "Open Liberty.",
+    "GlassFish."
+   ],
+   "e": "Open Liberty es la versión abierta del servidor de IBM."
+  },
+  {
+   "q": "Maven y Gradle son herramientas de:",
+   "o": [
+    "Construcción y gestión de dependencias.",
+    "Análisis estático de la calidad del código.",
+    "Pruebas de rendimiento y de carga.",
+    "Integración y despliegue continuos."
+   ],
+   "e": "SonarQube, JMeter y Jenkins son las otras."
+  },
+  {
+   "q": "En Maven, el fichero que describe el proyecto, sus dependencias y su ciclo de construcción es el:",
+   "o": [
+    "pom.xml.",
+    "build.gradle.",
+    "web.xml.",
+    "manifest.mf."
+   ],
+   "e": "Project Object Model."
+  },
+  {
+   "q": "Spring Boot se caracteriza por aplicar el principio de:",
+   "o": [
+    "Convención sobre configuración.",
+    "Configuración sobre convención.",
+    "Programación orientada a aspectos.",
+    "Separación de entornos."
+   ],
+   "e": "Acelera la creación de proyectos Spring mediante starters."
+  },
+  {
+   "q": "El objetivo original del framework Spring fue proporcionar:",
+   "o": [
+    "Inyección de dependencias e inversión de control.",
+    "Un servidor de aplicaciones Jakarta EE completo.",
+    "Un lenguaje alternativo a Java sobre la JVM.",
+    "Un sistema de mensajería asíncrona distribuida."
+   ],
+   "e": "Simplificaba el desarrollo frente a Java EE."
+  },
+  {
+   "q": "En Spring Boot, el starter que añade el soporte de persistencia con JPA es:",
+   "o": [
+    "spring-boot-starter-data-jpa.",
+    "spring-boot-starter-web.",
+    "spring-boot-starter-security.",
+    "spring-boot-starter-amqp."
+   ],
+   "e": "starter-security añade Spring Security."
+  },
+  {
+   "q": "El framework Java diseñado para optimizar el consumo de memoria y la velocidad de arranque en microservicios y serverless es:",
+   "o": [
+    "Quarkus.",
+    "Struts.",
+    "JSF.",
+    "Hibernate."
+   ],
+   "e": "Muy usado con compilación nativa de GraalVM."
+  },
+  {
+   "q": "El lenguaje sobre la JVM creado por JetBrains que es el lenguaje oficial de Android es:",
+   "o": [
+    "Kotlin.",
+    "Scala.",
+    "Groovy.",
+    "Clojure."
+   ],
+   "e": "Scala está detrás de Apache Spark; Groovy es el lenguaje de Gradle."
+  },
+  {
+   "q": "El lenguaje funcional sobre la JVM en el que está escrito Apache Spark es:",
+   "o": [
+    "Scala.",
+    "Kotlin.",
+    "Groovy.",
+    "Clojure."
+   ],
+   "e": "Clojure es un dialecto de Lisp."
+  },
+  {
+   "q": "El recolector de basura (garbage collector) de la JVM:",
+   "o": [
+    "Libera automáticamente la memoria de los objetos que ya no son accesibles.",
+    "Elimina del disco los ficheros .class que ya no se utilizan.",
+    "Borra periódicamente los registros obsoletos de la base de datos de la aplicación.",
+    "Compila el bytecode a código nativo durante la ejecución."
+   ],
+   "e": "La última opción es el compilador JIT."
+  },
+  {
+   "q": "MicroProfile es:",
+   "o": [
+    "Un conjunto de especificaciones para microservicios Java empresariales, como configuración o métricas.",
+    "El perfil de Jakarta EE que incluye absolutamente todas las especificaciones de la plataforma empresarial.",
+    "Una versión reducida de Java para dispositivos con recursos muy limitados.",
+    "Un IDE ligero para el desarrollo de aplicaciones Java en la nube."
+   ],
+   "e": "Lo implementan Helidon, Open Liberty o Quarkus."
+  },
+  {
+   "q": "En la arquitectura multicapa clásica de Java EE, la capa de negocio se implementa tradicionalmente con:",
+   "o": [
+    "EJB o beans CDI.",
+    "Páginas JSP.",
+    "Hojas de estilo CSS.",
+    "Procedimientos almacenados."
+   ],
+   "e": "Presentación: JSP/JSF; persistencia: JPA."
+  }
+ ]
+}

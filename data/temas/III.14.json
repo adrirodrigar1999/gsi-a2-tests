@@ -1,0 +1,605 @@
+{
+ "tema": "III.14",
+ "preguntas": [
+  {
+   "q": "El Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones móviles del sector público, transpone la:",
+   "o": [
+    "Directiva (UE) 2016/2102.",
+    "Directiva (UE) 2019/882.",
+    "Directiva (UE) 2022/2555.",
+    "Directiva 2009/24/CE."
+   ],
+   "e": "La 2019/882 es el Acta Europea de Accesibilidad."
+  },
+  {
+   "q": "La Ley 11/2023 transpone el Acta Europea de Accesibilidad, cuyos requisitos para productos y servicios son exigibles desde:",
+   "o": [
+    "El 28 de junio de 2025.",
+    "El 23 de septiembre de 2020.",
+    "El 23 de junio de 2021.",
+    "El 1 de enero de 2024."
+   ],
+   "e": "Afecta a ordenadores, cajeros, teléfonos inteligentes, comercio electrónico, etc."
+  },
+  {
+   "q": "La definición de accesibilidad universal como condición para que entornos, productos y servicios sean «comprensibles, utilizables y practicables por todas las personas» procede del:",
+   "o": [
+    "Real Decreto Legislativo 1/2013.",
+    "Real Decreto 1112/2018 (sector público).",
+    "Real Decreto 203/2021.",
+    "Real Decreto 4/2010."
+   ],
+   "e": "Texto refundido de la Ley General de derechos de las personas con discapacidad."
+  },
+  {
+   "q": "Según el RD 1112/2018, ¿cuál de los siguientes contenidos queda excluido de su ámbito objetivo?",
+   "o": [
+    "El contenido multimedia en directo.",
+    "Los formularios descargables.",
+    "Los procesos de firma y pago.",
+    "El multimedia pregrabado de base temporal."
+   ],
+   "e": "También los mapas, los contenidos de archivo o los de terceros no controlados."
+  },
+  {
+   "q": "Según el RD 1112/2018, los procesos de identificación, autenticación, firma y pago de un sitio web:",
+   "o": [
+    "Forman parte del contenido que debe ser accesible.",
+    "Quedan excluidos por razones de seguridad.",
+    "Solo deben ser accesibles en las apps móviles.",
+    "Se rigen exclusivamente por el ENS."
+   ],
+   "e": "Art. 3."
+  },
+  {
+   "q": "Los cuatro principios de accesibilidad recogidos en el RD 1112/2018 y en las WCAG son:",
+   "o": [
+    "Perceptible, operable, comprensible y robusto.",
+    "Visible, usable, legible y compatible.",
+    "Accesible, usable, seguro e interoperable.",
+    "Eficaz, eficiente, satisfactorio y seguro."
+   ],
+   "e": "POUR en inglés."
+  },
+  {
+   "q": "Según el RD 1112/2018, el principio de robustez exige que los contenidos:",
+   "o": [
+    "Se interpreten de forma fiable por agentes de usuario y tecnologías de asistencia.",
+    "Se presenten de manera que puedan percibirse por cualquier persona usuaria del sitio web.",
+    "Permitan utilizar los componentes y la navegación a cualquier persona usuaria.",
+    "Ofrezcan información y un funcionamiento comprensibles para todas las personas."
+   ],
+   "e": "Las demás opciones son perceptible, operable y comprensible."
+  },
+  {
+   "q": "Según el RD 1112/2018, se presume la conformidad con los requisitos de accesibilidad cuando el contenido cumple:",
+   "o": [
+    "Las normas armonizadas publicadas en el DOUE, hoy la EN 301 549.",
+    "La norma UNE 139803:2004 sobre accesibilidad web.",
+    "Las WCAG 2.2 nivel AAA en su última versión.",
+    "Las Directrices de Accesibilidad para Herramientas de Autor."
+   ],
+   "e": "Art. 6."
+  },
+  {
+   "q": "Según el RD 1112/2018, la excepción por carga desproporcionada:",
+   "o": [
+    "No puede justificarse por falta de prioridad, tiempo o conocimientos.",
+    "Puede alegarse siempre que el organismo carezca de presupuesto específico.",
+    "Exime de forma general a todo el sitio web del organismo.",
+    "Debe ser autorizada previamente por la Comisión Europea."
+   ],
+   "e": "Debe ser motivada y limitada al contenido concreto."
+  },
+  {
+   "q": "Según el RD 1112/2018, las solicitudes de información accesible y las quejas deben responderse en un plazo de:",
+   "o": [
+    "20 días hábiles.",
+    "10 días hábiles.",
+    "Un mes.",
+    "Tres meses."
+   ],
+   "e": "El silencio equivale a no aceptación."
+  },
+  {
+   "q": "Según el RD 1112/2018, la Unidad responsable de accesibilidad debe resolver las reclamaciones en un plazo máximo de:",
+   "o": [
+    "Dos meses.",
+    "Un mes.",
+    "Veinte días hábiles.",
+    "Seis meses."
+   ],
+   "e": "Con silencio desestimatorio."
+  },
+  {
+   "q": "Según el RD 1112/2018, la declaración de accesibilidad debe actualizarse:",
+   "o": [
+    "Al menos una vez al año o tras cada revisión de accesibilidad.",
+    "Cada tres años, coincidiendo con el informe a la Comisión Europea.",
+    "Únicamente cuando se produzca una reclamación estimada.",
+    "Solo cuando se publique una nueva versión de las WCAG."
+   ],
+   "e": "Art. 15, enlazada desde todas las páginas como «Accesibilidad»."
+  },
+  {
+   "q": "Según el RD 1112/2018, en la AGE las Unidades responsables de accesibilidad se sitúan en:",
+   "o": [
+    "Las Subsecretarías de cada departamento.",
+    "Las Secretarías Generales Técnicas.",
+    "La Dirección General de Función Pública.",
+    "Las Delegaciones del Gobierno."
+   ],
+   "e": "En cada comunidad autónoma, una para todo el ámbito autonómico."
+  },
+  {
+   "q": "Según el RD 1112/2018, el informe sobre accesibilidad ante la Comisión Europea se presenta cada:",
+   "o": [
+    "Tres años.",
+    "Año.",
+    "Dos años.",
+    "Cinco años."
+   ],
+   "e": "El primero antes del 23 de diciembre de 2021."
+  },
+  {
+   "q": "Según el RD 1112/2018, las Unidades responsables de accesibilidad elaboran sus informes anuales antes del:",
+   "o": [
+    "1 de octubre.",
+    "31 de diciembre.",
+    "1 de marzo.",
+    "30 de junio."
+   ],
+   "e": "Tres informes: quejas, cumplimiento y promoción y formación."
+  },
+  {
+   "q": "Las aplicaciones móviles del sector público debían ser accesibles conforme al RD 1112/2018 desde el:",
+   "o": [
+    "23 de junio de 2021.",
+    "23 de septiembre de 2019.",
+    "23 de septiembre de 2020.",
+    "28 de junio de 2025."
+   ],
+   "e": "Los sitios web nuevos desde 2019 y todos los sitios desde 2020."
+  },
+  {
+   "q": "La sentencia del Tribunal Constitucional que declaró sin carácter básico diversos apartados del RD 1112/2018 es la:",
+   "o": [
+    "STC 100/2019.",
+    "STC 55/2018.",
+    "STC 132/2018.",
+    "STC 76/2019."
+   ],
+   "e": "Las CCAA organizan sus propios procedimientos y unidades."
+  },
+  {
+   "q": "Las WCAG 2.0 se adoptaron como norma internacional:",
+   "o": [
+    "ISO/IEC 40500:2012.",
+    "ISO 9241-11:2018.",
+    "ISO/IEC 25010:2011.",
+    "EN 301 549 V1.1.2."
+   ],
+   "e": "Recomendación del W3C de 2008."
+  },
+  {
+   "q": "Las WCAG 2.0 contienen:",
+   "o": [
+    "4 principios, 12 pautas y 61 criterios de éxito.",
+    "4 principios, 13 pautas y 78 criterios de éxito.",
+    "14 pautas con puntos de verificación de prioridad 1 a 3.",
+    "4 principios, 13 pautas y 86 criterios de éxito."
+   ],
+   "e": "La segunda es WCAG 2.1 y la tercera WCAG 1.0."
+  },
+  {
+   "q": "La versión de las WCAG incorporada en la norma EN 301 549 vigente, y por tanto exigible legalmente, es la:",
+   "o": [
+    "WCAG 2.1.",
+    "WCAG 2.0.",
+    "WCAG 2.2.",
+    "WCAG 3.0."
+   ],
+   "e": "WCAG 2.2 es la recomendación vigente del W3C."
+  },
+  {
+   "q": "Las WCAG 2.2 (2023), respecto a la 2.1:",
+   "o": [
+    "Añaden 9 criterios y suprimen el 4.1.1 (procesamiento).",
+    "Sustituyen los cuatro principios por siete nuevos.",
+    "Eliminan los niveles de conformidad A, AA y AAA.",
+    "Reducen los criterios de éxito a 61."
+   ],
+   "e": "Quedan 86 criterios."
+  },
+  {
+   "q": "El nivel de conformidad WCAG exigido al sector público en España es el:",
+   "o": [
+    "AA.",
+    "A.",
+    "AAA.",
+    "B."
+   ],
+   "e": "El AAA no es exigible con carácter general."
+  },
+  {
+   "q": "Según las WCAG, el contraste mínimo exigido en el nivel AA para texto de tamaño normal es de:",
+   "o": [
+    "4,5:1.",
+    "3:1.",
+    "7:1.",
+    "2:1."
+   ],
+   "e": "3:1 para texto grande; 7:1 en el nivel AAA."
+  },
+  {
+   "q": "Que todas las funciones de una página puedan manejarse solo con el teclado es un criterio de nivel:",
+   "o": [
+    "A.",
+    "AA.",
+    "AAA.",
+    "No es un criterio WCAG."
+   ],
+   "e": "Criterio 2.1.1 Teclado."
+  },
+  {
+   "q": "Indicar los errores de un formulario únicamente con color rojo incumple el criterio WCAG:",
+   "o": [
+    "1.4.1 Uso del color.",
+    "1.4.3 Contraste mínimo.",
+    "1.1.1 Contenido no textual.",
+    "2.4.7 Foco visible."
+   ],
+   "e": "Nivel A."
+  },
+  {
+   "q": "El criterio WCAG 1.4.10 (reflow) exige que el contenido sea usable sin desplazamiento horizontal con un ancho de:",
+   "o": [
+    "320 píxeles CSS.",
+    "480 píxeles CSS.",
+    "768 píxeles CSS.",
+    "1024 píxeles CSS."
+   ],
+   "e": "Equivale a un zoom del 400 % en una pantalla de 1280 px."
+  },
+  {
+   "q": "El criterio WCAG 2.5.8, añadido en la versión 2.2, establece un tamaño mínimo del objetivo táctil de:",
+   "o": [
+    "24×24 píxeles CSS.",
+    "44×44 píxeles CSS.",
+    "16×16 píxeles CSS.",
+    "48×48 píxeles CSS."
+   ],
+   "e": "Nivel AA."
+  },
+  {
+   "q": "La norma europea EN 301 549 fue elaborada por:",
+   "o": [
+    "ETSI, CEN y CENELEC.",
+    "El W3C y la WAI.",
+    "AENOR y la ISO.",
+    "La Comisión Europea y ENISA."
+   ],
+   "e": "Nació para la contratación pública de productos y servicios TIC."
+  },
+  {
+   "q": "La versión armonizada vigente de la EN 301 549 es la:",
+   "o": [
+    "V3.2.1 (2021).",
+    "V1.1.2 (2015).",
+    "V2.1.2 (2018).",
+    "V4.1.1 (2025)."
+   ],
+   "e": "Decisión de Ejecución (UE) 2021/1339."
+  },
+  {
+   "q": "A diferencia de las WCAG, la norma EN 301 549:",
+   "o": [
+    "Cubre también hardware, software, documentos y comunicaciones bidireccionales.",
+    "Se limita a los contenidos web publicados por los organismos públicos.",
+    "Solo establece recomendaciones y no requisitos verificables.",
+    "Fue aprobada por el W3C como recomendación oficial."
+   ],
+   "e": "Abarca todos los productos y servicios TIC."
+  },
+  {
+   "q": "El World Wide Web Consortium (W3C) fue fundado en 1994 por:",
+   "o": [
+    "Tim Berners-Lee.",
+    "Vinton Cerf.",
+    "Ronald Mace.",
+    "Jakob Nielsen."
+   ],
+   "e": "Desde 2023 opera como entidad sin ánimo de lucro."
+  },
+  {
+   "q": "En el proceso de estandarización del W3C, la etapa en la que el documento se considera estable y se solicitan implementaciones es la de:",
+   "o": [
+    "Candidate Recommendation.",
+    "Working Draft.",
+    "Proposed Recommendation.",
+    "W3C Recommendation."
+   ],
+   "e": "Le sigue la Proposed Recommendation."
+  },
+  {
+   "q": "Las pautas de la WAI dirigidas a las herramientas de autor, como editores y gestores de contenidos, son las:",
+   "o": [
+    "ATAG.",
+    "UAAG.",
+    "WCAG.",
+    "WAI-ARIA."
+   ],
+   "e": "UAAG son para agentes de usuario como los navegadores."
+  },
+  {
+   "q": "Las pautas de accesibilidad de la WAI para los agentes de usuario, como navegadores y reproductores, son las:",
+   "o": [
+    "UAAG.",
+    "ATAG.",
+    "WCAG.",
+    "EN 301 549."
+   ],
+   "e": "User Agent Accessibility Guidelines."
+  },
+  {
+   "q": "WAI-ARIA sirve para:",
+   "o": [
+    "Definir roles, estados y propiedades que hacen accesibles los componentes dinámicos.",
+    "Evaluar automáticamente el nivel de conformidad de un sitio web con las WCAG.",
+    "Describir mediante texto alternativo las imágenes de las páginas web.",
+    "Establecer los requisitos de accesibilidad de los productos de hardware."
+   ],
+   "e": "Menús, pestañas o alertas para las tecnologías de asistencia."
+  },
+  {
+   "q": "Los siete principios del diseño universal fueron formulados por:",
+   "o": [
+    "Ronald Mace y su equipo de la Universidad Estatal de Carolina del Norte.",
+    "Tim Berners-Lee y la Web Accessibility Initiative (WAI) del W3C en 1999.",
+    "Jakob Nielsen y Don Norman en el Nielsen Norman Group.",
+    "El Comité Europeo de Normalización (CEN) en 2010."
+   ],
+   "e": "En 1997."
+  },
+  {
+   "q": "¿Cuál de los siguientes es uno de los siete principios del diseño universal?",
+   "o": [
+    "Tolerancia al error.",
+    "Robustez técnica.",
+    "Visibilidad del sistema.",
+    "Consistencia y estándares."
+   ],
+   "e": "Los otros son de las WCAG y de las heurísticas de Nielsen."
+  },
+  {
+   "q": "Los lectores de pantalla como JAWS, NVDA o VoiceOver son ejemplos de:",
+   "o": [
+    "Tecnología asistiva.",
+    "Tecnología adaptativa.",
+    "Diseño universal.",
+    "Herramientas de autor."
+   ],
+   "e": "La adaptativa son versiones específicas de dispositivos, como las líneas braille."
+  },
+  {
+   "q": "Según la ISO 9241-11:2018, la usabilidad es el grado en que un producto puede ser usado para conseguir objetivos con:",
+   "o": [
+    "Efectividad, eficiencia y satisfacción.",
+    "Rapidez, seguridad y fiabilidad.",
+    "Accesibilidad, estética y coherencia.",
+    "Simplicidad, flexibilidad y robustez."
+   ],
+   "e": "Por usuarios especificados en un contexto de uso especificado."
+  },
+  {
+   "q": "En la definición de usabilidad de la ISO 9241-11, la efectividad se refiere a:",
+   "o": [
+    "La precisión y completitud con que se alcanzan los objetivos.",
+    "Los recursos empleados, como el tiempo o el esfuerzo.",
+    "La ausencia de incomodidad y la actitud positiva hacia el uso.",
+    "La facilidad para aprender a usar el producto."
+   ],
+   "e": "La eficiencia se refiere a los recursos empleados."
+  },
+  {
+   "q": "Las 10 heurísticas de usabilidad más conocidas, base de la evaluación heurística, fueron formuladas por:",
+   "o": [
+    "Jakob Nielsen.",
+    "Don Norman.",
+    "Ben Shneiderman.",
+    "Steve Krug."
+   ],
+   "e": "En 1994."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una de las 10 heurísticas de Nielsen?",
+   "o": [
+    "Reconocer antes que recordar.",
+    "Uso equitativo y flexible.",
+    "Bajo esfuerzo físico.",
+    "Robustez."
+   ],
+   "e": "Las dos centrales son principios de diseño universal."
+  },
+  {
+   "q": "Según Nielsen, un test de usabilidad con 5 usuarios detecta en torno al:",
+   "o": [
+    "85 % de los problemas.",
+    "50 % de los problemas.",
+    "100 % de los problemas.",
+    "25 % de los problemas."
+   ],
+   "e": "Es más eficiente hacer varias rondas pequeñas."
+  },
+  {
+   "q": "La técnica en la que los usuarios agrupan tarjetas con contenidos para diseñar la arquitectura de la información es el:",
+   "o": [
+    "Card sorting.",
+    "Eye tracking.",
+    "Test A/B.",
+    "Evaluación heurística."
+   ],
+   "e": "Puede ser abierto o cerrado."
+  },
+  {
+   "q": "La norma que describe el diseño centrado en el usuario como proceso iterativo es la:",
+   "o": [
+    "ISO 9241-210.",
+    "ISO 9241-11.",
+    "ISO/IEC 40500.",
+    "ISO/IEC 25010."
+   ],
+   "e": "Cuatro actividades: contexto, requisitos, diseño y evaluación."
+  },
+  {
+   "q": "En el diseño centrado en el usuario según la ISO 9241-210, la primera actividad es:",
+   "o": [
+    "Comprender y especificar el contexto de uso.",
+    "Producir soluciones de diseño y prototipos.",
+    "Evaluar los diseños con los usuarios.",
+    "Especificar los requisitos técnicos del sistema."
+   ],
+   "e": "Después: requisitos de usuario, diseño y evaluación."
+  },
+  {
+   "q": "El «panal» de facetas de la experiencia de usuario (útil, usable, deseable, encontrable, accesible, creíble y valioso) se debe a:",
+   "o": [
+    "Peter Morville.",
+    "Jakob Nielsen.",
+    "Ronald Mace.",
+    "Ethan Marcotte."
+   ],
+   "e": "Marcotte acuñó el diseño web responsivo."
+  },
+  {
+   "q": "La relación entre UX y UI es que:",
+   "o": [
+    "La UI es una parte de la UX: lo que se ve y se toca frente al resultado global.",
+    "La UX es una parte de la UI que se centra únicamente en los colores, la tipografía y los iconos.",
+    "Ambos términos son sinónimos en la ISO 9241.",
+    "La UI se ocupa de la accesibilidad y la UX de la seguridad."
+   ],
+   "e": "La UX incluye emociones, confianza y utilidad percibida."
+  },
+  {
+   "q": "El término diseño web responsivo (responsive web design) fue acuñado en 2010 por:",
+   "o": [
+    "Ethan Marcotte.",
+    "Luke Wroblewski.",
+    "Jeffrey Zeldman.",
+    "Tim Berners-Lee."
+   ],
+   "e": "Wroblewski popularizó el enfoque mobile first."
+  },
+  {
+   "q": "Los tres ingredientes clásicos del diseño web responsivo son:",
+   "o": [
+    "Rejillas fluidas, imágenes flexibles y media queries.",
+    "Subdominios móviles, imágenes fijas y JavaScript.",
+    "Tablas de maquetación, marcos y píxeles fijos.",
+    "Plantillas de servidor, cookies y redirecciones."
+   ],
+   "e": "Con una única base de código y contenido."
+  },
+  {
+   "q": "El enfoque mobile first consiste en:",
+   "o": [
+    "Diseñar primero para la pantalla pequeña y añadir complejidad en pantallas mayores.",
+    "Crear un sitio móvil separado en un subdominio «m.» con contenido y código propios.",
+    "Publicar primero la aplicación nativa y después el sitio web.",
+    "Diseñar para escritorio y ocultar elementos en los móviles."
+   ],
+   "e": "Los sitios móviles separados están desaconsejados."
+  },
+  {
+   "q": "La etiqueta meta viewport en una página web sirve para:",
+   "o": [
+    "Indicar al navegador móvil que ajuste la escala al ancho del dispositivo.",
+    "Declarar el idioma principal de la página para los lectores de pantalla.",
+    "Definir los puntos de ruptura de las media queries de la hoja de estilos.",
+    "Indicar a los buscadores qué páginas no deben indexarse."
+   ],
+   "e": "Imprescindible en el diseño responsivo."
+  },
+  {
+   "q": "El Observatorio de Accesibilidad Web, que apoya el seguimiento del RD 1112/2018, depende del:",
+   "o": [
+    "Portal de Administración Electrónica (PAe).",
+    "Centro Criptológico Nacional (CCN-CERT).",
+    "Instituto Nacional de Ciberseguridad.",
+    "Real Patronato sobre Discapacidad."
+   ],
+   "e": "Ofrece un servicio de diagnóstico de accesibilidad."
+  },
+  {
+   "q": "Según el RD 1112/2018, la revisión de accesibilidad de un sitio debe combinar:",
+   "o": [
+    "Revisión automática y revisión manual experta.",
+    "Únicamente herramientas automáticas de validación.",
+    "Solo encuestas de satisfacción a los usuarios.",
+    "Exclusivamente una auditoría externa certificada."
+   ],
+   "e": "Las herramientas automáticas detectan solo una parte de los problemas."
+  },
+  {
+   "q": "La certificación de accesibilidad prevista en el RD 1112/2018 puede realizarla:",
+   "o": [
+    "Una entidad acreditada por ENAC.",
+    "El Centro Criptológico Nacional.",
+    "Cualquier empresa de desarrollo web.",
+    "El propio organismo mediante autoevaluación."
+   ],
+   "e": "Art. 17."
+  },
+  {
+   "q": "Un documento PDF escaneado como imagen, publicado como único formato, incumple principalmente los criterios WCAG relacionados con:",
+   "o": [
+    "Las imágenes de texto y el contenido no textual.",
+    "El contraste mínimo y el uso del color.",
+    "La navegación por teclado y el foco visible.",
+    "Los subtítulos y la audiodescripción."
+   ],
+   "e": "Criterios 1.4.5 y 1.1.1."
+  },
+  {
+   "q": "La Guía de Comunicación Digital para la Administración General del Estado exige que los sitios web cumplan el nivel de accesibilidad:",
+   "o": [
+    "AA de las WCAG 2.1.",
+    "A de las WCAG 2.0.",
+    "AAA de las WCAG 2.2.",
+    "Prioridad 2 de las WCAG 1.0."
+   ],
+   "e": "En línea con el RD 1112/2018 y la EN 301 549."
+  },
+  {
+   "q": "Según el RD 1112/2018, sus criterios de accesibilidad se extienden por la disposición adicional primera a:",
+   "o": [
+    "Los sitios de entidades que reciban financiación pública o gestionen servicios públicos.",
+    "Todos los sitios web de empresas privadas con más de 50 trabajadores o 10 millones de euros de facturación.",
+    "Las redes sociales en las que tenga perfil la Administración.",
+    "Los sitios de los partidos políticos con representación parlamentaria."
+   ],
+   "e": "Y a los centros educativos privados sostenidos con fondos públicos."
+  },
+  {
+   "q": "El atributo de usabilidad que, según Nielsen, mide la facilidad para recordar cómo usar un sistema tras un tiempo sin usarlo es la:",
+   "o": [
+    "Facilidad de memorización.",
+    "Facilidad de aprendizaje.",
+    "Eficiencia de uso.",
+    "Satisfacción subjetiva."
+   ],
+   "e": "Atributos: aprendizaje, eficiencia, memorización, errores y satisfacción."
+  },
+  {
+   "q": "La Ley 11/2023, que transpone el Acta Europea de Accesibilidad, extiende los requisitos de accesibilidad a:",
+   "o": [
+    "Productos y servicios del sector privado, como cajeros, comercio electrónico o servicios bancarios.",
+    "Exclusivamente las sedes electrónicas y las aplicaciones móviles de la Administración General del Estado.",
+    "Los edificios y espacios públicos urbanizados de titularidad municipal.",
+    "Las intranets de los organismos públicos publicadas antes de 2019."
+   ],
+   "e": "Directiva (UE) 2019/882; exigible desde el 28 de junio de 2025."
+  }
+ ]
+}

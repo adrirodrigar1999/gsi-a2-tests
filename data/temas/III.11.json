@@ -1,0 +1,605 @@
+{
+ "tema": "III.11",
+ "preguntas": [
+  {
+   "q": "La plataforma .NET Framework fue lanzada por Microsoft en:",
+   "o": [
+    "2002.",
+    "1995.",
+    "2007.",
+    "2016."
+   ],
+   "e": ".NET Core se lanzó en 2016."
+  },
+  {
+   "q": "La especificación de la Common Language Infrastructure (CLI), en la que se basan las implementaciones de .NET, es el estándar:",
+   "o": [
+    "ECMA-335 (ISO/IEC 23271).",
+    "ECMA-334 (ISO/IEC 23270).",
+    "ECMA-262 (ISO/IEC 16262).",
+    "ECMA-404 (ISO/IEC 21778)."
+   ],
+   "e": "ECMA-334 es C#, ECMA-262 JavaScript y ECMA-404 JSON."
+  },
+  {
+   "q": "El lenguaje C# está normalizado en el estándar:",
+   "o": [
+    "ECMA-334.",
+    "ECMA-335.",
+    "ECMA-262.",
+    "ECMA-376."
+   ],
+   "e": "También ISO/IEC 23270. ECMA-376 es Office Open XML."
+  },
+  {
+   "q": "El lenguaje C# fue diseñado por:",
+   "o": [
+    "Anders Hejlsberg.",
+    "James Gosling.",
+    "Bjarne Stroustrup.",
+    "Guido van Rossum."
+   ],
+   "e": "Gosling creó Java, Stroustrup C++ y van Rossum Python."
+  },
+  {
+   "q": "En 2019 Microsoft anunció que .NET Core pasaría a llamarse simplemente .NET a partir de la versión:",
+   "o": [
+    ".NET 5.",
+    ".NET Core 3.1.",
+    ".NET 6.",
+    ".NET 4.8."
+   ],
+   "e": "Se saltó el número 4 para no confundirlo con .NET Framework 4.x."
+  },
+  {
+   "q": "En la política de versiones de .NET, las versiones con soporte a largo plazo (LTS) son:",
+   "o": [
+    "Las versiones pares, como .NET 6, .NET 8 o .NET 10.",
+    "Las versiones impares, como .NET 5, .NET 7 o .NET 9.",
+    "Todas las versiones, con tres años de soporte cada una.",
+    "Solo las versiones de .NET Framework 4.x."
+   ],
+   "e": "Las impares tienen soporte estándar más corto."
+  },
+  {
+   "q": "Respecto a .NET Framework 4.8.x, es correcto afirmar que:",
+   "o": [
+    "Es la última versión de la plataforma original, solo para Windows, y no se recomienda para proyectos nuevos.",
+    "Es una plataforma multiplataforma y de código abierto que sustituye a la plataforma .NET actual en los entornos Linux y macOS.",
+    "Es la versión de .NET con mayor ritmo de evolución y la recomendada para microservicios.",
+    "Es una especificación de APIs comunes, no una implementación con su propio entorno de ejecución."
+   ],
+   "e": "La cuarta describe .NET Standard."
+  },
+  {
+   "q": ".NET Standard es:",
+   "o": [
+    "Una especificación de un conjunto común de APIs que deben implementar todas las plataformas .NET.",
+    "La implementación de .NET de código abierto y multiplataforma que sustituye a .NET Framework.",
+    "El entorno de ejecución que compila el código intermedio a código nativo en tiempo real.",
+    "El gestor de paquetes oficial de la plataforma para instalar bibliotecas de terceros."
+   ],
+   "e": "Su última versión es la 2.1; no se recomienda en proyectos nuevos."
+  },
+  {
+   "q": "La última versión de .NET Standard es la:",
+   "o": [
+    "2.1.",
+    "2.0.",
+    "3.0.",
+    "1.6."
+   ],
+   "e": "Desde .NET 5/6 se frena su desarrollo."
+  },
+  {
+   "q": "El componente de .NET que actúa como máquina virtual, gestionando memoria, recolección de basura y seguridad, es el:",
+   "o": [
+    "CLR (Common Language Runtime).",
+    "CTS (Common Type System).",
+    "CLS (Common Language Specification).",
+    "BCL (Base Class Library)."
+   ],
+   "e": "Equivale a la JVM de Java."
+  },
+  {
+   "q": "El código intermedio que generan los compiladores de .NET se denomina formalmente:",
+   "o": [
+    "CIL, también llamado IL.",
+    "Bytecode de la JVM (.class).",
+    "LLVM IR (representación intermedia).",
+    "P-code."
+   ],
+   "e": "También IL o, en su nombre antiguo, MSIL."
+  },
+  {
+   "q": "En .NET, la compilación del código intermedio a código máquina en tiempo de ejecución, a medida que se ejecuta, se denomina:",
+   "o": [
+    "JIT (just-in-time).",
+    "AOT (ahead-of-time).",
+    "Interpretación directa.",
+    "Transpilación."
+   ],
+   "e": "En algunos casos es posible la compilación AOT."
+  },
+  {
+   "q": "El modelo de seguridad de acceso del código (CAS):",
+   "o": [
+    "Lo admite el CLR de .NET Framework, pero no CoreCLR.",
+    "Lo admite CoreCLR, pero no el CLR de .NET Framework.",
+    "Lo admiten ambos entornos de ejecución por igual.",
+    "Es una característica exclusiva de ASP.NET Core."
+   ],
+   "e": "CoreCLR es modular, multiplataforma y no admite CAS."
+  },
+  {
+   "q": "La implementación de código abierto de .NET Framework, anterior a .NET Core, que permitía ejecutar aplicaciones .NET en Linux es:",
+   "o": [
+    "Mono.",
+    "Roslyn.",
+    "Kestrel.",
+    "Unity."
+   ],
+   "e": "Base de Xamarin."
+  },
+  {
+   "q": "La plataforma de compiladores de código abierto de C# y VB.NET, que ofrece un modelo de objetos del código («compiler as a service»), es:",
+   "o": [
+    "Roslyn.",
+    "MSBuild.",
+    "Mono.",
+    "IL2CPP."
+   ],
+   "e": "Permite análisis sintáctico y semántico, refactorización y generación de código."
+  },
+  {
+   "q": "En .NET, la unidad fundamental de distribución, versionado y seguridad de un componente es el:",
+   "o": [
+    "Ensamblado (assembly).",
+    "Espacio de nombres.",
+    "Paquete NuGet.",
+    "Dominio de aplicación."
+   ],
+   "e": "Contiene IL, recursos, metadatos y un manifiesto obligatorio."
+  },
+  {
+   "q": "El elemento obligatorio de un ensamblado .NET que contiene sus datos de identidad, versión y dependencias es el:",
+   "o": [
+    "Manifiesto.",
+    "Código IL.",
+    "Fichero de recursos.",
+    "Fichero web.config."
+   ],
+   "e": "Los ensamblados pueden ser .dll o .exe (Portable Executable)."
+  },
+  {
+   "q": "La especificación de .NET que define cómo se declaran, usan y administran los tipos de datos es el:",
+   "o": [
+    "CTS (Common Type System).",
+    "CLS (Common Language Specification).",
+    "CLR (Common Language Runtime).",
+    "FCL (Framework Class Library)."
+   ],
+   "e": "El CLS es un subconjunto del CTS."
+  },
+  {
+   "q": "El conjunto de reglas que deben seguir los lenguajes .NET para garantizar la interoperabilidad entre ellos es el:",
+   "o": [
+    "CLS (Common Language Specification).",
+    "CTS (Common Type System).",
+    "CIL (Common Intermediate Language).",
+    "BCL (Base Class Library)."
+   ],
+   "e": "Define un subconjunto del CTS."
+  },
+  {
+   "q": "La biblioteca de .NET que proporciona las clases fundamentales, como Object, String o Math, es la:",
+   "o": [
+    "BCL (Base Class Library).",
+    "FCL (Framework Class Library).",
+    "WinAPI.",
+    "ADO.NET."
+   ],
+   "e": "La FCL de .NET Framework se construye sobre la BCL."
+  },
+  {
+   "q": "F# es un lenguaje de .NET con enfoque principalmente:",
+   "o": [
+    "Funcional, de la familia ML.",
+    "Imperativo, heredero de Visual Basic 6.",
+    "Lógico, basado en Prolog.",
+    "De scripting, basado en JavaScript."
+   ],
+   "e": "Se originó como implementación de un núcleo de OCaml."
+  },
+  {
+   "q": "Respecto a VB.NET, es correcto afirmar que:",
+   "o": [
+    "No es retrocompatible con Visual Basic 6.0.",
+    "Es retrocompatible con todas las versiones de Visual Basic.",
+    "Solo puede compilarse con un compilador propio de F#.",
+    "Fue sustituido por C# y Microsoft ya no lo mantiene."
+   ],
+   "e": "En 2023 Microsoft declaró que es un lenguaje estable que seguirá manteniendo."
+  },
+  {
+   "q": "El gestor de paquetes de la plataforma .NET es:",
+   "o": [
+    "NuGet.",
+    "npm.",
+    "Maven.",
+    "pip."
+   ],
+   "e": "Usa ficheros .nupkg."
+  },
+  {
+   "q": "La herramienta de línea de comandos de .NET para crear, compilar, ejecutar y desplegar proyectos es:",
+   "o": [
+    "dotnet.",
+    "msiexec.",
+    "javac.",
+    "nuget-build."
+   ],
+   "e": "Admite plugins como dotnet-ef o dotnet-watch."
+  },
+  {
+   "q": "El servidor web multiplataforma y de código abierto predeterminado para las aplicaciones ASP.NET Core es:",
+   "o": [
+    "Kestrel.",
+    "IIS.",
+    "Tomcat.",
+    "Apache httpd."
+   ],
+   "e": "IIS es el servidor de Microsoft integrado en Windows Server."
+  },
+  {
+   "q": "El servidor web de Microsoft integrado en Windows Server, tradicionalmente usado para aplicaciones ASP.NET, es:",
+   "o": [
+    "IIS (Internet Information Services).",
+    "Kestrel (servidor web integrado).",
+    "BizTalk Server (integración).",
+    "SQL Server Reporting Services."
+   ],
+   "e": "BizTalk es un servidor de integración empresarial."
+  },
+  {
+   "q": "El servidor de Microsoft para la integración de aplicaciones empresariales mediante adaptadores es:",
+   "o": [
+    "BizTalk Server.",
+    "Exchange Server.",
+    "SharePoint Server.",
+    "IIS."
+   ],
+   "e": "Se integra con SAP, Oracle o Salesforce."
+  },
+  {
+   "q": "ASP (Active Server Pages), predecesor de ASP.NET, apareció en 1996 como parte de:",
+   "o": [
+    "IIS 3.0.",
+    ".NET Framework 1.0.",
+    "Windows NT 3.51.",
+    "Visual Studio 6.0."
+   ],
+   "e": "Mezclaba HTML y scripts en ficheros .asp."
+  },
+  {
+   "q": "En ASP.NET Web Forms, las páginas se almacenan en ficheros con extensión:",
+   "o": [
+    ".aspx.",
+    ".cshtml.",
+    ".razor.",
+    ".asp."
+   ],
+   "e": "Los controles de usuario usan .ascx."
+  },
+  {
+   "q": "En ASP.NET Web Forms, el modelo code-behind consiste en:",
+   "o": [
+    "Separar el código de la página en un fichero asociado, como .aspx.cs.",
+    "Ejecutar el código de la página en el navegador del cliente.",
+    "Generar las páginas a partir de plantillas Razor con el símbolo @.",
+    "Desplegar el código compilado en la carpeta App_Data."
+   ],
+   "e": "Introducido en ASP.NET 2.0."
+  },
+  {
+   "q": "El mecanismo de ASP.NET Web Forms que conserva el estado de los controles entre peticiones en un campo oculto de la página es el:",
+   "o": [
+    "ViewState.",
+    "Session State.",
+    "Application State.",
+    "Cookie de autenticación."
+   ],
+   "e": "Puede aumentar mucho el tamaño de la página."
+  },
+  {
+   "q": "ASP.NET MVC se publicó por primera vez en 2007 con .NET Framework 3.5 y, a partir de su versión 3, recomienda vistas:",
+   "o": [
+    "Razor (.cshtml).",
+    "Web Forms (.aspx).",
+    "ASP clásico (.asp).",
+    "XAML (.xaml)."
+   ],
+   "e": "Razor usa el símbolo @ para las directivas."
+  },
+  {
+   "q": "En la sintaxis Razor, las directivas y expresiones de código se introducen con el símbolo:",
+   "o": [
+    "@",
+    "<% %>",
+    "#",
+    "$"
+   ],
+   "e": "<% %> es la sintaxis de ASP y Web Forms."
+  },
+  {
+   "q": "El componente de ASP.NET para crear servicios RESTful sin depender de todo el framework MVC es:",
+   "o": [
+    "Web API.",
+    "Web Forms.",
+    "WCF.",
+    "SignalR."
+   ],
+   "e": "Se añadió en 2012 con .NET Framework 4.5."
+  },
+  {
+   "q": "En ASP.NET Core, el fichero de configuración de la aplicación que sustituye por defecto al web.config es:",
+   "o": [
+    "appsettings.json.",
+    "global.asax.",
+    "package.json.",
+    "launchSettings.cfg."
+   ],
+   "e": "El web.config solo se usa si se despliega en IIS."
+  },
+  {
+   "q": "En ASP.NET Core, la carpeta que contiene los ficheros estáticos de la aplicación es:",
+   "o": [
+    "wwwroot.",
+    "App_Data.",
+    "App_Code.",
+    "Bin."
+   ],
+   "e": "Las carpetas App_* desaparecen."
+  },
+  {
+   "q": "Blazor permite:",
+   "o": [
+    "Crear aplicaciones web interactivas en C# en lugar de JavaScript.",
+    "Crear aplicaciones de escritorio para Windows basadas en XAML.",
+    "Crear servicios SOAP sobre TCP, HTTP o MSMQ.",
+    "Acceder a bases de datos mediante consultas integradas en el lenguaje."
+   ],
+   "e": "Blazor WebAssembly ejecuta los ensamblados en el navegador."
+  },
+  {
+   "q": "La variante de Blazor que ejecuta la aplicación en el servidor y actualiza la interfaz mediante una conexión en tiempo real con SignalR es:",
+   "o": [
+    "Blazor Server.",
+    "Blazor WebAssembly.",
+    "Blazor Hybrid.",
+    "Blazor Static."
+   ],
+   "e": "Blazor WebAssembly se ejecuta directamente en el navegador."
+  },
+  {
+   "q": "La biblioteca de .NET para comunicaciones en tiempo real basadas en WebSockets y Server-Sent Events es:",
+   "o": [
+    "SignalR.",
+    "WCF.",
+    "LINQ.",
+    "ML.NET."
+   ],
+   "e": "Muy usada en chats y notificaciones."
+  },
+  {
+   "q": "Windows Communication Foundation (WCF) es:",
+   "o": [
+    "Un framework para servicios orientados a servicios sobre TCP, HTTP, IPC o MSMQ.",
+    "Un framework de interfaces de usuario de escritorio para Windows basado en XAML.",
+    "Un ORM para trabajar con bases de datos como objetos.",
+    "Un servidor web multiplataforma para ASP.NET Core."
+   ],
+   "e": "Desarrollado para .NET Framework; no es compatible con .NET (Core)."
+  },
+  {
+   "q": "La tecnología fundamental de acceso a datos de .NET, desde .NET Framework 1.0, es:",
+   "o": [
+    "ADO.NET.",
+    "Entity Framework Core.",
+    "LINQ to SQL.",
+    "JDBC."
+   ],
+   "e": "Evolución de ActiveX Data Objects (ADO)."
+  },
+  {
+   "q": "En ADO.NET, el objeto en memoria que permite trabajar con los datos en modo desconectado es el:",
+   "o": [
+    "DataSet.",
+    "DataReader.",
+    "Connection.",
+    "Command."
+   ],
+   "e": "El DataReader es de solo lectura y hacia delante, en modo conectado."
+  },
+  {
+   "q": "En ADO.NET, el componente que lee los datos de forma rápida, de solo lectura y solo hacia delante, en modo conectado, es el:",
+   "o": [
+    "DataReader.",
+    "DataSet.",
+    "DataAdapter.",
+    "DataTable."
+   ],
+   "e": "El DataAdapter llena el DataSet desde el origen."
+  },
+  {
+   "q": "En ADO.NET, el elemento que actúa como puente entre el DataSet y el origen de datos para rellenarlo y actualizarlo es el:",
+   "o": [
+    "DataAdapter.",
+    "DataReader.",
+    "Connection.",
+    "Parameter."
+   ],
+   "e": "Los proveedores de datos tienen Connection, Command, Parameter, DataAdapter y DataReader."
+  },
+  {
+   "q": "La tecnología de .NET que permite consultar colecciones, bases de datos o XML con una sintaxis integrada en el lenguaje es:",
+   "o": [
+    "LINQ.",
+    "ADO.NET.",
+    "Razor.",
+    "XAML."
+   ],
+   "e": "Language Integrated Query, desde .NET Framework 3.5."
+  },
+  {
+   "q": "Entity Framework es:",
+   "o": [
+    "Un ORM que permite trabajar con los datos como objetos en lugar de sentencias SQL.",
+    "Un framework de interfaz de usuario para aplicaciones de escritorio en Windows.",
+    "Un servidor de aplicaciones para desplegar servicios WCF en producción.",
+    "Un gestor de paquetes alternativo a NuGet para dependencias de datos."
+   ],
+   "e": "EF Core es su rediseño multiplataforma."
+  },
+  {
+   "q": "La versión de Entity Framework disponible en la plataforma .NET actual (multiplataforma) es:",
+   "o": [
+    "Entity Framework Core.",
+    "Entity Framework 6.",
+    "LINQ to SQL.",
+    "ADO.NET Entity Data Model."
+   ],
+   "e": "EF 6 es exclusivo de .NET Framework."
+  },
+  {
+   "q": "Windows Presentation Foundation (WPF) se caracteriza por:",
+   "o": [
+    "Definir las interfaces de escritorio mediante XAML.",
+    "Basarse en ventanas y controles definidos solo por código.",
+    "Ejecutar aplicaciones web en el navegador con WebAssembly.",
+    "Crear aplicaciones móviles nativas para Android e iOS."
+   ],
+   "e": "Introducido en .NET Framework 3.0 como evolución de WinForms."
+  },
+  {
+   "q": "El framework multiplataforma de .NET que sustituye a Xamarin.Forms para crear aplicaciones nativas para iOS, Android, Windows y macOS es:",
+   "o": [
+    ".NET MAUI.",
+    "WPF.",
+    "UWP.",
+    "Silverlight."
+   ],
+   "e": "Multi-platform App UI, desde .NET 6."
+  },
+  {
+   "q": "La tecnología de Microsoft lanzada en 2007 como alternativa a Flash para aplicaciones web ricas, hoy obsoleta, era:",
+   "o": [
+    "Silverlight.",
+    "Blazor.",
+    "SignalR.",
+    "WebForms."
+   ],
+   "e": "Permitía usar C# y .NET en el navegador mediante un plugin."
+  },
+  {
+   "q": "El framework de aprendizaje automático de código abierto del ecosistema .NET es:",
+   "o": [
+    "ML.NET.",
+    "TensorFlow.NET Core.",
+    "Azure Cognitive.",
+    "Roslyn ML."
+   ],
+   "e": "Admite clasificación, regresión, agrupación y detección de anomalías."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un marco de pruebas unitarias del ecosistema .NET?",
+   "o": [
+    "xUnit.",
+    "JUnit.",
+    "PyTest.",
+    "Jasmine."
+   ],
+   "e": "También NUnit y MSTest."
+  },
+  {
+   "q": "Visual Studio Code es:",
+   "o": [
+    "Un editor de código gratuito y multiplataforma de Microsoft, basado en Electron.",
+    "La edición de pago de Visual Studio, exclusiva para Windows Server y con licencia por núcleo.",
+    "El compilador de C# incluido en la plataforma .NET.",
+    "Un servidor de integración continua para proyectos .NET."
+   ],
+   "e": "Existe una versión sin telemetría llamada VSCodium."
+  },
+  {
+   "q": "La herramienta de Microsoft para compilar, probar y ejecutar proyectos de .NET mediante ficheros de proyecto XML es:",
+   "o": [
+    "MSBuild.",
+    "NuGet.",
+    "Roslyn.",
+    "Kestrel."
+   ],
+   "e": "Roslyn es la plataforma de compiladores."
+  },
+  {
+   "q": "En ASP.NET Core, la autenticación y autorización se configuran habitualmente mediante:",
+   "o": [
+    "El middleware de autenticación y atributos como [Authorize].",
+    "El modelo de seguridad de acceso del código (CAS) del CLR.",
+    "La sección de sesión del fichero web.config en la carpeta App_Data.",
+    "Los permisos del sistema de ficheros sobre los ensamblados."
+   ],
+   "e": "Admite cookies, JWT, OpenID Connect, etc."
+  },
+  {
+   "q": "En ASP.NET Core, la gestión de usuarios, contraseñas, roles y autenticación local se proporciona mediante:",
+   "o": [
+    "ASP.NET Core Identity.",
+    "Active Server Pages.",
+    "Windows Forms.",
+    "Entity Data Model."
+   ],
+   "e": "Puede integrarse con proveedores externos."
+  },
+  {
+   "q": "La utilidad de .NET Framework para firmar ensamblados con un nombre seguro (strong name) es:",
+   "o": [
+    "sn.exe.",
+    "certmgr.exe.",
+    "mage.exe.",
+    "ildasm.exe."
+   ],
+   "e": "certmgr gestiona certificados y mage los manifiestos de aplicación."
+  },
+  {
+   "q": "En ASP.NET Core, la inyección de dependencias:",
+   "o": [
+    "Está integrada en el propio framework, con un contenedor de servicios incorporado.",
+    "Requiere instalar obligatoriamente un contenedor de inyección de terceros como Spring.NET o Autofac.",
+    "No está disponible y debe implementarse manualmente en cada controlador.",
+    "Solo puede usarse en aplicaciones de escritorio con WPF."
+   ],
+   "e": "Se registran los servicios con ámbitos singleton, scoped o transient."
+  },
+  {
+   "q": "Unity, el motor de videojuegos basado en .NET, transforma el código C# en C++ nativo mediante el compilador:",
+   "o": [
+    "IL2CPP.",
+    "Roslyn.",
+    "Mono AOT.",
+    "CoreRT."
+   ],
+   "e": "Mencionado en el ecosistema .NET."
+  },
+  {
+   "q": "La plataforma .NET actual se diferencia de .NET Framework, entre otras cosas, en que:",
+   "o": [
+    "Es multiplataforma, modular y de código abierto.",
+    "Solo funciona en sistemas Windows de escritorio.",
+    "No admite el lenguaje C#, sino únicamente F#.",
+    "Carece de recolección automática de memoria."
+   ],
+   "e": "Funciona en Windows, Linux y macOS, y en arm64."
+  }
+ ]
+}

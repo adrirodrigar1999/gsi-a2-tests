@@ -1,0 +1,605 @@
+{
+ "tema": "III.15",
+ "preguntas": [
+  {
+   "q": "La minería de datos se define como el proceso de:",
+   "o": [
+    "Extraer conocimiento útil y previamente desconocido de grandes volúmenes de datos.",
+    "Cargar en el almacén de datos la información extraída y transformada de los sistemas de origen.",
+    "Representar los datos en cubos multidimensionales para su análisis interactivo por la dirección.",
+    "Almacenar datos en bruto en su formato original aplicando el esquema en el momento de la lectura."
+   ],
+   "e": "Las demás opciones describen ETL, OLAP y data lake."
+  },
+  {
+   "q": "El modelo de proceso estándar más utilizado para estructurar proyectos de minería de datos es:",
+   "o": [
+    "CRISP-DM.",
+    "SEMMA.",
+    "KDD Cup.",
+    "PMML."
+   ],
+   "e": "CRoss Industry Standard Process for Data Mining (2000)."
+  },
+  {
+   "q": "CRISP-DM consta de:",
+   "o": [
+    "Seis fases interrelacionadas y no estrictamente secuenciales.",
+    "Cinco fases estrictamente secuenciales con un hito al final de cada una.",
+    "Cuatro fases agrupadas en un ciclo PDCA de mejora continua.",
+    "Tres fases: extracción, transformación y carga de los datos."
+   ],
+   "e": "Comprensión del negocio, de los datos, preparación, modelado, evaluación y despliegue."
+  },
+  {
+   "q": "La primera fase de CRISP-DM es:",
+   "o": [
+    "La comprensión del negocio.",
+    "La comprensión de los datos.",
+    "La preparación de los datos.",
+    "El modelado."
+   ],
+   "e": "Objetivos y requisitos desde la perspectiva empresarial."
+  },
+  {
+   "q": "En CRISP-DM, la limpieza, integración y transformación de los datos para construir el conjunto final se realiza en la fase de:",
+   "o": [
+    "Preparación de los datos.",
+    "Comprensión de los datos.",
+    "Modelado.",
+    "Despliegue."
+   ],
+   "e": "Suele ser la fase que más esfuerzo consume."
+  },
+  {
+   "q": "En minería de datos, la clasificación y la regresión son tareas:",
+   "o": [
+    "Predictivas.",
+    "Descriptivas.",
+    "Exploratorias.",
+    "De agrupamiento."
+   ],
+   "e": "Predicen a partir de datos históricos etiquetados."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una tarea descriptiva de la minería de datos?",
+   "o": [
+    "Las reglas de asociación.",
+    "La clasificación multiclase.",
+    "La regresión.",
+    "La priorización."
+   ],
+   "e": "También el agrupamiento, la correlación y la detección de anomalías."
+  },
+  {
+   "q": "Asignar varias etiquetas a cada instancia, como varias temáticas a un documento, se denomina:",
+   "o": [
+    "Categorización (multietiqueta).",
+    "Clasificación (multiclase) jerárquica.",
+    "Regresión.",
+    "Agrupamiento."
+   ],
+   "e": "La clasificación multiclase asigna una sola etiqueta."
+  },
+  {
+   "q": "El análisis de la cesta de la compra para descubrir qué productos se compran juntos es un ejemplo de:",
+   "o": [
+    "Reglas de asociación.",
+    "Regresión lineal.",
+    "Clasificación bayesiana.",
+    "Reducción de dimensionalidad."
+   ],
+   "e": "Algoritmo típico: Apriori."
+  },
+  {
+   "q": "En las reglas de asociación, la proporción de instancias en las que se cumple la regla se denomina:",
+   "o": [
+    "Soporte.",
+    "Confianza.",
+    "Lift.",
+    "Cobertura."
+   ],
+   "e": "La confianza es la probabilidad de la consecuencia dado el antecedente."
+  },
+  {
+   "q": "En las reglas de asociación, el lift compara:",
+   "o": [
+    "La confianza de la regla con la probabilidad base de la consecuencia.",
+    "El número de reglas generadas con el número total de transacciones.",
+    "El soporte del antecedente con el soporte del consecuente.",
+    "La precisión de la regla con su exhaustividad."
+   ],
+   "e": "Un lift > 1 indica asociación positiva."
+  },
+  {
+   "q": "La técnica de preparación de datos que convierte atributos numéricos continuos en categorías se denomina:",
+   "o": [
+    "Discretización.",
+    "Numerización.",
+    "Imputación.",
+    "Normalización."
+   ],
+   "e": "También llamada binning."
+  },
+  {
+   "q": "La codificación one-hot es una técnica de:",
+   "o": [
+    "Numerización de atributos categóricos.",
+    "Discretización de atributos continuos.",
+    "Imputación de valores faltantes.",
+    "Reducción de dimensionalidad."
+   ],
+   "e": "Cada categoría pasa a una columna binaria."
+  },
+  {
+   "q": "El algoritmo k-NN (k vecinos más cercanos) es un ejemplo de aprendizaje:",
+   "o": [
+    "Perezoso (lazy learning).",
+    "Anticipativo (eager learning).",
+    "Por refuerzo.",
+    "Por transferencia."
+   ],
+   "e": "No construye un modelo explícito; generaliza al predecir."
+  },
+  {
+   "q": "Las máquinas de vectores de soporte (SVM) clasifican buscando:",
+   "o": [
+    "El hiperplano que mejor separa las clases.",
+    "Los vecinos más próximos en el espacio de atributos.",
+    "Las reglas de decisión con mayor ganancia de información.",
+    "La clase con mayor probabilidad a posteriori."
+   ],
+   "e": "Maximizan el margen entre clases."
+  },
+  {
+   "q": "Random Forest es un ejemplo de ensemble basado en:",
+   "o": [
+    "Bagging.",
+    "Boosting.",
+    "Stacking.",
+    "Clustering."
+   ],
+   "e": "Árboles entrenados en submuestras aleatorias cuyas predicciones se combinan."
+  },
+  {
+   "q": "La técnica de ensemble en la que cada modelo se entrena secuencialmente para corregir los errores del anterior es el:",
+   "o": [
+    "Boosting.",
+    "Bagging.",
+    "Stacking.",
+    "Bootstrap."
+   ],
+   "e": "Ejemplos: AdaBoost, gradient boosting."
+  },
+  {
+   "q": "En la técnica de stacking:",
+   "o": [
+    "Un modelo de nivel superior aprende a combinar las predicciones de los demás.",
+    "Los modelos se entrenan en submuestras aleatorias y se promedian sus resultados.",
+    "Cada modelo corrige secuencialmente los errores del modelo anterior.",
+    "Se eliminan las variables menos relevantes antes de entrenar el modelo."
+   ],
+   "e": "Meta-clasificador."
+  },
+  {
+   "q": "En la validación cruzada k-fold:",
+   "o": [
+    "Los datos se dividen en k particiones y se entrena y prueba k veces rotando la de prueba.",
+    "Se separa una única vez un conjunto de entrenamiento y otro de prueba al 70 %-30 %.",
+    "Se toman k muestras con reemplazo para estimar la variabilidad del modelo.",
+    "Se entrena con todos los datos y se prueba con k nuevas instancias externas."
+   ],
+   "e": "Leave-One-Out es el caso extremo con k igual al número de instancias."
+  },
+  {
+   "q": "El método de evaluación que toma muestras con reemplazo para estimar la variabilidad de un modelo es el:",
+   "o": [
+    "Bootstrap.",
+    "Leave-One-Out.",
+    "Split simple.",
+    "k-fold."
+   ],
+   "e": "Muestreo con reemplazo."
+  },
+  {
+   "q": "En la matriz de confusión, la precisión (precision) se calcula como:",
+   "o": [
+    "TP / (TP + FP).",
+    "TP / (TP + FN).",
+    "(TP + TN) / total.",
+    "TN / (TN + FP)."
+   ],
+   "e": "La segunda es la exhaustividad (recall) y la tercera la exactitud."
+  },
+  {
+   "q": "La especificidad de un clasificador se calcula como:",
+   "o": [
+    "TN / (TN + FP).",
+    "TP / (TP + FN).",
+    "FP / (FP + TN).",
+    "TP / (TP + FP)."
+   ],
+   "e": "Mide cuántos negativos reales se detectan."
+  },
+  {
+   "q": "La curva ROC representa:",
+   "o": [
+    "La tasa de verdaderos positivos frente a la de falsos positivos al variar el umbral.",
+    "La precisión frente a la exhaustividad para distintos tamaños de muestra.",
+    "El error cuadrático medio frente al número de iteraciones del entrenamiento.",
+    "El soporte frente a la confianza de las reglas de asociación."
+   ],
+   "e": "Cuanto más cerca del vértice superior izquierdo, mejor."
+  },
+  {
+   "q": "Un área bajo la curva ROC (AUC) de 0,5 indica un clasificador:",
+   "o": [
+    "Equivalente al azar.",
+    "Perfecto, sin errores.",
+    "Siempre erróneo.",
+    "Sobreajustado."
+   ],
+   "e": "1 es el clasificador perfecto."
+  },
+  {
+   "q": "Para evaluar modelos de regresión se utiliza, entre otras métricas, el:",
+   "o": [
+    "Error cuadrático medio (RMSE).",
+    "Índice de silueta de los grupos.",
+    "Soporte.",
+    "Área bajo la curva ROC."
+   ],
+   "e": "También MSE, MAE y el coeficiente de Pearson."
+  },
+  {
+   "q": "El índice de silueta se utiliza para evaluar modelos de:",
+   "o": [
+    "Agrupamiento (clustering).",
+    "Clasificación binaria supervisada.",
+    "Regresión lineal.",
+    "Reglas de asociación."
+   ],
+   "e": "Mide la similitud de cada instancia con su clúster frente a los demás."
+  },
+  {
+   "q": "El formato XML para definir e intercambiar modelos de minería de datos entre plataformas es:",
+   "o": [
+    "PMML.",
+    "ONNX.",
+    "CRISP-DM.",
+    "SPARQL."
+   ],
+   "e": "Predictive Model Markup Language. ONNX se centra en redes neuronales."
+  },
+  {
+   "q": "MLOps consiste en:",
+   "o": [
+    "Aplicar los principios de DevOps al ciclo de vida de los modelos de aprendizaje automático.",
+    "Aplicar técnicas de aprendizaje automático a la operación de los centros de datos.",
+    "Medir la calidad de los datos según las características de la ISO/IEC 25012.",
+    "Gestionar los metadatos y el linaje de los datos del almacén corporativo."
+   ],
+   "e": "Versionado de datos, código y modelos, registro de modelos, monitorización."
+  },
+  {
+   "q": "El término OLAP se refiere a:",
+   "o": [
+    "El procesamiento analítico en línea sobre datos multidimensionales.",
+    "El procesamiento transaccional en línea de las operaciones diarias.",
+    "El almacenamiento de datos en bruto en un repositorio centralizado.",
+    "La integración de datos de fuentes heterogéneas mediante procesos ETL."
+   ],
+   "e": "OLTP es el procesamiento transaccional."
+  },
+  {
+   "q": "El operador OLAP que desagrega los datos a un mayor nivel de detalle, por ejemplo de año a mes, es el:",
+   "o": [
+    "Drill-down.",
+    "Roll-up.",
+    "Slice.",
+    "Pivot."
+   ],
+   "e": "Roll-up agrega subiendo por la jerarquía."
+  },
+  {
+   "q": "El operador OLAP que filtra el cubo por un único valor de una dimensión es el:",
+   "o": [
+    "Slice.",
+    "Dice.",
+    "Roll-up.",
+    "Drill-through."
+   ],
+   "e": "Dice filtra por valores de varias dimensiones (subcubo)."
+  },
+  {
+   "q": "El operador OLAP que rota los ejes de análisis para reorientar la vista es el:",
+   "o": [
+    "Pivot.",
+    "Dice.",
+    "Drill-down.",
+    "Slice."
+   ],
+   "e": "También llamado rotación."
+  },
+  {
+   "q": "La implementación OLAP que usa estructuras multidimensionales nativas con agregados precalculados es:",
+   "o": [
+    "MOLAP.",
+    "ROLAP.",
+    "HOLAP.",
+    "DOLAP."
+   ],
+   "e": "ROLAP simula el cubo sobre una base relacional; HOLAP es híbrido."
+  },
+  {
+   "q": "La implementación ROLAP se caracteriza por:",
+   "o": [
+    "Simular el cubo sobre una base de datos relacional.",
+    "Almacenar el cubo en estructuras multidimensionales nativas.",
+    "Combinar estructuras relacionales y multidimensionales.",
+    "Ejecutar el análisis exclusivamente en el escritorio del usuario."
+   ],
+   "e": "Escala bien con grandes volúmenes."
+  },
+  {
+   "q": "Las 3 V con las que Laney caracterizó el Big Data en 2001 son:",
+   "o": [
+    "Volumen, velocidad y variedad.",
+    "Volumen, veracidad y valor.",
+    "Velocidad, valor y visibilidad.",
+    "Variedad, veracidad y volatilidad."
+   ],
+   "e": "Hoy se suelen añadir veracidad y valor (5 V)."
+  },
+  {
+   "q": "La arquitectura de procesamiento Big Data que combina una capa batch, una capa de velocidad y una capa de servicio es la arquitectura:",
+   "o": [
+    "Lambda.",
+    "Kappa.",
+    "Medallion.",
+    "Data mesh."
+   ],
+   "e": "Kappa trata todo como flujo con un único pipeline."
+  },
+  {
+   "q": "La arquitectura Kappa se caracteriza por:",
+   "o": [
+    "Tratar todos los datos como un flujo, con un único pipeline.",
+    "Separar una capa batch, una de velocidad y otra de servicio.",
+    "Almacenar los datos en bruto y aplicar el esquema al leer.",
+    "Repartir la propiedad de los datos por dominios de negocio."
+   ],
+   "e": "Simplifica la arquitectura Lambda."
+  },
+  {
+   "q": "En Apache Hadoop, el sistema de ficheros distribuido que divide los ficheros en bloques replicados en varios nodos es:",
+   "o": [
+    "HDFS.",
+    "YARN.",
+    "HBase.",
+    "Hive."
+   ],
+   "e": "YARN es el gestor de recursos."
+  },
+  {
+   "q": "En Hadoop, el gestor de recursos y planificador de los trabajos del clúster es:",
+   "o": [
+    "YARN.",
+    "HDFS.",
+    "ZooKeeper.",
+    "Oozie."
+   ],
+   "e": "Oozie planifica flujos de trabajo; ZooKeeper coordina servicios."
+  },
+  {
+   "q": "El modelo de programación paralela MapReduce se caracteriza por:",
+   "o": [
+    "Dos fases, map y reduce, con almacenamiento intermedio en disco.",
+    "Procesar los datos en memoria mediante conjuntos de datos distribuidos resilientes.",
+    "Procesar flujos continuos de eventos con muy baja latencia.",
+    "Consultar los datos de HDFS con un lenguaje similar a SQL."
+   ],
+   "e": "Spark procesa en memoria."
+  },
+  {
+   "q": "La herramienta del ecosistema Hadoop que permite consultas tipo SQL sobre datos en HDFS es:",
+   "o": [
+    "Hive.",
+    "Pig.",
+    "Sqoop.",
+    "Flume."
+   ],
+   "e": "Lenguaje HiveQL. Pig usa Pig Latin."
+  },
+  {
+   "q": "La herramienta del ecosistema Hadoop para transferir datos entre bases de datos relacionales y HDFS es:",
+   "o": [
+    "Sqoop.",
+    "Flume.",
+    "Oozie.",
+    "Pig."
+   ],
+   "e": "Flume ingiere flujos de eventos y logs."
+  },
+  {
+   "q": "HBase es:",
+   "o": [
+    "Una base de datos NoSQL columnar sobre HDFS.",
+    "Un lenguaje de flujos de datos para Hadoop.",
+    "Un servicio de coordinación distribuida.",
+    "Un motor de procesamiento en memoria."
+   ],
+   "e": "Modelada sobre Bigtable de Google."
+  },
+  {
+   "q": "Apache Spark supera a MapReduce especialmente en cargas iterativas e interactivas porque:",
+   "o": [
+    "Procesa los datos en memoria.",
+    "Almacena más réplicas de cada bloque.",
+    "Usa siempre discos de estado sólido.",
+    "Prescinde del particionado de los datos."
+   ],
+   "e": "Puede ejecutarse sobre YARN y leer de HDFS."
+  },
+  {
+   "q": "El módulo de aprendizaje automático de Apache Spark es:",
+   "o": [
+    "MLlib.",
+    "GraphX.",
+    "Spark SQL.",
+    "Structured Streaming."
+   ],
+   "e": "Sucesor de facto de Mahout."
+  },
+  {
+   "q": "El motor de procesamiento nativo de flujos con baja latencia que complementa habitualmente a Spark es:",
+   "o": [
+    "Apache Flink.",
+    "Apache Hive.",
+    "Apache Sqoop.",
+    "Apache Oozie."
+   ],
+   "e": "Kafka es la plataforma de eventos."
+  },
+  {
+   "q": "Un data lake se caracteriza por:",
+   "o": [
+    "Almacenar datos en bruto en su formato original y aplicar el esquema al leer.",
+    "Almacenar datos integrados y depurados con un esquema definido antes de la carga.",
+    "Ofrecer cubos multidimensionales con agregados precalculados para la dirección.",
+    "Repartir la gestión de los datos entre los dominios de negocio de la organización."
+   ],
+   "e": "Schema-on-read. Sin gobernanza degenera en un data swamp."
+  },
+  {
+   "q": "La arquitectura que añade a un data lake transacciones ACID, esquemas y rendimiento SQL mediante formatos como Delta Lake o Apache Iceberg es el:",
+   "o": [
+    "Data lakehouse.",
+    "Data warehouse.",
+    "Data mart.",
+    "Data fabric."
+   ],
+   "e": "Combina lo mejor del lago y del almacén."
+  },
+  {
+   "q": "El enfoque organizativo y descentralizado de datos con propiedad por dominios, dato como producto y gobernanza federada es el:",
+   "o": [
+    "Data mesh.",
+    "Data fabric.",
+    "Data lake.",
+    "Data warehouse."
+   ],
+   "e": "Zhamak Dehghani, 2019."
+  },
+  {
+   "q": "La variante ELT de los procesos de integración se caracteriza por:",
+   "o": [
+    "Cargar los datos en bruto y transformarlos dentro de la plataforma de destino.",
+    "Transformar los datos en un servidor intermedio de integración antes de cargarlos en el destino.",
+    "Extraer los datos sin cargarlos nunca en ningún almacén.",
+    "Eliminar la fase de extracción usando virtualización."
+   ],
+   "e": "Aprovecha la potencia de los almacenes en la nube."
+  },
+  {
+   "q": "Según el teorema CAP, un sistema distribuido no puede garantizar a la vez:",
+   "o": [
+    "Consistencia, disponibilidad y tolerancia a particiones.",
+    "Atomicidad, consistencia, aislamiento y durabilidad de las transacciones.",
+    "Escalabilidad, rendimiento y seguridad.",
+    "Volumen, velocidad y variedad."
+   ],
+   "e": "Formulado por Eric Brewer en 2000."
+  },
+  {
+   "q": "El modelo BASE de muchas bases de datos NoSQL, frente al modelo ACID, prioriza:",
+   "o": [
+    "La disponibilidad, con consistencia eventual.",
+    "La consistencia estricta en todas las réplicas.",
+    "La atomicidad de las transacciones distribuidas.",
+    "El aislamiento serializable de las operaciones."
+   ],
+   "e": "Basically Available, Soft state, Eventual consistency."
+  },
+  {
+   "q": "Redis y Amazon DynamoDB son ejemplos de bases de datos NoSQL de tipo:",
+   "o": [
+    "Clave-valor.",
+    "Documental.",
+    "Columnar.",
+    "Grafos."
+   ],
+   "e": "Usos: caché, sesiones, colas."
+  },
+  {
+   "q": "MongoDB y CouchDB son bases de datos NoSQL de tipo:",
+   "o": [
+    "Documental.",
+    "Clave-valor.",
+    "Columnar.",
+    "Grafos."
+   ],
+   "e": "Almacenan documentos JSON/BSON."
+  },
+  {
+   "q": "Apache Cassandra es una base de datos NoSQL de tipo:",
+   "o": [
+    "Familias de columnas.",
+    "Documental.",
+    "Grafos.",
+    "Clave-valor en memoria."
+   ],
+   "e": "Adecuada para escrituras masivas y series temporales."
+  },
+  {
+   "q": "La base de datos NoSQL más adecuada para detectar fraude o hacer recomendaciones a partir de relaciones entre entidades es la de tipo:",
+   "o": [
+    "Grafos, como Neo4j.",
+    "Clave-valor, como Redis.",
+    "Documental, como MongoDB.",
+    "Columnar, como Cassandra."
+   ],
+   "e": "Nodos y aristas con propiedades."
+  },
+  {
+   "q": "Las bases de datos NewSQL, como Google Spanner o CockroachDB, se caracterizan por:",
+   "o": [
+    "Combinar la escalabilidad horizontal con SQL y transacciones ACID.",
+    "Renunciar a SQL y a las transacciones a cambio de escalabilidad.",
+    "Almacenar exclusivamente embeddings para la búsqueda semántica.",
+    "Indexar texto completo para consultas de búsqueda."
+   ],
+   "e": "Las vectoriales almacenan embeddings."
+  },
+  {
+   "q": "Las bases de datos vectoriales, como Milvus o pgvector, se han popularizado como soporte de:",
+   "o": [
+    "La generación aumentada por recuperación (RAG).",
+    "Los procesos ETL de los almacenes de datos.",
+    "Las transacciones distribuidas en dos fases.",
+    "Los cubos MOLAP con agregados precalculados."
+   ],
+   "e": "Buscan por similitud entre vectores."
+  },
+  {
+   "q": "El escalado horizontal (scale-out) típico de las bases NoSQL consiste en:",
+   "o": [
+    "Añadir más nodos al clúster y repartir los datos entre ellos.",
+    "Añadir más memoria y CPU a un único servidor existente.",
+    "Comprimir los datos para que ocupen menos espacio en disco.",
+    "Normalizar las tablas para eliminar la redundancia."
+   ],
+   "e": "El vertical (scale-up) amplía un único servidor."
+  },
+  {
+   "q": "El sharding de una base de datos consiste en:",
+   "o": [
+    "Particionar horizontalmente los datos entre varios nodos.",
+    "Replicar todos los datos en todos los nodos del clúster.",
+    "Dividir una tabla en varias tablas con menos columnas.",
+    "Comprimir los bloques de datos menos consultados."
+   ],
+   "e": "Distribuye la carga y el almacenamiento."
+  }
+ ]
+}
