@@ -1,0 +1,625 @@
+{
+ "tema": "IV.1",
+ "preguntas": [
+  {
+   "q": "La imagen maestra corporativa de un puesto de trabajo normalizado contiene:",
+   "o": [
+    "El sistema operativo con parches, las aplicaciones base y la configuración de seguridad.",
+    "Únicamente el sistema operativo sin ninguna aplicación instalada ni configuración previa.",
+    "Los datos personales de cada usuario para restaurarlos tras una reinstalación.",
+    "El inventario de hardware de todos los equipos de la organización."
+   ],
+   "e": "A partir de ella se instalan todos los equipos."
+  },
+  {
+   "q": "El despliegue de la imagen corporativa a los equipos se realiza normalmente mediante arranque por red con:",
+   "o": [
+    "PXE.",
+    "BIOS.",
+    "UEFI Secure Boot.",
+    "Wake-on-LAN."
+   ],
+   "e": "Con herramientas como Configuration Manager o Clonezilla."
+  },
+  {
+   "q": "La solución de Microsoft por la que un equipo nuevo se autoconfigura por internet al registrarse contra la nube de gestión, sin maquetación previa, es:",
+   "o": [
+    "Windows Autopilot con Intune.",
+    "Windows Deployment Services con WSUS.",
+    "System Center Operations Manager.",
+    "Group Policy Management Console."
+   ],
+   "e": "Aprovisionamiento moderno."
+  },
+  {
+   "q": "Antes de enajenar o destruir un puesto de trabajo retirado, es obligatorio:",
+   "o": [
+    "El borrado seguro de los soportes de información.",
+    "La reinstalación de la imagen corporativa vigente.",
+    "La actualización del firmware de la BIOS.",
+    "La desactivación del cifrado de disco."
+   ],
+   "e": "Última fase del ciclo de vida del puesto."
+  },
+  {
+   "q": "La medida del ENS que exige el bloqueo del puesto tras un tiempo de inactividad es la:",
+   "o": [
+    "mp.eq.2.",
+    "mp.eq.1.",
+    "mp.eq.3.",
+    "mp.eq.4."
+   ],
+   "e": "mp.eq.1 es puesto despejado, mp.eq.3 portátiles y mp.eq.4 otros dispositivos."
+  },
+  {
+   "q": "Según el ENS, la medida mp.eq.2 (bloqueo de puesto de trabajo) se aplica a partir del nivel:",
+   "o": [
+    "MEDIO de la dimensión de autenticidad.",
+    "BÁSICO de la dimensión de confidencialidad.",
+    "ALTO de la dimensión de disponibilidad.",
+    "MEDIO de la dimensión de integridad."
+   ],
+   "e": "En nivel ALTO, pasado un tiempo superior se cancelan las sesiones."
+  },
+  {
+   "q": "La medida del ENS que trata los equipos multifunción, los dispositivos IoT y los dispositivos personales conectados a la red es la:",
+   "o": [
+    "mp.eq.4.",
+    "mp.eq.3.",
+    "mp.com.1.",
+    "op.exp.1."
+   ],
+   "e": "Otros dispositivos conectados a la red (dimensión C)."
+  },
+  {
+   "q": "En entornos Windows, las configuraciones y restricciones se aplican de forma centralizada por unidades organizativas mediante:",
+   "o": [
+    "Las directivas de grupo (GPO).",
+    "Los perfiles móviles de usuario.",
+    "El registro local de cada equipo.",
+    "Los scripts de inicio de sesión manuales."
+   ],
+   "e": "Sobre Active Directory."
+  },
+  {
+   "q": "La herramienta de Microsoft para el despliegue de sistemas operativos, distribución de software, parcheo e inventario en entornos locales, antes SCCM, es:",
+   "o": [
+    "Configuration Manager.",
+    "Intune.",
+    "Windows Server Update Services.",
+    "System Center Operations Manager."
+   ],
+   "e": "Intune gestiona PC y móviles desde la nube."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una herramienta de código abierto de inventario y soporte?",
+   "o": [
+    "GLPI.",
+    "Intune.",
+    "ServiceNow.",
+    "Configuration Manager."
+   ],
+   "e": "También OCS Inventory."
+  },
+  {
+   "q": "La impresión segura (pull printing) consiste en que:",
+   "o": [
+    "El trabajo se libera cuando el usuario se autentica en el dispositivo.",
+    "Los trabajos se cifran con la clave pública del dispositivo de destino.",
+    "Cada usuario dispone de una impresora local conectada a su equipo.",
+    "La impresora descarga periódicamente los trabajos del servidor de correo."
+   ],
+   "e": "Con cuotas y auditoría."
+  },
+  {
+   "q": "En un centro de atención a usuarios organizado por niveles, el nivel 1 se encarga de:",
+   "o": [
+    "La atención inicial y la resolución de incidencias conocidas.",
+    "La resolución por técnicos de microinformática y sistemas.",
+    "La intervención de especialistas o del fabricante.",
+    "La aprobación de los cambios en producción."
+   ],
+   "e": "N2: técnicos; N3: especialistas o fabricante."
+  },
+  {
+   "q": "El escalado de una incidencia a la cadena de mando por su impacto o por incumplimiento de plazos se denomina escalado:",
+   "o": [
+    "Jerárquico.",
+    "Funcional.",
+    "Horizontal.",
+    "Técnico."
+   ],
+   "e": "El funcional va a un nivel con más conocimiento."
+  },
+  {
+   "q": "La métrica del centro de atención a usuarios que mide el porcentaje de incidencias resueltas en el primer contacto es la:",
+   "o": [
+    "FCR.",
+    "MTBF.",
+    "RPO.",
+    "TCO."
+   ],
+   "e": "First Contact Resolution."
+  },
+  {
+   "q": "En la infraestructura de escritorios virtuales (VDI):",
+   "o": [
+    "Cada usuario recibe su propia máquina virtual de escritorio alojada en el CPD.",
+    "Los usuarios comparten sesiones sobre un mismo servidor Windows Server.",
+    "El escritorio se ejecuta en el equipo local y se sincroniza con la nube.",
+    "Las aplicaciones se instalan en el equipo local desde un portal web."
+   ],
+   "e": "La segunda opción describe RDS (Remote Desktop Services)."
+  },
+  {
+   "q": "Remote Desktop Services (RDS), frente a VDI, ofrece:",
+   "o": [
+    "Mayor densidad y menor coste, con menos aislamiento entre usuarios.",
+    "Mayor aislamiento y personalización, con mayor coste por usuario.",
+    "Ejecución local de las aplicaciones sin dependencia de la red.",
+    "Una máquina virtual dedicada por usuario en el hipervisor."
+   ],
+   "e": "Los usuarios comparten sesiones en un mismo servidor."
+  },
+  {
+   "q": "Azure Virtual Desktop y Windows 365 son ejemplos de:",
+   "o": [
+    "DaaS (Desktop as a Service).",
+    "IaaS (Infrastructure as a Service).",
+    "UEM (Unified Endpoint Management).",
+    "MAM (Mobile Application Management)."
+   ],
+   "e": "El escritorio virtual contratado como servicio de nube."
+  },
+  {
+   "q": "En una plataforma VDI, el componente que autentica al usuario, le asigna su escritorio y gestiona los pools es el:",
+   "o": [
+    "Broker de conexión.",
+    "Hipervisor.",
+    "Protocolo de visualización.",
+    "Cliente ligero."
+   ],
+   "e": "El hipervisor aloja las máquinas virtuales."
+  },
+  {
+   "q": "El protocolo de visualización de escritorios remotos de Citrix es:",
+   "o": [
+    "HDX/ICA.",
+    "RDP.",
+    "Blast.",
+    "VNC."
+   ],
+   "e": "RDP es de Microsoft y Blast de Omnissa."
+  },
+  {
+   "q": "Un escritorio virtual no persistente:",
+   "o": [
+    "Se regenera limpio en cada inicio de sesión.",
+    "Conserva los cambios del usuario entre sesiones.",
+    "Se asigna siempre al mismo usuario.",
+    "Se ejecuta en el equipo local del usuario."
+   ],
+   "e": "Adecuado para aulas o atención al público."
+  },
+  {
+   "q": "Un inconveniente de la virtualización del escritorio es:",
+   "o": [
+    "La dependencia total de la red y del CPD.",
+    "Que los datos salen del centro de datos.",
+    "La dificultad para actualizar la imagen maestra.",
+    "El mayor consumo energético en el puesto."
+   ],
+   "e": "También la inversión inicial y la sensibilidad a la latencia."
+  },
+  {
+   "q": "Las «tormentas de arranque» en VDI se refieren a:",
+   "o": [
+    "Los picos de carga cuando muchos usuarios inician su escritorio a la vez.",
+    "Los fallos del hipervisor que reinician todas las máquinas virtuales.",
+    "Las actualizaciones masivas del sistema operativo de la imagen maestra.",
+    "Los ataques de denegación de servicio contra el broker de conexión."
+   ],
+   "e": "Hay que dimensionar bien los picos."
+  },
+  {
+   "q": "La solución de broker de conexiones VDI de código abierto, de origen español y extendida en universidades y administraciones, es:",
+   "o": [
+    "UDS Enterprise (OpenUDS).",
+    "Omnissa Horizon.",
+    "Citrix DaaS.",
+    "Azure Virtual Desktop."
+   ],
+   "e": "De Virtual Cable."
+  },
+  {
+   "q": "El modelo de provisión de dispositivos en el que el empleado usa su dispositivo personal para el trabajo es:",
+   "o": [
+    "BYOD.",
+    "CYOD.",
+    "COPE.",
+    "COBO."
+   ],
+   "e": "COPE: corporativo con uso personal permitido; COBO: solo profesional."
+  },
+  {
+   "q": "El modelo COPE se caracteriza por ser un dispositivo:",
+   "o": [
+    "Corporativo con uso personal permitido.",
+    "Personal del empleado usado para trabajar.",
+    "Corporativo de uso exclusivamente profesional.",
+    "Elegido por el empleado de un catálogo propio."
+   ],
+   "e": "Corporate-Owned, Personally Enabled."
+  },
+  {
+   "q": "Para dispositivos BYOD, el enfoque de gestión más adecuado es:",
+   "o": [
+    "MAM, que gestiona solo las aplicaciones y datos corporativos.",
+    "MDM, que gestiona el dispositivo completo del empleado.",
+    "La inscripción del dispositivo en el dominio de Active Directory.",
+    "El cifrado completo del dispositivo con la clave corporativa."
+   ],
+   "e": "Permite el borrado selectivo de los datos corporativos."
+  },
+  {
+   "q": "La consola única para gestionar todos los dispositivos de la organización (PC, móviles y tabletas) se denomina:",
+   "o": [
+    "UEM.",
+    "MDM.",
+    "MAM.",
+    "NAC."
+   ],
+   "e": "Unified Endpoint Management."
+  },
+  {
+   "q": "Según el ENS, la medida que exige un inventario de portátiles con su responsable y un procedimiento para comunicar pérdidas es la:",
+   "o": [
+    "mp.eq.3.",
+    "mp.eq.4.",
+    "mp.si.2.",
+    "op.acc.6."
+   ],
+   "e": "Protección de dispositivos portátiles."
+  },
+  {
+   "q": "El modelo de acceso remoto basado en el acceso por aplicación con verificación continua de usuario y dispositivo se denomina:",
+   "o": [
+    "ZTNA.",
+    "VPN IPsec.",
+    "VDI.",
+    "NAT."
+   ],
+   "e": "Zero Trust Network Access."
+  },
+  {
+   "q": "El servidor web Nginx se caracteriza por:",
+   "o": [
+    "Una arquitectura asíncrona orientada a eventos, muy eficiente con muchas conexiones.",
+    "Un modelo de un proceso por petición basado en módulos y ficheros .htaccess.",
+    "Una integración nativa con la autenticación de Windows y los grupos de aplicaciones.",
+    "Ejecutar servlets y páginas JSP en un contenedor de aplicaciones Java."
+   ],
+   "e": "Muy usado como proxy inverso."
+  },
+  {
+   "q": "En Apache HTTP Server, el módulo para la reescritura de URL es:",
+   "o": [
+    "mod_rewrite.",
+    "mod_ssl.",
+    "mod_proxy.",
+    "mod_security."
+   ],
+   "e": "mod_security es un WAF."
+  },
+  {
+   "q": "En IIS, el mecanismo que aísla las aplicaciones con identidad propia y reciclaje periódico es el:",
+   "o": [
+    "Grupo de aplicaciones (application pool).",
+    "Host virtual basado en nombre (vhost).",
+    "Fichero .htaccess.",
+    "Módulo MPM event."
+   ],
+   "e": "La configuración por sitio se guarda en web.config."
+  },
+  {
+   "q": "Las únicas versiones de TLS que se consideran vigentes en la configuración de servidores web son:",
+   "o": [
+    "TLS 1.2 y TLS 1.3.",
+    "TLS 1.0 y TLS 1.1.",
+    "SSL 3.0 y TLS 1.0.",
+    "Solo TLS 1.1."
+   ],
+   "e": "SSL y TLS 1.0/1.1 están retirados."
+  },
+  {
+   "q": "El protocolo ACME, utilizado por Let's Encrypt, sirve para:",
+   "o": [
+    "Automatizar la emisión y renovación de certificados TLS.",
+    "Balancear la carga entre varios servidores web.",
+    "Cifrar el correo electrónico entre servidores.",
+    "Monitorizar la disponibilidad de los servicios web."
+   ],
+   "e": "Automatic Certificate Management Environment."
+  },
+  {
+   "q": "El puerto por defecto del conector HTTP de Apache Tomcat es el:",
+   "o": [
+    "8080.",
+    "8443.",
+    "3128.",
+    "8009."
+   ],
+   "e": "3128 es el de Squid; 8009 era el de AJP."
+  },
+  {
+   "q": "El conector AJP entre Apache y Tomcat está en desuso tras la vulnerabilidad conocida como:",
+   "o": [
+    "Ghostcat.",
+    "Heartbleed.",
+    "Log4Shell.",
+    "Shellshock."
+   ],
+   "e": "CVE-2020-1938."
+  },
+  {
+   "q": "En la JVM de un servidor de aplicaciones, los parámetros -Xms y -Xmx definen:",
+   "o": [
+    "El tamaño inicial y máximo del heap.",
+    "El número mínimo y máximo de hilos.",
+    "El tiempo mínimo y máximo de sesión.",
+    "El tamaño mínimo y máximo del pool JDBC."
+   ],
+   "e": "El recolector por defecto es G1."
+  },
+  {
+   "q": "En Oracle WebLogic, el componente que arranca y vigila los servidores en cada máquina es el:",
+   "o": [
+    "Node Manager.",
+    "Administration Server.",
+    "Managed Server.",
+    "Realm."
+   ],
+   "e": "La administración se automatiza con WLST."
+  },
+  {
+   "q": "En un dominio WebLogic, las aplicaciones se ejecutan en:",
+   "o": [
+    "Los servidores gestionados (managed servers).",
+    "El servidor de administración exclusivamente.",
+    "El Node Manager de cada máquina.",
+    "El realm de seguridad del dominio."
+   ],
+   "e": "Agrupables en clústeres con réplica de sesión."
+  },
+  {
+   "q": "Un proxy directo (forward proxy) se caracteriza por:",
+   "o": [
+    "Intermediar las salidas de los usuarios hacia Internet.",
+    "Publicar las aplicaciones internas hacia Internet.",
+    "Repartir las peticiones entre varios servidores.",
+    "Traducir los nombres de dominio a direcciones IP."
+   ],
+   "e": "Squid es el referente libre (puerto 3128)."
+  },
+  {
+   "q": "Un proxy inverso se utiliza para:",
+   "o": [
+    "Publicar aplicaciones internas, ocultar la topología y terminar TLS.",
+    "Controlar y filtrar la navegación de los usuarios internos hacia Internet.",
+    "Asignar direcciones IP dinámicas a los equipos de la red local.",
+    "Almacenar en caché las consultas DNS de los clientes."
+   ],
+   "e": "Nginx, Apache (mod_proxy) o HAProxy."
+  },
+  {
+   "q": "Un balanceador de carga en capa 7 se diferencia de uno en capa 4 en que:",
+   "o": [
+    "Decide por URL, cabeceras o cookies y puede terminar TLS.",
+    "Reparte conexiones TCP sin mirar el contenido de las peticiones.",
+    "Ofrece siempre mayor rendimiento al no inspeccionar el tráfico.",
+    "Solo puede utilizar el algoritmo round robin para repartir."
+   ],
+   "e": "El de capa 4 tiene máximo rendimiento."
+  },
+  {
+   "q": "El balanceador software de referencia que opera en capa 4 y capa 7 es:",
+   "o": [
+    "HAProxy.",
+    "Squid.",
+    "Postfix.",
+    "Varnish."
+   ],
+   "e": "Varnish es una caché inversa de contenido."
+  },
+  {
+   "q": "Para redundar un balanceador en pareja activo-pasivo con una IP virtual flotante se utiliza el protocolo:",
+   "o": [
+    "VRRP, implementado por keepalived.",
+    "STP, implementado por los conmutadores.",
+    "BGP, implementado por los routers frontera.",
+    "LACP, implementado por las tarjetas de red."
+   ],
+   "e": "Virtual Router Redundancy Protocol."
+  },
+  {
+   "q": "La persistencia de sesión (sticky sessions) en un balanceador consiste en:",
+   "o": [
+    "Enviar las peticiones de un mismo usuario siempre al mismo servidor.",
+    "Mantener abierta la conexión TCP entre peticiones del mismo cliente.",
+    "Guardar la sesión del usuario en una base de datos compartida.",
+    "Repetir la petición en otro servidor si el primero no responde."
+   ],
+   "e": "Necesaria cuando la aplicación guarda estado en el servidor."
+  },
+  {
+   "q": "En el correo electrónico, el agente que encamina los mensajes entre servidores mediante SMTP es el:",
+   "o": [
+    "MTA.",
+    "MUA.",
+    "MDA.",
+    "MSA de buzón."
+   ],
+   "e": "El MUA es el cliente y el MDA entrega al buzón."
+  },
+  {
+   "q": "Para localizar el servidor de correo de un dominio de destino, el MTA consulta en el DNS el registro:",
+   "o": [
+    "MX.",
+    "A.",
+    "PTR.",
+    "CNAME."
+   ],
+   "e": "Mail Exchanger."
+  },
+  {
+   "q": "El puerto de envío de correo autenticado desde el cliente (submission) es el:",
+   "o": [
+    "587.",
+    "25.",
+    "993.",
+    "110."
+   ],
+   "e": "465 con TLS implícito. 25 es entre MTA; 993 es IMAPS."
+  },
+  {
+   "q": "El protocolo de lectura de correo que mantiene los mensajes en el servidor, estándar corporativo, es:",
+   "o": [
+    "IMAP.",
+    "POP3.",
+    "SMTP.",
+    "MIME."
+   ],
+   "e": "Puerto 993 con TLS. POP3 descarga los mensajes."
+  },
+  {
+   "q": "El mecanismo de autenticación del correo que publica en DNS qué servidores pueden enviar en nombre de un dominio es:",
+   "o": [
+    "SPF.",
+    "DKIM.",
+    "DMARC.",
+    "MTA-STS."
+   ],
+   "e": "RFC 7208."
+  },
+  {
+   "q": "DKIM permite:",
+   "o": [
+    "Firmar criptográficamente los mensajes con una clave cuyo par público está en el DNS.",
+    "Indicar qué servidores están autorizados a enviar correo en nombre del dominio.",
+    "Definir la política ante fallos de alineación (none, quarantine o reject).",
+    "Forzar el cifrado TLS entre servidores de correo de distintos dominios."
+   ],
+   "e": "La tercera opción es DMARC y la cuarta MTA-STS."
+  },
+  {
+   "q": "DMARC añade a SPF y DKIM:",
+   "o": [
+    "La alineación con el dominio del remitente y una política ante fallos.",
+    "El cifrado de extremo a extremo del contenido de los mensajes entre usuarios.",
+    "La firma criptográfica de las cabeceras del mensaje.",
+    "La lista de servidores autorizados del dominio."
+   ],
+   "e": "Políticas none, quarantine o reject."
+  },
+  {
+   "q": "Un servidor de correo configurado como open relay es aquel que:",
+   "o": [
+    "Reenvía correo de cualquier origen hacia cualquier destino sin autenticación.",
+    "Permite a los usuarios leer el mismo buzón de correo por IMAP y por POP3 a la vez.",
+    "Acepta mensajes cifrados con STARTTLS de forma oportunista.",
+    "Publica sus registros SPF, DKIM y DMARC en el DNS."
+   ],
+   "e": "Es una mala configuración aprovechada para enviar spam."
+  },
+  {
+   "q": "En Microsoft Exchange, el mecanismo de alta disponibilidad que replica los buzones entre servidores es el:",
+   "o": [
+    "DAG (Database Availability Group).",
+    "GAL (Global Address List) replicada.",
+    "EAC (Exchange Admin Center).",
+    "Edge Transport."
+   ],
+   "e": "Con conmutación automática."
+  },
+  {
+   "q": "En LDAP, cada entrada del directorio se identifica de forma única por su:",
+   "o": [
+    "DN (nombre distinguido).",
+    "UID numérico del usuario.",
+    "GUID de dominio.",
+    "SID de seguridad."
+   ],
+   "e": "Por ejemplo uid=maria,ou=personal,dc=gva,dc=es."
+  },
+  {
+   "q": "El formato de fichero de texto para importar y exportar datos de un directorio LDAP es:",
+   "o": [
+    "LDIF.",
+    "CSV.",
+    "XML-LDAP.",
+    "JSON-LD."
+   ],
+   "e": "LDAP Data Interchange Format."
+  },
+  {
+   "q": "La operación LDAP que autentica al cliente contra el directorio es:",
+   "o": [
+    "Bind.",
+    "Search.",
+    "Modify.",
+    "Compare."
+   ],
+   "e": "La operación dominante es search."
+  },
+  {
+   "q": "En los plugins de Nagios, el código de salida 2 indica un estado:",
+   "o": [
+    "CRITICAL.",
+    "WARNING.",
+    "OK.",
+    "UNKNOWN."
+   ],
+   "e": "0 OK, 1 WARNING, 2 CRITICAL, 3 UNKNOWN."
+  },
+  {
+   "q": "La monitorización de caja negra consiste en:",
+   "o": [
+    "Probar el servicio desde fuera, como lo haría un usuario.",
+    "Leer las métricas internas de colas, hilos y memoria.",
+    "Analizar los logs centralizados en el SIEM.",
+    "Revisar el código fuente de la aplicación."
+   ],
+   "e": "La de caja blanca lee métricas internas."
+  },
+  {
+   "q": "Prometheus recoge las métricas de los sistemas monitorizados mediante un modelo:",
+   "o": [
+    "Pull, consultando a los exporters.",
+    "Push, recibiendo los datos de agentes.",
+    "Basado en traps SNMP enviados por los equipos.",
+    "Basado en el envío de logs por syslog."
+   ],
+   "e": "Con Grafana para los cuadros de mando."
+  },
+  {
+   "q": "En syslog, la severidad 0 corresponde a:",
+   "o": [
+    "Emergency.",
+    "Debug.",
+    "Error.",
+    "Notice."
+   ],
+   "e": "De 0 (emergency) a 7 (debug)."
+  },
+  {
+   "q": "Un objetivo de disponibilidad del 99,9 % admite una indisponibilidad máxima al año de aproximadamente:",
+   "o": [
+    "8,76 horas.",
+    "52,6 minutos.",
+    "3,65 días.",
+    "5,26 minutos."
+   ],
+   "e": "99,99 %: 52,6 minutos; 99,999 %: 5,26 minutos."
+  }
+ ]
+}

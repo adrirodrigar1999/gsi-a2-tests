@@ -1,0 +1,605 @@
+{
+ "tema": "IV.3",
+ "preguntas": [
+  {
+   "q": "El mantenimiento que repara una avería cuando ya se ha producido es el:",
+   "o": [
+    "Correctivo.",
+    "Preventivo.",
+    "Predictivo.",
+    "Perfectivo."
+   ],
+   "e": "Inevitable, pero como única estrategia provoca paradas imprevistas."
+  },
+  {
+   "q": "La sustitución programada de las baterías de los SAI cada cierto número de años es un ejemplo de mantenimiento:",
+   "o": [
+    "Preventivo.",
+    "Correctivo.",
+    "Predictivo.",
+    "Adaptativo."
+   ],
+   "e": "Intervenciones programadas por calendario o por uso."
+  },
+  {
+   "q": "El mantenimiento que vigila el estado real del equipo con sensores y métricas e interviene cuando los indicadores anuncian un fallo es el:",
+   "o": [
+    "Predictivo.",
+    "Preventivo.",
+    "Correctivo.",
+    "Evolutivo."
+   ],
+   "e": "Por ejemplo, errores SMART de los discos."
+  },
+  {
+   "q": "Los atributos SMART de un disco duro se utilizan principalmente en el mantenimiento:",
+   "o": [
+    "Predictivo.",
+    "Correctivo.",
+    "Adaptativo.",
+    "Perfectivo."
+   ],
+   "e": "Anticipan fallos del disco."
+  },
+  {
+   "q": "Una ampliación de memoria para mejorar las prestaciones de un servidor es un mantenimiento:",
+   "o": [
+    "Evolutivo o perfectivo.",
+    "Correctivo de urgencia.",
+    "Preventivo por calendario.",
+    "Predictivo con sensores."
+   ],
+   "e": "Cambios para mejorar prestaciones o adaptarse a un entorno nuevo."
+  },
+  {
+   "q": "En un contrato de mantenimiento de hardware, la modalidad 24×7 se refiere a:",
+   "o": [
+    "El horario de cobertura del servicio.",
+    "El número de piezas de repuesto incluidas.",
+    "El plazo máximo de la garantía en meses.",
+    "El número de técnicos asignados al contrato."
+   ],
+   "e": "Frente a 8×5 (horario laboral)."
+  },
+  {
+   "q": "Los tiempos de respuesta y de resolución de un contrato de mantenimiento suelen formar parte de:",
+   "o": [
+    "El acuerdo de nivel de servicio, con penalizaciones por incumplimiento.",
+    "El inventario de hardware registrado en la base de datos de la configuración.",
+    "El plan de continuidad de negocio aprobado por la dirección de la organización.",
+    "La política de seguridad de la información aprobada por el órgano superior."
+   ],
+   "e": "ANS/SLA."
+  },
+  {
+   "q": "Para gestionar los contratos de mantenimiento es imprescindible disponer de:",
+   "o": [
+    "Un inventario actualizado de equipos, números de serie y vencimientos.",
+    "Un plan de formación anual de todos los usuarios finales en las herramientas ofimáticas.",
+    "Una licencia de software para cada técnico del proveedor.",
+    "Un registro de los accesos de los usuarios a las aplicaciones."
+   ],
+   "e": "Suele residir en la CMDB."
+  },
+  {
+   "q": "El grupo electrógeno de un CPD debe someterse a:",
+   "o": [
+    "Pruebas periódicas en carga.",
+    "Una única prueba en la instalación.",
+    "Pruebas solo tras un corte real.",
+    "Revisiones exclusivamente visuales."
+   ],
+   "e": "Forma parte del mantenimiento de las instalaciones."
+  },
+  {
+   "q": "Según ITIL, una incidencia es:",
+   "o": [
+    "Una interrupción no planificada de un servicio o una reducción de su calidad.",
+    "La causa desconocida de una o varias interrupciones de un servicio de TI.",
+    "Una solicitud normal de un usuario, como un alta o un acceso a una aplicación.",
+    "Una modificación controlada de la infraestructura o de los servicios de TI."
+   ],
+   "e": "Las demás son problema, petición de servicio y cambio."
+  },
+  {
+   "q": "El objetivo principal de la gestión de incidencias es:",
+   "o": [
+    "Restaurar el servicio lo antes posible, aunque sea provisionalmente.",
+    "Identificar y eliminar definitivamente la causa raíz de los fallos recurrentes.",
+    "Aprobar y planificar los cambios en la infraestructura.",
+    "Mantener actualizada la base de datos de la configuración."
+   ],
+   "e": "La causa raíz se trata en la gestión de problemas."
+  },
+  {
+   "q": "La prioridad de una incidencia se determina combinando:",
+   "o": [
+    "El impacto y la urgencia.",
+    "El coste y el plazo.",
+    "La categoría y el grupo resolutor.",
+    "El usuario afectado y su departamento."
+   ],
+   "e": "Impacto: a cuántos afecta; urgencia: cuánto corre prisa."
+  },
+  {
+   "q": "En la gestión de incidencias, el paso inmediatamente posterior al registro es la:",
+   "o": [
+    "Clasificación.",
+    "Resolución.",
+    "Escalada.",
+    "Cierre."
+   ],
+   "e": "Registro, clasificación, priorización, diagnóstico, escalado, resolución y cierre."
+  },
+  {
+   "q": "El cierre de una incidencia debe realizarse:",
+   "o": [
+    "Tras confirmar con el usuario que el servicio se ha restablecido.",
+    "En cuanto el técnico aplica la primera solución sin esperar confirmación.",
+    "Automáticamente a los siete días de su registro en la herramienta.",
+    "Solo cuando se ha identificado la causa raíz del problema asociado."
+   ],
+   "e": "Confirmación con el usuario."
+  },
+  {
+   "q": "Un problema, según ITIL, es:",
+   "o": [
+    "La causa desconocida de una o varias incidencias.",
+    "Una incidencia de prioridad crítica que afecta a muchos usuarios.",
+    "Un cambio que ha fallado en producción.",
+    "Una petición de servicio rechazada."
+   ],
+   "e": "Se gestiona aparte para eliminarlo de raíz."
+  },
+  {
+   "q": "La solicitud de un usuario para que le den de alta en una aplicación es una:",
+   "o": [
+    "Petición de servicio.",
+    "Incidencia.",
+    "Problema.",
+    "Cambio de emergencia."
+   ],
+   "e": "No es un fallo."
+  },
+  {
+   "q": "Un indicador habitual de la gestión de incidencias es:",
+   "o": [
+    "El porcentaje resuelto en primer nivel.",
+    "El retorno de la inversión del proyecto.",
+    "El número de puntos de función del sistema.",
+    "La complejidad ciclomática del código."
+   ],
+   "e": "También el tiempo medio de resolución y el cumplimiento de los ANS."
+  },
+  {
+   "q": "En una política de copias de seguridad, el RPO indica:",
+   "o": [
+    "La cantidad máxima de datos, medida en tiempo, que se puede perder.",
+    "El tiempo máximo en que debe recuperarse el servicio tras un incidente.",
+    "El número de copias que deben conservarse fuera de las instalaciones.",
+    "El periodo de retención obligatorio de las copias según la normativa."
+   ],
+   "e": "El RTO es el tiempo de recuperación."
+  },
+  {
+   "q": "En una política de copias, el RTO indica:",
+   "o": [
+    "El tiempo máximo para recuperar el servicio.",
+    "La pérdida máxima de datos admisible, medida en horas.",
+    "La frecuencia de las copias completas.",
+    "El número de soportes distintos."
+   ],
+   "e": "Recovery Time Objective."
+  },
+  {
+   "q": "Para restaurar los datos a partir de copias diferenciales se necesita:",
+   "o": [
+    "La última copia completa y la última diferencial.",
+    "La última copia completa y todas las diferenciales.",
+    "Solo la última copia diferencial realizada.",
+    "Todas las copias incrementales de la semana."
+   ],
+   "e": "La diferencial acumula los cambios desde la última completa."
+  },
+  {
+   "q": "Para restaurar los datos a partir de copias incrementales se necesita:",
+   "o": [
+    "La última completa y toda la cadena de incrementales posteriores.",
+    "La última completa y únicamente la incremental más reciente.",
+    "Solo la última copia incremental, que contiene todos los cambios.",
+    "La primera copia completa y la última copia diferencial."
+   ],
+   "e": "Ocupan menos, pero la restauración es más laboriosa."
+  },
+  {
+   "q": "Frente a la copia diferencial, la incremental:",
+   "o": [
+    "Ocupa menos espacio, pero la restauración es más lenta.",
+    "Ocupa más espacio en los soportes, pero la restauración es más rápida.",
+    "Copia siempre todos los datos del sistema.",
+    "No necesita ninguna copia completa previa."
+   ],
+   "e": "Copia solo lo cambiado desde la última copia de cualquier tipo."
+  },
+  {
+   "q": "La copia sintética consiste en:",
+   "o": [
+    "Construir una completa a partir de la anterior y las incrementales, sin leer el origen.",
+    "Copiar únicamente los ficheros que han cambiado desde la última copia de cualquier tipo.",
+    "Duplicar en tiempo real los datos en un segundo sistema de almacenamiento.",
+    "Generar datos ficticios para las pruebas de restauración de los sistemas."
+   ],
+   "e": "Reduce la carga sobre los sistemas de origen."
+  },
+  {
+   "q": "La regla 3-2-1 de las copias de seguridad establece:",
+   "o": [
+    "Tres copias, en dos soportes distintos y una fuera de las instalaciones.",
+    "Tres copias diarias, dos semanales y una mensual de todos los sistemas.",
+    "Tres días de retención, dos semanas de archivo y un año de custodia.",
+    "Tres servidores de copia, dos centros de datos y una cinta de archivo."
+   ],
+   "e": "Su versión reforzada es 3-2-1-1-0."
+  },
+  {
+   "q": "La versión reforzada 3-2-1-1-0 de la regla de copias añade:",
+   "o": [
+    "Una copia inmutable o desconectada y cero errores en las restauraciones.",
+    "Una copia en la nube pública y otra en un segundo centro de datos.",
+    "Una copia diaria adicional y la eliminación de las copias semanales.",
+    "Un soporte de cinta más y la reducción del periodo de retención."
+   ],
+   "e": "Pensada frente al ransomware."
+  },
+  {
+   "q": "El esquema clásico de rotación de copias abuelo-padre-hijo (GFS) consiste en:",
+   "o": [
+    "Conservar copias diarias, semanales y mensuales durante periodos crecientes.",
+    "Realizar copias completas cada día y eliminar las del día anterior.",
+    "Alternar dos juegos de cintas, uno para los días pares y otro para los impares.",
+    "Copiar los datos en tres centros de datos situados en provincias distintas."
+   ],
+   "e": "Grandfather-Father-Son."
+  },
+  {
+   "q": "La cinta LTO como soporte de copias de seguridad destaca por:",
+   "o": [
+    "Su bajo coste y la posibilidad de desconectarla, útil para archivo.",
+    "Su acceso aleatorio inmediato, ideal para restauraciones frecuentes.",
+    "Su integración nativa con los navegadores web.",
+    "Su capacidad limitada a unos pocos gigabytes."
+   ],
+   "e": "Facilita una copia fuera de línea (air gap)."
+  },
+  {
+   "q": "Una copia desconectada (air gap) protege principalmente frente a:",
+   "o": [
+    "El ransomware que cifra los soportes accesibles por la red.",
+    "Los fallos del sistema eléctrico y de la climatización del centro de datos.",
+    "La pérdida de rendimiento de las bases de datos.",
+    "Los errores de configuración de los usuarios."
+   ],
+   "e": "No es alcanzable desde la red."
+  },
+  {
+   "q": "Las pruebas periódicas de restauración son esenciales porque:",
+   "o": [
+    "Una copia que nunca se ha probado no garantiza que se pueda recuperar.",
+    "Así se reduce el espacio ocupado por las copias de seguridad en los soportes.",
+    "La normativa obliga a borrar las copias que no se han restaurado.",
+    "Permiten prescindir de las copias completas periódicas."
+   ],
+   "e": "Buena práctica clave."
+  },
+  {
+   "q": "Las copias de seguridad que contienen datos personales deben:",
+   "o": [
+    "Cifrarse y custodiarse con las mismas garantías que los datos originales.",
+    "Conservarse sin cifrar en todos los casos para facilitar una restauración más rápida.",
+    "Almacenarse siempre en el mismo equipo que los datos originales.",
+    "Borrarse inmediatamente después de cada copia completa."
+   ],
+   "e": "El ENS y el RGPD lo exigen."
+  },
+  {
+   "q": "La medida del ENS dedicada a las copias de seguridad es la:",
+   "o": [
+    "mp.info.6.",
+    "mp.eq.2.",
+    "op.exp.9.",
+    "mp.com.3."
+   ],
+   "e": "Dentro de la protección de la información."
+  },
+  {
+   "q": "La extinción de incendios en un CPD se realiza preferentemente con:",
+   "o": [
+    "Gases inertes o agentes limpios.",
+    "Agua pulverizada a alta presión.",
+    "Polvo químico seco ABC.",
+    "Espuma física de baja expansión."
+   ],
+   "e": "No dañan los equipos electrónicos."
+  },
+  {
+   "q": "Los sistemas de extinción por gas de un CPD:",
+   "o": [
+    "Están sujetos a revisiones reglamentarias periódicas.",
+    "Solo requieren revisión tras haberse disparado.",
+    "No necesitan mantenimiento al ser sistemas pasivos.",
+    "Se revisan únicamente al renovar el contrato."
+   ],
+   "e": "Obligaciones legales de mantenimiento."
+  },
+  {
+   "q": "La actualización del firmware de los equipos se considera mantenimiento:",
+   "o": [
+    "Preventivo.",
+    "Correctivo.",
+    "Predictivo.",
+    "Perfectivo."
+   ],
+   "e": "Intervención programada para evitar fallos."
+  },
+  {
+   "q": "En la gestión de incidencias, el escalado funcional consiste en:",
+   "o": [
+    "Trasladar la incidencia a un grupo más especializado.",
+    "Informar a la dirección para que tome decisiones.",
+    "Cerrar la incidencia y abrir un problema asociado.",
+    "Reasignar la incidencia al mismo grupo resolutor."
+   ],
+   "e": "El jerárquico va a la dirección."
+  },
+  {
+   "q": "La herramienta en la que se registran y siguen las incidencias de los usuarios se denomina habitualmente:",
+   "o": [
+    "Herramienta de ticketing o ITSM.",
+    "Sistema de gestión de bases de datos.",
+    "Entorno integrado de desarrollo.",
+    "Sistema de control de versiones."
+   ],
+   "e": "Por ejemplo, GLPI, Jira Service Management o ServiceNow."
+  },
+  {
+   "q": "La solución provisional que permite restablecer el servicio mientras se investiga la causa raíz se denomina:",
+   "o": [
+    "Solución temporal (workaround).",
+    "Cambio de emergencia autorizado.",
+    "Error conocido.",
+    "Petición de servicio."
+   ],
+   "e": "El error conocido es un problema con causa diagnosticada."
+  },
+  {
+   "q": "En ITIL, un error conocido es:",
+   "o": [
+    "Un problema cuya causa raíz se ha diagnosticado.",
+    "Una incidencia que se repite más de tres veces.",
+    "Un defecto del software notificado por el fabricante.",
+    "Una petición de servicio que se ha rechazado."
+   ],
+   "e": "Se registra en la base de errores conocidos (KEDB)."
+  },
+  {
+   "q": "Un proceso de gestión de cambios en ITIL tiene como objetivo:",
+   "o": [
+    "Maximizar los cambios exitosos evaluando riesgos y autorizándolos.",
+    "Restaurar el servicio lo antes posible tras una interrupción no planificada.",
+    "Atender las solicitudes estándar de los usuarios finales.",
+    "Registrar la configuración de los elementos de TI."
+   ],
+   "e": "Cambios controlados de la infraestructura."
+  },
+  {
+   "q": "El sistema de alimentación ininterrumpida (SAI) de un CPD tiene como función:",
+   "o": [
+    "Mantener la alimentación durante los cortes hasta que arranque el grupo electrógeno.",
+    "Generar electricidad de forma autónoma durante días en caso de apagón general.",
+    "Refrigerar los equipos cuando falla el sistema de climatización principal.",
+    "Detectar los incendios y activar la extinción automática por gas inerte."
+   ],
+   "e": "Sus baterías requieren mantenimiento preventivo."
+  },
+  {
+   "q": "La climatización de un CPD es crítica porque:",
+   "o": [
+    "El exceso de temperatura y humedad reduce la vida y la fiabilidad de los equipos.",
+    "Es necesaria para que los discos duros puedan leer y escribir los datos a mayor velocidad.",
+    "Sin ella no es posible activar el sistema de extinción por gas.",
+    "Determina el ancho de banda máximo de la red de comunicaciones."
+   ],
+   "e": "Se vigila con sensores ambientales."
+  },
+  {
+   "q": "La garantía de un equipo y un contrato de mantenimiento se diferencian en que:",
+   "o": [
+    "El contrato amplía la cobertura más allá de la garantía en condiciones pactadas.",
+    "La garantía siempre incluye la sustitución del equipo por uno más moderno.",
+    "El contrato de mantenimiento solo cubre los daños causados por el usuario.",
+    "La garantía obliga al usuario a pagar la mano de obra de cada reparación."
+   ],
+   "e": "Cobertura, horario, modalidad y tiempos pactados."
+  },
+  {
+   "q": "La modalidad de mantenimiento con «sustitución al día siguiente» (NBD) significa que:",
+   "o": [
+    "El proveedor repone la pieza o el equipo el siguiente día laborable.",
+    "El equipo se repara en el mismo momento en que se notifica la avería.",
+    "El usuario debe enviar el equipo al fabricante y esperar su devolución.",
+    "Las reparaciones se realizan solo una vez al mes en lote."
+   ],
+   "e": "Next Business Day."
+  },
+  {
+   "q": "La deduplicación en los sistemas de copia de seguridad consiste en:",
+   "o": [
+    "Almacenar una sola vez los bloques de datos repetidos.",
+    "Duplicar cada copia en dos soportes de distinta tecnología.",
+    "Eliminar las copias completas más antiguas.",
+    "Copiar los datos en dos centros a la vez."
+   ],
+   "e": "Reduce mucho el espacio necesario."
+  },
+  {
+   "q": "La copia de seguridad continua (CDP) se caracteriza por:",
+   "o": [
+    "Registrar cada cambio de forma casi inmediata, con un RPO cercano a cero.",
+    "Realizar una copia completa del sistema cada noche fuera del horario laboral.",
+    "Copiar los datos una vez a la semana en cinta y enviarlos a custodia externa.",
+    "Generar copias solo cuando el usuario lo solicita de forma manual."
+   ],
+   "e": "Continuous Data Protection."
+  },
+  {
+   "q": "Las instantáneas (snapshots) de almacenamiento:",
+   "o": [
+    "Capturan el estado de un volumen en un instante, pero no sustituyen a las copias.",
+    "Son copias completas independientes almacenadas siempre en otro centro de datos.",
+    "Solo pueden tomarse con el sistema completamente apagado.",
+    "Garantizan por sí solas la protección frente a la pérdida del sistema de almacenamiento."
+   ],
+   "e": "Dependen del almacenamiento original."
+  },
+  {
+   "q": "En la planificación de copias, la ventana de backup es:",
+   "o": [
+    "El periodo en que pueden realizarse las copias sin afectar al servicio.",
+    "El tiempo durante el que se conservan las copias en los soportes antes de borrarse.",
+    "El intervalo máximo de datos que se puede perder ante un fallo.",
+    "El plazo para restaurar el servicio tras un desastre."
+   ],
+   "e": "Suele ser nocturna."
+  },
+  {
+   "q": "La retención de las copias de seguridad hace referencia a:",
+   "o": [
+    "El tiempo durante el que se conservan.",
+    "La velocidad a la que se realizan.",
+    "El número de soportes que se utilizan.",
+    "El nivel de compresión aplicado."
+   ],
+   "e": "Se define en la política de copias."
+  },
+  {
+   "q": "Un plan de recuperación ante desastres (DRP) se centra en:",
+   "o": [
+    "Restaurar los sistemas de TI tras un evento grave.",
+    "Gestionar las incidencias diarias de los usuarios.",
+    "Planificar las compras anuales de equipamiento.",
+    "Formar a los usuarios en el uso de las aplicaciones."
+   ],
+   "e": "Parte del plan de continuidad de negocio."
+  },
+  {
+   "q": "La gestión de incidencias y la de problemas se diferencian en que:",
+   "o": [
+    "La primera restaura el servicio y la segunda elimina la causa raíz.",
+    "La primera elimina la causa raíz y la segunda restaura el servicio.",
+    "Ambas persiguen exactamente el mismo objetivo con distinto nombre.",
+    "La primera solo atiende peticiones de servicio y no fallos."
+   ],
+   "e": "Pueden asociarse varias incidencias a un problema."
+  },
+  {
+   "q": "Una incidencia que afecta a toda la organización y requiere una respuesta coordinada urgente se denomina:",
+   "o": [
+    "Incidencia grave (major incident).",
+    "Petición de servicio estándar preaprobada.",
+    "Problema conocido.",
+    "Cambio normal."
+   ],
+   "e": "Tiene un procedimiento específico."
+  },
+  {
+   "q": "El tiempo medio entre fallos de un equipo se conoce por las siglas:",
+   "o": [
+    "MTBF.",
+    "MTTR.",
+    "RPO.",
+    "RTO."
+   ],
+   "e": "El MTTR es el tiempo medio de reparación."
+  },
+  {
+   "q": "El tiempo medio de reparación de un equipo o servicio se conoce por las siglas:",
+   "o": [
+    "MTTR.",
+    "MTBF.",
+    "SLA.",
+    "TCO."
+   ],
+   "e": "Mean Time To Repair."
+  },
+  {
+   "q": "La disponibilidad de un sistema puede calcularse como:",
+   "o": [
+    "MTBF / (MTBF + MTTR).",
+    "MTTR / (MTBF + MTTR).",
+    "MTBF × MTTR.",
+    "MTBF − MTTR."
+   ],
+   "e": "Proporción del tiempo en funcionamiento."
+  },
+  {
+   "q": "Un sistema con un MTBF de 990 horas y un MTTR de 10 horas tiene una disponibilidad del:",
+   "o": [
+    "99 %.",
+    "99,9 %.",
+    "90 %.",
+    "98 %."
+   ],
+   "e": "990 / 1.000 = 0,99."
+  },
+  {
+   "q": "La limpieza periódica de filtros y ventiladores de los equipos es un mantenimiento:",
+   "o": [
+    "Preventivo.",
+    "Correctivo.",
+    "Adaptativo.",
+    "Evolutivo."
+   ],
+   "e": "Evita sobrecalentamientos."
+  },
+  {
+   "q": "La base de conocimiento del centro de atención a usuarios sirve para:",
+   "o": [
+    "Resolver más rápido las incidencias conocidas y reducir las reincidencias.",
+    "Almacenar las copias de seguridad de los datos y del correo electrónico de los usuarios.",
+    "Registrar los contratos de mantenimiento y sus vencimientos.",
+    "Inventariar el hardware y el software de cada puesto de trabajo."
+   ],
+   "e": "Mejora la resolución en primer nivel."
+  },
+  {
+   "q": "Antes de una intervención de mantenimiento en un sistema crítico, se debe:",
+   "o": [
+    "Planificarla en una ventana acordada y disponer de copia y vuelta atrás.",
+    "Realizarla sin aviso para no alarmar a los usuarios del sistema.",
+    "Desactivar la monitorización durante varios días tras la intervención.",
+    "Eliminar las copias antiguas para liberar espacio de almacenamiento."
+   ],
+   "e": "Gestión del cambio."
+  },
+  {
+   "q": "El borrado seguro de un soporte antes de su reutilización o retirada tiene como objetivo:",
+   "o": [
+    "Impedir la recuperación de la información que contenía.",
+    "Mejorar el rendimiento del soporte para su nuevo uso.",
+    "Actualizar el firmware del soporte a la última versión.",
+    "Liberar espacio para nuevas copias de seguridad."
+   ],
+   "e": "Medida del ENS (mp.si.5)."
+  },
+  {
+   "q": "La desmagnetización (degaussing) como método de borrado es eficaz en:",
+   "o": [
+    "Soportes magnéticos, como discos y cintas.",
+    "Unidades de estado sólido (SSD) y NVMe.",
+    "Discos ópticos grabables como CD, DVD y Blu-ray.",
+    "Memorias USB de tipo flash."
+   ],
+   "e": "No sirve para memorias flash."
+  }
+ ]
+}

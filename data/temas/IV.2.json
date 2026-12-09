@@ -1,0 +1,605 @@
+{
+ "tema": "IV.2",
+ "preguntas": [
+  {
+   "q": "¿Cuál de las siguientes NO es una función típica del administrador de bases de datos (DBA)?",
+   "o": [
+    "Definir los requisitos funcionales de las aplicaciones.",
+    "Gestionar las copias de seguridad y la recuperación.",
+    "Gestionar los usuarios, los roles y los privilegios de acceso.",
+    "Analizar los planes de ejecución de las consultas."
+   ],
+   "e": "Los requisitos funcionales corresponden al análisis."
+  },
+  {
+   "q": "La sentencia SQL que concede privilegios a un usuario o rol es:",
+   "o": [
+    "GRANT.",
+    "REVOKE.",
+    "COMMIT.",
+    "ALTER."
+   ],
+   "e": "REVOKE los retira. Ambas son DCL."
+  },
+  {
+   "q": "Las sentencias GRANT y REVOKE pertenecen al sublenguaje SQL de:",
+   "o": [
+    "Control de datos (DCL).",
+    "Definición de datos (DDL).",
+    "Manipulación de datos (DML).",
+    "Control de transacciones (TCL)."
+   ],
+   "e": "DDL: CREATE, ALTER, DROP; DML: SELECT, INSERT, UPDATE, DELETE."
+  },
+  {
+   "q": "El cifrado transparente de los datos en reposo de una base de datos se conoce por las siglas:",
+   "o": [
+    "TDE.",
+    "TLS.",
+    "DLP.",
+    "HSM."
+   ],
+   "e": "Transparent Data Encryption."
+  },
+  {
+   "q": "El enmascaramiento de datos (data masking) en bases de datos sirve para:",
+   "o": [
+    "Ocultar o sustituir datos sensibles, por ejemplo en entornos de prueba.",
+    "Comprimir las tablas de mayor tamaño para reducir de forma significativa el espacio ocupado.",
+    "Replicar los datos en un servidor secundario.",
+    "Acelerar las consultas mediante índices ocultos."
+   ],
+   "e": "Protege datos personales fuera de producción."
+  },
+  {
+   "q": "Una copia de seguridad lógica de una base de datos consiste en:",
+   "o": [
+    "Exportar los objetos y los datos en SQL o en un formato propio.",
+    "Copiar los ficheros físicos de la base de datos tal cual están en el disco.",
+    "Duplicar los discos mediante una réplica síncrona.",
+    "Tomar una instantánea del volumen de almacenamiento."
+   ],
+   "e": "Útil para migrar o recuperar objetos sueltos."
+  },
+  {
+   "q": "Una copia de seguridad en caliente se caracteriza por realizarse:",
+   "o": [
+    "Con la base de datos en línea y en uso.",
+    "Con la base de datos completamente parada.",
+    "Solo sobre los ficheros de log de transacciones.",
+    "Únicamente sobre las tablas de sistema."
+   ],
+   "e": "La copia en frío requiere parar la base de datos."
+  },
+  {
+   "q": "Una copia diferencial contiene:",
+   "o": [
+    "Lo cambiado desde la última copia completa.",
+    "Lo cambiado desde la última copia de cualquier tipo.",
+    "Todos los datos de la base de datos.",
+    "Solo el log de transacciones activo."
+   ],
+   "e": "La incremental contiene lo cambiado desde la última copia de cualquier tipo."
+  },
+  {
+   "q": "La recuperación a un momento concreto (PITR) se consigue:",
+   "o": [
+    "Restaurando la última copia y aplicando los logs hasta el instante deseado.",
+    "Restaurando únicamente la copia completa más reciente disponible.",
+    "Aplicando las copias incrementales en orden inverso al de su creación.",
+    "Reconstruyendo la base de datos a partir de los índices existentes."
+   ],
+   "e": "Por ejemplo, justo antes de un borrado accidental."
+  },
+  {
+   "q": "El componente del SGBD que decide cómo ejecutar cada consulta a partir de las estadísticas de las tablas es el:",
+   "o": [
+    "Optimizador.",
+    "Diccionario de datos.",
+    "Gestor de bloqueos.",
+    "Diario de transacciones."
+   ],
+   "e": "Con estadísticas desactualizadas, elige mal."
+  },
+  {
+   "q": "La sentencia que muestra el plan de ejecución de una consulta en muchos gestores es:",
+   "o": [
+    "EXPLAIN.",
+    "DESCRIBE.",
+    "ANALYZE TABLE.",
+    "SHOW STATUS."
+   ],
+   "e": "Permite detectar recorridos completos de tabla."
+  },
+  {
+   "q": "Respecto a los índices, es correcto afirmar que:",
+   "o": [
+    "Aceleran las lecturas, pero penalizan las escrituras.",
+    "Aceleran las escrituras, pero penalizan las lecturas.",
+    "No afectan al rendimiento de las inserciones.",
+    "Solo pueden crearse sobre la clave primaria."
+   ],
+   "e": "Cada índice debe mantenerse en cada modificación."
+  },
+  {
+   "q": "La replicación síncrona entre una base de datos principal y una secundaria:",
+   "o": [
+    "No pierde datos ante un fallo, pero añade latencia a las escrituras.",
+    "Ofrece la menor latencia posible en las escrituras, pero puede perder transacciones.",
+    "Solo puede usarse entre servidores del mismo centro de datos.",
+    "Impide utilizar la réplica para consultas de solo lectura."
+   ],
+   "e": "La asíncrona es más rápida pero puede perder datos."
+  },
+  {
+   "q": "En Oracle Database, la herramienta para realizar copias físicas, incluidas las incrementales, es:",
+   "o": [
+    "RMAN.",
+    "Data Pump.",
+    "SQL*Loader.",
+    "Flashback."
+   ],
+   "e": "Data Pump (expdp/impdp) hace exportaciones lógicas."
+  },
+  {
+   "q": "En Oracle, la exportación e importación lógica de datos se realiza con:",
+   "o": [
+    "Data Pump (expdp/impdp).",
+    "RMAN (Recovery Manager).",
+    "Data Guard.",
+    "ASM."
+   ],
+   "e": "Útil para migraciones."
+  },
+  {
+   "q": "La solución de Oracle que mantiene bases de datos en espera (standby) para la recuperación ante desastres es:",
+   "o": [
+    "Data Guard.",
+    "RAC.",
+    "ASM.",
+    "Flashback."
+   ],
+   "e": "RAC es el clúster con almacenamiento compartido."
+  },
+  {
+   "q": "Oracle RAC (Real Application Clusters) se caracteriza por:",
+   "o": [
+    "Varias instancias que acceden a la misma base de datos en almacenamiento compartido.",
+    "Una base de datos en espera que recibe los cambios de la principal mediante el envío de redo.",
+    "Una herramienta de copias físicas incrementales de la base de datos.",
+    "Un gestor de volúmenes y discos para los ficheros de la base de datos."
+   ],
+   "e": "La tercera es RMAN y la cuarta ASM."
+  },
+  {
+   "q": "En Oracle, la distinción entre instancia y base de datos es que:",
+   "o": [
+    "La instancia son la memoria (SGA) y los procesos; la base de datos, los ficheros.",
+    "La instancia son los ficheros de datos; la base de datos, la memoria y los procesos.",
+    "Ambos términos son sinónimos en la arquitectura de Oracle.",
+    "La instancia es el esquema de un usuario; la base de datos, el conjunto de esquemas."
+   ],
+   "e": "Concepto clásico de test."
+  },
+  {
+   "q": "En Oracle, para poder recuperar la base de datos a un momento concreto, debe funcionar en modo:",
+   "o": [
+    "ARCHIVELOG.",
+    "NOARCHIVELOG.",
+    "RESTRICTED.",
+    "READ ONLY."
+   ],
+   "e": "Se archivan los redo logs."
+  },
+  {
+   "q": "En Oracle, la unidad lógica de almacenamiento que agrupa uno o varios ficheros de datos es el:",
+   "o": [
+    "Tablespace.",
+    "Segmento de deshacer.",
+    "Redo log.",
+    "Bloque de control."
+   ],
+   "e": "En SQL Server el equivalente es el grupo de ficheros."
+  },
+  {
+   "q": "En SQL Server, el modelo de recuperación que permite la recuperación a un momento concreto es el:",
+   "o": [
+    "Completo.",
+    "Simple.",
+    "De registro masivo.",
+    "Diferencial."
+   ],
+   "e": "El simple no conserva el log para PITR."
+  },
+  {
+   "q": "En SQL Server, la base de datos de sistema que se utiliza como plantilla para crear las nuevas bases de datos es:",
+   "o": [
+    "model.",
+    "master.",
+    "msdb.",
+    "tempdb."
+   ],
+   "e": "master guarda la configuración; msdb las tareas del agente; tempdb los objetos temporales."
+  },
+  {
+   "q": "En SQL Server, la base de datos de sistema que almacena las tareas programadas del Agente SQL y el historial de copias es:",
+   "o": [
+    "msdb.",
+    "master.",
+    "model.",
+    "tempdb."
+   ],
+   "e": "El Agente SQL ejecuta tareas programadas."
+  },
+  {
+   "q": "La tecnología de alta disponibilidad de SQL Server basada en grupos de disponibilidad es:",
+   "o": [
+    "Always On.",
+    "Data Guard.",
+    "Galera Cluster.",
+    "Patroni."
+   ],
+   "e": "También el clúster de conmutación por error y el log shipping."
+  },
+  {
+   "q": "En MySQL, la herramienta clásica de copia de seguridad lógica es:",
+   "o": [
+    "mysqldump.",
+    "pg_dump.",
+    "RMAN.",
+    "bcp."
+   ],
+   "e": "Para PITR se usa el binlog."
+  },
+  {
+   "q": "En MySQL, el registro binario que permite la recuperación a un momento concreto y la replicación es el:",
+   "o": [
+    "Binlog.",
+    "Redo log de Oracle.",
+    "WAL.",
+    "Undo tablespace."
+   ],
+   "e": "Binary log."
+  },
+  {
+   "q": "En MySQL, el motor de almacenamiento transaccional por defecto es:",
+   "o": [
+    "InnoDB.",
+    "MyISAM.",
+    "MEMORY.",
+    "ARCHIVE."
+   ],
+   "e": "MyISAM no es transaccional."
+  },
+  {
+   "q": "La solución de clúster síncrono multimaestro habitual en MariaDB es:",
+   "o": [
+    "Galera Cluster.",
+    "Always On.",
+    "Data Guard.",
+    "Streaming replication."
+   ],
+   "e": "MySQL ofrece Group Replication / InnoDB Cluster."
+  },
+  {
+   "q": "En PostgreSQL, la copia de seguridad física en caliente del clúster se realiza con:",
+   "o": [
+    "pg_basebackup.",
+    "pg_dump.",
+    "pg_dumpall.",
+    "pg_restore."
+   ],
+   "e": "pg_dump y pg_dumpall son copias lógicas."
+  },
+  {
+   "q": "En PostgreSQL, la recuperación a un momento concreto se basa en el archivado del:",
+   "o": [
+    "WAL.",
+    "Binlog.",
+    "Redo log.",
+    "Diario de cambios de MySQL."
+   ],
+   "e": "Write-Ahead Log."
+  },
+  {
+   "q": "En PostgreSQL, el proceso que recupera el espacio de las versiones antiguas de las filas generadas por MVCC es:",
+   "o": [
+    "VACUUM.",
+    "ANALYZE.",
+    "REINDEX.",
+    "CLUSTER."
+   ],
+   "e": "Se automatiza con autovacuum."
+  },
+  {
+   "q": "La extensión de PostgreSQL para datos geográficos es:",
+   "o": [
+    "PostGIS.",
+    "pgvector.",
+    "TimescaleDB.",
+    "Citus."
+   ],
+   "e": "pgvector almacena embeddings."
+  },
+  {
+   "q": "La herramienta habitual para gestionar la alta disponibilidad automática de PostgreSQL es:",
+   "o": [
+    "Patroni.",
+    "Galera.",
+    "RMAN.",
+    "SSMS."
+   ],
+   "e": "Gestiona la replicación en streaming y la conmutación."
+  },
+  {
+   "q": "La replicación lógica de PostgreSQL, frente a la física, permite:",
+   "o": [
+    "Replicar tablas concretas entre versiones distintas del gestor.",
+    "Replicar el clúster completo bloque a bloque.",
+    "Evitar el uso del WAL en el servidor principal.",
+    "Garantizar que la réplica sea idéntica a la principal a nivel de ficheros."
+   ],
+   "e": "Se basa en publicaciones y suscripciones."
+  },
+  {
+   "q": "El diccionario de datos (catálogo) de un SGBD contiene:",
+   "o": [
+    "Los metadatos de los objetos: tablas, columnas, usuarios, índices y privilegios.",
+    "Las copias de seguridad completas de los datos de todos los usuarios de la base de datos.",
+    "El registro de todas las transacciones confirmadas en la base de datos.",
+    "Las consultas más frecuentes con sus planes de ejecución en caché."
+   ],
+   "e": "Se consulta mediante vistas de sistema."
+  },
+  {
+   "q": "En la arquitectura ANSI/SPARC, la independencia lógica de los datos permite:",
+   "o": [
+    "Modificar el esquema conceptual sin afectar a los esquemas externos.",
+    "Modificar el esquema interno sin afectar al esquema conceptual.",
+    "Cambiar de SGBD sin modificar las aplicaciones.",
+    "Consultar los datos sin conocer el lenguaje SQL."
+   ],
+   "e": "La independencia física se refiere al esquema interno."
+  },
+  {
+   "q": "La independencia física de los datos permite:",
+   "o": [
+    "Cambiar la organización del almacenamiento sin afectar al esquema conceptual.",
+    "Cambiar el esquema conceptual sin afectar a las vistas de los usuarios.",
+    "Ubicar los datos en varios servidores sin que lo noten los usuarios.",
+    "Acceder a los datos desde cualquier lenguaje de programación."
+   ],
+   "e": "Nivel interno frente a conceptual."
+  },
+  {
+   "q": "Una vista en una base de datos relacional es:",
+   "o": [
+    "Una tabla virtual definida por una consulta.",
+    "Una copia física de una tabla con datos replicados.",
+    "Un índice que acelera las consultas de solo lectura.",
+    "Un procedimiento que se ejecuta ante cada inserción."
+   ],
+   "e": "Útil para seguridad y simplificación."
+  },
+  {
+   "q": "Un disparador (trigger) es:",
+   "o": [
+    "Un procedimiento que se ejecuta automáticamente ante un evento sobre una tabla.",
+    "Una tabla virtual definida mediante una consulta SELECT sobre una o varias tablas base.",
+    "Un índice que se crea automáticamente sobre las claves ajenas.",
+    "Una tarea programada por el agente del gestor de bases de datos."
+   ],
+   "e": "Por ejemplo, antes o después de un INSERT."
+  },
+  {
+   "q": "El particionado de una tabla muy grande consiste en:",
+   "o": [
+    "Dividir la tabla en segmentos según un criterio, como rangos de fechas.",
+    "Repartir las columnas de la tabla entre varias tablas relacionadas.",
+    "Crear una copia de la tabla en un servidor de solo lectura.",
+    "Comprimir las filas antiguas de la tabla en un fichero externo."
+   ],
+   "e": "Mejora el rendimiento y la gestión."
+  },
+  {
+   "q": "Para conceder permisos a un grupo de usuarios con las mismas funciones, la buena práctica es:",
+   "o": [
+    "Asignar los privilegios a un rol y el rol a los usuarios.",
+    "Conceder todos los privilegios al usuario propietario del esquema.",
+    "Compartir una única cuenta entre todos los usuarios del grupo.",
+    "Conceder el privilegio de administrador a cada usuario del grupo."
+   ],
+   "e": "Facilita la gestión y aplica el mínimo privilegio."
+  },
+  {
+   "q": "La auditoría de accesos a las bases de datos que contienen datos personales la exigen, entre otros:",
+   "o": [
+    "El ENS y la normativa de protección de datos.",
+    "Únicamente los fabricantes de los gestores.",
+    "Solo la Ley de Contratos del Sector Público.",
+    "Exclusivamente las normas de calidad ISO 9001."
+   ],
+   "e": "Registro de actividad y trazabilidad."
+  },
+  {
+   "q": "Un interbloqueo entre dos sesiones en un SGBD se resuelve habitualmente:",
+   "o": [
+    "Abortando una de las transacciones, elegida como víctima.",
+    "Reiniciando la instancia de la base de datos de forma automática.",
+    "Confirmando ambas transacciones a la vez.",
+    "Eliminando los índices de las tablas afectadas."
+   ],
+   "e": "El gestor detecta el ciclo de espera."
+  },
+  {
+   "q": "El clúster de alta disponibilidad con almacenamiento compartido se diferencia de la replicación en que:",
+   "o": [
+    "Varias instancias acceden a los mismos datos en lugar de a copias.",
+    "Cada nodo mantiene una copia completa e independiente de los datos.",
+    "No requiere ningún tipo de red de interconexión entre nodos.",
+    "Solo puede utilizarse con bases de datos NoSQL."
+   ],
+   "e": "El almacenamiento compartido es un punto a proteger."
+  },
+  {
+   "q": "El envío de logs (log shipping) a un servidor en espera consiste en:",
+   "o": [
+    "Copiar periódicamente las copias del log al secundario y aplicarlas allí.",
+    "Repartir las consultas de lectura entre varios servidores.",
+    "Enviar los mensajes de error del gestor al sistema de monitorización.",
+    "Comprimir los logs antiguos para liberar espacio en disco."
+   ],
+   "e": "Técnica clásica de alta disponibilidad en SQL Server."
+  },
+  {
+   "q": "La gestión de la capacidad de una base de datos incluye:",
+   "o": [
+    "Prever el crecimiento de los ficheros de datos y de log.",
+    "Definir los requisitos funcionales de la aplicación.",
+    "Redactar el manual de usuario de la aplicación.",
+    "Aprobar los cambios del código de la aplicación."
+   ],
+   "e": "Tablespaces o grupos de ficheros."
+  },
+  {
+   "q": "Las estadísticas del optimizador deben actualizarse porque:",
+   "o": [
+    "Con estadísticas obsoletas el optimizador puede elegir planes ineficientes.",
+    "Son necesarias para garantizar la integridad referencial de las tablas.",
+    "Sin ellas no pueden realizarse copias de seguridad en caliente.",
+    "Determinan los privilegios de los usuarios sobre las tablas."
+   ],
+   "e": "Sobre todo tras cargas masivas."
+  },
+  {
+   "q": "La herramienta gráfica de administración de Microsoft SQL Server es:",
+   "o": [
+    "SSMS (SQL Server Management Studio).",
+    "SQL Developer (Oracle).",
+    "pgAdmin.",
+    "MySQL Workbench Enterprise Edition."
+   ],
+   "e": "SQL Developer es de Oracle y pgAdmin de PostgreSQL."
+  },
+  {
+   "q": "En Oracle, el gestor integrado de volúmenes y discos para los ficheros de la base de datos es:",
+   "o": [
+    "ASM (Automatic Storage Management).",
+    "RMAN (Recovery Manager).",
+    "AWR (Automatic Workload Repository).",
+    "OEM (Oracle Enterprise Manager)."
+   ],
+   "e": "AWR recoge estadísticas de rendimiento."
+  },
+  {
+   "q": "En Oracle, la tecnología Flashback permite:",
+   "o": [
+    "Consultar o recuperar datos tal como estaban en un momento anterior.",
+    "Replicar la base de datos de forma continua en un centro de respaldo remoto.",
+    "Comprimir los datos históricos de las tablas.",
+    "Cifrar las columnas que contienen datos sensibles."
+   ],
+   "e": "Útil ante errores humanos."
+  },
+  {
+   "q": "En una base de datos, las pruebas periódicas de restauración de las copias son necesarias porque:",
+   "o": [
+    "Una copia que nunca se ha probado no garantiza la recuperación.",
+    "Los gestores borran automáticamente las copias que no se han restaurado nunca.",
+    "Las copias caducan legalmente a los treinta días.",
+    "Así se actualizan las estadísticas del optimizador."
+   ],
+   "e": "Buena práctica esencial."
+  },
+  {
+   "q": "El modelo de recuperación simple de SQL Server se caracteriza porque:",
+   "o": [
+    "Trunca el log automáticamente y no admite recuperación a un instante.",
+    "Conserva todo el log de transacciones y permite recuperar hasta cualquier instante.",
+    "Solo registra mínimamente las operaciones masivas de carga.",
+    "Replica el log a un servidor en espera de forma síncrona."
+   ],
+   "e": "El de registro masivo minimiza el log de operaciones masivas."
+  },
+  {
+   "q": "La utilidad de PostgreSQL que copia todas las bases de datos del clúster, incluidos roles y tablespaces, en formato lógico es:",
+   "o": [
+    "pg_dumpall.",
+    "pg_dump.",
+    "pg_basebackup.",
+    "pg_ctl."
+   ],
+   "e": "pg_dump copia una sola base de datos."
+  },
+  {
+   "q": "El concepto de esquema (schema) en un SGBD relacional se refiere a:",
+   "o": [
+    "Un espacio de nombres que agrupa objetos como tablas, vistas y procedimientos.",
+    "El fichero físico donde se almacenan los datos de una tabla concreta.",
+    "La copia de seguridad completa de una base de datos en un momento dado.",
+    "El conjunto de privilegios asignados a un rol de administración."
+   ],
+   "e": "En Oracle, cada usuario tiene su esquema."
+  },
+  {
+   "q": "Los pools de conexiones a la base de datos en los servidores de aplicaciones sirven para:",
+   "o": [
+    "Reutilizar conexiones abiertas y limitar las conexiones simultáneas al gestor.",
+    "Repartir las tablas de la base de datos entre varios servidores para escalar horizontalmente.",
+    "Cifrar las conexiones entre la aplicación y la base de datos.",
+    "Replicar los datos a un servidor de respaldo."
+   ],
+   "e": "Abrir conexiones es costoso."
+  },
+  {
+   "q": "Separar los ficheros de datos y los ficheros de log de transacciones en discos distintos es una buena práctica porque:",
+   "o": [
+    "Mejora el rendimiento y facilita la recuperación si falla uno de los discos.",
+    "Es un requisito para poder crear índices sobre las tablas.",
+    "Permite que el log se cifre con una clave distinta a la de los datos.",
+    "Evita la necesidad de realizar copias de seguridad del log."
+   ],
+   "e": "El log se escribe secuencialmente."
+  },
+  {
+   "q": "La compresión de datos en un SGBD:",
+   "o": [
+    "Reduce el espacio y la E/S a cambio de un mayor uso de CPU.",
+    "Aumenta el espacio ocupado, pero mejora la seguridad.",
+    "Elimina la necesidad de crear índices.",
+    "Solo es posible en las copias de seguridad lógicas."
+   ],
+   "e": "Habitual en tablas históricas."
+  },
+  {
+   "q": "Antes de aplicar un parche al SGBD en producción, el DBA debe:",
+   "o": [
+    "Probarlo en un entorno previo y disponer de una copia y un plan de vuelta atrás.",
+    "Aplicarlo directamente en producción para no retrasar las correcciones de seguridad críticas.",
+    "Desactivar las copias de seguridad para que no interfieran.",
+    "Eliminar los índices para acelerar la instalación."
+   ],
+   "e": "Coordinado con sistemas y con ventana de mantenimiento."
+  },
+  {
+   "q": "En MySQL, el motor MyISAM se diferencia de InnoDB en que:",
+   "o": [
+    "No admite transacciones ni claves ajenas y bloquea a nivel de tabla.",
+    "Admite transacciones ACID completas y bloqueos a nivel de fila con MVCC.",
+    "Es el motor por defecto desde MySQL 5.5.",
+    "Almacena los datos exclusivamente en memoria."
+   ],
+   "e": "InnoDB es transaccional y bloquea por fila."
+  },
+  {
+   "q": "Las réplicas de lectura de una base de datos pueden utilizarse para:",
+   "o": [
+    "Descargar del servidor principal las consultas de solo lectura.",
+    "Recibir las escrituras cuando el principal está saturado.",
+    "Sustituir a las copias de seguridad.",
+    "Almacenar los datos temporales de las sesiones."
+   ],
+   "e": "Mejoran la escalabilidad de las lecturas."
+  }
+ ]
+}
