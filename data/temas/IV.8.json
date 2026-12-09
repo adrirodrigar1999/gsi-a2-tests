@@ -1,0 +1,605 @@
+{
+ "tema": "IV.8",
+ "preguntas": [
+  {
+   "q": "El estándar del IEEE para las redes Ethernet es el:",
+   "o": [
+    "802.3.",
+    "802.5.",
+    "802.11.",
+    "802.4."
+   ],
+   "e": "802.4 Token Bus, 802.5 Token Ring, 802.11 Wi-Fi."
+  },
+  {
+   "q": "El estándar IEEE 802.5 corresponde a:",
+   "o": [
+    "Token Ring.",
+    "Token Bus.",
+    "Ethernet.",
+    "Redes inalámbricas."
+   ],
+   "e": "Método de acceso por paso de testigo."
+  },
+  {
+   "q": "Una red Ethernet con conmutadores tiene una topología física en:",
+   "o": [
+    "Estrella.",
+    "Anillo.",
+    "Bus.",
+    "Malla completa."
+   ],
+   "e": "Con topología lógica en bus en la Ethernet clásica."
+  },
+  {
+   "q": "En el modelo IEEE 802, la capa de enlace se divide en las subcapas:",
+   "o": [
+    "LLC y MAC.",
+    "PHY y PMD.",
+    "IP y ARP.",
+    "TCP y UDP."
+   ],
+   "e": "LLC: control de enlace lógico; MAC: control de acceso al medio."
+  },
+  {
+   "q": "La subcapa LLC (802.2) se encarga de:",
+   "o": [
+    "Identificar el protocolo de red y controlar errores y flujo.",
+    "Controlar el acceso al medio y resolver las colisiones.",
+    "Codificar los bits en señales eléctricas u ópticas.",
+    "Asignar las direcciones IP y las máscaras de subred a los equipos."
+   ],
+   "e": "La MAC controla el acceso al medio."
+  },
+  {
+   "q": "Una dirección MAC tiene un tamaño de:",
+   "o": [
+    "48 bits.",
+    "32 bits.",
+    "64 bits.",
+    "128 bits."
+   ],
+   "e": "Los primeros 24 bits identifican al fabricante (OUI)."
+  },
+  {
+   "q": "El tamaño mínimo de una trama Ethernet, sin preámbulo, es de:",
+   "o": [
+    "64 bytes.",
+    "46 bytes.",
+    "128 bytes.",
+    "32 bytes."
+   ],
+   "e": "El máximo es 1518 bytes sin etiqueta."
+  },
+  {
+   "q": "La carga útil (payload) de una trama Ethernet estándar va de:",
+   "o": [
+    "46 a 1500 bytes.",
+    "64 a 1518 bytes.",
+    "0 a 1500 bytes.",
+    "46 a 9000 bytes."
+   ],
+   "e": "La MTU estándar es de 1500 bytes."
+  },
+  {
+   "q": "Las tramas Ethernet de mayor tamaño que el estándar, con una MTU de unos 9000 bytes, se denominan:",
+   "o": [
+    "Jumbo frames.",
+    "Runt frames.",
+    "Giant frames.",
+    "Tagged frames."
+   ],
+   "e": "Habituales en redes de almacenamiento."
+  },
+  {
+   "q": "El campo de la trama Ethernet que permite detectar errores es el:",
+   "o": [
+    "CRC (FCS) de 4 bytes.",
+    "Preámbulo de 7 bytes.",
+    "Campo tipo de 2 bytes.",
+    "SFD de 1 byte."
+   ],
+   "e": "Frame Check Sequence."
+  },
+  {
+   "q": "El método de acceso al medio de la Ethernet clásica es:",
+   "o": [
+    "CSMA/CD.",
+    "CSMA/CA.",
+    "Paso de testigo.",
+    "Sondeo (polling)."
+   ],
+   "e": "CSMA/CA es el de Wi-Fi."
+  },
+  {
+   "q": "El método de acceso CSMA/CA, que evita colisiones en lugar de detectarlas, se utiliza en:",
+   "o": [
+    "Las redes inalámbricas Wi-Fi.",
+    "La Ethernet clásica en bus.",
+    "Las redes Token Ring.",
+    "Las redes de fibra óptica."
+   ],
+   "e": "En el medio radio no es posible detectar las colisiones."
+  },
+  {
+   "q": "En CSMA 1-persistente, si el canal está ocupado la estación:",
+   "o": [
+    "Sigue escuchando y transmite en cuanto queda libre.",
+    "Espera un tiempo aleatorio antes de volver a escuchar.",
+    "Transmite con probabilidad p o espera con probabilidad 1-p.",
+    "Abandona la transmisión y notifica el error."
+   ],
+   "e": "La no persistente espera un tiempo aleatorio."
+  },
+  {
+   "q": "Las técnicas de acceso al medio por selección incluyen:",
+   "o": [
+    "El sondeo y el paso de testigo.",
+    "ALOHA puro y ALOHA ranurado.",
+    "CSMA/CD y CSMA/CA.",
+    "TDMA y FDMA."
+   ],
+   "e": "Frente a las técnicas por contienda."
+  },
+  {
+   "q": "El estándar Fast Ethernet (100 Mbps) es el:",
+   "o": [
+    "IEEE 802.3u.",
+    "IEEE 802.3z.",
+    "IEEE 802.3ab.",
+    "IEEE 802.3ae."
+   ],
+   "e": "802.3ab es 1000BASE-T y 802.3ae 10 Gigabit Ethernet."
+  },
+  {
+   "q": "El estándar 1000BASE-T de Gigabit Ethernet sobre par trenzado es el:",
+   "o": [
+    "IEEE 802.3ab.",
+    "IEEE 802.3u.",
+    "IEEE 802.3z.",
+    "IEEE 802.3an."
+   ],
+   "e": "802.3z es Gigabit Ethernet sobre fibra."
+  },
+  {
+   "q": "En la nomenclatura Ethernet, en «100BASE-FX» la parte «FX» indica:",
+   "o": [
+    "El medio de transmisión, fibra óptica.",
+    "La velocidad de transmisión en Mbps.",
+    "La modulación en banda base.",
+    "La longitud máxima del segmento en metros."
+   ],
+   "e": "[velocidad][BASE][medio]."
+  },
+  {
+   "q": "Un dominio de colisión es:",
+   "o": [
+    "El conjunto de dispositivos cuyas tramas pueden colisionar entre sí.",
+    "El conjunto de dispositivos que reciben una trama de difusión.",
+    "El conjunto de redes interconectadas por un mismo router.",
+    "El conjunto de puertos asignados a una misma VLAN."
+   ],
+   "e": "Los switches separan dominios de colisión."
+  },
+  {
+   "q": "Los routers, a diferencia de los switches, separan:",
+   "o": [
+    "Dominios de colisión y dominios de difusión.",
+    "Solo los dominios de colisión, como los switches.",
+    "Solo los dominios de difusión.",
+    "Ningún tipo de dominio."
+   ],
+   "e": "Los switches solo separan dominios de colisión (sin VLAN)."
+  },
+  {
+   "q": "Un puente transparente reenvía una trama de un segmento a otro cuando:",
+   "o": [
+    "El destino está en otro segmento, es de grupo o es desconocido.",
+    "El destino está en el mismo segmento que la estación de origen.",
+    "La trama contiene una etiqueta 802.1Q de VLAN.",
+    "La trama es menor de 64 bytes."
+   ],
+   "e": "Funciona en modo promiscuo."
+  },
+  {
+   "q": "En la conmutación de tramas almacenamiento y reenvío (store and forward), el switch:",
+   "o": [
+    "Recibe la trama completa y comprueba el CRC antes de reenviarla.",
+    "Reenvía la trama en cuanto lee la dirección MAC de destino.",
+    "Reenvía la trama tras leer los primeros 64 bytes recibidos.",
+    "Reenvía todas las tramas a todos los puertos del switch."
+   ],
+   "e": "La segunda opción es cut-through; la tercera, libre de fragmentos."
+  },
+  {
+   "q": "La conmutación cut-through libre de fragmentos reenvía la trama tras leer:",
+   "o": [
+    "Los primeros 64 bytes.",
+    "La trama completa.",
+    "Solo la MAC de destino.",
+    "La cabecera IP."
+   ],
+   "e": "Así descarta los fragmentos de colisión."
+  },
+  {
+   "q": "Una mejora de las redes Ethernet conmutadas frente a las basadas en hub es:",
+   "o": [
+    "La transmisión en full-duplex sin colisiones.",
+    "La eliminación de las direcciones MAC.",
+    "El uso obligatorio de fibra óptica.",
+    "La difusión de todas las tramas a todos los puertos."
+   ],
+   "e": "Cada puerto es su propio dominio de colisión."
+  },
+  {
+   "q": "Una VLAN es:",
+   "o": [
+    "Una agrupación lógica de equipos, aunque estén físicamente separados.",
+    "Una red privada virtual cifrada que se establece a través de Internet.",
+    "Una red inalámbrica de área local con autenticación corporativa.",
+    "Una red de almacenamiento dedicada para los servidores."
+   ],
+   "e": "Cada VLAN es un dominio de difusión."
+  },
+  {
+   "q": "El estándar que define el etiquetado de tramas para las VLAN es el:",
+   "o": [
+    "IEEE 802.1Q.",
+    "IEEE 802.1X.",
+    "IEEE 802.1D.",
+    "IEEE 802.3ad."
+   ],
+   "e": "Añade una etiqueta de 4 bytes; trama máxima de 1522 bytes."
+  },
+  {
+   "q": "La etiqueta 802.1Q añade a la trama Ethernet:",
+   "o": [
+    "4 bytes.",
+    "2 bytes.",
+    "8 bytes.",
+    "12 bytes."
+   ],
+   "e": "Incluye el identificador de VLAN de 12 bits."
+  },
+  {
+   "q": "El tipo de VLAN más común, en el que se especifica qué puertos del switch pertenecen a cada VLAN, es la VLAN:",
+   "o": [
+    "Por puerto (nivel 1).",
+    "Por dirección MAC.",
+    "Por protocolo.",
+    "Por subred IP."
+   ],
+   "e": "No permite la movilidad sin reconfigurar."
+  },
+  {
+   "q": "La VLAN asignada en función de la dirección MAC del equipo tiene la ventaja de que:",
+   "o": [
+    "El usuario puede cambiar de puerto sin reconfigurar la VLAN.",
+    "No es necesario registrar ninguna dirección en el switch.",
+    "Separa el tráfico de cada aplicación en una VLAN distinta.",
+    "Es la única que admite el etiquetado 802.1Q."
+   ],
+   "e": "Pero hay que asignar los miembros uno a uno."
+  },
+  {
+   "q": "El protocolo propietario de Cisco para la gestión centralizada de las VLAN es:",
+   "o": [
+    "VTP.",
+    "STP.",
+    "LACP.",
+    "CDP."
+   ],
+   "e": "VLAN Trunking Protocol."
+  },
+  {
+   "q": "El protocolo Spanning Tree (STP) se utiliza para:",
+   "o": [
+    "Evitar los bucles en redes de nivel 2 con enlaces redundantes.",
+    "Asignar automáticamente las direcciones IP a los equipos.",
+    "Repartir el tráfico entre varios enlaces agregados.",
+    "Encaminar los paquetes entre distintas subredes IP."
+   ],
+   "e": "Estandarizado como IEEE 802.1D."
+  },
+  {
+   "q": "Los switches que ejecutan STP intercambian mensajes denominados:",
+   "o": [
+    "BPDU.",
+    "LSA.",
+    "PDU de LLDP.",
+    "Hello de OSPF."
+   ],
+   "e": "Bridge Protocol Data Units."
+  },
+  {
+   "q": "En STP, el estado en el que el puerto descarta las tramas de datos pero ya actualiza su tabla de direcciones MAC es el de:",
+   "o": [
+    "Aprendizaje (learning).",
+    "Escucha (listening).",
+    "Bloqueo (blocking).",
+    "Desactivado (disabled)."
+   ],
+   "e": "Después pasa a envío."
+  },
+  {
+   "q": "El protocolo Rapid Spanning Tree (RSTP), que reduce significativamente el tiempo de convergencia, es el:",
+   "o": [
+    "IEEE 802.1w.",
+    "IEEE 802.1s.",
+    "IEEE 802.1D.",
+    "IEEE 802.1Q."
+   ],
+   "e": "Mantiene la compatibilidad con STP."
+  },
+  {
+   "q": "El protocolo Multiple Spanning Tree (MSTP), que introduce el concepto de región, es el:",
+   "o": [
+    "IEEE 802.1s.",
+    "IEEE 802.1w.",
+    "IEEE 802.1X.",
+    "IEEE 802.1p."
+   ],
+   "e": "Permite instancias de STP por grupos de VLAN."
+  },
+  {
+   "q": "En RSTP, los estados de los puertos son:",
+   "o": [
+    "Discarding, learning y forwarding.",
+    "Bloqueo, escucha, aprendizaje, envío y desactivado.",
+    "Activo, pasivo y en espera.",
+    "Raíz, designado y alternativo."
+   ],
+   "e": "La segunda opción son los estados de STP."
+  },
+  {
+   "q": "La agregación de varios enlaces físicos en uno lógico se normaliza en el protocolo:",
+   "o": [
+    "LACP (IEEE 802.3ad).",
+    "STP (IEEE 802.1D).",
+    "VTP (propietario de Cisco).",
+    "LLDP (IEEE 802.1AB)."
+   ],
+   "e": "Aumenta el ancho de banda y la tolerancia a fallos."
+  },
+  {
+   "q": "El protocolo de descubrimiento de vecinos de nivel 2 normalizado por el IEEE es:",
+   "o": [
+    "LLDP (802.1AB).",
+    "CDP (Cisco).",
+    "ARP (RFC 826).",
+    "NDP (IPv6, RFC 4861)."
+   ],
+   "e": "CDP es el equivalente propietario de Cisco."
+  },
+  {
+   "q": "La priorización del tráfico a nivel 2 mediante 3 bits en la etiqueta VLAN se define en el estándar:",
+   "o": [
+    "IEEE 802.1p.",
+    "IEEE 802.1X.",
+    "IEEE 802.1s.",
+    "IEEE 802.3af."
+   ],
+   "e": "Clase de servicio (CoS)."
+  },
+  {
+   "q": "El estándar de control de acceso a la red basado en puertos, que autentica al dispositivo antes de permitirle el tráfico, es el:",
+   "o": [
+    "IEEE 802.1X.",
+    "IEEE 802.1Q.",
+    "IEEE 802.1D.",
+    "IEEE 802.3at."
+   ],
+   "e": "Usa EAP y normalmente un servidor RADIUS."
+  },
+  {
+   "q": "En la arquitectura 802.1X, el elemento que valida las credenciales del suplicante es el:",
+   "o": [
+    "Servidor de autenticación (normalmente RADIUS).",
+    "Autenticador (el switch o el punto de acceso).",
+    "Suplicante (el equipo que solicita el acceso).",
+    "Servidor DHCP de la red local."
+   ],
+   "e": "El switch actúa como autenticador."
+  },
+  {
+   "q": "La funcionalidad port security de un switch permite:",
+   "o": [
+    "Limitar las direcciones MAC autorizadas en cada puerto.",
+    "Cifrar el tráfico que circula por cada puerto.",
+    "Asignar automáticamente cada puerto a una VLAN.",
+    "Repartir el tráfico entre varios puertos agregados."
+   ],
+   "e": "Mitiga la conexión de equipos no autorizados."
+  },
+  {
+   "q": "El ataque que satura la tabla de direcciones MAC de un switch para que difunda todas las tramas se denomina:",
+   "o": [
+    "MAC flooding.",
+    "ARP spoofing.",
+    "VLAN hopping.",
+    "DHCP starvation."
+   ],
+   "e": "Se mitiga con port security."
+  },
+  {
+   "q": "El ataque que envía respuestas ARP falsas para suplantar la dirección MAC de otro equipo es el:",
+   "o": [
+    "ARP spoofing.",
+    "MAC flooding.",
+    "SYN flood.",
+    "DNS spoofing."
+   ],
+   "e": "Permite ataques de intermediario; se mitiga con Dynamic ARP Inspection."
+  },
+  {
+   "q": "La funcionalidad DHCP snooping de un switch sirve para:",
+   "o": [
+    "Impedir servidores DHCP no autorizados en la red.",
+    "Asignar direcciones IP fijas a los servidores.",
+    "Repartir la carga entre varios servidores DHCP.",
+    "Cifrar las peticiones DHCP de los clientes."
+   ],
+   "e": "Distingue puertos de confianza y no confiables."
+  },
+  {
+   "q": "El ataque VLAN hopping consiste en:",
+   "o": [
+    "Acceder al tráfico de otra VLAN aprovechando el troncal o el doble etiquetado.",
+    "Saturar la tabla MAC del switch para que difunda todas las tramas recibidas.",
+    "Suplantar al servidor DHCP de la red para asignar una puerta de enlace falsa.",
+    "Enviar BPDU falsas para convertirse en el puente raíz del árbol."
+   ],
+   "e": "Se mitiga desactivando la negociación de troncales y no usando la VLAN nativa."
+  },
+  {
+   "q": "Una DMZ (zona desmilitarizada) es:",
+   "o": [
+    "Un segmento de red aislado donde se ubican los servidores accesibles desde Internet.",
+    "La red interna donde se encuentran los puestos de trabajo de los empleados.",
+    "Una VLAN reservada exclusivamente para la gestión de los equipos de red.",
+    "El conjunto de enlaces redundantes bloqueados por el protocolo STP."
+   ],
+   "e": "Protegida por cortafuegos."
+  },
+  {
+   "q": "Un hub o concentrador opera en el nivel:",
+   "o": [
+    "Físico.",
+    "De enlace.",
+    "De red.",
+    "De transporte."
+   ],
+   "e": "Repite la señal por todos los puertos."
+  },
+  {
+   "q": "Un switch de nivel 3 se caracteriza por:",
+   "o": [
+    "Conmutar tramas y además encaminar entre VLAN o subredes.",
+    "Repetir la señal eléctrica por todos sus puertos.",
+    "Filtrar el tráfico según el contenido de las aplicaciones.",
+    "Traducir direcciones privadas a públicas."
+   ],
+   "e": "Combina switch y router."
+  },
+  {
+   "q": "En el modelo OSI, el nivel que se ocupa del direccionamiento lógico y el encaminamiento es el nivel:",
+   "o": [
+    "De red (3).",
+    "De enlace (2).",
+    "De transporte (4).",
+    "De sesión (5)."
+   ],
+   "e": "En TCP/IP corresponde a IP."
+  },
+  {
+   "q": "La norma IEEE 802.3ae corresponde a:",
+   "o": [
+    "10 Gigabit Ethernet.",
+    "Gigabit Ethernet sobre fibra.",
+    "Ethernet sobre par trenzado a 100 Mbps.",
+    "Alimentación PoE+."
+   ],
+   "e": "802.3an es 10GBASE-T."
+  },
+  {
+   "q": "El estándar IEEE 802.3ba define:",
+   "o": [
+    "40 y 100 Gigabit Ethernet.",
+    "Gigabit Ethernet sobre cobre.",
+    "10 Gigabit Ethernet sobre fibra.",
+    "Ethernet en automoción."
+   ],
+   "e": "Publicado en 2010."
+  },
+  {
+   "q": "En una LAN, el protocolo que resuelve una dirección IPv4 en una dirección MAC es:",
+   "o": [
+    "ARP.",
+    "RARP.",
+    "DNS.",
+    "DHCP."
+   ],
+   "e": "En IPv6 lo hace NDP."
+  },
+  {
+   "q": "Las redes LAN son generalmente redes de tipo:",
+   "o": [
+    "Difusión (broadcast).",
+    "Punto a punto.",
+    "Conmutación de circuitos.",
+    "Conmutación de células."
+   ],
+   "e": "Un medio compartido o un dominio de difusión común."
+  },
+  {
+   "q": "La negociación automática entre dos interfaces Ethernet de la velocidad y el modo dúplex se denomina:",
+   "o": [
+    "Autonegociación.",
+    "Agregación de enlaces.",
+    "Conmutación por circuito.",
+    "Detección de portadora."
+   ],
+   "e": "Un desajuste de dúplex degrada mucho el rendimiento."
+  },
+  {
+   "q": "La función de un puente con encaminamiento desde el origen (source routing) se caracteriza porque:",
+   "o": [
+    "Las estaciones indican el camino que seguirá la trama.",
+    "El puente decide el camino sin intervención de las estaciones.",
+    "El camino se calcula con el protocolo Spanning Tree.",
+    "Las tramas se difunden por todos los segmentos."
+   ],
+   "e": "Propio de Token Ring."
+  },
+  {
+   "q": "En STP, el puente raíz se elige como el que tiene:",
+   "o": [
+    "El menor identificador de puente (prioridad y MAC).",
+    "El mayor número de puertos activos en estado de envío.",
+    "La mayor velocidad de enlace.",
+    "La dirección IP de gestión más baja."
+   ],
+   "e": "Todos los caminos se calculan hacia él."
+  },
+  {
+   "q": "La segmentación de la red local en VLAN contribuye a la seguridad porque:",
+   "o": [
+    "Aísla el tráfico de difusión y permite filtrar entre segmentos.",
+    "Cifra automáticamente todas las tramas que circulan por la red.",
+    "Impide que los equipos obtengan una dirección IP por DHCP.",
+    "Elimina la necesidad de cortafuegos en el perímetro."
+   ],
+   "e": "El tráfico entre VLAN pasa por un equipo de nivel 3."
+  },
+  {
+   "q": "El sistema NAC (Network Access Control) permite:",
+   "o": [
+    "Comprobar la identidad y el estado de seguridad de un equipo antes de admitirlo.",
+    "Traducir las direcciones IP privadas en direcciones públicas en el router frontera.",
+    "Asignar automáticamente las VLAN según el protocolo de red de la trama.",
+    "Monitorizar el tráfico de la red mediante sondas RMON."
+   ],
+   "e": "Se apoya en 802.1X."
+  },
+  {
+   "q": "La familia de normas IEEE 802 está desarrollada por el comité:",
+   "o": [
+    "IEEE 802 LAN/MAN Standards Committee.",
+    "IETF Network Working Group (RFC).",
+    "UIT-T Comisión de Estudio 15 (transporte).",
+    "ISO/IEC JTC 1/SC 27."
+   ],
+   "e": "El IETF publica los RFC de los protocolos de Internet."
+  },
+  {
+   "q": "El estándar IEEE 802.3ad/802.1AX permite agrupar varios enlaces físicos entre dos equipos para:",
+   "o": [
+    "Sumar ancho de banda y tolerar el fallo de un enlace.",
+    "Evitar los bucles bloqueando los enlaces redundantes.",
+    "Separar el tráfico de cada VLAN en un enlace distinto.",
+    "Alimentar a los dispositivos conectados por el cable."
+   ],
+   "e": "Link Aggregation (LACP)."
+  }
+ ]
+}

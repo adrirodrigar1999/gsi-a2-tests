@@ -1,0 +1,605 @@
+{
+ "tema": "IV.7",
+ "preguntas": [
+  {
+   "q": "Las normas de referencia del cableado estructurado son:",
+   "o": [
+    "ANSI/TIA-568 e ISO/IEC 11801.",
+    "IEEE 802.3 e IEEE 802.11.",
+    "ANSI/TIA-942 e ISO/IEC 27001.",
+    "EN 50600 e ISO/IEC 22237."
+   ],
+   "e": "Su equivalente europeo es la serie EN 50173."
+  },
+  {
+   "q": "La vida útil esperada de un sistema de cableado estructurado es de:",
+   "o": [
+    "15 a 25 años.",
+    "3 a 5 años.",
+    "5 a 8 años.",
+    "40 a 50 años."
+   ],
+   "e": "Por eso se recomienda la categoría 6A en obra nueva."
+  },
+  {
+   "q": "La pérdida de potencia de la señal con la distancia en un medio de transmisión se denomina:",
+   "o": [
+    "Atenuación.",
+    "Distorsión.",
+    "Diafonía.",
+    "Dispersión modal."
+   ],
+   "e": "Se mide en dB."
+  },
+  {
+   "q": "La impedancia característica del cable de par trenzado es de:",
+   "o": [
+    "100 ohmios.",
+    "50 ohmios.",
+    "75 ohmios.",
+    "120 ohmios."
+   ],
+   "e": "El coaxial de Ethernet era de 50 ohmios y el de CATV de 75."
+  },
+  {
+   "q": "El trenzado de los pares de cobre sirve principalmente para:",
+   "o": [
+    "Cancelar interferencias y diafonía.",
+    "Aumentar la resistencia mecánica.",
+    "Reducir el diámetro del cable.",
+    "Permitir la alimentación PoE."
+   ],
+   "e": "Cada par se trenza con un paso distinto."
+  },
+  {
+   "q": "En la nomenclatura de los cables de par trenzado, un cable S/FTP tiene:",
+   "o": [
+    "Malla global y lámina en cada par.",
+    "Lámina global y pares sin pantalla.",
+    "Ninguna pantalla global ni por par.",
+    "Lámina global y malla en cada par."
+   ],
+   "e": "La primera letra indica la pantalla global y la segunda la de cada par."
+  },
+  {
+   "q": "Un cable U/UTP se caracteriza por:",
+   "o": [
+    "No tener pantalla global ni en los pares.",
+    "Tener una lámina global sobre todos los pares.",
+    "Tener una malla global y lámina en cada par.",
+    "Tener una lámina individual en cada par."
+   ],
+   "e": "Unshielded."
+  },
+  {
+   "q": "La categoría de par trenzado con un ancho de banda de 100 MHz, adecuada para 1000BASE-T, es la:",
+   "o": [
+    "5e.",
+    "3.",
+    "6A.",
+    "8."
+   ],
+   "e": "La 6 llega a 250 MHz y la 6A a 500 MHz."
+  },
+  {
+   "q": "La categoría 6 permite 10 Gbps en distancias de aproximadamente:",
+   "o": [
+    "Hasta 55 m.",
+    "Hasta 100 m.",
+    "Hasta 30 m.",
+    "Hasta 300 m."
+   ],
+   "e": "La 6A permite 10GBASE-T a 100 m."
+  },
+  {
+   "q": "La categoría mínima recomendada en una instalación nueva, que admite 10GBASE-T a 100 m, es la:",
+   "o": [
+    "6A.",
+    "5e.",
+    "6.",
+    "7A."
+   ],
+   "e": "500 MHz."
+  },
+  {
+   "q": "El ancho de banda de la categoría 6A es de:",
+   "o": [
+    "500 MHz.",
+    "250 MHz.",
+    "1000 MHz.",
+    "100 MHz."
+   ],
+   "e": "Clase EA en ISO."
+  },
+  {
+   "q": "La categoría 8 de par trenzado, con 2000 MHz, se utiliza para:",
+   "o": [
+    "Enlaces cortos de 25/40GBASE-T en el CPD, hasta 30 m.",
+    "El cableado horizontal de oficinas hasta 100 m.",
+    "La telefonía analógica y el 10BASE-T heredado.",
+    "Los enlaces troncales entre edificios de un campus."
+   ],
+   "e": "Clase I/II en ISO."
+  },
+  {
+   "q": "Las categorías 7/7A apenas se desplegaron porque:",
+   "o": [
+    "Exigen conectores propios distintos del RJ45 y la 6A ya cubre 10 Gbps.",
+    "No admiten la alimentación PoE de los dispositivos conectados ni el estándar 802.3bt.",
+    "Su ancho de banda es inferior al de la categoría 6A.",
+    "No están reconocidas por ninguna norma internacional."
+   ],
+   "e": "Conectores GG45 o TERA."
+  },
+  {
+   "q": "La norma IEEE 802.3bz (NBASE-T) define:",
+   "o": [
+    "2.5GBASE-T sobre categoría 5e y 5GBASE-T sobre categoría 6.",
+    "10GBASE-T sobre categoría 6A hasta 100 metros de canal completo.",
+    "La alimentación PoE por los cuatro pares a 90 W.",
+    "40GBASE-T sobre categoría 8 hasta 30 metros."
+   ],
+   "e": "Para reaprovechar el cableado, por ejemplo para AP Wi-Fi 6."
+  },
+  {
+   "q": "El Ethernet original 10BASE2 utilizaba:",
+   "o": [
+    "Cable coaxial fino con conectores BNC en bus.",
+    "Par trenzado de categoría 3 en estrella.",
+    "Fibra óptica multimodo con conectores ST.",
+    "Cable coaxial grueso con transceptores vampiro."
+   ],
+   "e": "10BASE5 era el coaxial grueso."
+  },
+  {
+   "q": "Hoy el cable coaxial pervive principalmente en:",
+   "o": [
+    "Las redes de televisión por cable CATV/HFC.",
+    "El cableado horizontal de las oficinas.",
+    "Los enlaces troncales de los edificios.",
+    "Las redes de los centros de datos."
+   ],
+   "e": "Con impedancia de 75 ohmios."
+  },
+  {
+   "q": "La fibra óptica confina la luz en el núcleo mediante:",
+   "o": [
+    "Reflexión total interna.",
+    "Difracción en el revestimiento.",
+    "Absorción selectiva.",
+    "Polarización."
+   ],
+   "e": "El revestimiento tiene menor índice de refracción."
+  },
+  {
+   "q": "Una ventaja de la fibra óptica frente al cobre es:",
+   "o": [
+    "Su inmunidad a las interferencias electromagnéticas.",
+    "Su menor coste de terminación y conectorización.",
+    "La posibilidad de alimentar dispositivos por el cable.",
+    "Su mayor resistencia a curvaturas pronunciadas."
+   ],
+   "e": "También baja atenuación y mayor seguridad frente a escuchas."
+  },
+  {
+   "q": "La ventana de transmisión de 850 nm se utiliza principalmente con fibra:",
+   "o": [
+    "Multimodo.",
+    "Monomodo.",
+    "De plástico.",
+    "Dispersión desplazada."
+   ],
+   "e": "La monomodo usa 1310 y 1550 nm."
+  },
+  {
+   "q": "El diámetro del núcleo de la fibra monomodo es de aproximadamente:",
+   "o": [
+    "9 µm.",
+    "50 µm.",
+    "62,5 µm.",
+    "125 µm."
+   ],
+   "e": "125 µm es el diámetro del revestimiento."
+  },
+  {
+   "q": "La fibra multimodo actual tiene un núcleo de:",
+   "o": [
+    "50 µm.",
+    "9 µm.",
+    "125 µm.",
+    "200 µm."
+   ],
+   "e": "La antigua OM1 era de 62,5 µm."
+  },
+  {
+   "q": "La fibra que se utiliza en los enlaces troncales de larga distancia, el acceso FTTH y las redes de operador es la:",
+   "o": [
+    "Monomodo.",
+    "Multimodo OM3.",
+    "Multimodo OM1.",
+    "De plástico."
+   ],
+   "e": "Alcances de kilómetros."
+  },
+  {
+   "q": "La fibra OS2 es una fibra monomodo:",
+   "o": [
+    "De exterior en tubo holgado, con unos 0,4 dB/km.",
+    "De interior con cable ajustado y hasta 1 dB/km.",
+    "Multimodo optimizada para multiplexación SWDM.",
+    "De plástico para enlaces domésticos cortos."
+   ],
+   "e": "OS1 es la especificación de interior."
+  },
+  {
+   "q": "La fibra multimodo OM4 permite 10 Gbps hasta una distancia de:",
+   "o": [
+    "550 m.",
+    "300 m.",
+    "100 m.",
+    "2.000 m."
+   ],
+   "e": "OM3 llega a 300 m."
+  },
+  {
+   "q": "La fibra OM5 se caracteriza por:",
+   "o": [
+    "Admitir multiplexación por longitud de onda corta (SWDM).",
+    "Tener un núcleo de 9 µm para largas distancias.",
+    "Estar fabricada en plástico para entornos domésticos.",
+    "Ser la fibra monomodo de exterior más habitual."
+   ],
+   "e": "Multimodo de banda ancha."
+  },
+  {
+   "q": "El conector de fibra de pequeño factor de forma más habitual es el:",
+   "o": [
+    "LC.",
+    "ST.",
+    "SC.",
+    "FC."
+   ],
+   "e": "ST es de bayoneta y legado."
+  },
+  {
+   "q": "Los conectores MPO/MTP se utilizan para:",
+   "o": [
+    "Enlaces paralelos de alta densidad con muchas fibras.",
+    "Conectar el par trenzado a los paneles de parcheo.",
+    "Terminar el cable coaxial de las redes CATV.",
+    "Conectar las antenas Wi-Fi a los puntos de acceso."
+   ],
+   "e": "Habituales en troncales preconectorizados del CPD."
+  },
+  {
+   "q": "El pulido APC de los conectores de fibra se caracteriza por:",
+   "o": [
+    "Un corte en ángulo de 8°, color verde, obligado en FTTH/GPON.",
+    "Un corte recto con pulido convexo, de color azul en la fibra monomodo.",
+    "Ser compatible y conectable con los conectores UPC.",
+    "Usarse exclusivamente en la fibra multimodo."
+   ],
+   "e": "Mejor pérdida de retorno; no conectable con UPC."
+  },
+  {
+   "q": "En el cableado estructurado, el subsistema que interconecta la sala de equipos con los repartidores de planta es el:",
+   "o": [
+    "Troncal o vertical (backbone).",
+    "Horizontal de planta.",
+    "Área de trabajo del usuario final.",
+    "Acometida de operadores."
+   ],
+   "e": "Habitualmente de fibra óptica."
+  },
+  {
+   "q": "La longitud máxima del enlace permanente horizontal es de:",
+   "o": [
+    "90 m.",
+    "100 m.",
+    "55 m.",
+    "150 m."
+   ],
+   "e": "Más 10 m de latiguillos: canal de 100 m."
+  },
+  {
+   "q": "La longitud máxima del canal horizontal, incluidos los latiguillos, es de:",
+   "o": [
+    "100 m.",
+    "90 m.",
+    "110 m.",
+    "80 m."
+   ],
+   "e": "90 m de enlace permanente más 10 m."
+  },
+  {
+   "q": "En el subsistema horizontal:",
+   "o": [
+    "Solo se admite un único punto de consolidación, sin empalmes ni derivaciones.",
+    "Se admiten tantos empalmes como sean necesarios para llegar a la toma.",
+    "Es obligatorio utilizar fibra óptica monomodo hasta cada puesto.",
+    "La longitud máxima depende siempre del medio utilizado."
+   ],
+   "e": "Es siempre de 90 + 10 m."
+  },
+  {
+   "q": "Un MUTOA es:",
+   "o": [
+    "Un punto que agrupa las tomas de varios usuarios en oficinas abiertas.",
+    "Un repartidor de campus que interconecta varios edificios mediante fibra monomodo.",
+    "Un conector de fibra óptica de alta densidad.",
+    "Un equipo de certificación del cableado de cobre."
+   ],
+   "e": "Multi-User Telecommunications Outlet Assembly."
+  },
+  {
+   "q": "En el área de trabajo se recomienda un mínimo de:",
+   "o": [
+    "Dos tomas por puesto de trabajo.",
+    "Una toma por cada dos puestos.",
+    "Cuatro tomas por puesto de trabajo.",
+    "Una toma por planta."
+   ],
+   "e": "Habitualmente voz y datos."
+  },
+  {
+   "q": "En la terminología ISO, el repartidor de planta se denomina:",
+   "o": [
+    "FD (floor distributor).",
+    "BD (building distributor).",
+    "CD (campus distributor).",
+    "TO (telecommunications outlet)."
+   ],
+   "e": "BD: edificio; CD: campus."
+  },
+  {
+   "q": "Como referencia de diseño, la distancia troncal orientativa en fibra monomodo es de:",
+   "o": [
+    "3.000 m.",
+    "2.000 m.",
+    "800 m.",
+    "90 m."
+   ],
+   "e": "2.000 m en multimodo; 800 m en cobre multipar."
+  },
+  {
+   "q": "En la norma ISO/IEC 11801, la clase de canal EA corresponde a componentes de categoría:",
+   "o": [
+    "6A.",
+    "6.",
+    "5e.",
+    "7A."
+   ],
+   "e": "D: 5e; E: 6; EA: 6A; F/FA: 7/7A."
+  },
+  {
+   "q": "La norma que regula la administración del cableado (etiquetado, registros y códigos de color) es la:",
+   "o": [
+    "ANSI/TIA-606.",
+    "ANSI/TIA-607.",
+    "ANSI/TIA-942.",
+    "ANSI/TIA-569."
+   ],
+   "e": "La 607 trata la puesta a tierra."
+  },
+  {
+   "q": "La norma ANSI/TIA-607 trata:",
+   "o": [
+    "La puesta a tierra y la continuidad de masas de telecomunicaciones.",
+    "El etiquetado y la administración del cableado estructurado.",
+    "La infraestructura de telecomunicaciones de los centros de datos.",
+    "Los requisitos de los componentes del par trenzado."
+   ],
+   "e": "Bonding."
+  },
+  {
+   "q": "La medida de certificación del cableado de cobre habitual en la recepción de obra es la del:",
+   "o": [
+    "Enlace permanente.",
+    "Canal completo con latiguillos.",
+    "Área de trabajo.",
+    "Punto de consolidación."
+   ],
+   "e": "Lo instalado de forma fija."
+  },
+  {
+   "q": "Los esquemas T568A y T568B se diferencian en que:",
+   "o": [
+    "Intercambian los pares naranja y verde.",
+    "Usan conectores distintos.",
+    "Uno es para fibra y otro para cobre.",
+    "Uno es para voz y otro para datos."
+   ],
+   "e": "No deben mezclarse en una misma instalación."
+  },
+  {
+   "q": "La diafonía en el extremo cercano del cable se denomina:",
+   "o": [
+    "NEXT.",
+    "ACR-F.",
+    "Pérdida de retorno.",
+    "Delay skew."
+   ],
+   "e": "Su suma de potencia es PS-NEXT."
+  },
+  {
+   "q": "La diafonía exógena (alien crosstalk) es especialmente relevante en la categoría:",
+   "o": [
+    "6A, entre cables adyacentes del mazo.",
+    "3, entre los pares de un mismo cable.",
+    "5e, entre el cable y los conectores.",
+    "Fibra óptica, entre las fibras del troncal."
+   ],
+   "e": "El cable apantallado la elimina."
+  },
+  {
+   "q": "El parámetro que mide la diferencia de retardo entre los pares de un cable es el:",
+   "o": [
+    "Desfase (delay skew).",
+    "NEXT.",
+    "Pérdida de inserción.",
+    "Resistencia DC."
+   ],
+   "e": "Crítico cuando los cuatro pares transmiten en paralelo."
+  },
+  {
+   "q": "La pérdida de retorno en un cable se debe a:",
+   "o": [
+    "Las reflexiones por desadaptación de impedancia.",
+    "El acoplamiento de señal entre pares adyacentes.",
+    "La pérdida de potencia con la distancia.",
+    "La diferencia de retardo entre los pares."
+   ],
+   "e": "Importante a alta frecuencia."
+  },
+  {
+   "q": "El equipo que localiza por reflectometría los eventos y fallos a lo largo de una fibra óptica es el:",
+   "o": [
+    "OTDR.",
+    "OLTS.",
+    "Certificador de cobre.",
+    "Analizador de espectro."
+   ],
+   "e": "El OLTS mide la pérdida del enlace con fuente y medidor."
+  },
+  {
+   "q": "La primera causa de problemas en los enlaces de fibra óptica es:",
+   "o": [
+    "La suciedad de los conectores.",
+    "La rotura del núcleo por tracción.",
+    "La interferencia electromagnética.",
+    "La humedad del revestimiento."
+   ],
+   "e": "Limpieza e inspección de conectores."
+  },
+  {
+   "q": "En la terminación del par trenzado no debe destrenzarse más de:",
+   "o": [
+    "13 mm.",
+    "5 cm.",
+    "25 mm.",
+    "2 mm."
+   ],
+   "e": "Buena práctica de instalación."
+  },
+  {
+   "q": "En la UE, el cable instalado de forma permanente en un edificio debe llevar marcado CE con una euroclase de reacción al fuego conforme al:",
+   "o": [
+    "Reglamento (UE) 305/2011 de productos de construcción.",
+    "Reglamento (UE) 2016/679 general de protección de datos.",
+    "Real Decreto 1112/2018 de accesibilidad web.",
+    "Reglamento de Baja Tensión de 2002."
+   ],
+   "e": "Obligatorio para cables desde el 1 de julio de 2017."
+  },
+  {
+   "q": "La euroclase de reacción al fuego de mejor comportamiento para cables es la:",
+   "o": [
+    "Aca.",
+    "Fca.",
+    "Eca.",
+    "Dca."
+   ],
+   "e": "De mejor a peor: Aca, B1ca, B2ca, Cca, Dca, Eca, Fca."
+  },
+  {
+   "q": "Las siglas LSZH aplicadas a la cubierta de un cable significan:",
+   "o": [
+    "Libre de halógenos y baja emisión de humos.",
+    "Apantallado con lámina global y malla de cobre.",
+    "Resistente a la humedad y al ozono.",
+    "Apto para exteriores enterrados."
+   ],
+   "e": "Low Smoke Zero Halogen."
+  },
+  {
+   "q": "La norma IEEE 802.3af (PoE) proporciona en el equipo alimentador una potencia de:",
+   "o": [
+    "15,4 W.",
+    "30 W.",
+    "60 W.",
+    "90 W."
+   ],
+   "e": "13 W llegan al dispositivo."
+  },
+  {
+   "q": "La norma IEEE 802.3at (PoE+) proporciona en el equipo alimentador:",
+   "o": [
+    "30 W.",
+    "15,4 W.",
+    "90 W.",
+    "45 W."
+   ],
+   "e": "25,5 W al dispositivo."
+  },
+  {
+   "q": "La norma IEEE 802.3bt (4PPoE) puede proporcionar hasta:",
+   "o": [
+    "90 W por los cuatro pares.",
+    "30 W por dos pares.",
+    "15,4 W por dos pares.",
+    "200 W por los cuatro pares."
+   ],
+   "e": "Tipo 4: 90 W en el PSE y 71,3 W en el PD."
+  },
+  {
+   "q": "Antes de alimentar, el equipo PoE detecta el dispositivo alimentado por su firma de resistencia de:",
+   "o": [
+    "25 kΩ.",
+    "100 Ω.",
+    "1 MΩ.",
+    "50 Ω."
+   ],
+   "e": "Después negocia la clase de potencia."
+  },
+  {
+   "q": "Los latiguillos DAC utilizados en los CPD son:",
+   "o": [
+    "Cables de cobre twinax directos, pasivos hasta unos 5 m.",
+    "Cables de fibra óptica con transceptores activos integrados.",
+    "Cables de par trenzado de categoría 8 para 40 Gbps.",
+    "Cables coaxiales para la conexión de antenas."
+   ],
+   "e": "AOC son cables ópticos activos."
+  },
+  {
+   "q": "Las microondas terrestres como medio de transmisión no guiado requieren:",
+   "o": [
+    "Visión directa entre las antenas.",
+    "Un cable coaxial entre emisor y receptor.",
+    "Que la distancia sea inferior a 100 m.",
+    "Una órbita geoestacionaria."
+   ],
+   "e": "Radioenlaces punto a punto."
+  },
+  {
+   "q": "Un satélite geoestacionario orbita a una altitud aproximada de:",
+   "o": [
+    "36.000 km.",
+    "2.000 km.",
+    "500 km.",
+    "100.000 km."
+   ],
+   "e": "Introduce un retardo notable; las constelaciones LEO orbitan mucho más bajas."
+  },
+  {
+   "q": "Las constelaciones de satélites en órbita baja (LEO) ofrecen, frente a los geoestacionarios:",
+   "o": [
+    "Menor latencia, a cambio de necesitar muchos satélites.",
+    "Mayor latencia, con un único satélite para todo el planeta.",
+    "Cobertura fija sobre un punto del ecuador.",
+    "Mayor altitud y por tanto mayor área de cobertura."
+   ],
+   "e": "Ejemplo: Starlink."
+  },
+  {
+   "q": "En la transmisión inalámbrica, a mayor frecuencia de la señal:",
+   "o": [
+    "Mayor capacidad, pero menor alcance y penetración en obstáculos.",
+    "Mayor alcance y mejor penetración en paredes, forjados y edificios.",
+    "Menor ancho de banda disponible para la transmisión.",
+    "Menor atenuación en el espacio libre."
+   ],
+   "e": "Por eso la banda de 6 GHz tiene menos alcance que la de 2,4 GHz."
+  }
+ ]
+}

@@ -1,0 +1,605 @@
+{
+ "tema": "IV.9",
+ "preguntas": [
+  {
+   "q": "El modelo FCAPS de gestión de red de ISO comprende las áreas de:",
+   "o": [
+    "Fallos, configuración, contabilidad, prestaciones y seguridad.",
+    "Fiabilidad, capacidad, auditoría, privacidad y soporte.",
+    "Fallos, cambios, activos, problemas y servicios.",
+    "Firewall, cifrado, autenticación, protocolos y switches."
+   ],
+   "e": "Fault, Configuration, Accounting, Performance, Security."
+  },
+  {
+   "q": "En el modelo FCAPS, la medición del uso de los recursos por usuario o servicio corresponde a la gestión de:",
+   "o": [
+    "Contabilidad.",
+    "Prestaciones.",
+    "Configuración.",
+    "Fallos."
+   ],
+   "e": "Accounting."
+  },
+  {
+   "q": "En el modelo FCAPS, el inventario, el aprovisionamiento y los cambios de los equipos corresponden a la gestión de:",
+   "o": [
+    "Configuración.",
+    "Contabilidad.",
+    "Seguridad.",
+    "Prestaciones."
+   ],
+   "e": "Configuration management."
+  },
+  {
+   "q": "En el modelo FCAPS, monitorizar la utilización, la latencia y los errores de la red corresponde a la gestión de:",
+   "o": [
+    "Prestaciones.",
+    "Fallos.",
+    "Contabilidad.",
+    "Configuración."
+   ],
+   "e": "Performance."
+  },
+  {
+   "q": "El protocolo SNMP opera en la capa de:",
+   "o": [
+    "Aplicación, sobre UDP.",
+    "Transporte, sobre IP.",
+    "Red, sobre ICMP.",
+    "Aplicación, sobre TCP."
+   ],
+   "e": "Puertos 161 y 162."
+  },
+  {
+   "q": "En SNMP, el agente atiende las consultas del gestor en el puerto:",
+   "o": [
+    "UDP 161.",
+    "UDP 162.",
+    "TCP 161.",
+    "TCP 22."
+   ],
+   "e": "El gestor recibe los traps en el UDP 162."
+  },
+  {
+   "q": "En SNMP, las notificaciones (traps) se envían al gestor por el puerto:",
+   "o": [
+    "UDP 162.",
+    "UDP 161.",
+    "TCP 162.",
+    "UDP 514."
+   ],
+   "e": "El 514 es el de syslog."
+  },
+  {
+   "q": "En la arquitectura SNMP, el software del dispositivo gestionado que responde a las consultas y envía notificaciones es el:",
+   "o": [
+    "Agente.",
+    "Gestor (NMS).",
+    "Proxy.",
+    "Colector."
+   ],
+   "e": "El gestor es la estación de gestión."
+  },
+  {
+   "q": "La base de datos de objetos gestionables de un dispositivo SNMP se denomina:",
+   "o": [
+    "MIB.",
+    "OID.",
+    "SMI.",
+    "PDU."
+   ],
+   "e": "Management Information Base."
+  },
+  {
+   "q": "En SNMP, cada objeto de la MIB se identifica mediante:",
+   "o": [
+    "Un OID dentro de un árbol jerárquico global.",
+    "Una dirección MAC asignada por el fabricante.",
+    "Un nombre DNS registrado por el administrador.",
+    "Un número de puerto reservado por la IANA."
+   ],
+   "e": "Object Identifier."
+  },
+  {
+   "q": "La notación que define los objetos de la MIB, basada en ASN.1, es:",
+   "o": [
+    "SMI.",
+    "XML.",
+    "YANG.",
+    "BER."
+   ],
+   "e": "Structure of Management Information."
+  },
+  {
+   "q": "La MIB estándar con los objetos comunes (interfaces, IP, TCP) que implementa cualquier equipo es la:",
+   "o": [
+    "MIB-II (RFC 1213).",
+    "RMON MIB (RFC 2819).",
+    "MIB privada del fabricante.",
+    "Host Resources MIB."
+   ],
+   "e": "MIB-II, de 1991."
+  },
+  {
+   "q": "La operación SNMP que permite recorrer secuencialmente el árbol de la MIB es:",
+   "o": [
+    "GetNext.",
+    "Get.",
+    "Set.",
+    "Trap."
+   ],
+   "e": "El recorrido completo se denomina walk."
+  },
+  {
+   "q": "La operación SNMP para modificar el valor de un objeto del agente es:",
+   "o": [
+    "Set.",
+    "Get.",
+    "Inform.",
+    "Response."
+   ],
+   "e": "Por ejemplo, desactivar una interfaz."
+  },
+  {
+   "q": "La operación GetBulk, para la lectura masiva de objetos, se introdujo en:",
+   "o": [
+    "SNMPv2.",
+    "SNMPv1.",
+    "SNMPv3.",
+    "RMON v2."
+   ],
+   "e": "SNMPv1 no permitía recuperar grandes bloques."
+  },
+  {
+   "q": "La diferencia entre un trap y un inform en SNMP es que:",
+   "o": [
+    "El inform requiere confirmación del receptor y el trap no.",
+    "El trap requiere confirmación del receptor y el inform no.",
+    "El inform lo envía el gestor al agente para modificar valores.",
+    "El trap solo existe en SNMPv3 y el inform en todas."
+   ],
+   "e": "Inform desde SNMPv2."
+  },
+  {
+   "q": "SNMPv1 y SNMPv2c autentican mediante:",
+   "o": [
+    "Cadenas de comunidad en texto claro.",
+    "Certificados X.509 del agente.",
+    "Usuarios con claves cifradas (USM).",
+    "Tickets Kerberos del dominio."
+   ],
+   "e": "Por ejemplo «public» y «private»."
+  },
+  {
+   "q": "La versión de SNMP que introduce autenticación, integridad y cifrado es:",
+   "o": [
+    "SNMPv3.",
+    "SNMPv2c.",
+    "SNMPv1.",
+    "SNMPv2u."
+   ],
+   "e": "STD 62, RFC 3411-3418 (2002)."
+  },
+  {
+   "q": "En SNMPv3, el modelo de seguridad basado en usuario se denomina:",
+   "o": [
+    "USM.",
+    "VACM.",
+    "RBAC.",
+    "CMIP."
+   ],
+   "e": "VACM es el control de acceso basado en vistas."
+  },
+  {
+   "q": "En SNMPv3, el modelo VACM se encarga de:",
+   "o": [
+    "Controlar a qué objetos de la MIB accede cada usuario.",
+    "Cifrar los mensajes intercambiados entre agente y gestor.",
+    "Autenticar a los usuarios mediante contraseñas.",
+    "Recopilar estadísticas de tráfico en sondas remotas."
+   ],
+   "e": "View-based Access Control Model."
+  },
+  {
+   "q": "El nivel de seguridad de SNMPv3 que incluye autenticación y cifrado es:",
+   "o": [
+    "authPriv.",
+    "authNoPriv.",
+    "noAuthNoPriv.",
+    "noAuthPriv."
+   ],
+   "e": "noAuthPriv no existe."
+  },
+  {
+   "q": "SNMPv2c añadió, entre otras mejoras:",
+   "o": [
+    "Contadores de 64 bits para interfaces de alta velocidad.",
+    "El cifrado de los mensajes con AES entre agente y gestor.",
+    "La autenticación de usuarios con el modelo USM.",
+    "El transporte de los mensajes sobre TCP con TLS."
+   ],
+   "e": "Mantuvo las comunidades."
+  },
+  {
+   "q": "RMON (Remote Monitoring) es:",
+   "o": [
+    "Una MIB que permite a sondas remotas recopilar estadísticas de tráfico.",
+    "Un protocolo de gestión alternativo a SNMP que funciona sobre TCP.",
+    "Una herramienta comercial de monitorización de servidores.",
+    "Una versión segura de SNMP con cifrado de los mensajes."
+   ],
+   "e": "Reduce el tráfico de gestión."
+  },
+  {
+   "q": "RMON v2, frente a RMON v1, permite monitorizar el tráfico a nivel:",
+   "o": [
+    "De red y de aplicación.",
+    "Físico y de enlace únicamente.",
+    "De transporte cifrado.",
+    "De la capa MAC de los switches."
+   ],
+   "e": "RMON v1 trabaja en niveles 1 y 2."
+  },
+  {
+   "q": "La comunicación entre una sonda RMON y el gestor se realiza mediante:",
+   "o": [
+    "Mensajes SNMP.",
+    "Mensajes syslog.",
+    "Llamadas NETCONF.",
+    "Flujos IPFIX."
+   ],
+   "e": "RMON es una MIB más."
+  },
+  {
+   "q": "El equivalente OSI de SNMP, más complejo y poco implantado, es el protocolo:",
+   "o": [
+    "CMIP.",
+    "SMTP.",
+    "LDAP.",
+    "NNTP."
+   ],
+   "e": "Common Management Information Protocol (X.700)."
+  },
+  {
+   "q": "El intento de llevar el modelo de gestión OSI a las redes TCP/IP fue el protocolo:",
+   "o": [
+    "CMOT, que fracasó.",
+    "SNMPv3, que triunfó.",
+    "NETCONF, hoy dominante.",
+    "RMON, ampliamente usado."
+   ],
+   "e": "Common Management Over TCP/IP."
+  },
+  {
+   "q": "El protocolo syslog para el envío de registros de eventos utiliza habitualmente:",
+   "o": [
+    "UDP 514.",
+    "UDP 161.",
+    "TCP 443.",
+    "UDP 69."
+   ],
+   "e": "RFC 5424."
+  },
+  {
+   "q": "En syslog, la severidad 0 corresponde a:",
+   "o": [
+    "Emergency.",
+    "Debug.",
+    "Error.",
+    "Notice."
+   ],
+   "e": "De 0 (emergency) a 7 (debug)."
+  },
+  {
+   "q": "En syslog, el campo que clasifica el mensaje según su origen (kernel, correo, autenticación) es la:",
+   "o": [
+    "Facility.",
+    "Severity.",
+    "Priority.",
+    "Hostname."
+   ],
+   "e": "La prioridad combina facility y severidad."
+  },
+  {
+   "q": "La tecnología de análisis de flujos de tráfico normalizada por el IETF a partir de NetFlow es:",
+   "o": [
+    "IPFIX.",
+    "sFlow.",
+    "RMON.",
+    "SPAN."
+   ],
+   "e": "RFC 7011."
+  },
+  {
+   "q": "El análisis de flujos (NetFlow/IPFIX) se utiliza principalmente para:",
+   "o": [
+    "Detectar anomalías y planificar la capacidad.",
+    "Configurar de forma remota los equipos de red.",
+    "Cifrar el tráfico entre sedes de la organización.",
+    "Asignar direcciones IP de forma dinámica."
+   ],
+   "e": "Registra quién habla con quién, cuánto y cuándo."
+  },
+  {
+   "q": "La funcionalidad de un switch que copia el tráfico de uno o varios puertos a otro para analizarlo se denomina:",
+   "o": [
+    "Port mirroring (SPAN).",
+    "Port security (sticky).",
+    "Link aggregation.",
+    "Storm control."
+   ],
+   "e": "Útil para sondas e IDS."
+  },
+  {
+   "q": "NETCONF es un protocolo de configuración de red que utiliza:",
+   "o": [
+    "RPC con XML sobre SSH (puerto 830).",
+    "Mensajes JSON sobre HTTP (puerto 443).",
+    "Mensajes ASN.1 sobre UDP (puerto 161).",
+    "Comandos de texto sobre Telnet (puerto 23)."
+   ],
+   "e": "RFC 6241 (2011)."
+  },
+  {
+   "q": "RESTCONF se diferencia de NETCONF en que:",
+   "o": [
+    "Usa HTTP con JSON o XML siguiendo el estilo REST.",
+    "Usa UDP y la codificación ASN.1 de SNMP.",
+    "Solo permite la lectura, no la configuración.",
+    "No utiliza modelos de datos para describir el equipo."
+   ],
+   "e": "RFC 8040 (2017)."
+  },
+  {
+   "q": "El lenguaje de modelado de datos utilizado por NETCONF y RESTCONF es:",
+   "o": [
+    "YANG.",
+    "SMI.",
+    "UML.",
+    "WSDL."
+   ],
+   "e": "RFC 7950."
+  },
+  {
+   "q": "La tendencia actual en la gestión de red es:",
+   "o": [
+    "SNMP para monitorizar y NETCONF/RESTCONF con YANG para automatizar la configuración.",
+    "Sustituir SNMP por CMIP en todos los equipos para unificar la gestión de red.",
+    "Configurar los equipos manualmente por consola para evitar errores automáticos.",
+    "Eliminar la monitorización centralizada y confiar en las alertas de los usuarios."
+   ],
+   "e": "Junto con la telemetría en streaming."
+  },
+  {
+   "q": "En Nagios, un plugin que devuelve el código de salida 2 indica el estado:",
+   "o": [
+    "CRITICAL.",
+    "WARNING.",
+    "UNKNOWN.",
+    "OK."
+   ],
+   "e": "0 OK, 1 WARNING, 2 CRITICAL, 3 UNKNOWN."
+  },
+  {
+   "q": "El complemento de Nagios para ejecutar comprobaciones en hosts remotos es:",
+   "o": [
+    "NRPE.",
+    "NSCA.",
+    "SNMPD.",
+    "WMI."
+   ],
+   "e": "Nagios Remote Plugin Executor."
+  },
+  {
+   "q": "En Zabbix, las condiciones que generan alertas a partir de los datos recogidos se denominan:",
+   "o": [
+    "Triggers.",
+    "Plugins.",
+    "Exporters.",
+    "Checks."
+   ],
+   "e": "Su agente puede ser activo o pasivo."
+  },
+  {
+   "q": "La herramienta de monitorización que recolecta métricas por pull de exporters y las almacena como series temporales es:",
+   "o": [
+    "Prometheus.",
+    "Nagios.",
+    "Kibana.",
+    "Logstash."
+   ],
+   "e": "Con Grafana para los cuadros de mando."
+  },
+  {
+   "q": "La monitorización de caja negra se caracteriza por:",
+   "o": [
+    "Probar el servicio desde fuera, como un usuario.",
+    "Leer las métricas internas de colas, hilos y memoria.",
+    "Analizar el código fuente de la aplicación.",
+    "Recoger los registros de auditoría del sistema."
+   ],
+   "e": "Detecta el síntoma; la de caja blanca explica la causa."
+  },
+  {
+   "q": "La latencia de un servicio se vigila preferentemente mediante:",
+   "o": [
+    "Percentiles como p95 o p99.",
+    "La media aritmética diaria.",
+    "El valor mínimo registrado.",
+    "La moda de las mediciones."
+   ],
+   "e": "La media esconde los picos."
+  },
+  {
+   "q": "La pila ELK de centralización de logs está formada por:",
+   "o": [
+    "Elasticsearch, Logstash y Kibana.",
+    "Elasticsearch, Loki y Kubernetes.",
+    "Exporter, Logrotate y Kafka.",
+    "Etcd, Linkerd y Keycloak."
+   ],
+   "e": "Alternativa: Grafana Loki."
+  },
+  {
+   "q": "Una disponibilidad del 99,9 % anual equivale a una indisponibilidad máxima aproximada de:",
+   "o": [
+    "8,76 horas.",
+    "52,6 minutos.",
+    "3,65 días.",
+    "5,26 minutos."
+   ],
+   "e": "99,99 %: 52,6 min; 99,999 %: 5,26 min."
+  },
+  {
+   "q": "Una disponibilidad del 99,99 % anual permite una indisponibilidad máxima aproximada de:",
+   "o": [
+    "52,6 minutos.",
+    "8,76 horas.",
+    "5,26 minutos.",
+    "3,65 días."
+   ],
+   "e": "«Cuatro nueves»."
+  },
+  {
+   "q": "En la gestión de niveles de servicio, los indicadores medidos (disponibilidad, latencia, tasa de error) se denominan:",
+   "o": [
+    "SLI.",
+    "SLO.",
+    "SLA.",
+    "OLA."
+   ],
+   "e": "Se contrastan con los SLO internos."
+  },
+  {
+   "q": "En el ENS, la medida que exige activar y proteger los registros de actividad es la:",
+   "o": [
+    "op.exp.8.",
+    "op.acc.1.",
+    "mp.com.2.",
+    "org.1."
+   ],
+   "e": "RD 311/2022."
+  },
+  {
+   "q": "En Active Directory, la frontera de seguridad real es el:",
+   "o": [
+    "Bosque.",
+    "Dominio.",
+    "Sitio.",
+    "Unidad organizativa."
+   ],
+   "e": "Comparte esquema y catálogo global."
+  },
+  {
+   "q": "Los contenedores de Active Directory para ordenar usuarios y equipos, delegar administración y vincular GPO son las:",
+   "o": [
+    "Unidades organizativas.",
+    "Particiones del directorio.",
+    "Relaciones de confianza.",
+    "Sitios y subredes."
+   ],
+   "e": "OU."
+  },
+  {
+   "q": "El patrón recomendado de anidamiento de grupos en Active Directory es:",
+   "o": [
+    "AGDLP.",
+    "RBAC.",
+    "LSDOU.",
+    "FSMO."
+   ],
+   "e": "Cuentas en globales, globales en locales de dominio, permisos a estos."
+  },
+  {
+   "q": "Los grupos de distribución de Active Directory se utilizan para:",
+   "o": [
+    "Listas de correo, sin asignar permisos.",
+    "Asignar permisos sobre recursos.",
+    "Replicar el directorio entre sitios.",
+    "Delegar la administración de las OU."
+   ],
+   "e": "Los de seguridad sirven para permisos."
+  },
+  {
+   "q": "Las directivas de grupo (GPO) se aplican en el orden:",
+   "o": [
+    "Local, sitio, dominio, unidad organizativa.",
+    "Unidad organizativa, dominio, sitio, local.",
+    "Dominio, sitio, local, unidad organizativa.",
+    "Sitio, local, unidad organizativa, dominio."
+   ],
+   "e": "LSDOU: prevalece la más cercana al objeto."
+  },
+  {
+   "q": "La GPO predefinida que contiene la política de contraseñas y de bloqueo de cuentas del dominio es la:",
+   "o": [
+    "Default Domain Policy.",
+    "Default Domain Controllers Policy.",
+    "Local Group Policy.",
+    "Default Site Policy."
+   ],
+   "e": "La de controladores fija derechos de usuario en los DC."
+  },
+  {
+   "q": "Por defecto, los equipos refrescan las directivas de grupo cada:",
+   "o": [
+    "90 minutos, con un desfase aleatorio.",
+    "5 minutos, de forma fija.",
+    "24 horas, al iniciar sesión.",
+    "7 días, en la ventana de mantenimiento."
+   ],
+   "e": "Se puede forzar con gpupdate /force."
+  },
+  {
+   "q": "El comando que muestra las directivas de grupo aplicadas a un usuario y equipo es:",
+   "o": [
+    "gpresult /r.",
+    "gpupdate /force.",
+    "dcdiag /v.",
+    "repadmin /replsummary."
+   ],
+   "e": "gpupdate fuerza la aplicación."
+  },
+  {
+   "q": "La solución de Microsoft que establece contraseñas de administrador local únicas y rotadas en cada equipo es:",
+   "o": [
+    "LAPS.",
+    "gMSA.",
+    "RODC.",
+    "AppLocker."
+   ],
+   "e": "Local Administrator Password Solution."
+  },
+  {
+   "q": "El modo loopback de las directivas de grupo se utiliza para:",
+   "o": [
+    "Aplicar la configuración de usuario según el equipo, por ejemplo en aulas o quioscos.",
+    "Repetir la aplicación de las directivas hasta que no se produzca ningún error.",
+    "Bloquear la herencia de las directivas de las OU superiores en el dominio.",
+    "Aplicar las directivas solo a los controladores de dominio."
+   ],
+   "e": "Modos de reemplazo o combinación."
+  },
+  {
+   "q": "Las preferencias de directiva de grupo se diferencian de las directivas en que:",
+   "o": [
+    "Fijan un valor inicial que el usuario puede cambiar.",
+    "Se imponen y se reaplican periódicamente.",
+    "Solo se aplican a los controladores de dominio.",
+    "No pueden configurar unidades de red ni impresoras."
+   ],
+   "e": "Las directivas se imponen y reaplican."
+  },
+  {
+   "q": "El software de gestión de red y sistemas Icinga se basa en:",
+   "o": [
+    "Nagios.",
+    "Zabbix.",
+    "Prometheus.",
+    "OpenNMS."
+   ],
+   "e": "Es una bifurcación de Nagios."
+  }
+ ]
+}
