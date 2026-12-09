@@ -1,0 +1,605 @@
+{
+ "tema": "II.15",
+ "preguntas": [
+  {
+   "q": "En la decisión multicriterio discreta, el primer paso de la metodología es:",
+   "o": [
+    "Identificar las alternativas y los criterios a valorar.",
+    "Asignar los pesos a cada uno de los criterios elegidos.",
+    "Normalizar las puntuaciones obtenidas por cada una de las alternativas.",
+    "Ordenar las alternativas y elegir la mejor."
+   ],
+   "e": "Después: pesos, puntuación, normalización y decisión."
+  },
+  {
+   "q": "El método de asignación de pesos basado en un grupo de expertos anónimos que, mediante iteraciones y realimentación controlada, llegan a un consenso es el:",
+   "o": [
+    "Método Delphi.",
+    "Método AHP (Saaty).",
+    "Método de la entropía.",
+    "Método de las utilidades relativas."
+   ],
+   "e": "Es un método de asignación directa."
+  },
+  {
+   "q": "El método AHP o de Saaty asigna los pesos de los criterios mediante:",
+   "o": [
+    "Comparaciones binarias entre criterios con una escala de 1 a 9.",
+    "Comparaciones binarias entre grupos de criterios afinando estimaciones provisionales.",
+    "La consulta anónima e iterativa a un grupo de expertos hasta lograr consenso.",
+    "El poder de discriminación de cada criterio entre las alternativas."
+   ],
+   "e": "La segunda opción es el método de las utilidades relativas y la cuarta el de la entropía."
+  },
+  {
+   "q": "En el método AHP, el valor 1 de la escala de comparación significa que los dos criterios son:",
+   "o": [
+    "Igual de importantes.",
+    "Extremadamente distintos.",
+    "Incompatibles entre sí.",
+    "Moderadamente distintos."
+   ],
+   "e": "El 9 significa extremadamente más importante."
+  },
+  {
+   "q": "El método de asignación de pesos que prima a los criterios con mayor poder de discriminación entre las alternativas y se aplica a posteriori es el:",
+   "o": [
+    "Método de la entropía.",
+    "Método Delphi.",
+    "Método AHP.",
+    "Método lexicográfico."
+   ],
+   "e": "Requiere haber asignado pesos, puntuado y normalizado previamente."
+  },
+  {
+   "q": "El método de las utilidades relativas se basa en:",
+   "o": [
+    "Comparaciones binarias entre grupos de criterios.",
+    "Comparaciones binarias entre criterios uno a uno.",
+    "Un grupo de expertos que trabajan de forma anónima.",
+    "La distancia a la solución ideal positiva y negativa."
+   ],
+   "e": "Afina estimaciones provisionales de peso mediante comparaciones entre subgrupos."
+  },
+  {
+   "q": "En la puntuación de criterios, el valor mínimo que debe alcanzar un criterio a maximizar para que la alternativa sea aceptable se denomina:",
+   "o": [
+    "Nivel de satisfacción.",
+    "Umbral de saciedad.",
+    "Factor de ponderación.",
+    "Índice de concordancia."
+   ],
+   "e": "El umbral de saciedad es el límite por encima del cual el exceso no se tiene en cuenta."
+  },
+  {
+   "q": "El umbral de saciedad de un criterio es:",
+   "o": [
+    "El límite a partir del cual cualquier exceso no se tiene en cuenta.",
+    "El valor mínimo que debe cumplir el criterio para ser aceptable.",
+    "El peso máximo que puede asignarse a un criterio en la decisión.",
+    "La puntuación que obtiene la peor oferta tras la normalización."
+   ],
+   "e": "Define, junto al nivel de satisfacción, el intervalo útil."
+  },
+  {
+   "q": "Según la metodología de selección de bienes TIC, la escala de puntuación de los criterios ordinales queda preferentemente acotada entre:",
+   "o": [
+    "0 y 4.",
+    "1 y 9.",
+    "0 y 10.",
+    "1 y 5."
+   ],
+   "e": "La escala 1-9 es la del método AHP."
+  },
+  {
+   "q": "El método de normalización en el que la peor oferta obtiene cero puntos es el de:",
+   "o": [
+    "Fracción del ideal.",
+    "Fracción del máximo.",
+    "Fracción de la suma.",
+    "Ponderación lineal."
+   ],
+   "e": "Puntuación = máx. × (obtenida − peor) / (mejor − peor)."
+  },
+  {
+   "q": "El método de normalización que otorga la máxima puntuación a la mejor alternativa y prorratea las demás es el de:",
+   "o": [
+    "Fracción del máximo.",
+    "Fracción del ideal.",
+    "Fracción de la suma.",
+    "Método de la entropía."
+   ],
+   "e": "Puntuación = máx. × obtenida / mejor."
+  },
+  {
+   "q": "El método de normalización que evita que las puntuaciones normalizadas alcancen 0 o 1 y mantiene la proporcionalidad es el de:",
+   "o": [
+    "Fracción de la suma.",
+    "Fracción del ideal.",
+    "Fracción del máximo.",
+    "Umbral de saciedad."
+   ],
+   "e": "Divide cada puntuación entre la suma de todas."
+  },
+  {
+   "q": "El método de ordenación que calcula para cada alternativa la suma de los productos de las puntuaciones normalizadas por los pesos de los criterios es el de:",
+   "o": [
+    "La ponderación lineal.",
+    "La utilidad multiatributo.",
+    "El método lexicográfico.",
+    "El método ELECTRE."
+   ],
+   "e": "Es sencillo e intuitivo, pero compensatorio."
+  },
+  {
+   "q": "Un inconveniente del método de la ponderación lineal es que:",
+   "o": [
+    "Tiene un enfoque compensatorio y tiende a favorecer las alternativas medianas.",
+    "No permite procesar adecuadamente los fenómenos de carácter económico.",
+    "Exige comparar todas las permutaciones posibles de las alternativas.",
+    "Solo proporciona un orden parcial y no una ordenación completa."
+   ],
+   "e": "Además es relativamente fácil de manipular mediante los pesos."
+  },
+  {
+   "q": "El método de ordenación que elige la mejor alternativa según el criterio de mayor peso y solo usa el siguiente criterio para deshacer empates es el:",
+   "o": [
+    "Método lexicográfico.",
+    "Método TOPSIS.",
+    "Método PROMETHEE (superación).",
+    "Método QUALIFLEX."
+   ],
+   "e": "No usa toda la información; sirve para establecer un preorden."
+  },
+  {
+   "q": "Los métodos ELECTRE y PROMETHEE pertenecen a la familia de los métodos de:",
+   "o": [
+    "Relaciones de superación.",
+    "Utilidad multiatributo.",
+    "Permutaciones.",
+    "Programación compromiso."
+   ],
+   "e": "Una alternativa supera a otra si hay suficientes motivos a favor y no fuertes opiniones en contra."
+  },
+  {
+   "q": "El método ELECTRE trabaja con:",
+   "o": [
+    "Un índice de concordancia y un índice de discordancia.",
+    "La distancia a la solución ideal positiva y negativa.",
+    "Un índice de evaluación calculado para cada permutación.",
+    "Una escala verbal normalizada entre 1 y 9."
+   ],
+   "e": "La segunda opción es TOPSIS y la tercera QUALIFLEX."
+  },
+  {
+   "q": "El método TOPSIS, o de la programación compromiso, selecciona la alternativa que:",
+   "o": [
+    "Está más cerca de la solución ideal positiva y más lejos de la ideal negativa.",
+    "Obtiene el mayor índice de concordancia frente a las demás alternativas.",
+    "Resulta mejor en el criterio de mayor peso, deshaciendo empates con los demás.",
+    "Obtiene el mayor índice de evaluación entre todas las permutaciones."
+   ],
+   "e": "Define un índice de similaridad."
+  },
+  {
+   "q": "El método QUALIFLEX pertenece a la familia de los métodos:",
+   "o": [
+    "Basados en permutaciones.",
+    "De relaciones de superación.",
+    "De ponderación lineal.",
+    "De asignación directa de pesos."
+   ],
+   "e": "Calcula un índice de evaluación para cada permutación de las alternativas."
+  },
+  {
+   "q": "La utilidad multiatributo (UMA) generaliza la ponderación lineal porque:",
+   "o": [
+    "Permite funciones de valor más sofisticadas e incorpora el riesgo y la incertidumbre.",
+    "Elimina la necesidad de asignar pesos a los criterios de valoración, que se calculan automáticamente.",
+    "Solo utiliza el criterio de mayor peso para ordenar las alternativas.",
+    "Compara las alternativas dos a dos ignorando la cuantía de las diferencias."
+   ],
+   "e": "La última opción describe PROMETHEE."
+  },
+  {
+   "q": "La aplicación de ayuda a la selección de la mejor oferta en la contratación pública TIC de la AGE se denomina:",
+   "o": [
+    "SSD-AAPP.",
+    "MAGERIT.",
+    "PILAR.",
+    "Métrica v3."
+   ],
+   "e": "Incluye asignación de pesos, normalización y métodos de decisión."
+  },
+  {
+   "q": "En el Estudio de Viabilidad, la viabilidad operativa responde a la pregunta:",
+   "o": [
+    "¿El sistema se usará realmente por la organización?",
+    "¿Es realizable con la tecnología y los medios disponibles?",
+    "¿Es rentable la inversión necesaria?",
+    "¿Cumple la normativa de protección de datos?"
+   ],
+   "e": "Técnica: ¿es realizable?; económica: ¿es rentable?; legal: ¿cumple la normativa?"
+  },
+  {
+   "q": "En Métrica v3, el proceso que analiza las necesidades y propone una solución a corto plazo valorando su viabilidad es el:",
+   "o": [
+    "EVS (Estudio de Viabilidad del Sistema).",
+    "PSI (Planificación de Sistemas de Información).",
+    "ASI (Análisis del Sistema de Información).",
+    "DSI (Diseño del Sistema de Información)."
+   ],
+   "e": "Se alimenta de los productos del PSI."
+  },
+  {
+   "q": "Los costes de inversión de un proyecto TIC, como la adquisición de hardware y licencias, se denominan:",
+   "o": [
+    "CAPEX.",
+    "OPEX.",
+    "TCO.",
+    "ROI."
+   ],
+   "e": "Los costes recurrentes de operación son OPEX."
+  },
+  {
+   "q": "El coste total de propiedad (TCO), concepto difundido por Gartner, comprende:",
+   "o": [
+    "Todos los costes del ciclo de vida: adquisición, implantación, operación, soporte, formación y retirada.",
+    "Únicamente el precio de adquisición del hardware y de las licencias de software necesarias para la puesta en marcha.",
+    "Los costes de operación anuales, excluidos los de adquisición y los de retirada del sistema.",
+    "La diferencia entre los beneficios tangibles y los costes de inversión del proyecto."
+   ],
+   "e": "Cuanto menor, mejor."
+  },
+  {
+   "q": "Los métodos de selección de inversiones que no consideran el cambio de valor del dinero con el tiempo se denominan:",
+   "o": [
+    "Métodos estáticos.",
+    "Métodos dinámicos.",
+    "Métodos actuariales.",
+    "Métodos descontados."
+   ],
+   "e": "Por ejemplo el payback simple o el ROI."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un método dinámico de selección de inversiones?",
+   "o": [
+    "El valor actual neto (VAN).",
+    "El plazo de recuperación simple (payback).",
+    "La tasa de rendimiento contable.",
+    "El punto muerto (break-even)."
+   ],
+   "e": "El VAN y la TIR incorporan el factor tiempo."
+  },
+  {
+   "q": "El plazo de recuperación (payback) de una inversión es:",
+   "o": [
+    "El tiempo que tarda en recuperarse el desembolso inicial con los flujos de caja.",
+    "La tasa de descuento que hace que el valor actual neto sea igual a cero.",
+    "El cociente entre el beneficio medio anual y la inversión media realizada.",
+    "La suma de los flujos de caja descontados menos la inversión inicial."
+   ],
+   "e": "Cuanto menor, mejor."
+  },
+  {
+   "q": "El valor actual neto (VAN) de una inversión se calcula como:",
+   "o": [
+    "La suma de los flujos de caja futuros descontados menos la inversión inicial.",
+    "El cociente entre el beneficio neto y el coste de la inversión, por cien.",
+    "El tiempo necesario para recuperar el desembolso inicial de la inversión.",
+    "La tasa de descuento que iguala los cobros y los pagos de la inversión."
+   ],
+   "e": "Si VAN > 0, la inversión crea valor."
+  },
+  {
+   "q": "Según el criterio del VAN, una inversión es aceptable cuando:",
+   "o": [
+    "VAN > 0.",
+    "VAN < 0.",
+    "VAN = 1.",
+    "VAN > TIR."
+   ],
+   "e": "Significa que la inversión crea valor."
+  },
+  {
+   "q": "La tasa interna de retorno (TIR) es:",
+   "o": [
+    "La tasa de descuento que hace el VAN igual a cero.",
+    "El tipo de interés que exige el banco al proyecto.",
+    "El cociente entre el VAN y la inversión inicial.",
+    "La inflación anual prevista durante el proyecto."
+   ],
+   "e": "La inversión es aceptable si la TIR supera el coste del capital."
+  },
+  {
+   "q": "Según el criterio de la TIR, una inversión es aceptable cuando:",
+   "o": [
+    "La TIR es mayor que el coste del capital.",
+    "La TIR es menor que el coste del capital.",
+    "La TIR es igual a cero.",
+    "La TIR es negativa."
+   ],
+   "e": "La rentabilidad esperada debe superar la exigida."
+  },
+  {
+   "q": "El índice de rentabilidad de una inversión, como cociente entre el valor actual de los cobros y el de los pagos, indica que la inversión es rentable si es:",
+   "o": [
+    "Mayor que 1.",
+    "Menor que 1.",
+    "Igual a 0.",
+    "Negativo."
+   ],
+   "e": "IR = VA cobros / VA pagos."
+  },
+  {
+   "q": "El punto de intersección de Fisher entre dos inversiones es la tasa de descuento para la que:",
+   "o": [
+    "Ambas inversiones tienen el mismo VAN.",
+    "Ambas inversiones tienen un VAN nulo.",
+    "La primera inversión recupera su desembolso.",
+    "El índice de rentabilidad de ambas es 1."
+   ],
+   "e": "Se obtiene igualando VAN1 = VAN2."
+  },
+  {
+   "q": "La tasa de valor actual de una inversión se calcula como:",
+   "o": [
+    "El VAN dividido entre la inversión inicial.",
+    "El VAN multiplicado por la tasa de descuento.",
+    "La TIR menos el coste del capital.",
+    "Los cobros dividido entre los pagos sin actualizar."
+   ],
+   "e": "VAN obtenido por cada unidad monetaria comprometida."
+  },
+  {
+   "q": "El ROI (retorno de la inversión) se calcula como:",
+   "o": [
+    "(Beneficio neto / Coste de la inversión) × 100.",
+    "(Coste de la inversión / Beneficio neto) × 100.",
+    "Suma de flujos de caja descontados − inversión.",
+    "Inversión inicial / Flujo de caja medio anual."
+   ],
+   "e": "Cuanto mayor, mejor."
+  },
+  {
+   "q": "En la Administración, el análisis coste-beneficio de una inversión TIC se complementa a menudo con el análisis coste-eficacia porque:",
+   "o": [
+    "El beneficio incluye valor público difícil de monetizar, como la reducción de cargas.",
+    "La normativa presupuestaria prohíbe calcular el VAN en los proyectos públicos.",
+    "Los proyectos públicos no tienen costes de operación ni de mantenimiento.",
+    "El coste del capital de la Administración es siempre igual a cero."
+   ],
+   "e": "Transparencia, inclusión o calidad del servicio son beneficios intangibles."
+  },
+  {
+   "q": "En la gestión del valor ganado (EVM), el valor ganado (EV) es:",
+   "o": [
+    "El coste presupuestado del trabajo realmente realizado.",
+    "El coste presupuestado del trabajo que debería estar hecho.",
+    "Lo realmente gastado en el trabajo realizado.",
+    "El presupuesto total del proyecto."
+   ],
+   "e": "La segunda es el PV, la tercera el AC y la cuarta el BAC."
+  },
+  {
+   "q": "En la gestión del valor ganado, el índice de desempeño del coste (CPI) se calcula como:",
+   "o": [
+    "EV / AC.",
+    "EV / PV.",
+    "EV − AC.",
+    "BAC / AC."
+   ],
+   "e": "CPI < 1 indica sobrecoste."
+  },
+  {
+   "q": "En la gestión del valor ganado, la variación del plazo (SV) se calcula como:",
+   "o": [
+    "EV − PV.",
+    "EV − AC.",
+    "PV − AC.",
+    "AC − EV."
+   ],
+   "e": "SV negativa indica retraso."
+  },
+  {
+   "q": "Un proyecto con un SPI de 0,8 y un CPI de 1,1 está:",
+   "o": [
+    "Retrasado y por debajo del presupuesto.",
+    "Adelantado y por encima del presupuesto.",
+    "Retrasado y por encima del presupuesto.",
+    "Adelantado y por debajo del presupuesto."
+   ],
+   "e": "SPI < 1 indica retraso; CPI > 1, ahorro."
+  },
+  {
+   "q": "Un proyecto tiene un BAC de 600.000 €, un EV de 240.000 € y un AC de 280.000 €. Si se mantiene el rendimiento, el coste final estimado (EAC = BAC / CPI) es de:",
+   "o": [
+    "700.000 €.",
+    "514.286 €.",
+    "640.000 €.",
+    "560.000 €."
+   ],
+   "e": "CPI = 240.000 / 280.000 = 0,857; EAC = 600.000 / 0,857 = 700.000 €."
+  },
+  {
+   "q": "La norma ISO/IEC 38500 asigna al órgano de gobierno tres tareas cíclicas:",
+   "o": [
+    "Evaluar, dirigir y supervisar.",
+    "Planificar, hacer, verificar y actuar.",
+    "Alinear, planificar y organizar.",
+    "Construir, adquirir e implementar."
+   ],
+   "e": "PDCA es el ciclo de Deming; APO y BAI son dominios de COBIT."
+  },
+  {
+   "q": "En COBIT 2019, el dominio de gobierno, distinto de los cuatro de gestión, es:",
+   "o": [
+    "EDM (Evaluar, Dirigir y Monitorizar).",
+    "APO (Alinear, Planificar y Organizar).",
+    "MEA (Monitorizar, Evaluar y Valorar).",
+    "DSS (Entregar, dar Servicio y Soporte)."
+   ],
+   "e": "COBIT 2019 tiene 40 objetivos en 5 dominios."
+  },
+  {
+   "q": "COBIT 2019 contiene un total de:",
+   "o": [
+    "40 objetivos de gobierno y gestión.",
+    "37 procesos agrupados en 5 dominios.",
+    "34 procesos en 4 dominios.",
+    "28 subcriterios en 7 criterios."
+   ],
+   "e": "37 procesos eran los de COBIT 5; 28 subcriterios son del EFQM."
+  },
+  {
+   "q": "Según Métrica v3, el Plan de Sistemas de Información proporciona:",
+   "o": [
+    "Un marco estratégico de referencia para los sistemas de información de un ámbito de la organización.",
+    "La especificación detallada de los requisitos funcionales y no funcionales de un sistema concreto y sus interfaces.",
+    "El plan de pruebas de aceptación de los sistemas antes de su implantación.",
+    "El catálogo de servicios TIC ofrecidos a los usuarios con sus niveles."
+   ],
+   "e": "Proceso PSI de Métrica v3."
+  },
+  {
+   "q": "El factor crítico de éxito del Plan de Sistemas de Información según Métrica v3 es:",
+   "o": [
+    "La participación y el compromiso de la dirección.",
+    "La elección temprana de la arquitectura tecnológica.",
+    "La subcontratación del desarrollo.",
+    "El uso de herramientas CASE."
+   ],
+   "e": "El enfoque es por procesos, no por unidades organizativas."
+  },
+  {
+   "q": "En el PSI de Métrica v3, el diagnóstico de la situación actual se realiza en la actividad de:",
+   "o": [
+    "Estudio de los sistemas de información actuales (PSI 5).",
+    "Identificación de requisitos (PSI 4).",
+    "Definición de la arquitectura tecnológica (PSI 7).",
+    "Definición del plan de acción (PSI 8)."
+   ],
+   "e": "Habitualmente con un análisis DAFO."
+  },
+  {
+   "q": "Los planes estratégicos TIC suelen abarcar un horizonte de:",
+   "o": [
+    "3 a 5 años.",
+    "1 año.",
+    "10 años.",
+    "6 meses."
+   ],
+   "e": "Con revisión periódica."
+  },
+  {
+   "q": "El análisis DAFO distingue factores internos y externos. Son factores externos:",
+   "o": [
+    "Las oportunidades y las amenazas.",
+    "Las fortalezas y las debilidades.",
+    "Las fortalezas y las oportunidades.",
+    "Las debilidades y las amenazas."
+   ],
+   "e": "Fortalezas y debilidades son internas."
+  },
+  {
+   "q": "El cuadro de mando integral (Balanced Scorecard), de Kaplan y Norton, se estructura en:",
+   "o": [
+    "Cuatro perspectivas: financiera, cliente, procesos internos y aprendizaje y crecimiento.",
+    "Tres bloques: dirección, ejecución y resultados, desarrollados en siete criterios y veintiocho subcriterios.",
+    "Nueve criterios: cinco agentes facilitadores y cuatro de resultados.",
+    "Cinco dominios: uno de gobierno y cuatro de gestión de las TI."
+   ],
+   "e": "La segunda es el EFQM 2025, la tercera el CAF y la cuarta COBIT."
+  },
+  {
+   "q": "En el cuadro de mando integral, el mapa estratégico representa:",
+   "o": [
+    "Las relaciones causa-efecto entre los objetivos de las perspectivas.",
+    "La distribución geográfica de las sedes de la organización y de los servicios que presta.",
+    "El organigrama del departamento TIC y sus funciones.",
+    "La cartera de proyectos con su calendario y su presupuesto."
+   ],
+   "e": "Por ejemplo, la formación mejora los procesos, que mejoran el servicio."
+  },
+  {
+   "q": "Los indicadores de un cuadro de mando deben ser SMART, es decir:",
+   "o": [
+    "Específicos, medibles, alcanzables, relevantes y acotados en el tiempo.",
+    "Sencillos, modulares, automáticos, revisables, transparentes y actualizados.",
+    "Seguros, mantenibles, accesibles, robustos y trazables.",
+    "Sintéticos, medibles, auditables, reales y temporales."
+   ],
+   "e": "Se combinan indicadores de resultado (lag) e inductores (lead)."
+  },
+  {
+   "q": "En la gestión pública, el indicador que mide la relación entre los resultados obtenidos y los recursos empleados es el de:",
+   "o": [
+    "Eficiencia.",
+    "Eficacia.",
+    "Economía.",
+    "Efectividad."
+   ],
+   "e": "La eficacia mide el grado de consecución de los objetivos."
+  },
+  {
+   "q": "En la planificación de un proyecto, la técnica que identifica la secuencia de actividades sin holgura que determina la duración mínima del proyecto es:",
+   "o": [
+    "El método del camino crítico (CPM).",
+    "El diagrama de Gantt.",
+    "La estructura de desglose del trabajo (EDT).",
+    "La matriz RACI."
+   ],
+   "e": "Las actividades críticas tienen holgura cero."
+  },
+  {
+   "q": "La estructura de desglose del trabajo (EDT o WBS) de un proyecto:",
+   "o": [
+    "Descompone jerárquicamente el alcance en paquetes de trabajo manejables.",
+    "Representa las actividades sobre una escala de tiempo con barras horizontales.",
+    "Asigna a cada actividad los responsables, consultados e informados.",
+    "Calcula las holguras de las actividades y la ruta crítica del proyecto."
+   ],
+   "e": "La segunda es el Gantt, la tercera la matriz RACI y la cuarta el PERT/CPM."
+  },
+  {
+   "q": "En la estimación PERT, la duración esperada de una actividad se calcula como:",
+   "o": [
+    "(Optimista + 4 × Más probable + Pesimista) / 6.",
+    "(Optimista + Más probable + Pesimista) / 3.",
+    "(Optimista + 2 × Más probable + Pesimista) / 4.",
+    "(Pesimista − Optimista) / 6."
+   ],
+   "e": "La última es la desviación típica."
+  },
+  {
+   "q": "En la gestión de la Administración, el Real Decreto 951/2005 establece el marco general para la mejora de la calidad en la AGE, integrado por:",
+   "o": [
+    "Seis programas.",
+    "Cuatro programas.",
+    "Nueve programas.",
+    "Tres programas."
+   ],
+   "e": "Entre ellos cartas de servicios, quejas y sugerencias y evaluación de la calidad."
+  },
+  {
+   "q": "En la estimación de costes de un proyecto, la reserva que se añade para cubrir los riesgos identificados se denomina:",
+   "o": [
+    "Reserva para contingencias.",
+    "Reserva de gestión.",
+    "Valor planificado.",
+    "Línea base del alcance del proyecto."
+   ],
+   "e": "La reserva de gestión cubre los riesgos no identificados."
+  },
+  {
+   "q": "El modelo CAF (Common Assessment Framework), adaptación gratuita del EFQM para las administraciones públicas europeas, consta de:",
+   "o": [
+    "Nueve criterios: cinco agentes facilitadores y cuatro de resultados.",
+    "Siete criterios y veintiocho subcriterios agrupados en tres bloques.",
+    "Cuatro perspectivas equilibradas, con un mapa estratégico causa-efecto.",
+    "Seis programas de calidad: cartas de servicios, quejas y sugerencias, etc."
+   ],
+   "e": "Promovido por la red EUPAN y el EIPA (CAF 2020)."
+  }
+ ]
+}

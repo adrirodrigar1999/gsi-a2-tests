@@ -1,0 +1,665 @@
+{
+ "tema": "II.17",
+ "preguntas": [
+  {
+   "q": "El término artificial intelligence fue acuñado por John McCarthy en:",
+   "o": [
+    "La Conferencia de Dartmouth de 1956.",
+    "El artículo de Turing de 1950.",
+    "La presentación del Perceptrón en 1958.",
+    "El congreso de la ACM de 1969."
+   ],
+   "e": "Turing planteó su test en «Computing Machinery and Intelligence» (1950)."
+  },
+  {
+   "q": "El test propuesto por Alan Turing en 1950 para valorar si una máquina es inteligente se basa en:",
+   "o": [
+    "Que un interrogador humano no sepa distinguir si conversa con una máquina o con una persona.",
+    "Que la máquina sea capaz de derrotar a un campeón humano en un juego de estrategia como el ajedrez.",
+    "Que la máquina aprenda una tarea nueva a partir de un número reducido de ejemplos etiquetados.",
+    "Que la máquina demuestre por sí misma teoremas matemáticos que no estaban en su base de conocimiento."
+   ],
+   "e": "Artículo «Computing Machinery and Intelligence»."
+  },
+  {
+   "q": "El primer modelo matemático de neurona artificial fue formulado por:",
+   "o": [
+    "McCulloch y Pitts.",
+    "Rumelhart y Hinton.",
+    "Minsky y Papert.",
+    "Newell y Simon."
+   ],
+   "e": "En 1943. El Perceptrón de Rosenblatt fue la primera neurona artificial entrenable."
+  },
+  {
+   "q": "La primera neurona artificial entrenable fue:",
+   "o": [
+    "El Perceptrón de Rosenblatt.",
+    "La red de Hopfield (1982).",
+    "La máquina de Boltzmann restringida.",
+    "La red LSTM."
+   ],
+   "e": "En 1958."
+  },
+  {
+   "q": "Los periodos en los que las expectativas incumplidas hundieron la financiación de la investigación en IA se conocen como:",
+   "o": [
+    "Inviernos de la IA.",
+    "Burbujas de la IA.",
+    "Crisis de la IA.",
+    "Mesetas de la IA."
+   ],
+   "e": "1974-1980 y 1987-1993."
+  },
+  {
+   "q": "La técnica de retropropagación del error (backpropagation) para entrenar redes multicapa fue popularizada en 1986 por:",
+   "o": [
+    "Rumelhart, Hinton y Williams.",
+    "McCulloch y Pitts.",
+    "Vaswani, Shazeer y Parmar.",
+    "Hochreiter y Schmidhuber (LSTM)."
+   ],
+   "e": "Hochreiter y Schmidhuber propusieron las LSTM (1997)."
+  },
+  {
+   "q": "La victoria de AlexNet en la competición ImageNet, considerada el comienzo de la era del aprendizaje profundo, tuvo lugar en:",
+   "o": [
+    "2012.",
+    "1997.",
+    "2016.",
+    "2017."
+   ],
+   "e": "1997 es Deep Blue, 2016 AlphaGo y 2017 el Transformer."
+  },
+  {
+   "q": "AlphaGo, de DeepMind, derrotó a Lee Sedol al go en 2016 utilizando principalmente:",
+   "o": [
+    "Aprendizaje por refuerzo combinado con redes neuronales profundas.",
+    "Un sistema experto con reglas codificadas por varios maestros profesionales de go.",
+    "Búsqueda exhaustiva de todas las jugadas posibles del tablero.",
+    "Lógica difusa aplicada a la valoración de las posiciones."
+   ],
+   "e": "Hito del aprendizaje por refuerzo."
+  },
+  {
+   "q": "La arquitectura Transformer se presentó en 2017 en el artículo:",
+   "o": [
+    "«Attention Is All You Need».",
+    "«Computing Machinery and Intelligence».",
+    "«The Bitter Lesson».",
+    "«Building Effective Agents»."
+   ],
+   "e": "Publicado por investigadores de Google (Vaswani et al.)."
+  },
+  {
+   "q": "Según el ensayo The Bitter Lesson (Sutton, 2019), a largo plazo:",
+   "o": [
+    "Los métodos generales que escalan con la computación superan al conocimiento experto codificado a mano.",
+    "Los sistemas expertos basados en reglas acaban superando a los métodos de aprendizaje automático.",
+    "La mejora de los algoritmos importa más que la cantidad de datos y de capacidad de cómputo.",
+    "Los modelos pequeños especializados en una única tarea superan siempre a los grandes modelos generales."
+   ],
+   "e": "Resume la evolución de la IA en las últimas décadas."
+  },
+  {
+   "q": "La IA estrecha (narrow AI) es aquella que:",
+   "o": [
+    "Está especializada en una tarea o dominio concreto.",
+    "Puede desempeñar cualquier tarea intelectual humana.",
+    "Solo se ejecuta en dispositivos con recursos limitados.",
+    "Funciona exclusivamente mediante reglas lógicas."
+   ],
+   "e": "Toda la IA desplegada hoy, incluidos los LLM, es estrecha."
+  },
+  {
+   "q": "Respecto a la relación entre disciplinas, es correcto afirmar que:",
+   "o": [
+    "La IA engloba el aprendizaje automático y este, el aprendizaje profundo.",
+    "El aprendizaje profundo engloba el aprendizaje automático y este, la IA.",
+    "El aprendizaje automático y la IA son disciplinas independientes entre sí.",
+    "El aprendizaje profundo es una alternativa al aprendizaje automático."
+   ],
+   "e": "Los LLM son un caso particular de aprendizaje profundo."
+  },
+  {
+   "q": "El aprendizaje supervisado se caracteriza por:",
+   "o": [
+    "Entrenar con datos etiquetados.",
+    "Buscar estructura en datos sin etiquetar.",
+    "Aprender mediante recompensas de un entorno.",
+    "Generar la etiqueta a partir del propio dato."
+   ],
+   "e": "Incluye la clasificación y la regresión."
+  },
+  {
+   "q": "Predecir el precio de una vivienda a partir de sus características es un problema de:",
+   "o": [
+    "Regresión.",
+    "Clasificación.",
+    "Clustering.",
+    "Reducción de dimensionalidad."
+   ],
+   "e": "La regresión predice un valor continuo."
+  },
+  {
+   "q": "Segmentar a los usuarios de un servicio en grupos según su comportamiento, sin categorías previas, es un ejemplo de:",
+   "o": [
+    "Aprendizaje no supervisado (clustering).",
+    "Aprendizaje supervisado (clasificación).",
+    "Aprendizaje por refuerzo.",
+    "Aprendizaje por transferencia."
+   ],
+   "e": "El clustering agrupa datos sin etiquetar."
+  },
+  {
+   "q": "El análisis de componentes principales (PCA) es una técnica de:",
+   "o": [
+    "Reducción de dimensionalidad.",
+    "Clasificación supervisada.",
+    "Aprendizaje por refuerzo.",
+    "Regresión logística."
+   ],
+   "e": "Aprendizaje no supervisado."
+  },
+  {
+   "q": "El tipo de aprendizaje en el que el propio dato genera la etiqueta, como al predecir la palabra siguiente de un texto, y que es la base del preentrenamiento de los LLM es el:",
+   "o": [
+    "Autosupervisado.",
+    "Semisupervisado.",
+    "Por refuerzo.",
+    "Por transferencia."
+   ],
+   "e": "Permite aprovechar corpus masivos sin etiquetar."
+  },
+  {
+   "q": "En el aprendizaje por refuerzo, el agente aprende:",
+   "o": [
+    "Por ensayo y error, recibiendo recompensas o penalizaciones del entorno.",
+    "A partir de un conjunto de ejemplos previamente etiquetados por expertos humanos.",
+    "Agrupando los datos según su similitud sin información previa.",
+    "Imitando las salidas de un modelo más grande ya entrenado."
+   ],
+   "e": "La última opción describe la destilación de conocimiento."
+  },
+  {
+   "q": "La técnica que entrena un modelo pequeño (student) para imitar a uno grande (teacher), reduciendo el coste de inferencia, se denomina:",
+   "o": [
+    "Destilación de conocimiento.",
+    "Cuantización.",
+    "Aprendizaje federado (FedAvg).",
+    "Regularización."
+   ],
+   "e": "Variante del aprendizaje por transferencia."
+  },
+  {
+   "q": "Reutilizar un modelo entrenado en una tarea y adaptarlo (fine-tuning) a otra relacionada con muchos menos datos se denomina:",
+   "o": [
+    "Aprendizaje por transferencia.",
+    "Aprendizaje por refuerzo.",
+    "Aprendizaje no supervisado.",
+    "Aprendizaje federado."
+   ],
+   "e": "Transfer learning."
+  },
+  {
+   "q": "En un proyecto de aprendizaje automático, el conjunto de validación se utiliza para:",
+   "o": [
+    "Elegir los hiperparámetros del modelo.",
+    "Ajustar los parámetros (pesos) del modelo.",
+    "Estimar el rendimiento final sobre datos no vistos.",
+    "Etiquetar los datos que no tienen etiqueta."
+   ],
+   "e": "Entrenamiento ajusta parámetros; test estima el rendimiento real."
+  },
+  {
+   "q": "El sobreajuste (overfitting) de un modelo se produce cuando:",
+   "o": [
+    "Memoriza el conjunto de entrenamiento y falla al generalizar a datos nuevos.",
+    "Es demasiado simple para captar los patrones presentes en los datos de entrenamiento.",
+    "Se entrena con más datos de los necesarios para el problema planteado.",
+    "Utiliza una función de activación lineal en todas sus capas ocultas."
+   ],
+   "e": "La segunda opción describe el subajuste (underfitting)."
+  },
+  {
+   "q": "¿Cuál de las siguientes técnicas NO sirve para combatir el sobreajuste?",
+   "o": [
+    "Entrenar muchas más épocas sin control.",
+    "La regularización (por ejemplo, L1, L2 o dropout).",
+    "La parada temprana del entrenamiento.",
+    "Disponer de más datos de entrenamiento."
+   ],
+   "e": "Entrenar más épocas sin control tiende a aumentar el sobreajuste."
+  },
+  {
+   "q": "En un problema de clasificación desbalanceado, como la detección de fraude, la métrica que puede resultar engañosa es:",
+   "o": [
+    "La exactitud (accuracy).",
+    "El recall (exhaustividad).",
+    "La precisión (precision).",
+    "La puntuación F1."
+   ],
+   "e": "Un clasificador que siempre predice la clase mayoritaria obtiene una exactitud altísima."
+  },
+  {
+   "q": "La métrica F1 se calcula como:",
+   "o": [
+    "La media armónica de la precisión y el recall.",
+    "La media aritmética de la precisión y el recall.",
+    "El cociente entre aciertos y total de casos.",
+    "El producto de la precisión por la exactitud."
+   ],
+   "e": "Se deriva de la matriz de confusión."
+  },
+  {
+   "q": "El recall (exhaustividad) de un clasificador mide:",
+   "o": [
+    "La proporción de casos positivos reales que el modelo detecta.",
+    "La proporción de predicciones positivas que son realmente positivas.",
+    "La proporción total de aciertos sobre todos los casos evaluados.",
+    "La media armónica entre la precisión y la exactitud del modelo."
+   ],
+   "e": "La segunda opción es la precisión y la tercera la exactitud."
+  },
+  {
+   "q": "Las redes neuronales que explotan la estructura espacial de las imágenes mediante filtros que detectan patrones locales son las:",
+   "o": [
+    "Redes convolucionales (CNN).",
+    "Redes recurrentes (RNN).",
+    "Perceptrones multicapa (MLP).",
+    "Redes LSTM."
+   ],
+   "e": "Base de la visión por computador."
+  },
+  {
+   "q": "Las redes LSTM son una variante de las redes:",
+   "o": [
+    "Recurrentes.",
+    "Convolucionales.",
+    "Generativas antagónicas.",
+    "De difusión."
+   ],
+   "e": "Diseñadas para retener dependencias largas en secuencias."
+  },
+  {
+   "q": "La principal ventaja del Transformer frente a las redes recurrentes es que:",
+   "o": [
+    "La autoatención procesa toda la secuencia en paralelo y permite entrenar a escala masiva en GPU.",
+    "Mantiene un estado interno que se actualiza secuencialmente con cada uno de los elementos de la entrada.",
+    "Utiliza filtros convolucionales que detectan patrones locales en la secuencia de entrada.",
+    "Necesita muchos menos parámetros que una red recurrente para resolver la misma tarea."
+   ],
+   "e": "Captura dependencias a cualquier distancia."
+  },
+  {
+   "q": "El mecanismo central de la arquitectura Transformer, por el que cada token pondera su relación con todos los demás de la secuencia, es:",
+   "o": [
+    "La autoatención (self-attention).",
+    "La convolución con filtros locales.",
+    "La recurrencia.",
+    "El pooling."
+   ],
+   "e": "Elimina la recurrencia."
+  },
+  {
+   "q": "BERT es un modelo Transformer de tipo:",
+   "o": [
+    "Encoder, orientado a la comprensión del lenguaje.",
+    "Decoder, orientado a la generación de texto.",
+    "Recurrente, basado en celdas LSTM bidireccionales.",
+    "Convolucional, orientado a la clasificación de imágenes."
+   ],
+   "e": "La familia GPT es de tipo decoder."
+  },
+  {
+   "q": "Las representaciones de palabras o documentos como vectores densos en los que la cercanía geométrica refleja similitud semántica se denominan:",
+   "o": [
+    "Embeddings.",
+    "Tokens.",
+    "Pesos.",
+    "Logits de salida."
+   ],
+   "e": "Base de la búsqueda semántica y de las bases de datos vectoriales."
+  },
+  {
+   "q": "Un gran modelo de lenguaje (LLM) se entrena, en su fase de preentrenamiento, para:",
+   "o": [
+    "Predecir el siguiente token de un texto.",
+    "Clasificar documentos por categorías.",
+    "Traducir entre pares de idiomas.",
+    "Responder a preguntas de un examen."
+   ],
+   "e": "De ese objetivo emergen capacidades generales."
+  },
+  {
+   "q": "El resultado de la fase de preentrenamiento de un LLM es un modelo base que:",
+   "o": [
+    "Continúa cualquier texto de forma plausible, pero no sigue instrucciones ni dialoga.",
+    "Responde de forma segura a las instrucciones del usuario en una conversación.",
+    "Ha sido ajustado con preferencias humanas mediante aprendizaje por refuerzo para dialogar con seguridad.",
+    "Solo puede usarse en el dominio específico en que fue entrenado."
+   ],
+   "e": "El posentrenamiento lo convierte en asistente."
+  },
+  {
+   "q": "La técnica de posentrenamiento que entrena un modelo de recompensa a partir de preferencias humanas entre respuestas y optimiza el LLM contra él es:",
+   "o": [
+    "RLHF.",
+    "SFT.",
+    "LoRA.",
+    "RAG."
+   ],
+   "e": "Variantes: DPO y RLAIF."
+  },
+  {
+   "q": "La técnica que permite especializar un LLM entrenando menos del 1 % de los parámetros mediante adaptadores de bajo rango sobre el modelo congelado es:",
+   "o": [
+    "LoRA.",
+    "RLHF.",
+    "DPO.",
+    "MoE."
+   ],
+   "e": "Pertenece a las técnicas PEFT de ajuste eficiente."
+  },
+  {
+   "q": "La capacidad de un LLM de «aprender» en inferencia a partir de los ejemplos e instrucciones incluidos en el contexto, sin modificar sus parámetros, se denomina:",
+   "o": [
+    "In-context learning.",
+    "Fine-tuning.",
+    "Transfer learning.",
+    "Destilación."
+   ],
+   "e": "Base del prompting."
+  },
+  {
+   "q": "La arquitectura en la que la red se divide en expertos y cada token activa solo unos pocos, logrando la capacidad de un modelo enorme con el coste de inferencia de uno mediano, es:",
+   "o": [
+    "Mixture-of-Experts (MoE).",
+    "Retrieval-Augmented Generation.",
+    "Red generativa antagónica.",
+    "Red recurrente bidireccional."
+   ],
+   "e": "Todos los modelos de frontera actuales son MoE."
+  },
+  {
+   "q": "La generación de imágenes y vídeo con IA se apoya hoy principalmente en:",
+   "o": [
+    "Los modelos de difusión.",
+    "Las redes recurrentes.",
+    "Los sistemas expertos.",
+    "Los árboles de decisión."
+   ],
+   "e": "Antes se usaban las redes generativas antagónicas (GAN)."
+  },
+  {
+   "q": "Según el estudio Chinchilla (2022), para un presupuesto de cómputo dado conviene:",
+   "o": [
+    "Entrenar modelos más pequeños con más datos, unos 20 tokens por parámetro.",
+    "Entrenar el modelo más grande posible aunque sea con menos datos.",
+    "Dedicar todo el presupuesto al posentrenamiento con preferencias humanas.",
+    "Entrenar varios modelos pequeños independientes y combinar sus respuestas."
+   ],
+   "e": "Refinó las leyes de escalado de Kaplan et al. (2020)."
+  },
+  {
+   "q": "Respecto a los modelos de pesos abiertos, es correcto afirmar que:",
+   "o": [
+    "Pueden descargarse y ejecutarse en infraestructura propia, pero rara vez publican los datos y la receta de entrenamiento.",
+    "Equivalen a software de código abierto, porque siempre publican los datos, el código y la receta de entrenamiento completos.",
+    "Solo pueden utilizarse a través de una API ofrecida por el laboratorio que los ha desarrollado.",
+    "Tienen siempre peor rendimiento que los modelos cerrados, con más de cinco años de retraso."
+   ],
+   "e": "Pesos abiertos no equivale a open source."
+  },
+  {
+   "q": "La iniciativa pública española que desarrolla modelos de lenguaje abiertos entrenados en castellano y lenguas cooficiales, sobre el superordenador MareNostrum 5, es:",
+   "o": [
+    "ALIA.",
+    "AESIA.",
+    "GAIA-X.",
+    "IDAE."
+   ],
+   "e": "Del Gobierno de España y el Barcelona Supercomputing Center."
+  },
+  {
+   "q": "La técnica que consiste en que el modelo razone paso a paso por escrito antes de dar la respuesta final se denomina:",
+   "o": [
+    "Cadena de pensamiento (chain-of-thought).",
+    "Generación aumentada por recuperación.",
+    "Decodificación especulativa.",
+    "Aprendizaje federado."
+   ],
+   "e": "Se descubrió como técnica de prompting (Wei et al., 2022)."
+  },
+  {
+   "q": "El entrenamiento del razonamiento mediante aprendizaje por refuerzo sobre problemas cuya solución puede comprobarse automáticamente, como las matemáticas o el código con pruebas, se denomina:",
+   "o": [
+    "RLVR (recompensas verificables).",
+    "RLHF (preferencias humanas).",
+    "SFT (ajuste fino supervisado).",
+    "DPO (optimización directa)."
+   ],
+   "e": "Lo estrenó o1 (2024) y DeepSeek-R1 publicó el método (2025)."
+  },
+  {
+   "q": "El denominado test-time compute consiste en:",
+   "o": [
+    "Dedicar más computación a razonar en la inferencia para mejorar las respuestas difíciles.",
+    "Medir el tiempo que tarda el modelo en superar un conjunto estandarizado de pruebas de evaluación.",
+    "Reducir la precisión numérica de los pesos para acelerar la inferencia del modelo.",
+    "Ejecutar el modelo en el dispositivo del usuario en lugar de en la nube."
+   ],
+   "e": "Segundo eje de escalado, a cambio de más latencia y coste."
+  },
+  {
+   "q": "En la inferencia de un LLM, el factor que limita la generación de cada token es habitualmente:",
+   "o": [
+    "El ancho de banda de la memoria (HBM).",
+    "La capacidad de cálculo en FLOPS.",
+    "La velocidad del disco de almacenamiento.",
+    "El número de núcleos de la CPU."
+   ],
+   "e": "Generar cada token exige releer todos los pesos: la inferencia es memory-bound."
+  },
+  {
+   "q": "La cuantización de un modelo consiste en:",
+   "o": [
+    "Reducir la precisión numérica de los pesos para disminuir la memoria y acelerar la inferencia.",
+    "Dividir la red en expertos de los que cada token activa solo unos pocos, ahorrando cómputo por token.",
+    "Entrenar un modelo pequeño para imitar las salidas de un modelo grande.",
+    "Recuperar documentos relevantes e inyectarlos en el contexto del modelo."
+   ],
+   "e": "FP16 → INT8 → INT4; hasta 8 bits la pérdida de calidad es mínima."
+  },
+  {
+   "q": "Un modelo de 70.000 millones de parámetros almacenado en FP16 (2 bytes por parámetro) necesita para sus pesos aproximadamente:",
+   "o": [
+    "140 GB.",
+    "70 GB.",
+    "35 GB.",
+    "280 GB."
+   ],
+   "e": "En INT8 ocuparía 70 GB y en INT4 unos 35 GB."
+  },
+  {
+   "q": "La técnica que memoriza los cálculos de atención de los tokens ya procesados para no repetirlos durante la generación es la:",
+   "o": [
+    "KV cache.",
+    "Cuantización.",
+    "Destilación.",
+    "Regularización."
+   ],
+   "e": "Su tamaño crece con la longitud de contexto."
+  },
+  {
+   "q": "El indicador PUE (Power Usage Effectiveness) de un centro de datos es:",
+   "o": [
+    "El cociente entre la energía total del centro y la consumida por el equipamiento TI.",
+    "El porcentaje de energía renovable sobre el total consumido por el centro de datos.",
+    "La potencia eléctrica máxima por rack que admite la infraestructura del centro.",
+    "La energía que consume cada consulta realizada a un modelo de lenguaje."
+   ],
+   "e": "Los centros hiperescala operan en torno a 1,1."
+  },
+  {
+   "q": "En el contexto de los LLM, una alucinación es:",
+   "o": [
+    "Un contenido falso o inventado presentado con total seguridad y fluidez.",
+    "Un error de sintaxis en el código generado por el modelo.",
+    "Una respuesta que el modelo se niega a dar por motivos de seguridad.",
+    "Un fallo de conexión con el servidor durante la inferencia."
+   ],
+   "e": "Consecuencia del objetivo de entrenamiento: verosimilitud, no verdad."
+  },
+  {
+   "q": "La técnica RAG (retrieval-augmented generation) consiste en:",
+   "o": [
+    "Recuperar documentos relevantes de una base de conocimiento e inyectarlos en el contexto del modelo.",
+    "Reentrenar periódicamente el modelo completo con los documentos nuevos de la organización.",
+    "Ajustar el modelo con preferencias humanas para que responda únicamente con información verificada.",
+    "Reducir la temperatura del modelo a cero para que sus respuestas sean exactas y deterministas."
+   ],
+   "e": "Mitiga lagunas, desactualización y acceso a datos privados."
+  },
+  {
+   "q": "¿Cuál de los siguientes problemas NO mitiga la técnica RAG?",
+   "o": [
+    "Los errores de razonamiento del modelo.",
+    "La desactualización del conocimiento del modelo.",
+    "La falta de acceso a los datos privados de la organización.",
+    "Las lagunas de conocimiento en dominios específicos."
+   ],
+   "e": "Tampoco la infidelidad al contexto ni los fallos del recuperador."
+  },
+  {
+   "q": "Fijar la temperatura de un LLM a 0:",
+   "o": [
+    "Hace la salida determinista, pero no garantiza que sea exacta.",
+    "Elimina por completo las alucinaciones del modelo.",
+    "Obliga al modelo a citar las fuentes de cada afirmación.",
+    "Impide que el modelo responda a preguntas dudosas."
+   ],
+   "e": "Tampoco el fine-tuning convierte al modelo en veraz."
+  },
+  {
+   "q": "El patrón que intercala trazas de razonamiento y acciones con herramientas, formalizado por Yao et al. en 2022, es:",
+   "o": [
+    "ReAct.",
+    "RAG.",
+    "LoRA.",
+    "MoE."
+   ],
+   "e": "Base del bucle agéntico."
+  },
+  {
+   "q": "El estándar abierto publicado por Anthropic en 2024 que normaliza cómo se conectan los modelos con herramientas y fuentes de datos es:",
+   "o": [
+    "MCP (Model Context Protocol).",
+    "A2A (Agent2Agent).",
+    "ONNX (Open Neural Network Exchange).",
+    "OpenAPI (Swagger)."
+   ],
+   "e": "A2A, de Google, normaliza la comunicación entre agentes."
+  },
+  {
+   "q": "El riesgo de seguridad específico de los agentes, por el que un contenido no confiable que procesan contiene instrucciones maliciosas que el modelo ejecuta, se denomina:",
+   "o": [
+    "Prompt injection.",
+    "SQL injection.",
+    "Data poisoning.",
+    "Model inversion."
+   ],
+   "e": "Se defiende con mínimo privilegio, aislamiento y aprobación humana."
+  },
+  {
+   "q": "El aprendizaje federado permite:",
+   "o": [
+    "Entrenar un modelo común sin centralizar los datos, compartiendo solo actualizaciones de pesos.",
+    "Combinar las respuestas de varios modelos distintos para obtener una respuesta más fiable.",
+    "Repartir un modelo grande entre varias GPU de un mismo servidor durante la inferencia.",
+    "Transferir los datos de entrenamiento de varios hospitales a un repositorio central cifrado y seudonimizado."
+   ],
+   "e": "Algoritmo FedAvg (Google, 2017)."
+  },
+  {
+   "q": "La ejecución de modelos compactos directamente en el dispositivo, con latencia mínima y funcionamiento sin conexión, se denomina:",
+   "o": [
+    "Edge AI.",
+    "Cloud AI.",
+    "Federated AI.",
+    "Swarm AI."
+   ],
+   "e": "Usa las NPU de móviles y portátiles."
+  },
+  {
+   "q": "En un sistema experto, el componente que aplica las reglas a los hechos para obtener conclusiones es:",
+   "o": [
+    "El motor de inferencia.",
+    "La base de conocimiento.",
+    "La base de hechos.",
+    "La interfaz de usuario."
+   ],
+   "e": "La base de conocimiento contiene las reglas del dominio."
+  },
+  {
+   "q": "En los sistemas expertos, el encadenamiento hacia adelante se caracteriza por:",
+   "o": [
+    "Partir de los hechos conocidos y aplicar reglas hasta alcanzar una conclusión.",
+    "Partir de una hipótesis y buscar los hechos que la confirmen o la refuten.",
+    "Aprender las reglas automáticamente a partir de ejemplos etiquetados.",
+    "Asignar a cada regla un grado de verdad entre cero y uno."
+   ],
+   "e": "El encadenamiento hacia atrás parte de la hipótesis (dirigido por objetivos)."
+  },
+  {
+   "q": "La lógica que admite grados de verdad intermedios entre 0 y 1, en lugar de solo verdadero o falso, es la:",
+   "o": [
+    "Lógica difusa.",
+    "Lógica proposicional.",
+    "Lógica de primer orden.",
+    "Lógica modal."
+   ],
+   "e": "Propuesta por Lotfi Zadeh."
+  },
+  {
+   "q": "Los algoritmos genéticos se inspiran en:",
+   "o": [
+    "La evolución natural: selección, cruce y mutación.",
+    "El funcionamiento de las neuronas del cerebro.",
+    "El comportamiento colectivo de las colonias de hormigas.",
+    "El enfriamiento progresivo de los metales."
+   ],
+   "e": "Las colonias de hormigas y el recocido simulado son otras metaheurísticas."
+  },
+  {
+   "q": "El Reglamento europeo de Inteligencia Artificial es el:",
+   "o": [
+    "Reglamento (UE) 2024/1689.",
+    "Reglamento (UE) 2016/679.",
+    "Reglamento (UE) 2022/2065.",
+    "Reglamento (UE) 2019/881."
+   ],
+   "e": "El 2016/679 es el RGPD, el 2022/2065 la Ley de Servicios Digitales y el 2019/881 el Reglamento de Ciberseguridad."
+  },
+  {
+   "q": "El Reglamento europeo de IA clasifica los sistemas según:",
+   "o": [
+    "Su nivel de riesgo: inaceptable, alto, limitado y mínimo.",
+    "La tecnología empleada: simbólica, estadística o neuronal.",
+    "El tamaño del modelo en número de parámetros entrenados.",
+    "El sector económico en el que se comercializa el sistema."
+   ],
+   "e": "Las prácticas de riesgo inaceptable están prohibidas."
+  },
+  {
+   "q": "La autoridad española de supervisión de la inteligencia artificial, con sede en A Coruña, es la:",
+   "o": [
+    "AESIA.",
+    "AEPD.",
+    "CNMC.",
+    "AEAD."
+   ],
+   "e": "Agencia Española de Supervisión de la Inteligencia Artificial."
+  }
+ ]
+}

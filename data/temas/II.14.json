@@ -1,0 +1,605 @@
+{
+ "tema": "II.14",
+ "preguntas": [
+  {
+   "q": "En España, los programas de ordenador se protegen principalmente mediante:",
+   "o": [
+    "La propiedad intelectual (derechos de autor).",
+    "La propiedad industrial (patentes de invención).",
+    "El registro obligatorio en la Oficina de Patentes.",
+    "El régimen de los secretos empresariales."
+   ],
+   "e": "Se protegen como obras literarias en el sentido del Convenio de Berna."
+  },
+  {
+   "q": "La norma española que aprueba el texto refundido de la Ley de Propiedad Intelectual es el:",
+   "o": [
+    "Real Decreto Legislativo 1/1996.",
+    "Real Decreto Legislativo 1/2011.",
+    "Real Decreto 4/2010.",
+    "Real Decreto-ley 12/2018."
+   ],
+   "e": "Su Título VII del Libro I regula los programas de ordenador."
+  },
+  {
+   "q": "El régimen específico de los programas de ordenador en el TRLPI se encuentra en:",
+   "o": [
+    "El Título VII del Libro I (arts. 95 a 104).",
+    "El Título V del Libro II (arts. 120 a 125).",
+    "El Libro III, sobre la protección de los derechos.",
+    "El Título III del Libro I (arts. 26 a 30)."
+   ],
+   "e": "En lo no previsto rige el resto de la ley (art. 95)."
+  },
+  {
+   "q": "La directiva europea sobre la protección jurídica de los programas de ordenador, en su versión codificada, es la:",
+   "o": [
+    "Directiva 2009/24/CE.",
+    "Directiva 2001/29/CE.",
+    "Directiva 91/250/CEE.",
+    "Directiva (UE) 2019/790."
+   ],
+   "e": "Es la versión codificada de la Directiva 91/250/CEE."
+  },
+  {
+   "q": "Según el TRLPI, la protección de un programa de ordenador nace:",
+   "o": [
+    "Con su creación, sin necesidad de registro.",
+    "Con su inscripción en el Registro de la Propiedad Intelectual.",
+    "Con su primera comercialización en la Unión Europea.",
+    "Con la concesión de la patente correspondiente."
+   ],
+   "e": "La inscripción registral es potestativa (art. 101)."
+  },
+  {
+   "q": "Según el art. 96 del TRLPI, NO quedan protegidos como parte del programa de ordenador:",
+   "o": [
+    "Las ideas y principios en los que se basa, incluidos los de sus interfaces.",
+    "La documentación preparatoria y la documentación técnica del programa.",
+    "Los manuales de uso del programa de ordenador que entrega el fabricante.",
+    "Las versiones sucesivas del programa y los programas derivados."
+   ],
+   "e": "Se protege la expresión del programa, no las ideas."
+  },
+  {
+   "q": "Según el art. 96 del TRLPI, para que un programa de ordenador quede protegido debe ser:",
+   "o": [
+    "Original, es decir, creación intelectual propia de su autor.",
+    "Novedoso y con actividad inventiva, como exige la Ley de Patentes.",
+    "Registrado previamente en el Registro de la Propiedad Intelectual.",
+    "Divulgado lícitamente en algún Estado de la Unión Europea."
+   ],
+   "e": "No se aplica ningún otro criterio para conceder la protección."
+  },
+  {
+   "q": "Según el TRLPI, cuando un trabajador asalariado crea un programa en el ejercicio de sus funciones, los derechos de explotación corresponden, salvo pacto en contrario:",
+   "o": [
+    "Exclusivamente al empresario.",
+    "Exclusivamente al trabajador.",
+    "Al empresario y al trabajador a partes iguales.",
+    "Al trabajador, con licencia gratuita al empresario."
+   ],
+   "e": "Tanto del programa fuente como del objeto (art. 97.4)."
+  },
+  {
+   "q": "Según el TRLPI, en la obra colectiva se considera autor del programa, salvo pacto en contrario:",
+   "o": [
+    "A la persona que la edita y divulga bajo su nombre.",
+    "A cada uno de los programadores que participaron en ella.",
+    "Al programador que haya escrito la mayor parte del código.",
+    "Al primer autor que la inscriba en el Registro."
+   ],
+   "e": "Art. 97.2."
+  },
+  {
+   "q": "Según el art. 98 del TRLPI, cuando el autor de un programa es una persona jurídica, los derechos duran:",
+   "o": [
+    "70 años desde el 1 de enero siguiente a su divulgación lícita.",
+    "70 años desde la muerte del último de sus socios fundadores.",
+    "50 años desde el 1 de enero siguiente a su creación.",
+    "25 años desde su inscripción en el Registro de la Propiedad Intelectual."
+   ],
+   "e": "Si no se divulga, desde la creación."
+  },
+  {
+   "q": "Los derechos morales del autor de un programa, como la paternidad y la integridad, son:",
+   "o": [
+    "Irrenunciables e inalienables.",
+    "Transmisibles mediante contrato.",
+    "Renunciables a favor del empresario.",
+    "Temporales, limitados a 25 años."
+   ],
+   "e": "Los derechos de explotación sí son transmisibles."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es un derecho de explotación del titular según el art. 99 del TRLPI?",
+   "o": [
+    "El derecho de paternidad sobre la obra.",
+    "La reproducción total o parcial.",
+    "La traducción, adaptación o transformación.",
+    "La distribución, incluido el alquiler."
+   ],
+   "e": "La paternidad es un derecho moral."
+  },
+  {
+   "q": "Según el TRLPI, la primera venta en la Unión Europea de una copia de un programa:",
+   "o": [
+    "Agota el derecho de distribución de esa copia, salvo el control del alquiler.",
+    "Transmite al comprador todos los derechos de explotación del programa.",
+    "Permite al comprador hacer copias para revenderlas en otros Estados.",
+    "No produce ningún efecto sobre el derecho de distribución del titular."
+   ],
+   "e": "Art. 99.c."
+  },
+  {
+   "q": "Según el art. 100 del TRLPI, el usuario legítimo puede hacer una copia de seguridad del programa:",
+   "o": [
+    "Sí, y el contrato no puede impedirla cuando resulte necesaria.",
+    "Solo si el contrato de licencia lo autoriza de forma expresa.",
+    "No, salvo autorización expresa y por escrito del titular.",
+    "Sí, pero solo en soporte físico y nunca en la nube."
+   ],
+   "e": "Es uno de los límites a los derechos del titular."
+  },
+  {
+   "q": "Según el TRLPI, la descompilación de un programa sin autorización del titular solo es lícita cuando:",
+   "o": [
+    "Es indispensable para la interoperabilidad con un programa creado de forma independiente.",
+    "La realiza cualquier persona con fines de investigación o docencia universitaria.",
+    "Se pretende desarrollar un programa sustancialmente similar en su expresión.",
+    "El titular no ha inscrito el programa en el Registro de la Propiedad Intelectual."
+   ],
+   "e": "Además debe hacerla el usuario legítimo y limitarse a las partes necesarias."
+  },
+  {
+   "q": "La información obtenida mediante la descompilación lícita de un programa:",
+   "o": [
+    "Solo puede usarse para conseguir la interoperabilidad buscada.",
+    "Puede comunicarse libremente a terceros sin limitación alguna.",
+    "Puede emplearse para crear un programa similar en su expresión.",
+    "Pasa a ser de dominio público una vez publicada."
+   ],
+   "e": "Art. 100.6 del TRLPI."
+  },
+  {
+   "q": "Según el art. 101 del TRLPI, la inscripción de un programa en el Registro de la Propiedad Intelectual es:",
+   "o": [
+    "Potestativa.",
+    "Obligatoria.",
+    "Constitutiva del derecho.",
+    "Exigida para su venta."
+   ],
+   "e": "Pueden inscribirse también las versiones sucesivas y los programas derivados."
+  },
+  {
+   "q": "Según el art. 102 del TRLPI, son infractores quienes:",
+   "o": [
+    "Pongan en circulación o posean con fines comerciales copias ilegítimas de un programa.",
+    "Hagan una copia de seguridad de un programa del que son usuarios legítimos sin autorización expresa.",
+    "Observen y estudien el funcionamiento del programa durante su ejecución.",
+    "Corrijan los errores del programa para poder usarlo conforme a su finalidad propia."
+   ],
+   "e": "También quienes posean instrumentos cuyo único uso sea neutralizar las protecciones técnicas."
+  },
+  {
+   "q": "Según la Ley 24/2015, de Patentes, los programas de ordenador:",
+   "o": [
+    "No se consideran invenciones cuando la solicitud se refiere al programa como tal.",
+    "Se consideran invenciones patentables en todo caso, siempre que el programa sea original.",
+    "Solo pueden protegerse como modelo de utilidad y no como patente.",
+    "Se patentan obligatoriamente antes de su inscripción en el Registro de la Propiedad Intelectual."
+   ],
+   "e": "Una invención implementada por ordenador con efecto técnico adicional sí puede patentarse."
+  },
+  {
+   "q": "Según el Código Penal, la explotación no autorizada de un programa con ánimo de beneficio económico se castiga con prisión de:",
+   "o": [
+    "6 meses a 4 años.",
+    "1 a 3 años.",
+    "3 meses a 1 año.",
+    "2 a 5 años."
+   ],
+   "e": "Y multa de 12 a 24 meses (art. 270.1)."
+  },
+  {
+   "q": "Según el TRLPI, la acción para reclamar la indemnización por infracción de los derechos de propiedad intelectual prescribe a los:",
+   "o": [
+    "5 años.",
+    "3 años.",
+    "4 años.",
+    "15 años."
+   ],
+   "e": "Art. 140."
+  },
+  {
+   "q": "Según el TRLPI, el perjudicado puede elegir como indemnización:",
+   "o": [
+    "Las consecuencias económicas negativas o la regalía hipotética.",
+    "Solo el beneficio que haya obtenido el infractor con la explotación.",
+    "Una cantidad fija establecida por la ley para cada copia ilícita.",
+    "El doble del precio de venta al público de cada licencia."
+   ],
+   "e": "La regalía hipotética es lo que habría percibido de haberse pedido autorización."
+  },
+  {
+   "q": "La disciplina de la gestión de activos de TI que controla el inventario, las licencias y su uso efectivo se denomina:",
+   "o": [
+    "SAM (Software Asset Management).",
+    "CMDB (Configuration Management Database).",
+    "SCA (Software Composition Analysis).",
+    "DRM (Digital Rights Management)."
+   ],
+   "e": "Forma parte de la gestión de activos de TI (ITAM)."
+  },
+  {
+   "q": "La familia de normas ISO/IEC dedicada a la gestión de activos de TI y de software es la:",
+   "o": [
+    "ISO/IEC 19770.",
+    "ISO/IEC 20000.",
+    "ISO/IEC 25000.",
+    "ISO/IEC 12207."
+   ],
+   "e": "La parte 2 normaliza las etiquetas SWID."
+  },
+  {
+   "q": "La norma ISO/IEC 19770-2 normaliza:",
+   "o": [
+    "Las etiquetas SWID de identificación del software instalado.",
+    "Los requisitos del sistema de gestión de activos de TI de la organización.",
+    "El esquema de los derechos de uso del software.",
+    "La calidad del producto software y sus métricas."
+   ],
+   "e": "La 19770-1 define el sistema de gestión y la 19770-3 los derechos de uso."
+  },
+  {
+   "q": "En los acuerdos de licencias por volumen, la regularización periódica de los excesos de uso sobre lo contratado se denomina:",
+   "o": [
+    "True-up.",
+    "Downgrade.",
+    "Re-imaging.",
+    "Escrow."
+   ],
+   "e": "Se recomienda pactar su periodicidad en el contrato."
+  },
+  {
+   "q": "La licencia de software que se vende preinstalada con el equipo y está ligada a él se denomina:",
+   "o": [
+    "OEM.",
+    "Retail.",
+    "CAL.",
+    "Volumen."
+   ],
+   "e": "La CAL es la licencia de acceso de cliente."
+  },
+  {
+   "q": "La licencia que autoriza a un usuario o dispositivo a acceder a los servicios de un servidor se denomina:",
+   "o": [
+    "CAL (licencia de acceso de cliente).",
+    "OEM (fabricante del equipo).",
+    "EULA (contrato de usuario final).",
+    "SWID (etiqueta de software)."
+   ],
+   "e": "Habitual en productos de servidor."
+  },
+  {
+   "q": "La licencia por usuario concurrente limita:",
+   "o": [
+    "El número de usuarios que pueden usar el software al mismo tiempo.",
+    "El número total de usuarios dados de alta en el sistema.",
+    "El número de dispositivos en los que se puede instalar el programa.",
+    "El número de núcleos de procesador del servidor que lo ejecuta."
+   ],
+   "e": "La licencia nominal se asigna a usuarios concretos."
+  },
+  {
+   "q": "El movimiento del software libre nace con el proyecto GNU, iniciado por:",
+   "o": [
+    "Richard Stallman en 1983.",
+    "Linus Torvalds en 1991.",
+    "Eric S. Raymond en 1998.",
+    "Bruce Perens en 1997."
+   ],
+   "e": "La Free Software Foundation se creó en 1985."
+  },
+  {
+   "q": "La libertad 0 del software libre según la Free Software Foundation es la de:",
+   "o": [
+    "Usar el programa con cualquier propósito.",
+    "Estudiar cómo funciona el programa y adaptarlo.",
+    "Redistribuir copias del programa.",
+    "Mejorarlo y publicar las mejoras."
+   ],
+   "e": "Las libertades 1 y 3 exigen acceso al código fuente."
+  },
+  {
+   "q": "¿Cuál de las cuatro libertades del software libre exige el acceso al código fuente?",
+   "o": [
+    "La de estudiar y adaptar el programa.",
+    "La de usar el programa con cualquier fin.",
+    "La de redistribuir copias del programa.",
+    "Ninguna, el código fuente es opcional."
+   ],
+   "e": "Libertades 1 y 3."
+  },
+  {
+   "q": "La Open Source Initiative, que acuñó el término código abierto, se fundó en:",
+   "o": [
+    "1998.",
+    "1985.",
+    "1991.",
+    "2007."
+   ],
+   "e": "Su definición tiene 10 criterios derivados de las directrices de Debian."
+  },
+  {
+   "q": "La Open Source Definition de la OSI deriva de:",
+   "o": [
+    "Las directrices de software libre de Debian.",
+    "La licencia GPL v2 de la Free Software Foundation.",
+    "La licencia BSD de la Universidad de California.",
+    "El manifiesto GNU de Richard Stallman."
+   ],
+   "e": "Consta de 10 criterios."
+  },
+  {
+   "q": "El software que se distribuye gratuitamente pero sin código fuente ni libertad de modificarlo se denomina:",
+   "o": [
+    "Freeware.",
+    "Software libre.",
+    "Copyleft.",
+    "Dominio público."
+   ],
+   "e": "Gratuito no equivale a libre."
+  },
+  {
+   "q": "El software que se distribuye como copia de evaluación, con limitaciones de tiempo o funciones, se denomina:",
+   "o": [
+    "Shareware.",
+    "Freeware.",
+    "Open core.",
+    "Copyleft."
+   ],
+   "e": "No cumple las cuatro libertades."
+  },
+  {
+   "q": "Las licencias copyleft se caracterizan porque:",
+   "o": [
+    "Obligan a distribuir las obras derivadas con las mismas libertades.",
+    "Permiten incorporar el código a productos propietarios citando la autoría.",
+    "Prohíben cualquier uso comercial del software y de sus derivados.",
+    "Ceden el software al dominio público sin ninguna condición."
+   ],
+   "e": "La segunda opción describe las licencias permisivas."
+  },
+  {
+   "q": "¿Cuál de las siguientes licencias es permisiva?",
+   "o": [
+    "MIT.",
+    "GPL v3.",
+    "AGPL v3.",
+    "EUPL 1.2."
+   ],
+   "e": "También BSD y Apache 2.0."
+  },
+  {
+   "q": "El núcleo del sistema operativo Linux se distribuye bajo la licencia:",
+   "o": [
+    "GPL v2.",
+    "GPL v3.",
+    "MIT.",
+    "Apache 2.0."
+   ],
+   "e": "La conserva sin pasar a la v3."
+  },
+  {
+   "q": "La licencia que extiende la obligación copyleft al software usado como servicio a través de la red (SaaS) es la:",
+   "o": [
+    "AGPL v3.",
+    "LGPL v3.",
+    "MPL 2.0.",
+    "BSD de 3 cláusulas."
+   ],
+   "e": "Copyleft de red."
+  },
+  {
+   "q": "La licencia de copyleft débil que permite enlazar la biblioteca desde software propietario es la:",
+   "o": [
+    "LGPL.",
+    "AGPL.",
+    "GPL v3.",
+    "EUPL."
+   ],
+   "e": "Lesser General Public License."
+  },
+  {
+   "q": "La licencia Mozilla Public License 2.0 (MPL) se caracteriza por:",
+   "o": [
+    "Un copyleft limitado a los ficheros modificados.",
+    "Un copyleft extendido a los servicios en red.",
+    "Ser una licencia permisiva sin condiciones.",
+    "Prohibir el enlace desde software propietario."
+   ],
+   "e": "La usa Firefox."
+  },
+  {
+   "q": "La licencia permisiva que añade una concesión expresa de licencia de patentes es la:",
+   "o": [
+    "Apache 2.0.",
+    "MIT.",
+    "BSD de 2 cláusulas.",
+    "GPL v2."
+   ],
+   "e": "La GPL v3 también incluye cláusulas de patentes, pero es copyleft."
+  },
+  {
+   "q": "La GPL v3 añadió respecto a la v2, entre otras cosas:",
+   "o": [
+    "Cláusulas sobre patentes y contra la tivoización.",
+    "La posibilidad de incorporar el código a software propietario.",
+    "La extensión del copyleft al uso como servicio en red.",
+    "La compatibilidad con las licencias Creative Commons."
+   ],
+   "e": "La extensión al uso en red es propia de la AGPL."
+  },
+  {
+   "q": "La licencia pública de la Unión Europea (EUPL 1.2) se aprobó mediante:",
+   "o": [
+    "La Decisión de Ejecución (UE) 2017/863 de la Comisión.",
+    "El Reglamento (UE) 2016/679 del Parlamento y del Consejo.",
+    "La Directiva 2009/24/CE sobre programas de ordenador.",
+    "La Recomendación de la Comisión de 2014 sobre reutilización."
+   ],
+   "e": "De 18 de mayo de 2017."
+  },
+  {
+   "q": "La EUPL 1.2 es una licencia:",
+   "o": [
+    "Copyleft, con valor jurídico en las lenguas oficiales de la UE y compatible con la GPL.",
+    "Permisiva, que permite incorporar el código a productos propietarios sin condiciones.",
+    "Propietaria, reservada a las instituciones de la Unión Europea y sus agencias.",
+    "De contenidos, pensada para documentación y datos y no para código."
+   ],
+   "e": "Incluye una lista de licencias compatibles (GPL, AGPL, OSL…)."
+  },
+  {
+   "q": "Las licencias Creative Commons:",
+   "o": [
+    "Están pensadas para contenidos y no se recomiendan para licenciar código.",
+    "Son las licencias recomendadas por el ENI para el software público.",
+    "Equivalen a la GPL en cuanto al tratamiento de las patentes.",
+    "Solo pueden aplicarse a software de dominio público."
+   ],
+   "e": "No tratan aspectos como el enlazado o las patentes."
+  },
+  {
+   "q": "El modelo de negocio en el que el mismo código se ofrece bajo licencia libre y bajo licencia comercial, como en MySQL o Qt, se denomina:",
+   "o": [
+    "Licenciamiento dual.",
+    "Open core (núcleo abierto).",
+    "Freemium.",
+    "Shareware."
+   ],
+   "e": "Open core es el núcleo libre con extensiones de pago (GitLab)."
+  },
+  {
+   "q": "El análisis que identifica los componentes de terceros de una aplicación y sus licencias y vulnerabilidades se denomina:",
+   "o": [
+    "SCA (análisis de composición de software).",
+    "SAST (análisis estático del código).",
+    "DAST (análisis dinámico de seguridad en ejecución).",
+    "SAM (gestión de activos de software)."
+   ],
+   "e": "Permite comprobar la compatibilidad de licencias."
+  },
+  {
+   "q": "El formato abierto de documentos ofimáticos que usa LibreOffice está normalizado como:",
+   "o": [
+    "ISO/IEC 26300 (ODF).",
+    "ISO/IEC 29500 (OOXML).",
+    "ISO 32000 (PDF).",
+    "ISO 19005 (PDF/A)."
+   ],
+   "e": "OOXML es el formato de Microsoft Office."
+  },
+  {
+   "q": "Según el art. 157 de la Ley 40/2015, las Administraciones, antes de adquirir o desarrollar una aplicación, deben:",
+   "o": [
+    "Consultar el directorio general de aplicaciones para su libre reutilización.",
+    "Publicar un anuncio previo de información en la Plataforma de Contratación.",
+    "Solicitar informe preceptivo del Centro Criptológico Nacional.",
+    "Comprobar que existe una licencia libre de la aplicación en el mercado."
+   ],
+   "e": "Si existe una solución reutilizable, están obligadas a usarla salvo justificación de eficiencia."
+  },
+  {
+   "q": "Según el art. 16 del ENI, el licenciamiento de aplicaciones entre administraciones públicas se realiza por defecto:",
+   "o": [
+    "Sin contraprestación y sin necesidad de convenio.",
+    "Mediante convenio con contraprestación económica.",
+    "Mediante contrato de servicios de mantenimiento.",
+    "Previa autorización del Consejo de Ministros."
+   ],
+   "e": "Sin obligación de asistencia ni responsabilidad del cedente."
+  },
+  {
+   "q": "Según el ENI, para las aplicaciones declaradas de fuentes abiertas «se procurará» la aplicación de la licencia:",
+   "o": [
+    "EUPL.",
+    "GPL v3.",
+    "Apache 2.0.",
+    "Creative Commons BY."
+   ],
+   "e": "Art. 16 del RD 4/2010."
+  },
+  {
+   "q": "El Directorio general de aplicaciones de la AGE para su libre reutilización se mantiene a través del:",
+   "o": [
+    "Centro de Transferencia de Tecnología (CTT).",
+    "Centro Criptológico Nacional (CCN).",
+    "Registro de la Propiedad Intelectual.",
+    "Instituto Nacional de Ciberseguridad (INCIBE)."
+   ],
+   "e": "Del Portal de Administración Electrónica (PAe). Art. 17 del ENI."
+  },
+  {
+   "q": "En la contratación de un desarrollo a medida, los pliegos deben prever que la Administración contratante:",
+   "o": [
+    "Adquiera los derechos completos de propiedad intelectual, con entrega del código fuente.",
+    "Obtenga una licencia de uso no exclusiva, mientras el contratista conserva el código.",
+    "Registre el programa a nombre del contratista en el Registro de la Propiedad.",
+    "Renuncie a reutilizar el programa en otras administraciones públicas."
+   ],
+   "e": "Art. 16.4 del ENI."
+  },
+  {
+   "q": "Las tecnologías de gestión de derechos digitales, que controlan el uso, la copia y la distribución de contenidos digitales, se conocen por las siglas:",
+   "o": [
+    "DRM.",
+    "DLP.",
+    "SAM.",
+    "PKI."
+   ],
+   "e": "Digital Rights Management."
+  },
+  {
+   "q": "La técnica que inserta en un contenido digital una marca imperceptible que permite identificar su origen o al titular es:",
+   "o": [
+    "La marca de agua digital (watermarking).",
+    "El cifrado simétrico del contenido.",
+    "La compresión con pérdida del contenido.",
+    "La firma electrónica avanzada."
+   ],
+   "e": "Puede ser visible o invisible y ayuda a rastrear copias ilícitas."
+  },
+  {
+   "q": "Según el Código Penal, la fabricación o tenencia comercial de medios destinados a neutralizar las protecciones de los programas de ordenador se castiga con prisión de:",
+   "o": [
+    "6 meses a 3 años.",
+    "1 a 4 años y multa.",
+    "3 a 6 meses.",
+    "2 a 5 años."
+   ],
+   "e": "Art. 270.6."
+  },
+  {
+   "q": "La Generalitat Valenciana liberó como software libre el sistema de información geográfica:",
+   "o": [
+    "gvSIG.",
+    "QGIS.",
+    "LliureX.",
+    "ArcGIS."
+   ],
+   "e": "LliureX es su distribución GNU/Linux educativa."
+  },
+  {
+   "q": "La bifurcación (fork) de OpenOffice.org que dio origen a LibreOffice se produjo en:",
+   "o": [
+    "2010.",
+    "2005.",
+    "2000.",
+    "2015."
+   ],
+   "e": "Usa el formato ODF."
+  }
+ ]
+}

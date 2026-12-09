@@ -1,0 +1,905 @@
+{
+ "tema": "II.16",
+ "preguntas": [
+  {
+   "q": "Los sistemas de gestión documental se conocen por las siglas:",
+   "o": [
+    "DMS.",
+    "CMS.",
+    "CRM.",
+    "LMS."
+   ],
+   "e": "Document Management Systems. CMS son los gestores de contenidos y LMS las plataformas de aprendizaje."
+  },
+  {
+   "q": "Según la norma ISO 15489, un documento de archivo (record) es:",
+   "o": [
+    "Información creada o recibida y conservada como información y prueba por una organización o un individuo.",
+    "Cualquier fichero electrónico almacenado en un repositorio con metadatos descriptivos asociados.",
+    "Un contenido digital publicado en un portal web a través de un gestor de contenidos.",
+    "Un documento en papel que ha sido digitalizado mediante un proceso de copia auténtica."
+   ],
+   "e": "En el desarrollo de sus actividades o en virtud de sus obligaciones legales."
+  },
+  {
+   "q": "La norma internacional que regula la gestión de documentos y ofrece una metodología para el diseño e implantación de un sistema de gestión documental es la:",
+   "o": [
+    "ISO 15489.",
+    "ISO 14721.",
+    "ISO 9001.",
+    "ISO 27001."
+   ],
+   "e": "La ISO 14721 es el modelo OAIS."
+  },
+  {
+   "q": "La familia de normas que propone un sistema de gestión para los documentos basado en la mejora continua, dando continuidad a la ISO 15489, es la:",
+   "o": [
+    "ISO 30300.",
+    "ISO 14721.",
+    "ISO 16363.",
+    "ISO 23081."
+   ],
+   "e": "Management Systems for Records."
+  },
+  {
+   "q": "El modelo de referencia OAIS (Open Archival Information System) está normalizado como:",
+   "o": [
+    "ISO 14721.",
+    "ISO 15489.",
+    "ISO 30300.",
+    "ISO 19005."
+   ],
+   "e": "Define la ingesta, el acceso, la administración, la gestión de datos, la preservación y el almacenamiento."
+  },
+  {
+   "q": "En el modelo OAIS, el paquete de información que envía el productor al sistema para su ingesta se denomina:",
+   "o": [
+    "SIP (Submission Information Package).",
+    "AIP (Archival Information Package).",
+    "DIP (Dissemination Information Package).",
+    "PDI (Preservation Description Information)."
+   ],
+   "e": "Contiene el objeto original con sus datos y metadatos."
+  },
+  {
+   "q": "En el modelo OAIS, el paquete de información en que se transforma el SIP para su almacenamiento y preservación es el:",
+   "o": [
+    "AIP.",
+    "SIP.",
+    "DIP.",
+    "BIP."
+   ],
+   "e": "Archival Information Package."
+  },
+  {
+   "q": "En el modelo OAIS, el paquete que contiene la respuesta a una solicitud de un consumidor es el:",
+   "o": [
+    "DIP.",
+    "AIP.",
+    "SIP.",
+    "CIP."
+   ],
+   "e": "Dissemination Information Package."
+  },
+  {
+   "q": "El servicio compartido de archivo electrónico definitivo de la AGE, que cumple el estándar OAIS, es:",
+   "o": [
+    "ARCHIVE.",
+    "INSIDE.",
+    "ACCEDA.",
+    "GEISER."
+   ],
+   "e": "INSIDE gestiona documentos y expedientes ENI; ACCEDA es una plataforma de sede y tramitación."
+  },
+  {
+   "q": "El modelo europeo de requisitos para los sistemas de gestión de documentos electrónicos de archivo, elaborado por el DLM-Forum, se conoce como:",
+   "o": [
+    "MoReq.",
+    "OAIS.",
+    "CMIS.",
+    "Dublin Core."
+   ],
+   "e": "Describe clasificación, control y seguridad, conservación y eliminación, búsqueda y metadatos."
+  },
+  {
+   "q": "El estándar abierto que permite a distintos sistemas de gestión de contenidos y documentos interoperar mediante protocolos web es:",
+   "o": [
+    "CMIS.",
+    "JCR.",
+    "WebDAV.",
+    "CIFS."
+   ],
+   "e": "Content Management Interoperability Services."
+  },
+  {
+   "q": "Respecto al estándar CMIS, es correcto afirmar que:",
+   "o": [
+    "Ofrece interoperabilidad entre las API que lo admiten, pero no sustituye a las API nativas.",
+    "Sustituye a las API nativas de los gestores documentales que lo implementan, que dejan de ser necesarias.",
+    "Solo puede utilizarse con gestores documentales desarrollados en Java.",
+    "Es un protocolo de red de Microsoft para compartir ficheros en una red local."
+   ],
+   "e": "La última opción describe CIFS."
+  },
+  {
+   "q": "¿Cuál de las siguientes operaciones NO está entre las que admite el estándar CMIS?",
+   "o": [
+    "La firma electrónica cualificada de los documentos.",
+    "Crear, leer, actualizar y eliminar documentos.",
+    "Proteger y desproteger (check-in/check-out) documentos.",
+    "Administrar las versiones de los documentos y sus metadatos."
+   ],
+   "e": "CMIS cubre operaciones básicas de gestión documental y versiones."
+  },
+  {
+   "q": "La especificación de API Java para acceder de forma uniforme a los repositorios de contenido, desarrollada como JSR-170 y JSR-283, es:",
+   "o": [
+    "JCR (Content Repository API for Java).",
+    "JPA (Java Persistence API).",
+    "JAAS (Java Authentication and Authorization Service).",
+    "JMS (Java Message Service)."
+   ],
+   "e": "Su implementación de Apache es Jackrabbit."
+  },
+  {
+   "q": "La implementación de Apache de la especificación JCR (Content Repository API for Java) es:",
+   "o": [
+    "Jackrabbit.",
+    "Lucene.",
+    "Tomcat (Catalina).",
+    "Solr."
+   ],
+   "e": "Lucene es una biblioteca de búsqueda y Solr un motor de búsqueda basado en ella."
+  },
+  {
+   "q": "La extensión del protocolo HTTP para crear, modificar y mover documentos en un servidor remoto es:",
+   "o": [
+    "WebDAV.",
+    "CIFS.",
+    "CMIS.",
+    "AtomPub."
+   ],
+   "e": "Web Distributed Authoring and Versioning."
+  },
+  {
+   "q": "El protocolo de red de Microsoft, de capa de aplicación, para proporcionar acceso compartido a ficheros es:",
+   "o": [
+    "CIFS.",
+    "WebDAV.",
+    "NFS.",
+    "CMIS."
+   ],
+   "e": "Common Internet File System. NFS es el equivalente en entornos Unix."
+  },
+  {
+   "q": "El gestor documental de código abierto en Java que integra los motores de procesos jBPM y Activiti y está basado en la JSR 170 es:",
+   "o": [
+    "Alfresco.",
+    "Documentum.",
+    "SharePoint.",
+    "OpenText."
+   ],
+   "e": "Ofrece acceso al repositorio mediante CIFS, FTP y WebDAV."
+  },
+  {
+   "q": "¿Cuál de los siguientes gestores documentales es software propietario?",
+   "o": [
+    "Documentum.",
+    "Alfresco Community.",
+    "OpenKM.",
+    "Nuxeo."
+   ],
+   "e": "También OpenText y SharePoint."
+  },
+  {
+   "q": "Microsoft SharePoint está desarrollado en:",
+   "o": [
+    "C#.",
+    "Java.",
+    "PHP.",
+    "Python."
+   ],
+   "e": "Es software propietario."
+  },
+  {
+   "q": "En 2017, Gartner declaró obsoleto el término ECM (Enterprise Content Management) para evolucionar hacia:",
+   "o": [
+    "Los Content Services (servicios de contenidos).",
+    "Los sistemas de gestión de registros (records).",
+    "Los gestores de portales corporativos.",
+    "Los sistemas headless de gestión web."
+   ],
+   "e": "Basados en la nube, microservicios, API REST y poco desarrollo."
+  },
+  {
+   "q": "La solución de la AGE que permite almacenar y modificar documentos y expedientes electrónicos en cualquier gestor documental compatible con CMIS, con sus metadatos ENI, es:",
+   "o": [
+    "INSIDE.",
+    "ARCHIVE.",
+    "ACCEDA.",
+    "REÚNETE."
+   ],
+   "e": "G-Inside es su versión SaaS para generar documentos y expedientes conformes con el ENI."
+  },
+  {
+   "q": "La plataforma de documento y expediente electrónico @Doc depende del:",
+   "o": [
+    "Ministerio de la Presidencia.",
+    "Ministerio de Hacienda y Función Pública.",
+    "Ministerio del Interior.",
+    "Ministerio de Defensa."
+   ],
+   "e": "Entre las soluciones reutilizables de gestión documental."
+  },
+  {
+   "q": "Un sistema de gestión de contenidos (CMS) se caracteriza por:",
+   "o": [
+    "Separar el contenido del diseño, de modo que puede cambiarse la presentación sin modificar el contenido.",
+    "Gestionar exclusivamente documentos de archivo con valor probatorio y su conservación a largo plazo.",
+    "Automatizar el paso de tareas entre participantes según reglas mediante un motor de procesos.",
+    "Indexar los contenidos de internet mediante robots para ordenar los resultados de búsqueda."
+   ],
+   "e": "Permite usuarios con distintos perfiles (editores, revisores, publicadores)."
+  },
+  {
+   "q": "El proceso de gestión que realiza todo gestor de contenidos comprende:",
+   "o": [
+    "Creación, presentación, publicación y mantenimiento de la información.",
+    "Captura, clasificación, conservación y eliminación de los documentos.",
+    "Rastreo, indexación, clasificación y presentación de los resultados.",
+    "Ingesta, almacenamiento, preservación y difusión de los paquetes."
+   ],
+   "e": "La tercera opción es el ciclo de un buscador y la cuarta el modelo OAIS."
+  },
+  {
+   "q": "La arquitectura de CMS que desacopla el frontend del backend y distribuye el contenido a múltiples canales mediante API se denomina:",
+   "o": [
+    "Headless.",
+    "Tradicional.",
+    "Monolítica.",
+    "Estática."
+   ],
+   "e": "Se apoya en microservicios y favorece la multicanalidad."
+  },
+  {
+   "q": "Un CMS híbrido se caracteriza por:",
+   "o": [
+    "Incluir una capa de presentación tradicional y permitir desacoplar ciertos canales mediante API.",
+    "Ofrecer toda la funcionalidad en una misma arquitectura con componentes muy acoplados.",
+    "Carecer de capa de presentación y entregar el contenido solo mediante API REST.",
+    "Combinar un gestor documental y un gestor de contenidos en el mismo producto."
+   ],
+   "e": "La segunda opción es el modelo tradicional y la tercera el headless."
+  },
+  {
+   "q": "¿Cuál de los siguientes gestores de contenidos está desarrollado en PHP?",
+   "o": [
+    "Drupal.",
+    "OpenCMS.",
+    "Magnolia.",
+    "Liferay."
+   ],
+   "e": "También Joomla y WordPress."
+  },
+  {
+   "q": "El gestor de contenidos OpenCMS está desarrollado en Java y se distribuye bajo licencia:",
+   "o": [
+    "LGPL.",
+    "GPL.",
+    "MIT.",
+    "Propietaria."
+   ],
+   "e": "Drupal, Joomla y WordPress se distribuyen bajo GPL."
+  },
+  {
+   "q": "¿Cuál de los siguientes productos se considera más bien un gestor de portales que un CMS por sus funcionalidades más amplias?",
+   "o": [
+    "Liferay.",
+    "Joomla.",
+    "Drupal.",
+    "OpenCMS."
+   ],
+   "e": "También SharePoint Server o WordPress, según la clasificación."
+  },
+  {
+   "q": "La solución de la AGE «ACCEDA» es:",
+   "o": [
+    "Una plataforma para la creación de sedes electrónicas y la tramitación de procedimientos.",
+    "Un archivo electrónico definitivo conforme al modelo OAIS para todos los organismos de la AGE.",
+    "Un servicio de videoconferencia web para el trabajo colaborativo.",
+    "Un gestor de expedientes conforme al ENI compatible con CMIS."
+   ],
+   "e": "Citada como solución de gestión de contenidos de la Administración."
+  },
+  {
+   "q": "La redifusión o sindicación web consiste en:",
+   "o": [
+    "El reenvío de contenidos desde un sitio de origen a otros sitios o lectores suscritos.",
+    "La copia de seguridad periódica de los contenidos de un sitio en otro servidor.",
+    "La traducción automática de los contenidos de un sitio a varios idiomas.",
+    "La indexación de los contenidos de un sitio por los robots de los buscadores."
+   ],
+   "e": "Formatos principales: RSS y Atom."
+  },
+  {
+   "q": "Las dos principales familias de formatos de sindicación web son:",
+   "o": [
+    "RSS y Atom.",
+    "RDF y OWL.",
+    "JSON y YAML.",
+    "HTML y CSS."
+   ],
+   "e": "Ambos basados en XML."
+  },
+  {
+   "q": "Las siglas RSS en su versión 2.0 corresponden a:",
+   "o": [
+    "Really Simple Syndication.",
+    "RDF Site Summary.",
+    "Rich Site Summary.",
+    "Remote Syndication Service."
+   ],
+   "e": "RSS 0.91 es Rich Site Summary y RSS 0.9/1.0 RDF Site Summary."
+  },
+  {
+   "q": "El formato de sindicación RSS 1.0 se conoce como:",
+   "o": [
+    "RDF Site Summary.",
+    "Really Simple Syndication.",
+    "Rich Site Summary.",
+    "Atom Syndication Format."
+   ],
+   "e": "Basado en RDF."
+  },
+  {
+   "q": "El formato de redifusión Atom fue publicado por la IETF en el:",
+   "o": [
+    "RFC 4287.",
+    "RFC 5023.",
+    "RFC 2616.",
+    "RFC 9309."
+   ],
+   "e": "El protocolo AtomPub se publicó en el RFC 5023."
+  },
+  {
+   "q": "El protocolo de publicación Atom (AtomPub), basado en HTTP para crear o actualizar recursos web, se publicó en el:",
+   "o": [
+    "RFC 5023.",
+    "RFC 4287.",
+    "RFC 7231.",
+    "RFC 6749."
+   ],
+   "e": "El RFC 6749 es OAuth 2.0."
+  },
+  {
+   "q": "Los programas diseñados para leer contenidos RSS sin necesidad de visitar los sitios web, como Feedly, se denominan:",
+   "o": [
+    "Agregadores.",
+    "Rastreadores.",
+    "Metabuscadores.",
+    "Indexadores."
+   ],
+   "e": "También Netvibes o Bloglines."
+  },
+  {
+   "q": "Un sistema de gestión de flujos de trabajo (workflow) automatiza:",
+   "o": [
+    "Un proceso en el que documentos, información o tareas pasan de un participante a otro según reglas definidas.",
+    "La publicación de los contenidos de un portal web en distintos canales y dispositivos mediante API desacopladas del frontal.",
+    "La conservación a largo plazo de los documentos de archivo mediante paquetes de información.",
+    "La indexación de los documentos de un repositorio para permitir búsquedas a texto completo."
+   ],
+   "e": "Hoy se integran en las suites BPM."
+  },
+  {
+   "q": "La organización que definió el modelo de referencia de los sistemas de workflow, con un motor central y cinco interfaces, es la:",
+   "o": [
+    "WfMC (Workflow Management Coalition).",
+    "OMG (Object Management Group).",
+    "W3C (World Wide Web Consortium).",
+    "OASIS (Organization for Structured Information Standards)."
+   ],
+   "e": "La OMG mantiene BPMN."
+  },
+  {
+   "q": "En el modelo de referencia de la WfMC, el número de interfaces que rodean al motor de workflow es:",
+   "o": [
+    "Cinco.",
+    "Tres.",
+    "Cuatro.",
+    "Siete."
+   ],
+   "e": "Definición de procesos, aplicaciones cliente, aplicaciones invocadas, interoperabilidad entre motores y administración y monitorización."
+  },
+  {
+   "q": "¿Cuál de las siguientes NO es una de las interfaces del modelo de referencia de la WfMC?",
+   "o": [
+    "Indexación de contenidos.",
+    "Definición de procesos.",
+    "Aplicaciones invocadas.",
+    "Administración y monitorización."
+   ],
+   "e": "Las cinco son definición de procesos, aplicaciones cliente, aplicaciones invocadas, interoperabilidad entre motores y administración y monitorización."
+  },
+  {
+   "q": "La notación estándar para modelar procesos de negocio que utilizan las suites BPM es:",
+   "o": [
+    "BPMN 2.0.",
+    "UML 2.5.",
+    "SPEM 2.0.",
+    "IDEF0."
+   ],
+   "e": "Business Process Model and Notation, mantenida por la OMG."
+  },
+  {
+   "q": "Los programas automáticos que recorren la web siguiendo enlaces para descubrir páginas se denominan:",
+   "o": [
+    "Robots, arañas o rastreadores (crawlers).",
+    "Agregadores de contenidos sindicados.",
+    "Metabuscadores de resultados combinados.",
+    "Proxies inversos de caché web."
+   ],
+   "e": "Su ciclo: rastreo, indexación y clasificación."
+  },
+  {
+   "q": "El ciclo de funcionamiento de un buscador web comprende las fases de:",
+   "o": [
+    "Rastreo, indexación y clasificación (ranking).",
+    "Ingesta, preservación y difusión de paquetes.",
+    "Creación, publicación y mantenimiento.",
+    "Captura, conservación y eliminación."
+   ],
+   "e": "La segunda es OAIS y la tercera el ciclo de un CMS."
+  },
+  {
+   "q": "La estructura de datos en la que los buscadores guardan, para cada término, la lista de documentos que lo contienen se denomina:",
+   "o": [
+    "Índice invertido.",
+    "Árbol B+.",
+    "Tabla hash.",
+    "Mapa del sitio."
+   ],
+   "e": "Es la base de la búsqueda a texto completo."
+  },
+  {
+   "q": "El algoritmo que originó Google medía la autoridad de una página según:",
+   "o": [
+    "Los enlaces que recibía de otras páginas.",
+    "La frecuencia de las palabras clave en el texto.",
+    "El número de visitas que recibía cada día.",
+    "La antigüedad del dominio en el que se alojaba."
+   ],
+   "e": "PageRank."
+  },
+  {
+   "q": "El fichero que indica a los robots qué rutas de un sitio no deben rastrear se denomina:",
+   "o": [
+    "robots.txt.",
+    "sitemap.xml.",
+    ".htaccess.",
+    "humans.txt."
+   ],
+   "e": "Protocolo de exclusión de robots, normalizado como RFC 9309 en 2022."
+  },
+  {
+   "q": "El protocolo de exclusión de robots (robots.txt) se normalizó en 2022 como el:",
+   "o": [
+    "RFC 9309.",
+    "RFC 4287.",
+    "RFC 8615.",
+    "RFC 7230."
+   ],
+   "e": "Usa las directivas User-agent, Disallow y Allow."
+  },
+  {
+   "q": "Respecto al fichero robots.txt, es correcto afirmar que:",
+   "o": [
+    "Impide rastrear, pero no garantiza que la página no se indexe ni sirve como medida de seguridad.",
+    "Impide que la página aparezca en los resultados de búsqueda de todos los buscadores, aunque esté enlazada desde otros sitios.",
+    "Protege el acceso a las rutas indicadas exigiendo autenticación a los visitantes.",
+    "Debe ubicarse en cada directorio del sitio que se quiera excluir del rastreo."
+   ],
+   "e": "Se ubica en la raíz del dominio."
+  },
+  {
+   "q": "Para impedir que una página concreta se indexe en los buscadores se utiliza:",
+   "o": [
+    "La etiqueta meta robots con el valor noindex o la cabecera X-Robots-Tag.",
+    "La directiva Disallow en el fichero robots.txt del dominio.",
+    "La redirección permanente 301 hacia la página de inicio del sitio.",
+    "La etiqueta canónica que apunta a la propia página."
+   ],
+   "e": "Robots.txt impide rastrear, no indexar."
+  },
+  {
+   "q": "Los ficheros XML que enumeran las URL de un sitio para facilitar su descubrimiento por los buscadores son los:",
+   "o": [
+    "Sitemaps.",
+    "Feeds RSS.",
+    "Robots.txt.",
+    "Ficheros WSDL."
+   ],
+   "e": "Mapas del sitio XML."
+  },
+  {
+   "q": "Un metabuscador se caracteriza por:",
+   "o": [
+    "Consultar varios buscadores y combinar sus resultados.",
+    "Indexar solo los contenidos internos de una organización.",
+    "Estar especializado en un único dominio temático.",
+    "Recorrer la web siguiendo los enlaces de las páginas."
+   ],
+   "e": "Los buscadores verticales están especializados en un dominio."
+  },
+  {
+   "q": "Elasticsearch y OpenSearch, motores de búsqueda empresariales, se basan en la biblioteca:",
+   "o": [
+    "Apache Lucene.",
+    "Apache Jackrabbit.",
+    "Apache Kafka.",
+    "Apache Tika."
+   ],
+   "e": "Tika extrae texto y metadatos de documentos."
+  },
+  {
+   "q": "El SEO (Search Engine Optimization) tiene como objetivo:",
+   "o": [
+    "Mejorar la posición orgánica, no pagada, de un sitio en los resultados de búsqueda.",
+    "Gestionar las campañas de publicidad de pago por clic en los buscadores y en las redes sociales.",
+    "Medir el número de visitantes de un sitio y su comportamiento.",
+    "Optimizar el rendimiento de las consultas a la base de datos."
+   ],
+   "e": "El SEM es la publicidad de pago en buscadores."
+  },
+  {
+   "q": "La publicidad de pago en los buscadores se conoce como:",
+   "o": [
+    "SEM.",
+    "SEO.",
+    "SMO.",
+    "CRO."
+   ],
+   "e": "Search Engine Marketing."
+  },
+  {
+   "q": "¿Cuál de las siguientes técnicas pertenece al SEO técnico?",
+   "o": [
+    "Las redirecciones 301 y las etiquetas canónicas.",
+    "La redacción de la metadescripción de cada página.",
+    "La obtención de enlaces entrantes de calidad.",
+    "La elección de los encabezados jerárquicos."
+   ],
+   "e": "La metadescripción y los encabezados son SEO on-page; los enlaces entrantes, off-page."
+  },
+  {
+   "q": "El SEO off-page se centra principalmente en:",
+   "o": [
+    "Los enlaces entrantes de calidad desde otros sitios.",
+    "La velocidad de carga y la adaptación a móviles.",
+    "El título, la metadescripción y los encabezados.",
+    "Los datos estructurados de schema.org."
+   ],
+   "e": "Autoridad conseguida fuera del sitio."
+  },
+  {
+   "q": "Las prácticas que intentan engañar al buscador, como el texto oculto o el cloaking, se conocen como:",
+   "o": [
+    "Black hat SEO.",
+    "White hat SEO.",
+    "SEO técnico.",
+    "SEO on-page."
+   ],
+   "e": "Se penalizan."
+  },
+  {
+   "q": "El cloaking, práctica de black hat SEO, consiste en:",
+   "o": [
+    "Mostrar a los robots un contenido distinto del que ven los usuarios.",
+    "Repetir de forma excesiva las palabras clave en el texto.",
+    "Crear redes de sitios que se enlazan entre sí artificialmente.",
+    "Escribir texto del mismo color que el fondo de la página."
+   ],
+   "e": "Las demás son relleno de palabras clave, granjas de enlaces y texto oculto."
+  },
+  {
+   "q": "Las métricas de Google que miden la experiencia de usuario en cuanto a carga, interactividad y estabilidad visual se denominan:",
+   "o": [
+    "Core Web Vitals.",
+    "PageRank.",
+    "Lighthouse Score.",
+    "Web Analytics."
+   ],
+   "e": "Forman parte del SEO técnico."
+  },
+  {
+   "q": "El vocabulario de datos estructurados que se usa para describir el contenido de las páginas a los buscadores es:",
+   "o": [
+    "schema.org.",
+    "Dublin Core.",
+    "MARC 21.",
+    "EAD."
+   ],
+   "e": "Forma parte del SEO on-page."
+  },
+  {
+   "q": "Google indexa en primer lugar la versión de las páginas para:",
+   "o": [
+    "Dispositivos móviles.",
+    "Ordenadores de escritorio.",
+    "Tabletas.",
+    "Lectores de pantalla."
+   ],
+   "e": "Indexación mobile-first."
+  },
+  {
+   "q": "El término Web 2.0, que define la red como plataforma con una «arquitectura de participación», se asocia a:",
+   "o": [
+    "Tim O'Reilly.",
+    "Tim Berners-Lee.",
+    "Vinton Cerf.",
+    "Larry Page."
+   ],
+   "e": "La Web Semántica (Web 3.0) se asocia a Tim Berners-Lee."
+  },
+  {
+   "q": "La Web Semántica, propuesta por Tim Berners-Lee, se apoya en tecnologías como:",
+   "o": [
+    "RDF, OWL y SPARQL.",
+    "RSS, Atom y AtomPub.",
+    "HTML, CSS y JavaScript.",
+    "SOAP, WSDL y UDDI."
+   ],
+   "e": "Para que la información sea interpretable por máquinas."
+  },
+  {
+   "q": "La clasificación de la información mediante etiquetas libres asignadas por los propios usuarios se denomina:",
+   "o": [
+    "Folksonomía.",
+    "Taxonomía.",
+    "Ontología.",
+    "Tesauro."
+   ],
+   "e": "Base de la inteligencia colectiva en la Web 2.0."
+  },
+  {
+   "q": "Un sitio web colaborativo cuyas páginas pueden editar varios usuarios registrados desde el navegador es:",
+   "o": [
+    "Una wiki.",
+    "Un blog.",
+    "Un foro.",
+    "Un microblog."
+   ],
+   "e": "En el blog el autor publica y los lectores comentan."
+  },
+  {
+   "q": "La combinación de blog y mensajería instantánea que consiste en publicar mensajes cortos, cuyo ejemplo más conocido es X (antes Twitter), se denomina:",
+   "o": [
+    "Microblog.",
+    "Wiki.",
+    "Foro.",
+    "Networking."
+   ],
+   "e": "Microblogging."
+  },
+  {
+   "q": "La aplicación web que combina datos o funcionalidades de varias fuentes para crear un servicio nuevo se denomina:",
+   "o": [
+    "Mashup.",
+    "Widget.",
+    "Plugin.",
+    "Feed."
+   ],
+   "e": "Ejemplo típico de la Web 2.0."
+  },
+  {
+   "q": "La herramienta de videoconferencia web ofrecida como servicio común de la AGE para el trabajo colaborativo es:",
+   "o": [
+    "REÚNETE.",
+    "ACCEDA.",
+    "INSIDE.",
+    "GEISER."
+   ],
+   "e": "Evita desplazamientos y reduce costes y huella de carbono."
+  },
+  {
+   "q": "En la clasificación de las redes sociales, LinkedIn es un ejemplo de red social:",
+   "o": [
+    "Vertical profesional.",
+    "Horizontal generalista.",
+    "Nómada.",
+    "De contenido."
+   ],
+   "e": "Dirigida a un público específico."
+  },
+  {
+   "q": "Las redes sociales horizontales se caracterizan por:",
+   "o": [
+    "Proveer herramientas para la interrelación en general, sin una temática concreta.",
+    "Dirigirse a un público específico por profesión, afición o tipo de actividad.",
+    "Cambiar según la zona geográfica en la que se encuentra el usuario.",
+    "Establecer las relaciones en función del contenido que se publica."
+   ],
+   "e": "Por ejemplo Facebook o Instagram."
+  },
+  {
+   "q": "Las redes sociales que van cambiando según los lugares visitados y la cercanía de otros usuarios se denominan:",
+   "o": [
+    "Nómadas.",
+    "Sedentarias.",
+    "Horizontales.",
+    "De contenido."
+   ],
+   "e": "Dependen de la geolocalización."
+  },
+  {
+   "q": "El informe anual sobre el uso de internet y las redes sociales en el mundo, publicado junto a Meltwater, es el Digital Report de:",
+   "o": [
+    "We Are Social.",
+    "Gartner Group.",
+    "Forrester.",
+    "Eurostat (Comisión Europea)."
+   ],
+   "e": "Antes se publicaba con Hootsuite."
+  },
+  {
+   "q": "La Guía de Comunicación Digital para la Administración General del Estado es:",
+   "o": [
+    "De uso no obligatorio, aunque muy recomendado, y sus fascículos señalan aspectos obligatorios y recomendados.",
+    "De obligado cumplimiento en todos sus apartados para los sitios web de todas las administraciones.",
+    "Una norma técnica de interoperabilidad aprobada por real decreto en el marco del ENI.",
+    "Un manual interno que solo pueden utilizar los ministerios previa autorización expresa."
+   ],
+   "e": "Puede utilizarse libremente sin autorización previa."
+  },
+  {
+   "q": "Según la Guía de Comunicación Digital de la AGE, el nivel de accesibilidad exigido a los sitios web es:",
+   "o": [
+    "AA de las WCAG 2.1.",
+    "A de las WCAG 2.0.",
+    "AAA de las WCAG 2.2.",
+    "AA de las WCAG 1.0."
+   ],
+   "e": "Obligación del RD 1112/2018 y de la norma EN 301 549."
+  },
+  {
+   "q": "La norma que regula la accesibilidad de los sitios web y aplicaciones móviles del sector público, transponiendo la Directiva (UE) 2016/2102, es el:",
+   "o": [
+    "Real Decreto 1112/2018.",
+    "Real Decreto 1494/2007.",
+    "Real Decreto 203/2021.",
+    "Real Decreto 4/2010."
+   ],
+   "e": "Remite a la norma EN 301 549."
+  },
+  {
+   "q": "En la Guía de Comunicación Digital de la AGE, el fascículo dedicado a la imagen institucional es el:",
+   "o": [
+    "Fascículo 2.",
+    "Fascículo 4.",
+    "Fascículo 6.",
+    "Fascículo 7."
+   ],
+   "e": "El 4 es accesibilidad, el 6 comunicación y el 7 tecnología web 2.0."
+  },
+  {
+   "q": "En la Guía de Comunicación Digital de la AGE, el fascículo dedicado a la tecnología web 2.0 es el:",
+   "o": [
+    "Fascículo 7.",
+    "Fascículo 3.",
+    "Fascículo 5.",
+    "Fascículo 9."
+   ],
+   "e": "El 3 es multilingüismo, el 5 seguridad y el 9 perfiles."
+  },
+  {
+   "q": "La Resolución de 15 de junio de 2022 de la Secretaría de Estado de Función Pública actualizó de la Guía de Comunicación Digital el fascículo de:",
+   "o": [
+    "Imagen institucional.",
+    "Accesibilidad (WCAG).",
+    "Multilingüismo y lenguas cooficiales.",
+    "Seguridad."
+   ],
+   "e": "Para unificar cabeceras y pies de los sitios web ministeriales."
+  },
+  {
+   "q": "Según la Guía de Comunicación Digital de la AGE, en materia de multilingüismo la página de inicio de un sitio:",
+   "o": [
+    "Se traduce en su totalidad.",
+    "Solo se traduce al inglés.",
+    "No es obligatorio traducirla.",
+    "Se traduce solo la cabecera."
+   ],
+   "e": "A las lenguas cooficiales y, en su caso, a otras."
+  },
+  {
+   "q": "El esquema de metadatos de 15 elementos (título, creador, materia, fecha…) ampliamente usado para describir recursos digitales es:",
+   "o": [
+    "Dublin Core.",
+    "MoReq2010.",
+    "OAIS.",
+    "PREMIS 3.0."
+   ],
+   "e": "Normalizado como ISO 15836."
+  },
+  {
+   "q": "La norma ISO que trata los metadatos para la gestión de documentos es la:",
+   "o": [
+    "ISO 23081.",
+    "ISO 15836.",
+    "ISO 14721.",
+    "ISO 30301."
+   ],
+   "e": "La ISO 15836 es Dublin Core."
+  },
+  {
+   "q": "El formato normalizado de PDF destinado a la conservación a largo plazo de documentos electrónicos es:",
+   "o": [
+    "PDF/A (ISO 19005).",
+    "PDF/X (ISO 15930).",
+    "PDF/UA (ISO 14289).",
+    "PDF/E (ISO 24517)."
+   ],
+   "e": "PDF/UA es el de accesibilidad y PDF/X el de artes gráficas."
+  },
+  {
+   "q": "El diccionario de metadatos de preservación digital más utilizado en los archivos electrónicos es:",
+   "o": [
+    "PREMIS.",
+    "Dublin Core.",
+    "EAD.",
+    "MARC 21."
+   ],
+   "e": "PREservation Metadata: Implementation Strategies."
+  },
+  {
+   "q": "En la gestión documental, la funcionalidad que impide que dos usuarios modifiquen a la vez el mismo documento, bloqueándolo mientras uno lo edita, es:",
+   "o": [
+    "La protección y desprotección (check-out/check-in).",
+    "El control de versiones mayor y menor del documento.",
+    "La indexación a texto completo del documento.",
+    "La conversión del documento a un formato de conservación."
+   ],
+   "e": "Al devolverlo (check-in) se genera una nueva versión."
+  },
+  {
+   "q": "La tecnología que convierte las imágenes de documentos escaneados en texto editable y buscable es el:",
+   "o": [
+    "OCR (reconocimiento óptico de caracteres).",
+    "ICR (reconocimiento inteligente de documentos).",
+    "OMR (reconocimiento óptico de marcas).",
+    "BCR (reconocimiento de códigos de barras)."
+   ],
+   "e": "El ICR reconoce escritura manual y el OMR marcas en casillas."
+  },
+  {
+   "q": "El cuadro de clasificación en un sistema de gestión documental sirve para:",
+   "o": [
+    "Organizar los documentos en categorías jerárquicas según las funciones y actividades.",
+    "Asignar a cada documento un código hash que garantice su integridad desde su captura en el sistema.",
+    "Determinar los permisos de acceso de cada usuario a los documentos.",
+    "Indicar el formato en que debe conservarse cada documento a largo plazo."
+   ],
+   "e": "Instrumento clave de la gestión documental junto al calendario de conservación."
+  },
+  {
+   "q": "En la gestión documental, el instrumento que fija los plazos de conservación de cada serie documental y su destino final (conservación o eliminación) es:",
+   "o": [
+    "El calendario de conservación.",
+    "El cuadro de clasificación.",
+    "El esquema de metadatos.",
+    "El índice del expediente."
+   ],
+   "e": "Resultado de la valoración documental."
+  },
+  {
+   "q": "En los gestores documentales, el control de versiones permite:",
+   "o": [
+    "Conservar el historial de cambios de un documento y recuperar versiones anteriores.",
+    "Convertir automáticamente el documento a los distintos formatos de conservación.",
+    "Distribuir el documento a los suscriptores mediante un canal de sindicación.",
+    "Compartir el documento en una carpeta de red mediante el protocolo CIFS."
+   ],
+   "e": "Distinguiendo a menudo versiones mayores y menores."
+  }
+ ]
+}
