@@ -1,0 +1,935 @@
+{
+ "tema": "II.13",
+ "preguntas": [
+  {
+   "q": "La Directiva (UE) 2022/2555, que establece medidas para un elevado nivel común de ciberseguridad en la Unión, se conoce como:",
+   "o": [
+    "NIS2.",
+    "CER.",
+    "Cybersecurity Act.",
+    "DORA."
+   ],
+   "e": "Deroga la Directiva NIS de 2016. CER es la Directiva 2022/2557 de resiliencia de las entidades críticas."
+  },
+  {
+   "q": "Según la Directiva NIS2, la alerta temprana de un incidente significativo debe remitirse en el plazo de:",
+   "o": [
+    "24 horas.",
+    "72 horas.",
+    "Un mes.",
+    "48 horas."
+   ],
+   "e": "Notificación en 72 horas e informe final en un mes."
+  },
+  {
+   "q": "La Directiva NIS2 amplía su ámbito a entidades esenciales e importantes de:",
+   "o": [
+    "18 sectores.",
+    "7 sectores.",
+    "12 sectores.",
+    "25 sectores."
+   ],
+   "e": "11 sectores de alta criticidad (anexo I) y 7 sectores críticos (anexo II)."
+  },
+  {
+   "q": "El Reglamento (UE) 2019/881 (Cybersecurity Act):",
+   "o": [
+    "Otorga a ENISA un mandato permanente y crea el marco europeo de certificación de la ciberseguridad.",
+    "Establece las obligaciones de notificación de incidentes de las entidades esenciales e importantes.",
+    "Regula la resiliencia operativa digital de las entidades del sector financiero.",
+    "Fija los requisitos de ciberseguridad de los productos con elementos digitales vendidos en la UE."
+   ],
+   "e": "La segunda opción es NIS2, la tercera DORA y la cuarta el Reglamento de Ciberresiliencia."
+  },
+  {
+   "q": "La norma española que transpuso la Directiva NIS de 2016, sobre seguridad de las redes y sistemas de información, es:",
+   "o": [
+    "El Real Decreto-ley 12/2018.",
+    "La Ley 8/2011.",
+    "La Ley 36/2015.",
+    "El Real Decreto 311/2022."
+   ],
+   "e": "La Ley 8/2011 regula las infraestructuras críticas y la Ley 36/2015 la Seguridad Nacional."
+  },
+  {
+   "q": "Según el Real Decreto-ley 12/2018, el CSIRT de referencia para el sector público es:",
+   "o": [
+    "El CCN-CERT.",
+    "El INCIBE-CERT.",
+    "El ESPDEF-CERT.",
+    "El CNPIC."
+   ],
+   "e": "El INCIBE-CERT lo es para el resto de entidades y la ciudadanía; el ESPDEF-CERT para la Defensa."
+  },
+  {
+   "q": "La Ley 8/2011, de protección de las infraestructuras críticas, define en su anexo:",
+   "o": [
+    "12 sectores estratégicos.",
+    "18 sectores esenciales.",
+    "7 sectores críticos.",
+    "10 sectores de interés."
+   ],
+   "e": "Entre ellos administración, energía, salud, TIC, transporte o agua."
+  },
+  {
+   "q": "Según la Ley 8/2011, las infraestructuras estratégicas cuyo funcionamiento es indispensable y no permite soluciones alternativas se denominan:",
+   "o": [
+    "Infraestructuras críticas.",
+    "Servicios esenciales.",
+    "Operadores estratégicos.",
+    "Activos de interés nacional."
+   ],
+   "e": "El servicio esencial es el necesario para el mantenimiento de las funciones sociales básicas."
+  },
+  {
+   "q": "El órgano responsable de la protección de las infraestructuras críticas, dependiente de la Secretaría de Estado de Seguridad, es el:",
+   "o": [
+    "CNPIC.",
+    "CCN.",
+    "INCIBE.",
+    "DSN."
+   ],
+   "e": "Centro Nacional de Protección de Infraestructuras y Ciberseguridad."
+  },
+  {
+   "q": "La Estrategia Nacional de Ciberseguridad vigente fue aprobada por el Consejo de Seguridad Nacional en:",
+   "o": [
+    "2019.",
+    "2013.",
+    "2021.",
+    "2025."
+   ],
+   "e": "En 2025 se aprobó el procedimiento para elaborar una nueva, todavía en elaboración."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los cuatro principios rectores de la Estrategia Nacional de Ciberseguridad 2019?",
+   "o": [
+    "Proporcionalidad.",
+    "Unidad de acción.",
+    "Anticipación.",
+    "Resiliencia."
+   ],
+   "e": "Los cuatro son unidad de acción, anticipación, eficiencia y resiliencia."
+  },
+  {
+   "q": "El órgano colegiado de apoyo al Consejo de Seguridad Nacional que coordina administraciones y sectores en materia de ciberseguridad es el:",
+   "o": [
+    "Consejo Nacional de Ciberseguridad.",
+    "Foro Nacional de Ciberseguridad.",
+    "Comité de Situación.",
+    "Departamento de Seguridad Nacional."
+   ],
+   "e": "El Foro Nacional es el espacio de colaboración público-privada."
+  },
+  {
+   "q": "El Centro Criptológico Nacional (CCN) está adscrito al:",
+   "o": [
+    "Centro Nacional de Inteligencia (CNI).",
+    "Ministerio del Interior.",
+    "Ministerio para la Transformación Digital.",
+    "Mando Conjunto del Ciberespacio."
+   ],
+   "e": "Se regula por el RD 421/2004."
+  },
+  {
+   "q": "La herramienta del CCN-CERT para la detección de amenazas persistentes avanzadas (APT) es:",
+   "o": [
+    "CARMEN.",
+    "LUCÍA.",
+    "INES.",
+    "PILAR."
+   ],
+   "e": "CLAUDIA la complementa en el puesto de usuario."
+  },
+  {
+   "q": "La herramienta del CCN-CERT que actúa como SIEM, gestionando incidentes mediante correlación compleja de eventos, es:",
+   "o": [
+    "GLORIA.",
+    "CLARA.",
+    "REYES.",
+    "ANA."
+   ],
+   "e": "CLARA audita configuraciones y REYES intercambia información de ciberamenazas."
+  },
+  {
+   "q": "La herramienta del CCN-CERT para la gestión y notificación de ciberincidentes en el ámbito del ENS es:",
+   "o": [
+    "LUCÍA.",
+    "GLORIA.",
+    "CARMEN.",
+    "microCLAUDIA."
+   ],
+   "e": "Listado Unificado de Coordinación de Incidentes y Amenazas."
+  },
+  {
+   "q": "La herramienta del CCN-CERT que vacuna los equipos frente al ransomware mediante un agente ligero es:",
+   "o": [
+    "microCLAUDIA.",
+    "CARMEN.",
+    "REYES (intercambio).",
+    "IRIS (cuadro de mando)."
+   ],
+   "e": "IRIS es un cuadro de mando del estado de la ciberseguridad del sector público."
+  },
+  {
+   "q": "Los sistemas de alerta temprana del CCN-CERT que instalan sondas en las salidas a internet de los organismos y en la red SARA se denominan:",
+   "o": [
+    "SAT-INET y SAT-SARA.",
+    "GLORIA y LUCÍA.",
+    "CARMEN y CLAUDIA.",
+    "INES e IRIS."
+   ],
+   "e": "También SAT-ICS para sistemas de control industrial."
+  },
+  {
+   "q": "El Instituto Nacional de Ciberseguridad (INCIBE) depende de:",
+   "o": [
+    "La Secretaría de Estado de Digitalización e Inteligencia Artificial.",
+    "La Secretaría de Estado de Seguridad del Ministerio del Interior.",
+    "El Centro Nacional de Inteligencia, a través del CCN.",
+    "El Departamento de Seguridad Nacional de Presidencia."
+   ],
+   "e": "Atiende a la ciudadanía, las empresas y los sectores estratégicos privados."
+  },
+  {
+   "q": "La línea de ayuda en ciberseguridad de INCIBE es el teléfono:",
+   "o": [
+    "017.",
+    "016.",
+    "060.",
+    "112."
+   ],
+   "e": "El 016 es el de atención a víctimas de violencia de género."
+  },
+  {
+   "q": "Según la Guía Nacional de Notificación y Gestión de Ciberincidentes, la gestión de un ciberincidente sigue un ciclo de:",
+   "o": [
+    "Seis fases.",
+    "Cuatro fases.",
+    "Cinco fases.",
+    "Tres fases."
+   ],
+   "e": "Preparación, identificación, contención, mitigación, recuperación y actuaciones post-incidente."
+  },
+  {
+   "q": "En la gestión de ciberincidentes, los indicios de que un incidente puede ocurrir en el futuro, como el anuncio de un nuevo exploit, se denominan:",
+   "o": [
+    "Precursores.",
+    "Indicadores.",
+    "Evidencias.",
+    "Artefactos."
+   ],
+   "e": "Los indicadores muestran que el incidente está ocurriendo o ya ha ocurrido."
+  },
+  {
+   "q": "En el ciclo de gestión de ciberincidentes, la fase de máxima prioridad tras la identificación, que evita la propagación a otros sistemas, es la de:",
+   "o": [
+    "Contención.",
+    "Mitigación.",
+    "Recuperación.",
+    "Preparación."
+   ],
+   "e": "En ella se realiza el triaje."
+  },
+  {
+   "q": "En el ciclo de gestión de ciberincidentes, la fase cuyo objetivo es eliminar la causa del incidente, por ejemplo replataformando el equipo, es la de:",
+   "o": [
+    "Mitigación.",
+    "Contención.",
+    "Identificación.",
+    "Recuperación."
+   ],
+   "e": "La recuperación devuelve la operación a su estado normal."
+  },
+  {
+   "q": "La taxonomía de ciberincidentes de la Guía Nacional y de la CCN-STIC 817 tiene:",
+   "o": [
+    "Diez categorías.",
+    "Cinco categorías.",
+    "Doce categorías.",
+    "Siete categorías."
+   ],
+   "e": "Entre ellas, contenido dañino, intrusión, disponibilidad, compromiso de la información y fraude."
+  },
+  {
+   "q": "En la taxonomía de ciberincidentes, el phishing se clasifica en la categoría de:",
+   "o": [
+    "Fraude.",
+    "Contenido abusivo.",
+    "Intrusión.",
+    "Obtención de información."
+   ],
+   "e": "Junto con la suplantación y el uso no autorizado de recursos."
+  },
+  {
+   "q": "En la taxonomía de ciberincidentes, el escaneo de redes y el análisis de paquetes (sniffing) se clasifican en la categoría de:",
+   "o": [
+    "Obtención de información.",
+    "Intento de intrusión.",
+    "Intrusión en el sistema.",
+    "Vulnerable (sistema expuesto)."
+   ],
+   "e": "La ingeniería social también se incluye ahí."
+  },
+  {
+   "q": "Según la Guía Nacional, el nivel de peligrosidad asignado a las amenazas persistentes avanzadas (APT) es:",
+   "o": [
+    "CRÍTICO.",
+    "MUY ALTO.",
+    "ALTO.",
+    "MEDIO."
+   ],
+   "e": "Niveles: BAJO, MEDIO, ALTO, MUY ALTO y CRÍTICO."
+  },
+  {
+   "q": "Según la Guía Nacional, la notificación de un ciberincidente es obligatoria cuando su peligrosidad o impacto es de nivel:",
+   "o": [
+    "ALTO, MUY ALTO o CRÍTICO.",
+    "MEDIO o superior en todo caso.",
+    "CRÍTICO exclusivamente.",
+    "Cualquiera, incluido el BAJO."
+   ],
+   "e": "En el sector público se notifica al CCN-CERT."
+  },
+  {
+   "q": "Según la Guía Nacional, para un ciberincidente de nivel CRÍTICO el informe final debe remitirse a los:",
+   "o": [
+    "20 días de la notificación inicial.",
+    "40 días de la notificación inicial.",
+    "30 días de la notificación inicial.",
+    "10 días de la notificación inicial."
+   ],
+   "e": "Para MUY ALTO, a los 40 días."
+  },
+  {
+   "q": "Según la Guía Nacional, si un suceso encaja en varios tipos de la taxonomía, se asigna:",
+   "o": [
+    "Al tipo de mayor peligrosidad.",
+    "Al tipo de menor peligrosidad.",
+    "Al primer tipo identificado.",
+    "A la categoría «Otros»."
+   ],
+   "e": "Regla de clasificación de la CCN-STIC 817."
+  },
+  {
+   "q": "La medida del Anexo II del ENS que exige un proceso integral de gestión de incidentes es:",
+   "o": [
+    "op.exp.7.",
+    "op.exp.9.",
+    "op.mon.1.",
+    "mp.info.6."
+   ],
+   "e": "op.exp.9 es el registro de la gestión de incidentes."
+  },
+  {
+   "q": "La guía del CCN dedicada a la gestión de ciberincidentes en el ENS es la:",
+   "o": [
+    "CCN-STIC 817.",
+    "CCN-STIC 802.",
+    "CCN-STIC 803.",
+    "CCN-STIC 823."
+   ],
+   "e": "Edición vigente de abril de 2020."
+  },
+  {
+   "q": "Un SIEM es una plataforma que:",
+   "o": [
+    "Agrega y correlaciona en tiempo real los eventos y logs de múltiples fuentes y genera alertas.",
+    "Se instala en cada equipo para detectar comportamientos anómalos y aislarlo de la red.",
+    "Orquesta las herramientas de seguridad y automatiza las respuestas mediante playbooks.",
+    "Filtra el tráfico entre redes según reglas basadas en direcciones IP y puertos."
+   ],
+   "e": "La segunda opción describe un EDR, la tercera un SOAR y la cuarta un cortafuegos."
+  },
+  {
+   "q": "La herramienta instalada en el puesto y el servidor que recoge telemetría de comportamiento, detecta anomalías y permite aislar el equipo a distancia es el:",
+   "o": [
+    "EDR.",
+    "SIEM.",
+    "SOAR.",
+    "WAF."
+   ],
+   "e": "El XDR extiende la detección al correo, la red, la identidad y la nube."
+  },
+  {
+   "q": "La plataforma que orquesta las herramientas de seguridad y automatiza las respuestas mediante playbooks es el:",
+   "o": [
+    "SOAR.",
+    "SIEM.",
+    "EDR.",
+    "IDS."
+   ],
+   "e": "Security Orchestration, Automation and Response."
+  },
+  {
+   "q": "El catálogo de tácticas, técnicas y procedimientos (TTP) de los atacantes más utilizado en inteligencia de amenazas es:",
+   "o": [
+    "MITRE ATT&CK.",
+    "OWASP Top 10.",
+    "CVSS.",
+    "CIS Controls."
+   ],
+   "e": "CVSS puntúa la gravedad de las vulnerabilidades."
+  },
+  {
+   "q": "Los hashes, direcciones IP o dominios asociados a una amenaza, que se comparten en la inteligencia de amenazas, se denominan:",
+   "o": [
+    "Indicadores de compromiso (IOC).",
+    "Tácticas, técnicas y procedimientos (TTP).",
+    "Vulnerabilidades comunes (CVE).",
+    "Reglas de correlación (SIEM)."
+   ],
+   "e": "En el sector público se comparten a través de REYES."
+  },
+  {
+   "q": "La búsqueda proactiva de amenazas que no han sido detectadas por las alertas se denomina:",
+   "o": [
+    "Threat hunting.",
+    "Pentesting dirigido.",
+    "Fuzzing de entradas.",
+    "Hardening reactivo."
+   ],
+   "e": "Se apoya en la inteligencia de amenazas."
+  },
+  {
+   "q": "La norma internacional que especifica los requisitos de un sistema de gestión de la continuidad de negocio es la:",
+   "o": [
+    "ISO 22301.",
+    "ISO/IEC 27001.",
+    "ISO 31000.",
+    "ISO/IEC 20000-1."
+   ],
+   "e": "La ISO 22313 contiene las directrices."
+  },
+  {
+   "q": "En el análisis de impacto en el negocio (BIA), el tiempo máximo admisible hasta recuperar un servicio se denomina:",
+   "o": [
+    "RTO.",
+    "RPO.",
+    "MTPD.",
+    "MTBF."
+   ],
+   "e": "El RPO es la pérdida máxima admisible de datos."
+  },
+  {
+   "q": "En la continuidad de negocio, el RPO (Recovery Point Objective) determina:",
+   "o": [
+    "La pérdida máxima admisible de datos y, con ello, la frecuencia de las copias.",
+    "El tiempo máximo admisible hasta recuperar el servicio interrumpido.",
+    "El periodo máximo tolerable de interrupción antes de daños irreversibles.",
+    "El tiempo medio entre fallos de los componentes del sistema."
+   ],
+   "e": "La segunda opción es el RTO y la tercera el MTPD."
+  },
+  {
+   "q": "En el ENS, la medida op.cont.2 (plan de continuidad) es exigible cuando la dimensión de disponibilidad es de nivel:",
+   "o": [
+    "ALTO.",
+    "MEDIO o ALTO.",
+    "BÁSICO o superior.",
+    "Cualquiera."
+   ],
+   "e": "El análisis de impacto (op.cont.1) se exige en MEDIO y ALTO."
+  },
+  {
+   "q": "Según la CCN-STIC 817, ante un ransomware la recomendación respecto del pago del rescate es:",
+   "o": [
+    "No pagar, ya que no garantiza la recuperación y financia al atacante.",
+    "Pagar solo si el importe es inferior al coste estimado de la recuperación.",
+    "Pagar a través del CCN-CERT para garantizar la trazabilidad del pago.",
+    "Pagar siempre que existan datos personales afectados por el cifrado."
+   ],
+   "e": "Además, pagar no elimina la obligación de notificar."
+  },
+  {
+   "q": "La seguridad física de un sistema de información comprende, entre otras medidas:",
+   "o": [
+    "El control de acceso a las instalaciones, la protección contra incendios y el suministro eléctrico.",
+    "La gestión de identidades y contraseñas y la segregación de funciones en las aplicaciones.",
+    "El cifrado de las comunicaciones y la firma electrónica de los documentos.",
+    "La validación de las entradas de las aplicaciones web y la gestión de sesiones."
+   ],
+   "e": "Las demás opciones son medidas de seguridad lógica."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una medida de seguridad lógica?",
+   "o": [
+    "La autenticación de los usuarios con doble factor.",
+    "El sistema de alimentación ininterrumpida (SAI).",
+    "La detección de incendios por aspiración.",
+    "El control de acceso a la sala del CPD con tarjeta."
+   ],
+   "e": "Las demás son medidas de seguridad física."
+  },
+  {
+   "q": "El principio de seguridad según el cual cada usuario debe disponer solo de los permisos estrictamente necesarios para su función es el de:",
+   "o": [
+    "Mínimo privilegio.",
+    "Defensa en profundidad.",
+    "Seguridad por oscuridad.",
+    "Separación de entornos."
+   ],
+   "e": "Es también un requisito mínimo del ENS."
+  },
+  {
+   "q": "El principio de seguridad que consiste en establecer varias capas de protección independientes, de modo que el fallo de una no comprometa el sistema, es:",
+   "o": [
+    "La defensa en profundidad.",
+    "El mínimo privilegio.",
+    "La necesidad de conocer.",
+    "El fallo seguro."
+   ],
+   "e": "Equivale al principio de líneas de defensa del ENS."
+  },
+  {
+   "q": "El modelo de seguridad que no confía por defecto en ningún usuario ni dispositivo, ni siquiera dentro de la red corporativa, y verifica cada acceso es:",
+   "o": [
+    "Zero Trust.",
+    "Defensa perimetral.",
+    "Seguridad por oscuridad.",
+    "Castle-and-moat."
+   ],
+   "e": "Nunca confíes, verifica siempre."
+  },
+  {
+   "q": "Un sistema de detección de intrusiones (IDS) se diferencia de un sistema de prevención de intrusiones (IPS) en que el IDS:",
+   "o": [
+    "Detecta y alerta, mientras que el IPS además bloquea el tráfico malicioso.",
+    "Bloquea el tráfico malicioso, mientras que el IPS solo genera alertas.",
+    "Se instala solo en los equipos, mientras que el IPS se instala solo en la red.",
+    "Analiza solo el tráfico cifrado, mientras que el IPS analiza el tráfico en claro."
+   ],
+   "e": "Pueden ser de red (NIDS/NIPS) o de host (HIDS)."
+  },
+  {
+   "q": "Un honeypot es:",
+   "o": [
+    "Un sistema señuelo diseñado para atraer a los atacantes y estudiar su comportamiento.",
+    "Un cortafuegos de aplicaciones web que filtra las peticiones HTTP maliciosas.",
+    "Un repositorio cifrado donde se custodian las claves criptográficas de la organización.",
+    "Un servidor que distribuye las actualizaciones de seguridad a los equipos de la red."
+   ],
+   "e": "Varios honeypots interconectados forman una honeynet."
+  },
+  {
+   "q": "Las soluciones de prevención de fuga de datos, que impiden la salida no autorizada de información sensible, se conocen por las siglas:",
+   "o": [
+    "DLP.",
+    "IDS.",
+    "NAC.",
+    "VPN."
+   ],
+   "e": "Data Loss Prevention. NAC es el control de acceso a la red."
+  },
+  {
+   "q": "El cortafuegos especializado en proteger aplicaciones web filtrando peticiones HTTP maliciosas, como la inyección SQL o el XSS, es el:",
+   "o": [
+    "WAF.",
+    "UTM.",
+    "NGFW.",
+    "IPS de red."
+   ],
+   "e": "Web Application Firewall."
+  },
+  {
+   "q": "El bastionado (hardening) de un sistema consiste en:",
+   "o": [
+    "Reducir su superficie de ataque deshabilitando servicios innecesarios y aplicando configuraciones seguras.",
+    "Duplicar sus componentes críticos para que el fallo de uno de ellos no interrumpa el servicio prestado a los usuarios.",
+    "Cifrar todos sus discos y comunicaciones con algoritmos de clave pública robustos y certificados cualificados.",
+    "Trasladarlo a un CPD con control de acceso físico y vigilancia permanente."
+   ],
+   "e": "Las guías CCN-STIC de las series de bastionado lo detallan por producto."
+  },
+  {
+   "q": "El sistema estándar que puntúa la gravedad de las vulnerabilidades de 0 a 10 es:",
+   "o": [
+    "CVSS.",
+    "CVE.",
+    "CWE.",
+    "CPE."
+   ],
+   "e": "CVE identifica vulnerabilidades concretas y CWE tipos de debilidad."
+  },
+  {
+   "q": "El identificador público y único de una vulnerabilidad concreta, como CVE-2021-44228 (Log4Shell), corresponde al sistema:",
+   "o": [
+    "CVE.",
+    "CVSS.",
+    "CWE.",
+    "CAPEC."
+   ],
+   "e": "Common Vulnerabilities and Exposures."
+  },
+  {
+   "q": "La primera posición del OWASP Top 10:2025 la ocupa:",
+   "o": [
+    "Broken Access Control (control de acceso roto).",
+    "Injection (inyección de código o consultas).",
+    "Cryptographic Failures (fallos criptográficos).",
+    "Security Misconfiguration (mala configuración)."
+   ],
+   "e": "Repite como primer puesto y absorbe la antigua SSRF."
+  },
+  {
+   "q": "En el OWASP Top 10:2025, la categoría nueva relacionada con el compromiso de dependencias, sistemas de construcción y distribución del software es:",
+   "o": [
+    "Software Supply Chain Failures.",
+    "Insecure Design.",
+    "Authentication Failures.",
+    "Software or Data Integrity Failures."
+   ],
+   "e": "Amplía la antigua «componentes vulnerables y obsoletos»."
+  },
+  {
+   "q": "En el OWASP Top 10, la categoría de inyección incluye desde 2021:",
+   "o": [
+    "El cross-site scripting (XSS).",
+    "La falsificación de peticiones entre sitios (CSRF).",
+    "La deserialización insegura.",
+    "La falsificación de peticiones del lado del servidor (SSRF)."
+   ],
+   "e": "La SSRF se integró en 2025 en el control de acceso roto."
+  },
+  {
+   "q": "El ataque que induce al navegador autenticado de la víctima a ejecutar acciones no deseadas en una aplicación web es:",
+   "o": [
+    "CSRF (cross-site request forgery).",
+    "XSS (cross-site scripting).",
+    "SSRF (server-side request forgery).",
+    "Inyección SQL."
+   ],
+   "e": "Se mitiga con tokens anti-CSRF y el atributo SameSite de las cookies."
+  },
+  {
+   "q": "El ataque que inyecta scripts que se ejecutan en el navegador de la víctima se denomina:",
+   "o": [
+    "Cross-site scripting (XSS).",
+    "Cross-site request forgery (CSRF).",
+    "Inyección LDAP.",
+    "Session fixation."
+   ],
+   "e": "Variantes reflejada, almacenada y basada en DOM."
+  },
+  {
+   "q": "La principal medida para prevenir la inyección SQL es:",
+   "o": [
+    "Usar consultas parametrizadas y validar las entradas.",
+    "Cifrar la base de datos con una clave simétrica.",
+    "Ocultar los mensajes de error al usuario final.",
+    "Cambiar periódicamente la contraseña del DBA."
+   ],
+   "e": "Las consultas preparadas separan el código de los datos."
+  },
+  {
+   "q": "El ciclo de desarrollo seguro de software se conoce por las siglas:",
+   "o": [
+    "SSDLC.",
+    "SDLC.",
+    "CI/CD.",
+    "SAST."
+   ],
+   "e": "Integra actividades de seguridad en cada fase del ciclo de vida."
+  },
+  {
+   "q": "La idea de que cuanto antes se detecta un defecto de seguridad en el ciclo de vida menor es su coste de corrección se conoce como:",
+   "o": [
+    "Desplazamiento a la izquierda (shift left).",
+    "Defensa en profundidad por capas.",
+    "Seguridad por defecto (security by default).",
+    "Mínimo privilegio progresivo."
+   ],
+   "e": "Base del ciclo de desarrollo seguro."
+  },
+  {
+   "q": "El análisis de seguridad que examina el código fuente sin ejecutarlo se denomina:",
+   "o": [
+    "SAST (análisis estático).",
+    "DAST (análisis dinámico).",
+    "IAST (análisis interactivo).",
+    "RASP (protección en ejecución)."
+   ],
+   "e": "El DAST prueba la aplicación en ejecución desde fuera."
+  },
+  {
+   "q": "El principio de seguridad por defecto (security by default) establece que:",
+   "o": [
+    "La configuración inicial del producto debe ser la más restrictiva.",
+    "La seguridad debe tenerse en cuenta desde la concepción del sistema.",
+    "El sistema debe permitir todo por defecto y restringir después.",
+    "Las contraseñas por defecto deben ser iguales en todos los equipos."
+   ],
+   "e": "La segunda opción describe la seguridad desde el diseño."
+  },
+  {
+   "q": "El modelado de amenazas, como técnica del desarrollo seguro, se realiza principalmente en la fase de:",
+   "o": [
+    "Diseño.",
+    "Implantación.",
+    "Mantenimiento.",
+    "Retirada."
+   ],
+   "e": "Una metodología conocida es STRIDE."
+  },
+  {
+   "q": "La metodología de modelado de amenazas de Microsoft que clasifica las amenazas en suplantación, manipulación, repudio, divulgación, denegación de servicio y elevación de privilegios es:",
+   "o": [
+    "STRIDE.",
+    "DREAD.",
+    "PASTA.",
+    "OCTAVE."
+   ],
+   "e": "DREAD se usa para valorar los riesgos."
+  },
+  {
+   "q": "La guía de OWASP para la realización de pruebas de seguridad de aplicaciones web es la:",
+   "o": [
+    "WSTG (Web Security Testing Guide).",
+    "ASVS (Application Security Verification Standard).",
+    "SAMM (Software Assurance Maturity Model).",
+    "Top 10 (riesgos más críticos)."
+   ],
+   "e": "ASVS es el estándar de requisitos de verificación."
+  },
+  {
+   "q": "La informática forense tiene como objetivo:",
+   "o": [
+    "Identificar, preservar, analizar y presentar evidencias digitales de forma que sean válidas.",
+    "Prevenir los incidentes de seguridad mediante la configuración segura de los sistemas.",
+    "Restaurar los servicios afectados por un incidente en el menor tiempo posible.",
+    "Evaluar el cumplimiento de una norma de seguridad mediante una auditoría formal."
+   ],
+   "e": "Las evidencias deben poder sostenerse, si es necesario, en un procedimiento judicial."
+  },
+  {
+   "q": "La cadena de custodia de las evidencias digitales consiste en:",
+   "o": [
+    "Registrar quién maneja cada evidencia, cuándo y dónde se custodia, para garantizar su integridad.",
+    "Cifrar las evidencias con la clave pública del juez antes de entregarlas al tribunal.",
+    "Almacenar las evidencias en la nube del CCN durante el plazo de prescripción del delito.",
+    "Destruir las evidencias originales una vez obtenidas las copias para su análisis."
+   ],
+   "e": "Se exige en la medida op.exp.9 del ENS."
+  },
+  {
+   "q": "En la adquisición de evidencias, el RFC 3227 recomienda recoger primero:",
+   "o": [
+    "La información más volátil, como los registros y la memoria.",
+    "Los discos duros, por ser los soportes de mayor capacidad.",
+    "Las copias de seguridad almacenadas fuera del CPD.",
+    "La documentación en papel del sistema afectado."
+   ],
+   "e": "Orden de volatilidad: registros y caché, memoria, estado de la red y procesos, disco y soportes de archivo."
+  },
+  {
+   "q": "Para garantizar que la copia forense de un disco es idéntica al original y no se ha modificado se utiliza:",
+   "o": [
+    "El cálculo de funciones hash del original y de la copia.",
+    "La compresión de la imagen con un algoritmo sin pérdida.",
+    "El cifrado simétrico de la imagen con una clave robusta.",
+    "La firma manuscrita del perito en el acta de adquisición."
+   ],
+   "e": "Por ejemplo, SHA-256."
+  },
+  {
+   "q": "El dispositivo que impide la escritura en un disco durante su adquisición forense se denomina:",
+   "o": [
+    "Bloqueador de escritura (write blocker).",
+    "Clonadora de discos en caliente (hot clone).",
+    "Desmagnetizador de soportes (degausser).",
+    "Duplicador en espejo RAID 1."
+   ],
+   "e": "Evita alterar la evidencia original."
+  },
+  {
+   "q": "En el análisis forense, el principio de trabajar siempre sobre copias de la evidencia implica que:",
+   "o": [
+    "El análisis se hace sobre imágenes verificadas y el original se preserva intacto.",
+    "El original puede analizarse directamente si se documentan todas las operaciones.",
+    "Las copias pueden desecharse una vez concluido el informe pericial.",
+    "Solo se copian los ficheros que parezcan relacionados con el incidente."
+   ],
+   "e": "Así se garantiza la integridad de la evidencia original."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una herramienta de análisis forense de memoria RAM?",
+   "o": [
+    "Volatility.",
+    "Nessus.",
+    "Snort.",
+    "Wireshark."
+   ],
+   "e": "Nessus es un escáner de vulnerabilidades, Snort un IDS y Wireshark un analizador de tráfico."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una plataforma de análisis forense de discos de código abierto?",
+   "o": [
+    "Autopsy.",
+    "Metasploit.",
+    "Burp Suite.",
+    "Nmap."
+   ],
+   "e": "Basada en The Sleuth Kit. Otras comerciales: EnCase o FTK."
+  },
+  {
+   "q": "La norma internacional con directrices para la identificación, recogida, adquisición y preservación de evidencias digitales es la:",
+   "o": [
+    "ISO/IEC 27037.",
+    "ISO/IEC 27035.",
+    "ISO/IEC 27005.",
+    "ISO/IEC 27017."
+   ],
+   "e": "La ISO/IEC 27035 trata la gestión de incidentes de seguridad."
+  },
+  {
+   "q": "La norma UNE que establece la metodología para el análisis forense de las evidencias electrónicas es la:",
+   "o": [
+    "UNE 71506.",
+    "UNE 71504.",
+    "UNE 66175.",
+    "UNE 139803."
+   ],
+   "e": "UNE 71505 trata los sistemas de gestión de evidencias electrónicas."
+  },
+  {
+   "q": "Según la medida op.exp.9 del ENS, en el registro de la gestión de incidentes deben recogerse:",
+   "o": [
+    "Los reportes inicial, intermedio y final, las actuaciones de emergencia y las evidencias.",
+    "Únicamente los incidentes de peligrosidad crítica que se hayan notificado formalmente al CCN-CERT.",
+    "Solo las incidencias de los usuarios que haya resuelto el centro de atención en el primer nivel.",
+    "Los datos personales de todos los empleados que han accedido al sistema."
+   ],
+   "e": "Aplica en todas las categorías."
+  },
+  {
+   "q": "El centro de operaciones de seguridad que monitoriza de forma continua (24x7) la infraestructura y hace el triaje de las alertas se denomina:",
+   "o": [
+    "SOC.",
+    "NOC.",
+    "CPD.",
+    "CAU."
+   ],
+   "e": "El NOC se ocupa de la operación de la red, no de la seguridad."
+  },
+  {
+   "q": "Un ataque de denegación de servicio distribuido (DDoS) se caracteriza por:",
+   "o": [
+    "Saturar un servicio con tráfico procedente de muchos equipos, habitualmente una botnet.",
+    "Interceptar las comunicaciones entre dos partes haciéndose pasar por cada una de ellas.",
+    "Cifrar los datos de la víctima y exigir un rescate a cambio de la clave.",
+    "Engañar al usuario para que revele sus credenciales en una web falsa."
+   ],
+   "e": "La segunda opción es un ataque de intermediario (MitM), la tercera ransomware y la cuarta phishing."
+  },
+  {
+   "q": "El ataque en el que el atacante se sitúa entre dos partes que se comunican, interceptando o modificando el tráfico, es el:",
+   "o": [
+    "Man-in-the-middle.",
+    "Ataque de diccionario.",
+    "Desbordamiento de búfer.",
+    "Ataque de día cero."
+   ],
+   "e": "Se mitiga con cifrado y autenticación mutua."
+  },
+  {
+   "q": "Una vulnerabilidad de día cero (zero-day) es aquella que:",
+   "o": [
+    "No es conocida por el fabricante o no tiene todavía parche disponible.",
+    "Ha sido corregida el mismo día de su descubrimiento por el fabricante.",
+    "Solo puede explotarse el primer día tras la instalación del sistema.",
+    "Tiene una puntuación CVSS de cero por carecer de impacto."
+   ],
+   "e": "Por eso es especialmente peligrosa."
+  },
+  {
+   "q": "Las amenazas persistentes avanzadas (APT) se caracterizan por ser:",
+   "o": [
+    "Ataques dirigidos, sofisticados y prolongados, típicos del ciberespionaje.",
+    "Campañas masivas e indiscriminadas de correo basura con fines comerciales.",
+    "Fallos accidentales de los usuarios que provocan la pérdida de datos.",
+    "Ataques de denegación de servicio de corta duración y gran volumen."
+   ],
+   "e": "Su peligrosidad es CRÍTICA según la Guía Nacional."
+  },
+  {
+   "q": "El protocolo IEEE que controla el acceso a la red basado en puertos, autenticando el dispositivo antes de permitirle conectarse, es:",
+   "o": [
+    "IEEE 802.1X.",
+    "IEEE 802.1Q.",
+    "IEEE 802.3af.",
+    "IEEE 802.11ac."
+   ],
+   "e": "Base de las soluciones NAC."
+  },
+  {
+   "q": "En un plan de copias de seguridad, la regla 3-2-1 recomienda:",
+   "o": [
+    "Tres copias de los datos, en dos soportes distintos y una de ellas fuera de las instalaciones.",
+    "Tres copias diarias, dos semanales y una mensual que se conserva durante al menos un año completo.",
+    "Tres discos en RAID, dos controladoras redundantes y un sistema de alimentación ininterrumpida.",
+    "Tres administradores, dos de ellos con acceso a las copias y uno de auditoría."
+   ],
+   "e": "Hoy se añade a menudo una copia inmutable o desconectada (3-2-1-1-0)."
+  },
+  {
+   "q": "Frente al ransomware, la medida más eficaz para garantizar la recuperación de los datos es disponer de:",
+   "o": [
+    "Copias de seguridad inmutables o desconectadas, con restauración probada.",
+    "Un antivirus con firmas actualizadas diariamente en todos los equipos.",
+    "Un cortafuegos perimetral con reglas de filtrado por puerto.",
+    "Contraseñas de al menos ocho caracteres en todas las cuentas."
+   ],
+   "e": "El ransomware busca cifrar también las copias accesibles desde la red."
+  },
+  {
+   "q": "El tipo de malware que se replica a sí mismo por la red sin necesidad de un programa anfitrión ni de intervención del usuario es:",
+   "o": [
+    "El gusano.",
+    "El virus.",
+    "El troyano.",
+    "El spyware."
+   ],
+   "e": "El virus necesita un programa anfitrión; el troyano se presenta como software legítimo."
+  },
+  {
+   "q": "El malware que se presenta como un programa legítimo para que el usuario lo ejecute y ocultar así su función maliciosa es:",
+   "o": [
+    "El troyano.",
+    "El gusano.",
+    "El rootkit.",
+    "El adware."
+   ],
+   "e": "El rootkit oculta su presencia y la de otros programas en el sistema."
+  },
+  {
+   "q": "La red de equipos infectados controlados remotamente por un atacante mediante un servidor de mando y control (C&C) se denomina:",
+   "o": [
+    "Botnet.",
+    "Honeynet.",
+    "Darknet.",
+    "Intranet."
+   ],
+   "e": "Se usa para DDoS, spam o distribución de malware."
+  },
+  {
+   "q": "Según el ENS, tras un incidente, quien determina técnicamente el riesgo de reconexión del sistema afectado es:",
+   "o": [
+    "El CCN-CERT.",
+    "El INCIBE-CERT.",
+    "La AEPD.",
+    "El responsable del servicio."
+   ],
+   "e": "Art. 33 RD 311/2022."
+  },
+  {
+   "q": "Según el ENS, las organizaciones privadas que prestan servicios a entidades públicas notifican sus incidentes a:",
+   "o": [
+    "El INCIBE-CERT, que lo pone inmediatamente en conocimiento del CCN-CERT.",
+    "El CCN-CERT directamente, a través de la herramienta LUCÍA.",
+    "La Agencia Española de Protección de Datos en todo caso.",
+    "El CNPIC, como autoridad competente en materia de ciberseguridad."
+   ],
+   "e": "Art. 33.7."
+  }
+ ]
+}

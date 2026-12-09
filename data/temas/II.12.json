@@ -1,0 +1,605 @@
+{
+ "tema": "II.12",
+ "preguntas": [
+  {
+   "q": "La diferencia esencial entre un centro de contacto (contact center) y un centro de llamadas (call center) es que el primero:",
+   "o": [
+    "Concentra la relación con el cliente a través de varios canales, no solo el teléfono.",
+    "Solo realiza campañas de salida, mientras que el call center solo atiende llamadas entrantes.",
+    "Se presta siempre de forma presencial en las oficinas de atención al público.",
+    "Solo atiende a los usuarios internos de la organización y no a clientes externos."
+   ],
+   "e": "Es la evolución del call center."
+  },
+  {
+   "q": "En un centro de contacto, la actividad de salida (outbound) incluye:",
+   "o": [
+    "Campañas, encuestas y avisos iniciados por la organización.",
+    "Consultas, incidencias y peticiones de cita de los ciudadanos.",
+    "La recepción de correos electrónicos de los clientes.",
+    "La atención de las llamadas que llegan a la centralita."
+   ],
+   "e": "La actividad de entrada (inbound) la inician los clientes."
+  },
+  {
+   "q": "El componente de un centro de contacto que reparte cada interacción entrante al agente adecuado según colas y habilidades es:",
+   "o": [
+    "La ACD (distribución automática de llamadas).",
+    "La CTI (integración de telefonía e informática).",
+    "La IVR (respuesta de voz interactiva).",
+    "El WFM (gestión de la fuerza de trabajo)."
+   ],
+   "e": "Automatic Call Distribution."
+  },
+  {
+   "q": "La tecnología que une la telefonía con el puesto del agente, de modo que aparezca la ficha del llamante al descolgar, es:",
+   "o": [
+    "CTI.",
+    "ACD.",
+    "TTS.",
+    "WFM."
+   ],
+   "e": "Computer Telephony Integration."
+  },
+  {
+   "q": "En un centro de contacto, la gestión de la fuerza de trabajo (WFM) se ocupa de:",
+   "o": [
+    "La previsión de la carga de trabajo y la planificación de los turnos de los agentes.",
+    "La distribución automática de las llamadas entrantes entre los agentes disponibles.",
+    "La grabación de las conversaciones para su posterior control de calidad.",
+    "La marcación automática de los números de las campañas de salida."
+   ],
+   "e": "Workforce Management."
+  },
+  {
+   "q": "El modelo de despliegue de los centros de contacto como servicio en la nube se conoce por las siglas:",
+   "o": [
+    "CCaaS.",
+    "UCaaS.",
+    "CPaaS.",
+    "DRaaS."
+   ],
+   "e": "Contact Center as a Service."
+  },
+  {
+   "q": "En un centro de contacto, el indicador «nivel de servicio» mide:",
+   "o": [
+    "El porcentaje de llamadas atendidas antes de un umbral de tiempo, por ejemplo 80 % en 20 segundos.",
+    "El tiempo medio que se tarda en gestionar una llamada, incluida la conversación y el trabajo posterior.",
+    "El porcentaje de llamadas que el cliente cuelga antes de ser atendido por un agente.",
+    "El porcentaje de consultas que se resuelven en el primer contacto, sin necesidad de volver a llamar."
+   ],
+   "e": "La segunda opción es el AHT, la tercera la tasa de abandono y la cuarta el FCR."
+  },
+  {
+   "q": "El indicador de un centro de contacto que suma el tiempo de conversación, el de espera y el de trabajo posterior a la llamada es el:",
+   "o": [
+    "AHT (tiempo medio de gestión).",
+    "ASA (tiempo medio de respuesta).",
+    "FCR (resolución en el primer contacto).",
+    "CSAT (satisfacción del cliente)."
+   ],
+   "e": "Average Handling Time."
+  },
+  {
+   "q": "El indicador que mide el porcentaje de consultas resueltas sin necesidad de un contacto posterior es el:",
+   "o": [
+    "FCR.",
+    "ASA.",
+    "AHT.",
+    "NPS."
+   ],
+   "e": "First Contact Resolution."
+  },
+  {
+   "q": "El indicador de lealtad que mide la probabilidad de que un cliente recomiende la organización es el:",
+   "o": [
+    "NPS.",
+    "CSAT.",
+    "FCR.",
+    "ASA."
+   ],
+   "e": "Net Promoter Score."
+  },
+  {
+   "q": "En el soporte a usuarios internos, el nivel que comprende el autoservicio (portal, base de conocimiento, restablecimiento de contraseñas) es el:",
+   "o": [
+    "Nivel 0.",
+    "Nivel 1.",
+    "Nivel 2.",
+    "Nivel 3."
+   ],
+   "e": "El nivel 1 registra, clasifica y resuelve lo sencillo; el 2 son técnicos especializados y el 3 expertos o fabricantes."
+  },
+  {
+   "q": "En el soporte a usuarios, el nivel formado por expertos, desarrolladores o el propio fabricante es habitualmente el:",
+   "o": [
+    "Nivel 3.",
+    "Nivel 2.",
+    "Nivel 1.",
+    "Nivel 0."
+   ],
+   "e": "Recibe las incidencias escaladas desde el nivel 2."
+  },
+  {
+   "q": "En la terminología de ITIL, el punto único de contacto entre el proveedor de servicios TI y sus usuarios es el:",
+   "o": [
+    "Service desk.",
+    "Problem manager.",
+    "Change advisory board.",
+    "Configuration management database."
+   ],
+   "e": "También llamado centro de atención a usuarios (CAU)."
+  },
+  {
+   "q": "El CRM (Customer Relationship Management) es:",
+   "o": [
+    "Una estrategia y un sistema que reúnen toda la relación con cada cliente para personalizar la atención.",
+    "Un sistema integral de gestión de los recursos internos de la empresa, como la contabilidad y las nóminas.",
+    "Un sistema de gestión de la cadena de suministro, desde las compras hasta la distribución.",
+    "Un sistema de gestión de las relaciones con los empleados y de su formación interna."
+   ],
+   "e": "La segunda opción describe un ERP; la tercera, SCM; la cuarta, ERM."
+  },
+  {
+   "q": "El tipo de CRM que automatiza las ventas, el marketing y el servicio en contacto directo con el cliente es el CRM:",
+   "o": [
+    "Operativo.",
+    "Analítico.",
+    "Colaborativo.",
+    "Estratégico."
+   ],
+   "e": "Front-office."
+  },
+  {
+   "q": "El tipo de CRM que explota los datos de los clientes para segmentar, predecir y medir, mediante almacenes de datos y minería de datos, es el CRM:",
+   "o": [
+    "Analítico.",
+    "Operativo.",
+    "Colaborativo.",
+    "Social."
+   ],
+   "e": "Back-office."
+  },
+  {
+   "q": "El tipo de CRM que comparte la información del cliente entre canales, departamentos y socios es el CRM:",
+   "o": [
+    "Colaborativo.",
+    "Analítico.",
+    "Operativo.",
+    "On-premise."
+   ],
+   "e": "Hay autores que lo consideran parte del CRM operativo."
+  },
+  {
+   "q": "En el sector público, la gestión de la relación con el ciudadano, que ofrece una visión única de este y evita pedirle varias veces lo mismo, se denomina:",
+   "o": [
+    "CzRM (Citizen Relationship Management).",
+    "ERM (Employee Relationship Management).",
+    "PRM (Partner Relationship Management).",
+    "SRM (Supplier Relationship Management)."
+   ],
+   "e": "Conecta con la carpeta ciudadana y la ventanilla única."
+  },
+  {
+   "q": "La automatización de la fuerza de ventas, función del CRM operativo, se conoce por las siglas:",
+   "o": [
+    "SFA.",
+    "SCM.",
+    "SRM.",
+    "BPM."
+   ],
+   "e": "Sales Force Automation."
+  },
+  {
+   "q": "La estrategia de vender a un cliente otros productos o servicios distintos del que ya ha comprado se denomina:",
+   "o": [
+    "Venta cruzada (cross-selling).",
+    "Venta adicional (up-selling).",
+    "Marketing de masas.",
+    "Fidelización por puntos."
+   ],
+   "e": "El up-selling ofrece opciones complementarias que incrementan el valor de la venta."
+  },
+  {
+   "q": "El CRM centrado en el conocimiento del comportamiento del cliente en las redes sociales se denomina:",
+   "o": [
+    "Social CRM (sCRM).",
+    "e-CRM (CRM digital).",
+    "CRM analítico.",
+    "PRM de socios."
+   ],
+   "e": "El e-CRM incorpora canales digitales como el correo electrónico y los SMS."
+  },
+  {
+   "q": "La gestión de las relaciones con los socios o colaboradores de la empresa se conoce por las siglas:",
+   "o": [
+    "PRM.",
+    "SRM.",
+    "ERM.",
+    "KM."
+   ],
+   "e": "SRM es la gestión de las relaciones con los proveedores y ERM con los empleados."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una solución CRM de software libre, evolución de SugarCRM?",
+   "o": [
+    "SuiteCRM.",
+    "Salesforce.",
+    "Siebel.",
+    "Microsoft Dynamics."
+   ],
+   "e": "Siebel pertenece hoy a Oracle."
+  },
+  {
+   "q": "La diferencia entre la arquitectura multicanal y la omnicanal es que en esta última:",
+   "o": [
+    "La conversación iniciada en un canal puede continuar en otro sin perder el contexto.",
+    "Solo se ofrece un canal de atención, normalmente el teléfono, para simplificar la gestión.",
+    "Cada canal tiene su propio historial independiente, sin compartir información con los demás.",
+    "Los canales presenciales desaparecen y toda la atención se presta por medios electrónicos."
+   ],
+   "e": "Todos los canales comparten el mismo historial."
+  },
+  {
+   "q": "En una arquitectura de atención multicanal organizada en capas, la que normaliza las interacciones de los distintos canales y las enruta es la capa de:",
+   "o": [
+    "Integración.",
+    "Canales.",
+    "Negocio.",
+    "Datos unificados."
+   ],
+   "e": "Mediante CTI, bus de servicios o API. La capa de negocio contiene el CRM y el gestor de tickets."
+  },
+  {
+   "q": "Un sistema IVR (Interactive Voice Response) es:",
+   "o": [
+    "Un sistema que atiende llamadas automáticamente y permite navegar por menús o completar gestiones sin agente.",
+    "Un sistema que graba todas las conversaciones de los agentes para su posterior control de calidad.",
+    "Un sistema que reparte las llamadas entrantes entre los agentes según colas y habilidades.",
+    "Un sistema que planifica los turnos de los agentes según la previsión de la carga de trabajo."
+   ],
+   "e": "La tercera opción es la ACD y la cuarta el WFM."
+  },
+  {
+   "q": "En una IVR, la entrada del usuario mediante las teclas del teléfono se recoge como tonos:",
+   "o": [
+    "DTMF.",
+    "ASR.",
+    "TTS.",
+    "SIP."
+   ],
+   "e": "Dual-Tone Multi-Frequency. ASR es el reconocimiento del habla."
+  },
+  {
+   "q": "La tecnología que convierte un texto en voz audible para responder al usuario de una IVR es:",
+   "o": [
+    "TTS (Text To Speech).",
+    "ASR (Automatic Speech Recognition).",
+    "DTMF (Dual-Tone Multi-Frequency).",
+    "NLU (Natural Language Understanding)."
+   ],
+   "e": "ASR hace la conversión inversa: de voz a texto."
+  },
+  {
+   "q": "La tecnología que permite a una IVR entender lo que dice el usuario convirtiendo su voz en texto es:",
+   "o": [
+    "El reconocimiento automático del habla (ASR).",
+    "La síntesis de voz a partir de texto (TTS).",
+    "La marcación por tonos multifrecuencia (DTMF).",
+    "La integración de telefonía e informática (CTI)."
+   ],
+   "e": "Las IVR conversacionales añaden procesamiento del lenguaje natural."
+  },
+  {
+   "q": "VoiceXML es:",
+   "o": [
+    "El lenguaje estándar del W3C, basado en XML, para describir diálogos de voz.",
+    "Un protocolo de señalización para establecer llamadas de voz sobre IP.",
+    "Un formato de compresión de audio para la grabación de llamadas.",
+    "Una API propietaria para programar centralitas telefónicas IP."
+   ],
+   "e": "La segunda opción describe SIP."
+  },
+  {
+   "q": "La versión 2.0 de VoiceXML fue aprobada como Recomendación del W3C en:",
+   "o": [
+    "2004.",
+    "1999.",
+    "2010.",
+    "2016."
+   ],
+   "e": "La 2.1 se aprobó en 2007."
+  },
+  {
+   "q": "En la arquitectura de VoiceXML, las páginas VoiceXML:",
+   "o": [
+    "Las genera un servidor web y se descargan por HTTP a un navegador de voz de la plataforma telefónica.",
+    "Se ejecutan en el teléfono del usuario, que debe disponer de un navegador compatible con VoiceXML.",
+    "Se almacenan en la centralita y no pueden generarse dinámicamente desde un servidor.",
+    "Se transmiten al usuario como mensajes de texto para que responda mediante el teclado."
+   ],
+   "e": "Lleva a la voz el modelo de la web."
+  },
+  {
+   "q": "En VoiceXML, el elemento que define un dato concreto que se pide al usuario dentro de un formulario es:",
+   "o": [
+    "<field>",
+    "<prompt>",
+    "<grammar>",
+    "<submit>"
+   ],
+   "e": "<prompt> es lo que se dice y <grammar> lo que se puede responder."
+  },
+  {
+   "q": "En VoiceXML, el elemento que contiene el mensaje que el sistema dice al usuario es:",
+   "o": [
+    "<prompt>",
+    "<field>",
+    "<filled>",
+    "<menu>"
+   ],
+   "e": "Puede usar audio grabado o síntesis de voz."
+  },
+  {
+   "q": "En VoiceXML, el elemento que define las respuestas que el sistema puede reconocer es:",
+   "o": [
+    "<grammar>",
+    "<prompt>",
+    "<choice>",
+    "<goto>"
+   ],
+   "e": "Se describe con SRGS."
+  },
+  {
+   "q": "En VoiceXML, el elemento que indica qué hacer cuando se ha completado un campo es:",
+   "o": [
+    "<filled>",
+    "<noinput>",
+    "<nomatch>",
+    "<reprompt>"
+   ],
+   "e": "<noinput> y <nomatch> tratan el silencio y las respuestas no reconocidas."
+  },
+  {
+   "q": "En VoiceXML, el elemento que trata el caso en que el usuario no dice nada es:",
+   "o": [
+    "<noinput>",
+    "<nomatch>",
+    "<filled>",
+    "<exit>"
+   ],
+   "e": "<nomatch> se usa cuando la respuesta no se reconoce."
+  },
+  {
+   "q": "En VoiceXML, el elemento que envía los datos recogidos al servidor es:",
+   "o": [
+    "<submit>",
+    "<goto>",
+    "<prompt>",
+    "<form>"
+   ],
+   "e": "<goto> navega a otro diálogo o documento."
+  },
+  {
+   "q": "El estándar del W3C de la familia de VoiceXML para definir gramáticas de reconocimiento es:",
+   "o": [
+    "SRGS.",
+    "SSML.",
+    "CCXML.",
+    "SISR."
+   ],
+   "e": "SSML controla la síntesis, CCXML el control de llamadas y SISR la interpretación semántica."
+  },
+  {
+   "q": "El estándar del W3C para controlar la síntesis de voz (pronunciación, pausas, entonación) es:",
+   "o": [
+    "SSML.",
+    "SRGS.",
+    "CCXML.",
+    "VXML."
+   ],
+   "e": "Speech Synthesis Markup Language."
+  },
+  {
+   "q": "El estándar del W3C de la familia VoiceXML dedicado al control de las llamadas telefónicas es:",
+   "o": [
+    "CCXML.",
+    "SSML.",
+    "SRGS.",
+    "SISR."
+   ],
+   "e": "Call Control XML."
+  },
+  {
+   "q": "El teléfono de información de la Administración General del Estado es el:",
+   "o": [
+    "060.",
+    "010.",
+    "012.",
+    "112."
+   ],
+   "e": "El 010 es habitual en ayuntamientos, el 012 en comunidades autónomas y el 112 es el de emergencias."
+  },
+  {
+   "q": "Un ERP (Enterprise Resource Planning) se caracteriza por:",
+   "o": [
+    "Integrar la información de las áreas de la organización en una base de datos centralizada.",
+    "Gestionar exclusivamente las relaciones con los clientes en los canales de venta.",
+    "Analizar los datos históricos para detectar tendencias y apoyar decisiones.",
+    "Gestionar los documentos electrónicos y su ciclo de vida en la organización."
+   ],
+   "e": "Automatiza el back-office."
+  },
+  {
+   "q": "Un ERP vertical es aquel que:",
+   "o": [
+    "Ofrece soluciones orientadas a un sector concreto de actividad.",
+    "Resuelve solo las necesidades comunes a cualquier organización.",
+    "Se ejecuta exclusivamente en servidores de tipo mainframe.",
+    "Integra únicamente los módulos de contabilidad y nóminas."
+   ],
+   "e": "El horizontal no tiene especialización sectorial."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un inconveniente habitual de la implantación de un ERP?",
+   "o": [
+    "La implantación prolongada y la inversión inicial considerable.",
+    "La duplicación de los datos en cada uno de los módulos.",
+    "La imposibilidad de adaptarlo mediante parametrización.",
+    "La falta de integración entre los distintos departamentos."
+   ],
+   "e": "También la complejidad de la migración de datos."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una solución ERP de software libre de origen español?",
+   "o": [
+    "Openbravo.",
+    "SAP S/4HANA.",
+    "Oracle E-Business Suite.",
+    "Microsoft Dynamics."
+   ],
+   "e": "También existen Apache OFBiz y Odoo (antes OpenERP)."
+  },
+  {
+   "q": "La última suite ERP de SAP, basada en su base de datos en memoria, es:",
+   "o": [
+    "SAP S/4HANA.",
+    "SAP R/3.",
+    "SAP ECC 6.0.",
+    "SAP Business One."
+   ],
+   "e": "Renueva la interfaz con SAP Fiori, basada en HTML5."
+  },
+  {
+   "q": "La base de datos de SAP que trabaja en memoria con almacenamiento por columnas es:",
+   "o": [
+    "SAP HANA.",
+    "SAP MaxDB.",
+    "SAP ASE.",
+    "SAP IQ."
+   ],
+   "e": "Base de S/4HANA."
+  },
+  {
+   "q": "La gestión de la cadena de suministro, desde las compras y el aprovisionamiento hasta la distribución, se conoce por las siglas:",
+   "o": [
+    "SCM.",
+    "CRM.",
+    "BPM.",
+    "KM."
+   ],
+   "e": "Supply Chain Management."
+  },
+  {
+   "q": "La metodología que persigue mejorar la eficiencia mediante la gestión sistemática de los procesos de negocio, que se modelan, automatizan y optimizan, es:",
+   "o": [
+    "BPM (Business Process Management).",
+    "KM (Knowledge Management).",
+    "BI (Business Intelligence).",
+    "SCM (Supply Chain Management) global."
+   ],
+   "e": "BI analiza la información para apoyar decisiones."
+  },
+  {
+   "q": "En una herramienta de ticketing de soporte a usuarios, el escalado consiste en:",
+   "o": [
+    "Trasladar una incidencia a un nivel de soporte superior o más especializado.",
+    "Cerrar automáticamente las incidencias que superan el plazo del acuerdo de servicio.",
+    "Agrupar varias incidencias repetidas en un único problema para su análisis.",
+    "Asignar las incidencias por orden de llegada a los técnicos disponibles."
+   ],
+   "e": "Puede ser funcional (más especialización) o jerárquico (más autoridad)."
+  },
+  {
+   "q": "Los acuerdos que fijan los compromisos de calidad del servicio entre el proveedor TI y sus usuarios se denominan:",
+   "o": [
+    "Acuerdos de nivel de servicio (SLA).",
+    "Acuerdos de nivel operativo internos (OLA).",
+    "Contratos de soporte con terceros (UC).",
+    "Planes de continuidad del servicio (BCP)."
+   ],
+   "e": "Los OLA son acuerdos internos entre áreas del proveedor; los UC, contratos con terceros."
+  },
+  {
+   "q": "La norma española que sirve de guía para la implantación de sistemas de indicadores es la:",
+   "o": [
+    "UNE 66175.",
+    "UNE 71504.",
+    "UNE-EN ISO 9001.",
+    "UNE 139803."
+   ],
+   "e": "UNE 71504 es terminología de seguridad y UNE 139803 accesibilidad web (sustituida por la EN 301 549)."
+  },
+  {
+   "q": "Los indicadores que, en un cuadro de mando estratégico, miden el grado de consecución de los objetivos se denominan:",
+   "o": [
+    "KGI (Key Goal Indicators).",
+    "KPI (Key Performance Indicators).",
+    "KRI (Key Risk Indicators).",
+    "SLI (Service Level Indicators)."
+   ],
+   "e": "Los KPI miden el rendimiento de los procesos."
+  },
+  {
+   "q": "Los asistentes virtuales conversacionales (chatbots) en la atención al ciudadano se basan fundamentalmente en:",
+   "o": [
+    "El procesamiento del lenguaje natural para entender las consultas en lenguaje libre.",
+    "La distribución automática de llamadas según las habilidades de los agentes humanos.",
+    "La marcación predictiva de números para las campañas de salida.",
+    "La grabación de todas las conversaciones para su posterior análisis manual."
+   ],
+   "e": "Hoy se apoyan en modelos de lenguaje."
+  },
+  {
+   "q": "El marcador predictivo de un centro de contacto se utiliza para:",
+   "o": [
+    "Las campañas de salida, marcando automáticamente según la disponibilidad de los agentes.",
+    "Las llamadas de entrada, identificando al llamante antes de pasarlo a un agente.",
+    "La grabación de las llamadas para el control de calidad del servicio.",
+    "La traducción automática de las conversaciones a otros idiomas."
+   ],
+   "e": "Optimiza el tiempo de los agentes en campañas outbound."
+  },
+  {
+   "q": "La base de conocimiento de un servicio de soporte sirve fundamentalmente para:",
+   "o": [
+    "Recoger soluciones conocidas que facilitan la resolución y el autoservicio.",
+    "Almacenar los datos personales de todos los usuarios de la organización.",
+    "Registrar los tiempos de trabajo de los técnicos para su retribución.",
+    "Guardar las copias de seguridad de los equipos de los usuarios."
+   ],
+   "e": "Es la base del nivel 0 de autoservicio."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre las IVR es INCORRECTA?",
+   "o": [
+    "Solo pueden recoger la entrada del usuario mediante el reconocimiento de voz.",
+    "Pueden responder con mensajes grabados previamente o con síntesis de voz.",
+    "Se usan para identificar al llamante antes de pasarlo a un agente.",
+    "Permiten el autoservicio, como pedir cita o consultar el estado de un expediente."
+   ],
+   "e": "También recogen la entrada mediante tonos DTMF del teclado."
+  },
+  {
+   "q": "El CRM on-demand o en la nube se ofrece habitualmente en el modelo de servicio:",
+   "o": [
+    "SaaS.",
+    "IaaS.",
+    "PaaS.",
+    "On-premise."
+   ],
+   "e": "Ejemplo: Salesforce."
+  },
+  {
+   "q": "La gestión del conocimiento de los empleados de una organización como recurso estratégico se conoce por las siglas:",
+   "o": [
+    "KM.",
+    "BI.",
+    "BPM.",
+    "ERM."
+   ],
+   "e": "Knowledge Management."
+  }
+ ]
+}

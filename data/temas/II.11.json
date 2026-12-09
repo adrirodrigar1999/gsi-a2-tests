@@ -1,0 +1,605 @@
+{
+ "tema": "II.11",
+ "preguntas": [
+  {
+   "q": "La auditoría informática se diferencia de la consultoría en que:",
+   "o": [
+    "Emite una opinión contrastando la realidad con un criterio, con independencia respecto de lo auditado.",
+    "Diseña e implanta las soluciones técnicas necesarias para corregir las deficiencias que detecta en el sistema.",
+    "Solo puede realizarla personal externo a la organización, nunca una unidad interna propia.",
+    "Se limita a revisar la información financiera de la organización y sus estados contables."
+   ],
+   "e": "La auditoría no diseña soluciones."
+  },
+  {
+   "q": "Los controles TIC generales (ITGC) incluyen, entre otros:",
+   "o": [
+    "La gestión de accesos, la gestión de cambios y las operaciones y copias.",
+    "Las validaciones de entrada, proceso y salida de cada aplicación concreta.",
+    "Los controles financieros sobre la contabilidad de la organización.",
+    "Las cláusulas de los contratos laborales del personal informático."
+   ],
+   "e": "Las validaciones de cada sistema concreto son controles de aplicación."
+  },
+  {
+   "q": "En el modelo de las tres líneas del IIA (2020), la auditoría interna constituye:",
+   "o": [
+    "La tercera línea, que informa al órgano de gobierno.",
+    "La primera línea, que gestiona el riesgo operativo.",
+    "La segunda línea, que supervisa riesgo y cumplimiento.",
+    "Una línea externa ajena al modelo de gobierno."
+   ],
+   "e": "La primera línea es la gestión operativa y la segunda las funciones de riesgo y cumplimiento."
+  },
+  {
+   "q": "Según la norma ISO 19011, la auditoría que realiza un cliente a su proveedor es una auditoría de:",
+   "o": [
+    "Segunda parte.",
+    "Primera parte.",
+    "Tercera parte.",
+    "Certificación."
+   ],
+   "e": "Primera parte: interna; tercera parte: organismo independiente (certificación, acreditación o requisito legal)."
+  },
+  {
+   "q": "Según la norma ISO 19011, una auditoría de certificación realizada por un organismo independiente es una auditoría de:",
+   "o": [
+    "Tercera parte.",
+    "Segunda parte.",
+    "Primera parte.",
+    "Parte interesada."
+   ],
+   "e": "También las de acreditación o por requisito legal."
+  },
+  {
+   "q": "La auditoría orientada a evaluar la eficacia y eficiencia de la función TIC se denomina auditoría:",
+   "o": [
+    "Operativa o de gestión.",
+    "De cumplimiento normativo.",
+    "Forense o de investigación.",
+    "Financiera de los sistemas."
+   ],
+   "e": "La forense investiga incidentes o fraudes."
+  },
+  {
+   "q": "¿Cuál es el orden habitual de las fases de una auditoría?",
+   "o": [
+    "Planificación, trabajo de campo, informe y seguimiento.",
+    "Trabajo de campo, planificación, seguimiento e informe.",
+    "Informe, planificación, trabajo de campo y seguimiento.",
+    "Planificación, informe, trabajo de campo y seguimiento."
+   ],
+   "e": "El seguimiento verifica la implantación del plan de acción."
+  },
+  {
+   "q": "Las pruebas de auditoría que verifican si un control existe y funciona se denominan pruebas:",
+   "o": [
+    "De cumplimiento.",
+    "Sustantivas.",
+    "De penetración.",
+    "De regresión."
+   ],
+   "e": "Las sustantivas verifican si el resultado es correcto."
+  },
+  {
+   "q": "Las pruebas sustantivas de auditoría tienen por objeto:",
+   "o": [
+    "Comprobar si el resultado de un proceso es correcto.",
+    "Comprobar si un control existe y funciona correctamente.",
+    "Atacar el sistema para descubrir sus vulnerabilidades explotables.",
+    "Verificar que los cambios no han introducido errores nuevos en el software."
+   ],
+   "e": "Se aplican, a menudo con muestreo, sobre los datos y transacciones."
+  },
+  {
+   "q": "En un informe de auditoría, cada hallazgo se documenta habitualmente con:",
+   "o": [
+    "Condición, criterio, causa, efecto y recomendación.",
+    "Activo, amenaza, vulnerabilidad e impacto.",
+    "Objetivo, alcance, recursos y calendario.",
+    "Evidencia, muestra, prueba y firma del auditor."
+   ],
+   "e": "La condición es lo observado y el criterio lo exigido."
+  },
+  {
+   "q": "Las evidencias de auditoría deben ser:",
+   "o": [
+    "Suficientes, fiables, relevantes y útiles.",
+    "Abundantes, informales, completas y públicas.",
+    "Exclusivamente documentales y firmadas por la dirección.",
+    "Siempre cuantitativas y extraídas de muestreos estadísticos."
+   ],
+   "e": "Se documentan en los papeles de trabajo."
+  },
+  {
+   "q": "Los documentos que sustentan la trazabilidad entre la evidencia, el hallazgo y la conclusión de la auditoría se denominan:",
+   "o": [
+    "Papeles de trabajo.",
+    "Cartas de recomendaciones.",
+    "Declaraciones de aplicabilidad.",
+    "Programas de auditoría anual."
+   ],
+   "e": "Working papers."
+  },
+  {
+   "q": "El marco de prácticas profesionales para la auditoría TI publicado por ISACA es:",
+   "o": [
+    "ITAF.",
+    "ITIL.",
+    "TOGAF.",
+    "PRINCE2."
+   ],
+   "e": "IT Audit Framework, 4.ª edición (2020). Sus normas son obligatorias para los titulares de la certificación CISA."
+  },
+  {
+   "q": "La certificación profesional de ISACA para auditores de sistemas de información es:",
+   "o": [
+    "CISA.",
+    "CISSP.",
+    "CISM.",
+    "CRISC."
+   ],
+   "e": "CISSP es de (ISC)²; CISM y CRISC también son de ISACA, pero de gestión de seguridad y de riesgos."
+  },
+  {
+   "q": "En COBIT 2019, el dominio propio de la supervisión, evaluación y valoración es:",
+   "o": [
+    "MEA (Monitor, Evaluate and Assess).",
+    "EDM (Evaluate, Direct and Monitor).",
+    "APO (Align, Plan and Organize).",
+    "DSS (Deliver, Service and Support)."
+   ],
+   "e": "MEA04 es el aseguramiento independiente."
+  },
+  {
+   "q": "¿Cuántos objetivos de gobierno y gestión recoge COBIT 2019?",
+   "o": [
+    "40.",
+    "34.",
+    "37.",
+    "93."
+   ],
+   "e": "COBIT 5 tenía 37 procesos; 93 son los controles del anexo A de la ISO/IEC 27001:2022."
+  },
+  {
+   "q": "La norma que establece las directrices para la auditoría de sistemas de gestión de cualquier disciplina es la:",
+   "o": [
+    "ISO 19011.",
+    "ISO/IEC 27007.",
+    "ISO/IEC 27006.",
+    "ISO/IEC 17065."
+   ],
+   "e": "La ISO/IEC 27007 es específica de los SGSI; la 27006 regula a los organismos que certifican SGSI."
+  },
+  {
+   "q": "¿Cuál de los siguientes NO es uno de los siete principios de auditoría de la ISO 19011:2018?",
+   "o": [
+    "Rentabilidad.",
+    "Integridad.",
+    "Independencia.",
+    "Enfoque basado en riesgos."
+   ],
+   "e": "Integridad, presentación imparcial, debido cuidado profesional, confidencialidad, independencia, enfoque basado en evidencias y enfoque basado en riesgos."
+  },
+  {
+   "q": "La norma que proporciona directrices específicas para auditar sistemas de gestión de seguridad de la información es la:",
+   "o": [
+    "ISO/IEC 27007.",
+    "ISO 19011.",
+    "ISO/IEC 27005.",
+    "ISO/IEC 27002."
+   ],
+   "e": "Complementa la ISO 19011."
+  },
+  {
+   "q": "La cláusula de la ISO/IEC 27001:2022 que exige realizar auditorías internas del SGSI a intervalos planificados es la:",
+   "o": [
+    "9.2.",
+    "6.1.",
+    "8.3.",
+    "10.2."
+   ],
+   "e": "La cláusula 9 es la de evaluación del desempeño."
+  },
+  {
+   "q": "Para auditar servicios externalizados que no pueden revisarse directamente, se utilizan informes de aseguramiento de tercera parte como:",
+   "o": [
+    "SOC 2 o ISAE 3402.",
+    "ITIL v4 o ISO 20000.",
+    "CMMI o SPICE.",
+    "PMBOK o PRINCE2."
+   ],
+   "e": "SOC 1 e ISAE 3402 se centran en los controles con impacto en la información financiera."
+  },
+  {
+   "q": "El informe SOC 2 del AICPA se refiere a controles relativos a:",
+   "o": [
+    "Seguridad, disponibilidad, integridad de proceso, confidencialidad y privacidad.",
+    "La información financiera de la organización usuaria del servicio externalizado.",
+    "La calidad del software entregado según el modelo de madurez CMMI.",
+    "El cumplimiento de la normativa laboral del proveedor del servicio."
+   ],
+   "e": "SOC 1 se refiere a los controles con impacto en la información financiera."
+  },
+  {
+   "q": "Las técnicas de auditoría asistidas por ordenador se conocen por las siglas:",
+   "o": [
+    "CAAT.",
+    "CASE.",
+    "SIEM.",
+    "DLP."
+   ],
+   "e": "Computer-Assisted Audit Techniques."
+  },
+  {
+   "q": "¿Cuál de las siguientes es una herramienta de análisis masivo de datos utilizada en auditoría?",
+   "o": [
+    "IDEA.",
+    "Nessus.",
+    "Wireshark.",
+    "Metasploit."
+   ],
+   "e": "También ACL. Nessus es un escáner de vulnerabilidades."
+  },
+  {
+   "q": "La técnica de auditoría que procesa juegos de ensayo con la aplicación auditada para verificar sus controles se denomina:",
+   "o": [
+    "Datos de prueba.",
+    "Muestreo estadístico.",
+    "Entrevista dirigida.",
+    "Revisión documental."
+   ],
+   "e": "También existen los módulos de auditoría embebidos."
+  },
+  {
+   "q": "La explotación permanente de técnicas de auditoría asistidas por ordenador, con indicadores y alertas sobre los controles clave, da lugar a la:",
+   "o": [
+    "Auditoría continua.",
+    "Auditoría forense.",
+    "Auditoría de segunda parte.",
+    "Auditoría extraordinaria."
+   ],
+   "e": "Continuous auditing."
+  },
+  {
+   "q": "En la auditoría de seguridad lógica se revisan principalmente:",
+   "o": [
+    "La gestión de identidades y accesos, los privilegios y la segregación de funciones.",
+    "El control de acceso físico, la climatización y la protección contra incendios del CPD.",
+    "La legalidad del software instalado y los contratos con los proveedores.",
+    "Los planes de continuidad de negocio y los resultados de sus pruebas."
+   ],
+   "e": "La segunda opción corresponde a la seguridad física."
+  },
+  {
+   "q": "En la auditoría de seguridad física de un CPD se revisan, entre otros aspectos:",
+   "o": [
+    "El control de acceso, la climatización, la energía y la protección contra incendios.",
+    "La segmentación de la red, los cortafuegos y los accesos remotos al sistema.",
+    "La metodología del ciclo de vida del desarrollo y la gestión de versiones.",
+    "Los privilegios de los administradores de las bases de datos corporativas."
+   ],
+   "e": "Ver la norma TIA-942 y los tiers de disponibilidad."
+  },
+  {
+   "q": "Según el artículo 31 del Esquema Nacional de Seguridad, los sistemas de su ámbito son objeto de una auditoría regular ordinaria:",
+   "o": [
+    "Al menos cada dos años.",
+    "Al menos cada año.",
+    "Al menos cada tres años.",
+    "Solo tras un incidente grave."
+   ],
+   "e": "Con carácter extraordinario ante modificaciones sustanciales."
+  },
+  {
+   "q": "Según el ENS, el plazo de la auditoría ordinaria puede extenderse por impedimentos de fuerza mayor no imputables a la entidad durante:",
+   "o": [
+    "Tres meses.",
+    "Seis meses.",
+    "Un mes.",
+    "Un año."
+   ],
+   "e": "Art. 31.1."
+  },
+  {
+   "q": "Según el ENS, la realización de una auditoría extraordinaria por modificaciones sustanciales:",
+   "o": [
+    "Determina la nueva fecha de cómputo de los dos años.",
+    "No afecta al calendario de las auditorías ordinarias.",
+    "Sustituye a la siguiente autoevaluación anual.",
+    "Solo es obligatoria en los sistemas de categoría ALTA."
+   ],
+   "e": "Art. 31.1 RD 311/2022."
+  },
+  {
+   "q": "Según el ENS, el informe de auditoría se presenta:",
+   "o": [
+    "Al responsable del sistema y al responsable de la seguridad.",
+    "Al Centro Criptológico Nacional, en todo caso y sin excepción.",
+    "A la Agencia Española de Protección de Datos, si hay datos personales.",
+    "Al responsable de la información en exclusiva."
+   ],
+   "e": "El responsable de la seguridad lo analiza y presenta sus conclusiones al responsable del sistema."
+  },
+  {
+   "q": "Según el ENS, en los sistemas de categoría ALTA, a la vista del dictamen de auditoría, el responsable del sistema puede:",
+   "o": [
+    "Suspender temporalmente el tratamiento o la prestación del servicio hasta la subsanación.",
+    "Imponer sanciones disciplinarias al personal responsable de las deficiencias detectadas.",
+    "Rebajar la categoría del sistema para que deje de exigirse la auditoría formal.",
+    "Solicitar al CCN que realice una nueva auditoría con cargo a su presupuesto."
+   ],
+   "e": "Art. 31.6."
+  },
+  {
+   "q": "Según el anexo III del ENS, en los sistemas de categoría BÁSICA:",
+   "o": [
+    "No es necesaria una auditoría; basta una autoevaluación documentada.",
+    "Es obligatoria una auditoría formal realizada por una entidad acreditada.",
+    "Debe realizarse una auditoría anual por el Centro Criptológico Nacional.",
+    "Basta con la declaración de aplicabilidad firmada por la dirección."
+   ],
+   "e": "Los informes los analiza el responsable de la seguridad."
+  },
+  {
+   "q": "La Instrucción Técnica de Seguridad que desarrolla cómo realizar la auditoría del ENS se aprobó por:",
+   "o": [
+    "Resolución de 27 de marzo de 2018.",
+    "Resolución de 13 de octubre de 2016.",
+    "Real Decreto 311/2022, de 3 de mayo.",
+    "Orden ministerial de 2 de junio de 2021."
+   ],
+   "e": "La de 13 de octubre de 2016 es la ITS de conformidad."
+  },
+  {
+   "q": "Según la ITS de Auditoría del ENS, la evidencia de una debilidad que, sin comprometer el sistema, puede derivar en un problema es:",
+   "o": [
+    "Una observación.",
+    "Una no conformidad menor.",
+    "Una no conformidad mayor.",
+    "Un hallazgo de cumplimiento."
+   ],
+   "e": "Las no conformidades implican incumplimiento de requisitos."
+  },
+  {
+   "q": "Según la ITS de Auditoría del ENS, varias no conformidades menores en un mismo marco que puedan implicar el incumplimiento del objetivo del grupo de medidas constituyen:",
+   "o": [
+    "Una no conformidad mayor.",
+    "Una observación.",
+    "Un dictamen desfavorable automático.",
+    "Una no conformidad menor agravada."
+   ],
+   "e": "La no conformidad menor es la ausencia o fallo de uno o más requisitos con duda significativa."
+  },
+  {
+   "q": "Según la ITS de Auditoría del ENS, un dictamen «favorable con no conformidades» exige presentar un plan de acciones correctivas en el plazo máximo de:",
+   "o": [
+    "Un mes.",
+    "Tres meses.",
+    "Quince días.",
+    "Seis meses."
+   ],
+   "e": "El dictamen desfavorable obliga a una auditoría extraordinaria en seis meses."
+  },
+  {
+   "q": "Según la ITS de Auditoría del ENS, un dictamen desfavorable obliga a realizar una auditoría extraordinaria en el plazo de:",
+   "o": [
+    "Seis meses.",
+    "Un mes.",
+    "Dos años.",
+    "Tres meses."
+   ],
+   "e": "Porque las no conformidades no pueden resolverse mediante plan de acciones correctivas."
+  },
+  {
+   "q": "Según la ITS de Auditoría del ENS, entre las tareas del equipo auditor:",
+   "o": [
+    "No se incluirán en ningún caso actividades de consultoría.",
+    "Se incluye la implantación de las medidas correctoras propuestas.",
+    "Se incluye la recomendación de productos comerciales concretos.",
+    "Se incluye la redacción de la política de seguridad de la entidad."
+   ],
+   "e": "Para garantizar su independencia objetiva."
+  },
+  {
+   "q": "Los sistemas de categoría MEDIA o ALTA del ENS obtienen, tras la auditoría, una:",
+   "o": [
+    "Certificación de Conformidad, expedida por una entidad de certificación acreditada.",
+    "Declaración de Conformidad, emitida por la propia entidad tras su autoevaluación.",
+    "Resolución de aprobación del Centro Criptológico Nacional publicada en el BOE.",
+    "Licencia de funcionamiento otorgada por la Secretaría de Estado de Digitalización."
+   ],
+   "e": "La Declaración de Conformidad corresponde a la categoría BÁSICA."
+  },
+  {
+   "q": "Las entidades de certificación de conformidad con el ENS deben estar acreditadas por ENAC conforme a la norma:",
+   "o": [
+    "UNE-EN ISO/IEC 17065.",
+    "UNE-EN ISO/IEC 17025.",
+    "UNE-EN ISO 9001.",
+    "UNE-EN ISO/IEC 27006."
+   ],
+   "e": "La 17025 acredita laboratorios de ensayo."
+  },
+  {
+   "q": "Los distintivos de conformidad con el ENS tienen una vigencia de:",
+   "o": [
+    "Dos años.",
+    "Un año.",
+    "Tres años.",
+    "Cinco años."
+   ],
+   "e": "Se exhiben en la sede electrónica de la entidad."
+  },
+  {
+   "q": "La guía del CCN que desarrolla las auditorías de cumplimiento del ENS es la:",
+   "o": [
+    "CCN-STIC 802.",
+    "CCN-STIC 803.",
+    "CCN-STIC 817.",
+    "CCN-STIC 823."
+   ],
+   "e": "803: valoración de sistemas; 817: ciberincidentes; 823: nube."
+  },
+  {
+   "q": "Respecto de la auditoría en materia de protección de datos, el RGPD:",
+   "o": [
+    "No impone una auditoría periódica general, pero la exige como instrumento de responsabilidad proactiva.",
+    "Impone una auditoría bienal obligatoria a todos los responsables, como el Esquema Nacional de Seguridad.",
+    "Impone una auditoría anual obligatoria solo a las Administraciones públicas que traten datos sensibles.",
+    "Prohíbe que los encargados del tratamiento sean auditados por el responsable del tratamiento."
+   ],
+   "e": "Por ejemplo, el art. 32.1.d exige verificar regularmente la eficacia de las medidas."
+  },
+  {
+   "q": "Según el artículo 32.1.d del RGPD, entre las medidas de seguridad figura:",
+   "o": [
+    "Un proceso de verificación, evaluación y valoración regulares de la eficacia de las medidas.",
+    "La auditoría anual de los sistemas por una entidad certificada por la autoridad de control.",
+    "La designación obligatoria de un auditor externo de protección de datos en cada organización.",
+    "La notificación a la autoridad de control del calendario de auditorías de cada ejercicio."
+   ],
+   "e": "Instrumento de responsabilidad proactiva."
+  },
+  {
+   "q": "Según el artículo 28.3.h del RGPD, el encargado del tratamiento debe:",
+   "o": [
+    "Permitir y contribuir a la realización de auditorías por parte del responsable o de un auditor autorizado.",
+    "Realizar una auditoría anual de los tratamientos del responsable y comunicar su resultado a la AEPD.",
+    "Designar en todo caso un delegado de protección de datos que audite al responsable del tratamiento.",
+    "Certificar sus tratamientos mediante un sello de protección de datos aprobado por la autoridad."
+   ],
+   "e": "Incluidas las inspecciones."
+  },
+  {
+   "q": "Según el artículo 39.1.b del RGPD, entre las funciones del delegado de protección de datos figura:",
+   "o": [
+    "Supervisar el cumplimiento del Reglamento y las auditorías correspondientes.",
+    "Realizar personalmente todas las auditorías externas de la organización.",
+    "Sancionar los incumplimientos detectados en las auditorías internas.",
+    "Aprobar los presupuestos de seguridad de la información de la organización."
+   ],
+   "e": "También informar y asesorar y cooperar con la autoridad de control."
+  },
+  {
+   "q": "Según el artículo 58.1.b del RGPD, las autoridades de control pueden:",
+   "o": [
+    "Llevar a cabo investigaciones en forma de auditorías de protección de datos.",
+    "Certificar directamente los sistemas de gestión de seguridad de las empresas.",
+    "Designar al delegado de protección de datos de las Administraciones públicas.",
+    "Aprobar el plan de auditorías internas de cada responsable del tratamiento."
+   ],
+   "e": "Es uno de sus poderes de investigación."
+  },
+  {
+   "q": "Los mecanismos de certificación, sellos y marcas de protección de datos se regulan en los artículos del RGPD:",
+   "o": [
+    "42 y 43.",
+    "28 y 32.",
+    "35 y 36.",
+    "37 y 39."
+   ],
+   "e": "Los organismos de certificación se acreditan por la autoridad de control o por ENAC (EN-ISO/IEC 17065)."
+  },
+  {
+   "q": "Según la disposición adicional primera de la LOPDGDD, las medidas de seguridad de los tratamientos de datos personales del sector público:",
+   "o": [
+    "Se corresponden con las del Esquema Nacional de Seguridad.",
+    "Se corresponden con las de la norma ISO/IEC 27001.",
+    "Se determinan por cada responsable sin referencia normativa.",
+    "Se corresponden con las del antiguo RD 1720/2007."
+   ],
+   "e": "Adaptando los criterios de determinación del riesgo al art. 32 del RGPD."
+  },
+  {
+   "q": "En una auditoría de protección de datos se revisa habitualmente:",
+   "o": [
+    "El registro de actividades de tratamiento, las bases jurídicas y las evaluaciones de impacto.",
+    "El rendimiento de los servidores y los tiempos de respuesta de las aplicaciones web.",
+    "El cumplimiento de los plazos de los procedimientos administrativos.",
+    "La calidad del código fuente y la documentación de las aplicaciones de la organización."
+   ],
+   "e": "También las medidas de seguridad y los contratos de encargo."
+  },
+  {
+   "q": "El muestreo en auditoría se utiliza cuando:",
+   "o": [
+    "No es viable revisar el universo completo de elementos.",
+    "El auditor no dispone de acceso a ninguna evidencia documental.",
+    "La organización auditada se niega a facilitar información.",
+    "Se trata de una auditoría de primera parte."
+   ],
+   "e": "Las CAAT permiten a veces analizar el universo completo."
+  },
+  {
+   "q": "La auditoría de cumplimiento se caracteriza por:",
+   "o": [
+    "Contrastar la situación con una norma, como el ENS, el RGPD o la ISO/IEC 27001.",
+    "Evaluar la eficacia y la eficiencia económica de la función TIC de la organización.",
+    "Investigar un incidente o fraude concreto para obtener pruebas válidas ante un juez.",
+    "Atacar los sistemas desde el exterior para comprobar si son vulnerables."
+   ],
+   "e": "La tercera opción es la forense y la cuarta una prueba de intrusión."
+  },
+  {
+   "q": "¿Cuál de las siguientes herramientas es un escáner de vulnerabilidades utilizado en auditorías técnicas de seguridad?",
+   "o": [
+    "OpenVAS.",
+    "ACL Analytics.",
+    "IDEA.",
+    "Power BI."
+   ],
+   "e": "También Nessus."
+  },
+  {
+   "q": "El análisis de impacto en el negocio (BIA) y los planes de continuidad se revisan en la auditoría del área de:",
+   "o": [
+    "Continuidad.",
+    "Desarrollo.",
+    "Seguridad lógica.",
+    "Licencias."
+   ],
+   "e": "Junto con los resultados de las pruebas de los planes."
+  },
+  {
+   "q": "La segregación de funciones, revisada en las auditorías, consiste en:",
+   "o": [
+    "Repartir entre personas distintas las tareas incompatibles para que nadie controle todo un proceso.",
+    "Separar físicamente los servidores de producción de los de desarrollo en salas o edificios diferentes.",
+    "Dividir la red corporativa en segmentos aislados mediante VLAN y cortafuegos.",
+    "Asignar a cada usuario una única función en el sistema, sin posibilidad de cambios."
+   ],
+   "e": "Por ejemplo, quien desarrolla no debe pasar su propio código a producción."
+  },
+  {
+   "q": "¿Cuál de las siguientes afirmaciones sobre la auditoría del ENS es INCORRECTA?",
+   "o": [
+    "La auditoría de un sistema de categoría BÁSICA debe realizarla siempre una entidad acreditada.",
+    "Los sistemas de categoría MEDIA y ALTA requieren una auditoría formal con informe de dictamen.",
+    "La auditoría ordinaria se realiza al menos cada dos años, y extraordinariamente ante cambios sustanciales.",
+    "El informe dictamina el grado de cumplimiento del ENS."
+   ],
+   "e": "Para la categoría BÁSICA basta una autoevaluación."
+  },
+  {
+   "q": "En la auditoría del ENS, el anexo III exige constatar que el análisis de riesgos:",
+   "o": [
+    "Se revisa y aprueba anualmente.",
+    "Se realiza una única vez.",
+    "Lo aprueba el auditor externo.",
+    "Lo realiza el CCN."
+   ],
+   "e": "También que existe un SGSI documentado aprobado por la dirección."
+  },
+  {
+   "q": "La norma internacional de aseguramiento equivalente al informe SOC 1 es la:",
+   "o": [
+    "ISAE 3402.",
+    "ISO/IEC 27017.",
+    "ISAE 3000.",
+    "ISO 22301."
+   ],
+   "e": "La ISO/IEC 27017 trata los controles de seguridad para servicios en la nube."
+  }
+ ]
+}
