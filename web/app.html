@@ -232,7 +232,7 @@ code{background:var(--soft);border-radius:5px;padding:1px 5px;font-size:.85em}
       <div class="grid small" id="lSim"></div>
       <h2>Exámenes oficiales <span class="sub">(tal como salieron, con la plantilla oficial)</span></h2>
       <div class="grid" id="lOfi"></div>
-      <p class="note">Las preguntas anuladas no puntúan y las sustituyen las de reserva, en orden, como en el examen. Las plantillas de 2019 a 2025 son las provisionales.</p>
+      <p class="note">Las preguntas anuladas no puntúan y las sustituyen las de reserva, en orden, como en el examen. Las plantillas de 2018 a 2025 son las provisionales; las de 2010, 2011 y 2013, las definitivas.</p>
     </div>
 
     <!-- pestaña A TU MEDIDA -->
@@ -251,7 +251,7 @@ code{background:var(--soft);border-radius:5px;padding:1px 5px;font-size:.85em}
       <div class="card">
         <div class="row"><button class="btn sm" id="pAll" type="button">Marcar todos</button><button class="btn sm" id="pNone" type="button">Quitar todos</button></div>
         <div id="pTemas"></div>
-        <label class="chk" style="margin-top:10px"><input type="checkbox" id="pOfi"> Incluir preguntas de los exámenes oficiales</label>
+        <label class="chk" style="margin-top:10px"><input type="checkbox" id="pOfi"> Incluir también las preguntas de exámenes oficiales de esos temas</label>
         <div class="form-row">
           <div class="f"><span>Número de preguntas</span><input class="num" id="pN" type="number" min="5" max="200" value="30"></div>
           <div class="f"><span>Penalización por fallo</span>
@@ -378,6 +378,10 @@ const CFG = DATA.cfg, Q = DATA.Q, BANK = DATA.bancos;
 const TEMA = {}; CFG.temas.forEach(t => TEMA[t.id] = t);
 const TEMAS_BLQ = {}; CFG.bloques.forEach(b => TEMAS_BLQ[b.id] = CFG.temas.filter(t => t.bloque===b.id).map(t => t.id));
 const OFI = DATA.oficiales;
+// Preguntas oficiales (sin repetir ni anuladas) y su reparto por tema del temario
+const OFI_IDS = []; OFI.forEach(e => e.ids.concat(e.reserva).forEach(q => { if(!OFI_IDS.includes(q) && Q[q].a>=0) OFI_IDS.push(q); }));
+const OFI_T = {}; OFI_IDS.forEach(q => { const t=Q[q].tt; if(t) (OFI_T[t]=OFI_T[t]||[]).push(q); });
+const ofiOf = t => OFI_T[t] || [];
 const $ = id => document.getElementById(id);
 const fmt = n => n.toFixed(2).replace(".", ",");
 const L = "abcd";
@@ -466,6 +470,7 @@ function lastTxt(id, short){
   return "Último: <b>"+fmt(r.nota)+"</b> · mejor: <b>"+fmt(r.best)+"</b> · "+r.n+(r.n===1?" vez":" veces");
 }
 const temaOf = qid => Q[qid] ? Q[qid].t : null;
+const temaAny = qid => Q[qid] ? (Q[qid].t || Q[qid].tt || null) : null;  // incluye el tema asignado a las oficiales
 const bankOf = t => BANK[t] || [];
 const bankSize = ts => ts.reduce((s,t)=>s+bankOf(t).length,0);
 
@@ -563,7 +568,8 @@ function renderTemas(){
       div.className="tema"+(bk.length?"":" empty");
       const p = temaProg(t, qs);
       div.innerHTML = '<div class="tt"><div><span class="id">'+t+'</span><span class="ti">'+esc(T.titulo)+'</span></div>'+
-        '<span class="st">'+(bk.length ? p.seen+"/"+bk.length+" vistas"+(p.acc!==null?" · "+p.acc+" %":"")+(p.pend?" · "+p.pend+" por repasar":"") : "Banco en preparación")+'</span></div>';
+        '<span class="st">'+(bk.length ? p.seen+"/"+bk.length+" vistas"+(p.acc!==null?" · "+p.acc+" %":"")+(p.pend?" · "+p.pend+" por repasar":"") : "Banco en preparación")+
+        (ofiOf(t).length ? " · "+ofiOf(t).length+" de exámenes" : "")+'</span></div>';
       if(bk.length){
         const acts=document.createElement("div"); acts.className="acts";
         temaTests(t).forEach(x => {
@@ -575,6 +581,13 @@ function renderTemas(){
         const r=document.createElement("button"); r.className="btn sm"; r.type="button"; r.textContent="Aleatorio";
         r.onclick = () => startRandom({ kind:"tema", temas:[t], n:CFG.tamanos.tema, nombre:"Tema "+t+" · aleatorio" });
         acts.appendChild(r);
+        if(ofiOf(t).length){
+          const o=document.createElement("button"); o.className="btn sm"; o.type="button";
+          o.innerHTML = "De exámenes<small>"+ofiOf(t).length+" · "+lastTxt("OT:"+t,true)+"</small>";
+          o.title = "Las preguntas de exámenes oficiales (2010–2025) que corresponden a este tema";
+          o.onclick = () => startTest("OT:"+t, "Tema "+t+" · preguntas de exámenes", shuffle(ofiOf(t).slice()), "oficiales-tema", { official:true });
+          acts.appendChild(o);
+        }
         div.appendChild(acts);
       }
       d.appendChild(div);
@@ -640,8 +653,8 @@ function renderMedida(){
   const pendAll = Object.keys(qs).filter(q=>qs[q].pend);
   const optAdd = (v,txt) => { const o=document.createElement("option"); o.value=v; o.textContent=txt; sel.appendChild(o); };
   optAdd("all", "Todo ("+pendAll.length+")");
-  CFG.bloques.forEach(b => { const n=pendAll.filter(q=>TEMA[temaOf(q)] && TEMA[temaOf(q)].bloque===b.id).length; if(n) optAdd("B:"+b.id, "Bloque "+b.id+" ("+n+")"); });
-  CFG.temas.forEach(t => { const n=pendAll.filter(q=>temaOf(q)===t.id).length; if(n) optAdd("T:"+t.id, "Tema "+t.id+" ("+n+")"); });
+  CFG.bloques.forEach(b => { const n=pendAll.filter(q=>TEMA[temaAny(q)] && TEMA[temaAny(q)].bloque===b.id).length; if(n) optAdd("B:"+b.id, "Bloque "+b.id+" ("+n+")"); });
+  CFG.temas.forEach(t => { const n=pendAll.filter(q=>temaAny(q)===t.id).length; if(n) optAdd("T:"+t.id, "Tema "+t.id+" ("+n+")"); });
   const no = pendAll.filter(q=>!temaOf(q)).length; if(no) optAdd("O", "De exámenes oficiales ("+no+")");
   if([...sel.options].some(o=>o.value===prev)) sel.value=prev;
   $("bFallos2").disabled = pendAll.length===0;
@@ -685,7 +698,7 @@ function syncBlqChecks(){
 function pickedTemas(){ return [...$("pTemas").querySelectorAll("input[data-tema]:checked")].map(x=>x.dataset.tema); }
 function savePick(){ DB.pick = pickedTemas(); saveDB(); syncBlqChecks(); updPickInfo(); }
 function updPickInfo(){
-  const ts=pickedTemas(), n=bankSize(ts), ofi=$("pOfi").checked ? Object.keys(Q).filter(q=>!temaOf(q)).length : 0;
+  const ts=pickedTemas(), n=bankSize(ts), ofi=$("pOfi").checked ? ts.reduce((s,t)=>s+ofiOf(t).length,0) : 0;
   $("pInfo").textContent = ts.length+" temas elegidos · "+n+" preguntas disponibles"+(ofi?" + "+ofi+" de exámenes oficiales":"")+". Las preguntas se reparten entre los temas en proporción a su banco.";
 }
 $("pAll").onclick = () => { $("pTemas").querySelectorAll("input[data-tema]").forEach(x=>{ if(!x.disabled) x.checked=true; }); savePick(); };
@@ -741,8 +754,8 @@ function pendingIds(scope){
   const qs=qStats();
   return Object.keys(qs).filter(q => qs[q].pend && (
     scope==="all" || (scope==="O" && !temaOf(q)) ||
-    (scope.startsWith("B:") && TEMA[temaOf(q)] && TEMA[temaOf(q)].bloque===scope.slice(2)) ||
-    (scope.startsWith("T:") && temaOf(q)===scope.slice(2))));
+    (scope.startsWith("B:") && TEMA[temaAny(q)] && TEMA[temaAny(q)].bloque===scope.slice(2)) ||
+    (scope.startsWith("T:") && temaAny(q)===scope.slice(2))));
 }
 function startFallos(scope, n){
   let ids = shuffle(pendingIds(scope));
@@ -756,7 +769,7 @@ $("bMarked").onclick = () => { const ids=shuffle(Object.keys(DB.marks).filter(q=
 $("bCustom").onclick = () => {
   const temas = pickedTemas(), n = Math.max(5, Math.min(200, parseInt($("pN").value,10) || 30));
   const ofi = $("pOfi").checked, pen = +$("pPen").value, sel = $("pSel").value;
-  if(!temas.length && !ofi){ toast("Elige al menos un tema."); return; }
+  if(!temas.length){ toast("Elige al menos un tema."); return; }
   startRandom({ kind:"custom", temas, n, ofi, sel, pen: pen? 1/pen : 0, timed: $("pTime").checked, nombre:"Test personalizado" });
 };
 
@@ -764,10 +777,10 @@ $("bCustom").onclick = () => {
 function startRandom(spec){
   const qs = qStats();
   let pool = null;
-  if(spec.sel==="new") pool = t => (t==="__O" ? OFI_IDS : bankOf(t)).filter(q=>!qs[q]);
+  // con «incluir oficiales», cada tema aporta también sus preguntas de exámenes
+  const base = t => spec.ofi ? bankOf(t).concat(ofiOf(t)) : bankOf(t);
+  if(spec.sel==="new") pool = t => base(t).filter(q=>!qs[q]);
   let temas = spec.temas.slice();
-  if(spec.ofi) temas.push("__O");
-  const base = t => t==="__O" ? OFI_IDS : bankOf(t);
   let ids;
   if(spec.sel==="weak"){
     const weak = temas.flatMap(base).filter(q => !qs[q] || qs[q].pend);
@@ -781,8 +794,6 @@ function startRandom(spec){
   const limit = spec.timed ? Math.round(ids.length*CFG.simulacro.minutos*60/105) : 0;
   startTest("R:"+spec.kind+":"+Date.now(), spec.nombre, ids, spec.kind, { pen: spec.pen===undefined ? 1/3 : spec.pen, limit, spec });
 }
-const OFI_IDS = []; OFI.forEach(e => e.ids.concat(e.reserva).forEach(q => { if(!OFI_IDS.includes(q) && Q[q].a>=0) OFI_IDS.push(q); }));
-
 $("bResume").onclick = () => {
   const c = rawGet(K_CUR); if(!c) return;
   S = c; S.done = false; S.t0 = Date.now() - (c.elapsed||0);
@@ -893,7 +904,7 @@ function paintNav(){
 }
 function tagOf(q){
   if(q.t) return "Tema "+q.t+" · "+TEMA[q.t].titulo.split(".")[0];
-  return q.x || "Examen oficial";
+  return (q.x || "Examen oficial")+(q.tt ? " · tema "+q.tt : "");
 }
 function show(){
   const i=S.pos, q=QQ(i), perm=S.perm[i];
@@ -988,7 +999,7 @@ function showResult(){
   $("rText").innerHTML="<b>"+esc(S.nombre)+"</b>: "+s.ok+" aciertos, "+s.ko+" fallos y "+s.bl+" en blanco de "+s.n+
     ". Netos: <b>"+fmt(s.net)+"</b> ("+penTxt+"). Tiempo: "+Math.floor(secs/60)+" min "+(secs%60)+" s.";
   const per={}, sc=scoring();
-  S.ids.forEach((qid,i)=>{ if(!sc.has(i)) return; const q=Q[qid], k=q.t || "Oficial"; per[k]=per[k]||{n:0,ok:0,ko:0,bl:0}; per[k].n++; per[k][status(i)]++; });
+  S.ids.forEach((qid,i)=>{ if(!sc.has(i)) return; const q=Q[qid], k=q.t || q.tt || "Oficial"; per[k]=per[k]||{n:0,ok:0,ko:0,bl:0}; per[k].n++; per[k][status(i)]++; });
   let h="<tr><th>Tema</th><th class='n'>Preg.</th><th class='n'>Aciertos</th><th class='n'>Fallos</th><th class='n'>Blanco</th><th class='n'>Nota</th></tr>";
   Object.keys(per).sort((a,b)=>CFG.temas.findIndex(t=>t.id===a)-CFG.temas.findIndex(t=>t.id===b)).forEach(t=>{ const p=per[t]; const n=Math.max(0,p.ok-p.ko*S.pen)/p.n*10;
     h+="<tr><td>"+(TEMA[t] ? t+" · "+esc(TEMA[t].titulo.split(".")[0]) : "Examen oficial")+"</td><td class='n'>"+p.n+"</td><td class='n'>"+p.ok+"</td><td class='n'>"+p.ko+"</td><td class='n'>"+p.bl+"</td><td class='n'>"+fmt(n)+"</td></tr>"; });

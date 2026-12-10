@@ -8,15 +8,15 @@ Funciona igual que la app de tests del A1 de Madrid (OposTIC): es una app web de
 
 | Pestaña | Tests |
 |---|---|
-| **Temas** | Test A, B y C de 30 preguntas por tema, sin preguntas repetidas entre ellos, más un test aleatorio |
+| **Temas** | Test A, B y C de 30 preguntas por tema, sin preguntas repetidas entre ellos, más un test aleatorio y un test con las preguntas de exámenes oficiales de ese tema |
 | **Grupos** | 22 grupos de temas afines y 4 áreas transversales (seguridad, bases de datos, redes y sistemas). Cada uno tiene 2 tests de 40 preguntas más un aleatorio |
 | **Bloques** | 20 tests numerados de 50 preguntas por bloque, más uno aleatorio |
-| **Exámenes** | 20 simulacros con el reparto del examen real (100 + 5 de reserva, 90 min, −1/3) y los exámenes oficiales de 2011, 2013, 2019, 2022, 2024 y 2025 con su plantilla |
+| **Exámenes** | 20 simulacros con el reparto del examen real (100 + 5 de reserva, 90 min, −1/3) y los exámenes oficiales de 2010, 2011, 2013, 2018, 2019, 2022, 2024 y 2025 con su plantilla |
 | **A tu medida** | Test de falladas, test personalizado y preguntas marcadas (ver abajo) |
 
 **A tu medida:**
-- **Test de falladas:** se puede filtrar por bloque o por tema. Una pregunta sale de la lista al acertarla dos veces seguidas.
-- **Test personalizado:** eliges temas, número de preguntas, penalización, tiempo y si quieres solo preguntas no vistas. Puede incluir preguntas de los exámenes oficiales.
+- **Test de falladas:** se puede filtrar por bloque o por tema (las oficiales cuentan en su tema). Una pregunta sale de la lista al acertarla dos veces seguidas.
+- **Test personalizado:** eliges temas, número de preguntas, penalización, tiempo y si quieres solo preguntas no vistas. Puede incluir también las preguntas de exámenes oficiales de los temas elegidos.
 - **Marcadas:** las preguntas que marcas con la estrella durante un test.
 
 **Cómo se generan los tests:**
@@ -29,10 +29,12 @@ Funciona igual que la app de tests del A1 de Madrid (OposTIC): es una app web de
 data/temario.json          bloques, 58 temas, grupos, áreas transversales y tamaños de los tests
 data/temas/<tema>.json     banco de preguntas de cada tema (la opción correcta va siempre la primera)
 data/oficiales/<id>.json   exámenes oficiales con la respuesta de la plantilla y las anuladas
+data/oficiales/temas.json  tema del temario de cada pregunta oficial (revisado a mano)
 web/app.html               la app (pantallas, estilos y lógica)
 tools/revisar.py           revisa los bancos (formato y sesgo de longitud de la correcta)
 tools/build.py             une web/app.html con data/ y genera app/src/main/assets/index.html
 tools/extraer_oficiales.py script usado para sacar las preguntas de los PDF de los exámenes
+tools/clasificar_oficiales.py propone el tema de las preguntas oficiales nuevas (similitud con los bancos + orden del examen)
 app/                       envoltorio Android (WebView) con firma fija
 Code.gs                    script de Google para la copia en Drive
 ```
@@ -73,6 +75,6 @@ Es un script distinto del de OposTIC: guarda en la carpeta *Oposiciones GSI - co
 | III | III.1 – III.15 (completo) | 934 |
 | IV | IV.1 – IV.16 (completo) | 1028 |
 
-Exámenes oficiales: 1.047 preguntas.
+Exámenes oficiales: 1.413 preguntas de 15 cuestionarios (2010–2025), todas clasificadas por tema. Los de 2010 y 2018 venían escaneados y se han pasado a texto con OCR y revisión manual.
 
 Los 58 temas tienen banco (3916 preguntas en total: 60 por tema y 90 en los temas grandes). Los tests de bloque y los 20 simulacros ya están activos.

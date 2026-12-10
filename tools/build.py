@@ -6,6 +6,7 @@ Uso:  python3 tools/build.py
 - data/temario.json         bloques, temas, grupos, áreas transversales y tamaños de los tests
 - data/temas/<tema>.json    banco de preguntas de cada tema (la opción correcta va siempre la primera)
 - data/oficiales/<id>.json  exámenes oficiales con la respuesta de la plantilla
+- data/oficiales/temas.json tema del temario de cada pregunta oficial (tools/clasificar_oficiales.py)
 """
 import glob
 import json
@@ -48,7 +49,11 @@ def main():
         bancos[t] = ids
 
     oficiales = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "data", "oficiales", "*.json"))):
+    TT = json.load(open(os.path.join(ROOT, "data", "oficiales", "temas.json"), encoding="utf-8"))
+    for qid, t in TT.items():
+        if t not in temas:
+            fail("data/oficiales/temas.json: %s tiene un tema desconocido %s" % (qid, t))
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", "oficiales", "[0-9]*.json"))):
         e = json.load(open(f, encoding="utf-8"))
         anio, turno = e["id"][:4], ("libre" if e["id"][5] == "L" else "promoción interna")
         ids = []
@@ -56,11 +61,11 @@ def main():
             for p in parte["preguntas"]:
                 etiqueta = "Examen GSI %s · %s%s · pregunta %d" % (
                     anio, turno, "" if parte["nombre"] == "Única" else " · " + parte["nombre"].lower(), p["n"])
-                Q[p["id"]] = {"t": None, "q": p["q"], "o": p["o"], "a": p["a"], "x": etiqueta}
+                Q[p["id"]] = {"t": None, "q": p["q"], "o": p["o"], "a": p["a"], "x": etiqueta, "tt": TT.get(p["id"])}
                 ids.append(p["id"])
         res = []
         for p in e["reserva"]:
-            Q[p["id"]] = {"t": None, "q": p["q"], "o": p["o"], "a": p["a"],
+            Q[p["id"]] = {"t": None, "q": p["q"], "o": p["o"], "a": p["a"], "tt": TT.get(p["id"]),
                           "x": "Examen GSI %s · %s · reserva %d" % (anio, turno, p["n"])}
             res.append(p["id"])
         oficiales.append({"id": e["id"], "nombre": e["nombre"], "variante": e["variante"],

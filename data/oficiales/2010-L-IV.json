@@ -1,0 +1,1257 @@
+{
+ "id": "2010-L-IV",
+ "nombre": "Convocatoria 2010 · Ingreso libre",
+ "variante": "Bloques I y II + bloque IV",
+ "penalizacion": 0.3333333333333333,
+ "minutos": 90,
+ "partes": [
+  {
+   "nombre": "Bloques I y II",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "La Sala competente en las causas contra Diputados y Senadores es:",
+     "o": [
+      "La Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+      "La Sala de lo Penal del Tribunal Supremo.",
+      "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+      "La Sala de lo Penal de la Audiencia Nacional."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:1"
+    },
+    {
+     "n": 2,
+     "q": "Según la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, tienen la condición de alto cargo:",
+     "o": [
+      "Todos los órganos superiores y directivos.",
+      "Los órganos superiores y directivos, excepto los Subdirectores Generales y asimilados.",
+      "Los órganos superiores y directivos que son: Ministro, Secretario de Estado, Subsecretario, Secretario General Técnico, Director General y Subdirector General.",
+      "Todos los órganos directivos."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:2"
+    },
+    {
+     "n": 3,
+     "q": "¿Puede el Estado transferir o delegar a las Comunidades Autónomas facultades que son de su titularidad?",
+     "o": [
+      "No, en ningún caso.",
+      "Sí, mediante Ley Orgánica, en relación con cualquier tipo de facultades.",
+      "Sí, mediante Ley Orgánica, en relación con las facultades que por su propia naturaleza sean susceptibles de transferencia o delegación, sin que el Estado se pueda reservar ninguna forma de control.",
+      "Sí, mediante Ley Orgánica, en relación con las facultades que por su propia naturaleza sean susceptibles de transferencia o delegación, previendo en cada caso la correspondiente transferencia de medios financieros, así como las formas de control que se reserve el Estado."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:3"
+    },
+    {
+     "n": 4,
+     "q": "De conformidad a lo establecido en la Constitución Española, las Cortes pueden delegar en el Gobierno la potestad de dictar normas con rango de Ley. Cuando se trata de que el Gobierno elabore y apruebe textos articulados esta delegación tiene que otorgarse mediante:",
+     "o": [
+      "Ley Orgánica.",
+      "Ley de Bases.",
+      "Ley ordinaria.",
+      "Mandato."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:4"
+    },
+    {
+     "n": 5,
+     "q": "La iniciativa legislativa para la reforma de la Constitución Española de 1978:",
+     "o": [
+      "Le corresponde exclusivamente al Congreso y al Senado.",
+      "Puede ser ejercida por el Tribunal Constitucional.",
+      "Puede ser instada por las Asambleas de las Comunidades Autónomas.",
+      "Le corresponde exclusivamente al Gobierno."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:5"
+    },
+    {
+     "n": 6,
+     "q": "El Rey podrá presidir las sesiones del Consejo de Ministros:",
+     "o": [
+      "Cuando el Rey, por razones de interés general, así lo decida.",
+      "A petición del Pleno del Consejo de Ministros.",
+      "A petición del Presidente del Gobierno.",
+      "No está prevista constitucionalmente la presidencia del Consejo de Ministros por parte del Rey."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:6"
+    },
+    {
+     "n": 7,
+     "q": "Según la Constitución, las poblaciones de Ceuta y Melilla estarán representadas por:",
+     "o": [
+      "Un diputado y un senador, cada una de ellas.",
+      "Dos diputados y un senador, cada una de ellas.",
+      "Un diputado y dos senadores, cada una de ellas.",
+      "Dos diputados y dos senadores, cada una de ellas."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:7"
+    },
+    {
+     "n": 8,
+     "q": "La Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, en el ámbito de la Sociedad de la Información obliga al Gobierno:",
+     "o": [
+      "A promover los contenidos creados por mujeres en el ámbito de la Sociedad de la Información.",
+      "A proteger los contenidos creados por mujeres en el ámbito de la Sociedad de la Información con medidas especiales de propiedad intelectual.",
+      "A diseñar webs de contenido específico femenino.",
+      "A incorporar, en las convocatorias de empleo público, a igual número de funcionarios y funcionarias."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:8"
+    },
+    {
+     "n": 9,
+     "q": "Según la Ley Orgánica 3/2007, los actos y las cláusulas de los negocios jurídicos que causen discriminación por razón de sexo:",
+     "o": [
+      "Se considerarán nulos y sin efecto.",
+      "Están sometidos a una tasa fiscal especial (Tasa Tobin).",
+      "Son impugnables ante los juzgados especiales contra la violencia de género.",
+      "Si son actos administrativos, el recurso se debe interponer, en todo caso, ante el Ministerio de Igualdad."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:9"
+    },
+    {
+     "n": 10,
+     "q": "Un prestador de servicios de certificación, ¿durante qué periodo de tiempo tiene que conservar la información relativa a los certificados reconocidos expedidos, de manera que puedan verificarse las firmas efectuadas con los mismos, de acuerdo a lo dispuesto en la Ley 59/2003, de 19 de diciembre, de Firma electrónica?",
+     "o": [
+      "Al menos durante 15 años contados desde la fecha de fin de validez del certificado.",
+      "Al menos durante 15 años contados desde el momento de su expedición.",
+      "Un máximo de 15 años contados desde la fecha de fin de validez del certificado.",
+      "Un máximo de 15 años contados desde el momento de su expedición."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:10"
+    },
+    {
+     "n": 11,
+     "q": "¿Cuándo se puede utilizar el Servicio de Verificación de Datos de Identidad para consultar datos de carácter personal?",
+     "o": [
+      "Cuando se cuente con el consentimiento del interesado y los datos sean necesarios para el trámite.",
+      "Sólo se puede utilizar para consultar datos que no sean de carácter personal.",
+      "Sólo en caso de que sean datos de nivel de protección alto.",
+      "Se contemplaba un periodo de transición, pero a partir del 1 de enero de 2011, el Servicio de Verificación de Datos de Identidad será obligatorio en todo caso."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:11"
+    },
+    {
+     "n": 12,
+     "q": "Según el Real Decreto 1720/2007, la conservación de una copia de respaldo de los datos en un lugar diferente de aquél en que se encuentren los equipos informáticos que los tratan, es una medida de protección de nivel:",
+     "o": [
+      "Básico.",
+      "Medio.",
+      "Alto.",
+      "No se contempla esta medida de protección."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:12"
+    },
+    {
+     "n": 13,
+     "q": "Según el Real Decreto 1671/2009, las sedes electrónicas de la Administración General del Estado se crean:",
+     "o": [
+      "Por Orden Ministerial o Resolución del titular del organismo.",
+      "Por Real Decreto del Presidente del Gobierno.",
+      "Por Orden conjunta del Ministerio de la Presidencia y del Ministerio del que se trate.",
+      "Por Acuerdo del Consejo Superior de Administración Electrónica."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:13"
+    },
+    {
+     "n": 14,
+     "q": "Las comunicaciones efectuadas a ciudadanos a través de medios electrónicos serán válidas de acuerdo al artículo 27 de la Ley 11/2007, de acceso electrónico de los ciudadanos a los servicios públicos, siempre que:",
+     "o": [
+      "Exista constancia de la transmisión y recepción, de sus fechas y se identifique fidedignamente al destinatario de las mismas.",
+      "Exista constancia de la transmisión y recepción, de sus fechas y se identifique fidedignamente al remitente y al destinatario de las mismas.",
+      "Exista constancia de la transmisión y recepción, de sus fechas, del contenido íntegro de las comunicaciones y se identifique fidedignamente al remitente y al destinatario de las mismas.",
+      "Exista constancia de la transmisión y recepción, de sus fechas, del contenido íntegro de las comunicaciones, se identifique fidedignamente al remitente y al destinatario de las mismas y una norma con rango de Ley permita el uso de un medio electrónico en el procedimiento."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:14"
+    },
+    {
+     "n": 15,
+     "q": "Respecto a los cómputos de plazos, la Ley 11/2007, de acceso electrónico de los ciudadanos a los servicios públicos, dispone que:",
+     "o": [
+      "Se consideran hábiles los 365 días del año, debiendo estar operativos los registros 365x24.",
+      "Cada sede electrónica en la que esté disponible un registro electrónico determinará, atendiendo al ámbito territorial en el que ejerce sus competencias el titular de aquella, los días que se considerarán inhábiles.",
+      "Serán hábiles todos los días, con excepción de las fiestas de la Constitución, Navidad y Año Nuevo.",
+      "Serán hábiles todos los días, excepto aquellos en que en el Registro se hagan labores de mantenimiento informático que impidan su servicio."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:15"
+    },
+    {
+     "n": 16,
+     "q": "Dentro del contenido mínimo de una Sede Electrónica NO se encuentra:",
+     "o": [
+      "Identificación, órgano titular y responsables de gestión.",
+      "Sistemas de firma electrónica que sean admitidos o utilizados en la Sede.",
+      "Sistemas de verificación de los certificados de la Sede.",
+      "Relación de funcionarios habilitados para actuar ante la Sede."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:16"
+    },
+    {
+     "n": 17,
+     "q": "El directorio de Sedes Electrónicas de la Administración General del Estado y sus organismos públicos es gestionado por:",
+     "o": [
+      "La Presidencia del Gobierno.",
+      "El Ministerio de la Presidencia.",
+      "La Red SARA.",
+      "El Consejo Superior de Administración Electrónica."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:17"
+    },
+    {
+     "n": 18,
+     "q": "Indique cuál NO es una de las condiciones que debe cumplir un documento electrónico para ser considerado copia electrónica auténtica:",
+     "o": [
+      "Que sea autorizada mediante firma electrónica.",
+      "Que incorpore un sello automatizado que refleje el carácter de copia en la impresión del documento.",
+      "Que la copia sea obtenida conforme a las normas de competencia y procedimiento.",
+      "Que el documento electrónico original se encuentre en poder de la Administración."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:18"
+    },
+    {
+     "n": 19,
+     "q": "Para que las imágenes electrónicas realizadas por la Administración de documentos en soporte no electrónico tengan la naturaleza de copias electrónicas auténticas, con el alcance y efectos previstos en el art. 46 de la Ley 30/1992, se deben cumplir ciertos requisitos. ¿Cuál de los siguientes NO es uno de ellos?",
+     "o": [
+      "Que la copia electrónica incluya su carácter de copia entre los metadatos asociados.",
+      "Que el documento copiado sea un original o una copia auténtica.",
+      "Que las imágenes electrónicas estén codificadas conforme a alguno de los formatos y con los niveles de calidad y condiciones técnicas especificados en el Esquema Nacional de Interoperabilidad.",
+      "Que en los metadatos se incluya el órgano y lugar donde se custodia el original o copia auténtica en soporte no electrónico."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:19"
+    },
+    {
+     "n": 20,
+     "q": "Señale cuál de los siguientes servicios NO se ofrece en la plataforma de validación y firma electrónica @firma:",
+     "o": [
+      "Sellado de tiempo (TSA) según la RFC 3161.",
+      "Validación, conforme a la RFC 3280, de certificados X.509 de todas las Autoridades de Certificación reconocidas en el país por el Ministerio de Industria, Turismo y Comercio.",
+      "Expedición de certificados de firma electrónica del personal al servicio de las Administraciones Públicas para el cumplimiento de sus funciones.",
+      "Validación de firma vía servicios web (WS) de un elemento firmado."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:20"
+    },
+    {
+     "n": 21,
+     "q": "¿Cuál de las siguientes afirmaciones en referencia a la arquitectura de computadores CISC (Complex Instruction Set Computer) es FALSA?",
+     "o": [
+      "Se caracteriza por tener un juego de instrucciones máquina muy amplio.",
+      "Tiene muchos modos de direccionamiento.",
+      "Tiene varios formatos de instrucción (de longitud variable).",
+      "Su unidad de control es cableada."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:21"
+    },
+    {
+     "n": 22,
+     "q": "¿Cuál de las siguientes características NO corresponde a una unidad de estado sólido (SSD)?",
+     "o": [
+      "No contiene partes móviles.",
+      "Son discos menos ruidosos que los magnéticos.",
+      "El precio por MB es menor que en los discos magnéticos.",
+      "Existen para varias interfaces (SATA, PATA, etc.)."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:22"
+    },
+    {
+     "n": 23,
+     "q": "En los dispositivos tipo escáner, la resolución interpolada es:",
+     "o": [
+      "Una resolución calculada que genera nuevos puntos a partir de otros reales más próximos.",
+      "La cantidad de puntos individuales de una imagen captada mediante el sensor.",
+      "La empleada por los programas OCR para identificar el texto.",
+      "La que determina la profundidad del color."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:23"
+    },
+    {
+     "n": 24,
+     "q": "Si en un sistema UNIX, se quiere que el archivo test.txt pueda ser leído, modificado (escrito) y ejecutado por su propietario, leído y ejecutado por los usuarios que pertenecen al mismo grupo que el propietario, y tan sólo leído por el resto, ¿qué instrucción de las siguientes se debe ejecutar?",
+     "o": [
+      "chmod 652 test.txt",
+      "chmod 754 test.txt",
+      "chmod 654 test.txt",
+      "chmod 752 test.txt"
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:24"
+    },
+    {
+     "n": 25,
+     "q": "¿Cuál de las siguientes políticas de planificación es de tipo preemptive?",
+     "o": [
+      "Shortest Job First (SJF).",
+      "Shortest Remaining Time First (SRTF).",
+      "First-come, first-served (FCFS).",
+      "Shortest Process Next (SPN)."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:25"
+    },
+    {
+     "n": 26,
+     "q": "Indique la respuesta INCORRECTA sobre el protocolo SMB:",
+     "o": [
+      "Protocolo de red que permite compartir archivos e impresoras (entre otras cosas) entre nodos de una red.",
+      "Microsoft añadió algunas extensiones al protocolo y lo renombró como CIFS (Common Internet File System).",
+      "Las iniciales SMB responden a Service Message Block.",
+      "SAMBA es una implementación libre del protocolo para entornos GNU/Linux y Unix."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:26"
+    },
+    {
+     "n": 27,
+     "q": "¿Qué realiza la sentencia \"df -h | grep /unidad/temporal | grep -v grep | wc -l\" en el sistema operativo Linux?",
+     "o": [
+      "Cuenta el número de ficheros que se llaman temporal.",
+      "Lista las unidades extraíbles del sistema.",
+      "Cuenta el número de filesystems que contienen /unidad/temporal en su path de montaje.",
+      "Cuenta el número de procesos cuyo nombre contiene /unidad/temporal."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:27"
+    },
+    {
+     "n": 28,
+     "q": "¿Cuál de los siguientes lenguajes NO es un lenguaje que sigue el modelo de orientación a objetos basada en clases?",
+     "o": [
+      "JavaScript.",
+      "Java.",
+      "C++.",
+      "Eiffel."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:28"
+    },
+    {
+     "n": 29,
+     "q": "COBOL es el acrónimo de:",
+     "o": [
+      "COmputer Business-Oriented Language (Lenguaje de Ordenador Orientado a Negocios).",
+      "COmmon Business-Oriented Language (Lenguaje Común Orientado a Negocios).",
+      "Common Object Business Oriented Language (Lenguaje Común Orientado a Objetos de Negocio).",
+      "No es un acrónimo."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:29"
+    },
+    {
+     "n": 30,
+     "q": "¿Cuál de las siguientes NO es una de las llamadas doce reglas de Codd?",
+     "o": [
+      "Independencia física de los datos.",
+      "Independencia de distribución.",
+      "Independencia de actualización.",
+      "Independencia de integridad."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:30"
+    },
+    {
+     "n": 31,
+     "q": "Se dice que un SGBD cumple el ACID test si observa las propiedades de:",
+     "o": [
+      "(A)tomicidad, (C)onsistencia, (I)ntegridad y (D)urabilidad.",
+      "(A)tomicidad, (C)onfidencialidad, (I)ntegridad y (D)urabilidad.",
+      "(A)tomicidad, (C)onfidencialidad, a(I)slamiento y (D)urabilidad.",
+      "(A)tomicidad, (C)onsistencia, a(I)slamiento y (D)urabilidad."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:31"
+    },
+    {
+     "n": 32,
+     "q": "En el contexto del PL-SQL, ¿cuál es el nombre que se da a los segmentos de memoria utilizados para realizar operaciones con los registros devueltos tras ejecutar una sentencia SELECT?",
+     "o": [
+      "Row Trigger.",
+      "Statement Trigger.",
+      "Cursor.",
+      "Puntero."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:32"
+    },
+    {
+     "n": 33,
+     "q": "Dentro de las arquitecturas orientadas a servicios, ¿cuál de las siguientes definiciones se ajusta mejor a lo que es un ESB (Enterprise Service Bus)?",
+     "o": [
+      "Es el encargado de definir y verificar el cumplimiento de los acuerdos de nivel de servicio.",
+      "Es una infraestructura y un sistema de eventos que permiten conectar cualquier recurso de tecnologías de la información sin importar la tecnología que utiliza el recurso.",
+      "Es el repositorio de datos donde está almacenada la información que quiere ser compartida a través de los web services.",
+      "Es el registro y repositorio de los web services."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:33"
+    },
+    {
+     "n": 34,
+     "q": "En IPv4, la cabecera IP tiene un campo denominado TTL (Time To Live) que indica el número máximo de encaminadores que un paquete puede atravesar. ¿Cuál es el rango de valores que puede tomar este campo?",
+     "o": [
+      "0-15.",
+      "0-255.",
+      "0-5.",
+      "0-127."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:34"
+    },
+    {
+     "n": 35,
+     "q": "¿Cuál de los siguientes NO es un campo de control en el segmento TCP?",
+     "o": [
+      "URG.",
+      "PSH.",
+      "END.",
+      "ACK."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:35"
+    },
+    {
+     "n": 36,
+     "q": "¿Cómo se comenta una línea en XML (eXtensible Markup Language)?",
+     "o": [
+      "/* Esto es un comentario */",
+      "// Esto es un comentario",
+      "# Esto es un comentario",
+      "<!-- Esto es un comentario -->"
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:36"
+    },
+    {
+     "n": 37,
+     "q": "La segunda versión de la Metodología de Análisis y Gestión de Riesgos de los Sistemas de Información (MAGERIT v2) define un conjunto de procesos para realizar el análisis y gestión de riesgos. ¿Cuál de las siguientes actividades pertenece al proceso P1 \"Planificación\"?",
+     "o": [
+      "Lanzamiento del proyecto.",
+      "Toma de decisiones.",
+      "Ejecución del plan.",
+      "Estimación del estado de riesgo."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:37"
+    },
+    {
+     "n": 38,
+     "q": "Según MAGERIT v2 los activos se agrupan en capas que van de la capa 1 a la capa 5. ¿En qué capa se encuentra el Hardware?",
+     "o": [
+      "Capa 1.",
+      "Capa 2.",
+      "Capa 3.",
+      "Capa 4."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:38"
+    },
+    {
+     "n": 39,
+     "q": "¿Cuál de los siguientes elementos de VoiceXML v2.0 captura un evento de ayuda?",
+     "o": [
+      "<catch>",
+      "<help>",
+      "<field>",
+      "<record>"
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:39"
+    },
+    {
+     "n": 40,
+     "q": "Actualmente, el World Wide Web Consortium (W3C) trabaja en los siguientes estándares y herramientas de integración de datos de entrada. Seleccionar la respuesta ERRÓNEA:",
+     "o": [
+      "SRGS tiene como función principal permitir que una aplicación de voz indique a un reconocedor qué es lo que tiene que escuchar, es decir, palabras, modelos en los que estas palabras surgen, lenguaje hablado de cada palabra, etc.",
+      "SSML, lenguaje de marcado de Síntesis del Habla, basado en XML, forma parte del proceso de salida de información y funciona como componente de conversión ayudando a generar habla sintética.",
+      "SISR permite describir anotaciones sobre reglas gramaticales para extraer resultados semánticos a través del reconocimiento del habla. El resultado obtenido puede expresarse en formato XML, usando el lenguaje EMMA.",
+      "EMMA es un lenguaje de etiquetado que permite crear diálogos con los que se puede interactuar escuchando comandos hablados, controlables a través de entradas de voz."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:40"
+    },
+    {
+     "n": 41,
+     "q": "El IVR (Interactive Voice Response), para brindar mejores servicios involucra otras tecnologías. Indicar la ERRÓNEA:",
+     "o": [
+      "DTMF (Dual Tone Multi Frequency) es la tecnología de tonos utilizada para el marcado.",
+      "TTS (Text To Speech) le da capacidad de transformar texto a audio que escucha el operador.",
+      "ASR (Reconocimiento de Voz) le da la capacidad de reconocer las palabras del usuario y aceptarlas como órdenes.",
+      "MSCML (Media Server Control Markup Language): lo que le permite controlar cualquier Media Resource Function (MRF)."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:41"
+    },
+    {
+     "n": 42,
+     "q": "De las siguientes normas, ¿cuál está referida al código de buenas prácticas en gestión de la seguridad de la información?",
+     "o": [
+      "ISO/IEC 13335-2.",
+      "ISO/IEC 17799:2005.",
+      "UNE 71502:2004.",
+      "ISO 10646."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:42"
+    },
+    {
+     "n": 43,
+     "q": "¿Cómo se conoce a la disciplina en la que se estudian y aplican técnicas que permiten el ocultamiento de información o archivos, dentro de otros, llamados portadores, de modo que NO se perciba su existencia?",
+     "o": [
+      "Esteganografía.",
+      "Criptografía.",
+      "Criptoanálisis.",
+      "Estegoanálisis."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:43"
+    },
+    {
+     "n": 44,
+     "q": "En el contexto de la seguridad lógica, si hablamos de una bomba lógica ¿cuál de las siguientes afirmaciones es verdadera?",
+     "o": [
+      "El código se replica al activarse.",
+      "Su efecto es retardado.",
+      "No se activan por eventos.",
+      "Es otra manera de referirse a los troyanos."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:44"
+    },
+    {
+     "n": 45,
+     "q": "Algunas Comunidades Autónomas han realizado de forma gratuita y totalmente personalizada distribuciones de software libre. Indique la asociación INCORRECTA:",
+     "o": [
+      "LliureX – Valencia.",
+      "MAX – Madrid.",
+      "LinKat – Cataluña.",
+      "MEDUXA – Baleares."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:45"
+    },
+    {
+     "n": 46,
+     "q": "En lo relativo a la rentabilidad de las inversiones, ¿cuál de los siguientes métodos es un método dinámico de selección de inversiones?",
+     "o": [
+      "VAN (Valor Actual Neto).",
+      "El método del flujo total por unidad monetaria comprometida.",
+      "El método de comparación de costes.",
+      "El método del payback."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:46"
+    },
+    {
+     "n": 47,
+     "q": "Según el modelo de referencia de workflow de la WfMC (Workflow Management Coalition), ¿cuál de los siguientes elementos interpreta la descripción de los workflows y controla las diferentes instancias de éstos, así como añade elementos a la lista de trabajo de los usuarios e invoca las aplicaciones necesarias?",
+     "o": [
+      "El motor de workflow (Workflow engine).",
+      "La interfaz de programación de aplicaciones de workflow (WAPI o Workflow Application Programming Interface).",
+      "El cliente de workflow (Workflow client).",
+      "El servicio de representación de workflow (Workflow Enactment Service)."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:47"
+    },
+    {
+     "n": 48,
+     "q": "De las siguientes sentencias, indicar la correcta:",
+     "o": [
+      "Cuanto mayor sea el Payback de un sistema, más atractivo será para la organización acometer su implantación.",
+      "Cuanto menor sea el Payback de un sistema, más atractivo será para la organización acometer su implantación.",
+      "Cuando el Payback es mayor que el máximo período definido por la empresa, entonces se debe aceptar el proyecto.",
+      "El Payback de un sistema no muestra si es atractivo o no para la organización acometer su implantación."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:48"
+    },
+    {
+     "n": 49,
+     "q": "¿Cuál es el estándar de la Organización Internacional para la Normalización (ISO) para el archivo de documentos electrónicos PDF/A?",
+     "o": [
+      "ISO 14000-1.",
+      "ISO 18001.",
+      "ISO 19005-1.",
+      "ISO 690."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:49"
+    },
+    {
+     "n": 50,
+     "q": "Si hablamos del control automatizado de documentos electrónicos a través de su ciclo de vida completo en una organización, desde su creación inicial hasta su archivado final, estamos hablando de:",
+     "o": [
+      "Desarrollo de software.",
+      "Gestión documental.",
+      "Sistemas gestores de base de datos.",
+      "Sistemas de soporte a la decisión."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:50"
+    }
+   ]
+  },
+  {
+   "nombre": "Bloque IV",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "Una de las funciones primordiales del Sistema Operativo es:",
+     "o": [
+      "Gestionar la comunicación con los servidores de correo.",
+      "Proporcionar las herramientas ofimáticas básicas.",
+      "Facilitar, al menos, un navegador.",
+      "Crear la interfaz del hardware con el usuario."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:1"
+    },
+    {
+     "n": 2,
+     "q": "El mantenimiento que tiene por objeto adelantarse al deterioro de los equipos como consecuencia del uso y del paso del tiempo se denomina:",
+     "o": [
+      "Mantenimiento adaptativo.",
+      "Mantenimiento preventivo.",
+      "Mantenimiento correctivo.",
+      "Mantenimiento evolutivo."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:2"
+    },
+    {
+     "n": 3,
+     "q": "¿Cuál de los siguientes niveles de aislamiento previene de los problemas de lecturas sucias y lecturas no repetibles, pero NO evita las lecturas fantasmas?",
+     "o": [
+      "Read Committed (lectura confirmada).",
+      "Serializable.",
+      "Read Uncommitted (lectura no confirmada).",
+      "Repeatable Read (lectura repetible)."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:3"
+    },
+    {
+     "n": 4,
+     "q": "¿Cuál de los siguientes métodos usados en la planificación de la capacidad de los sistemas informáticos es de tipo analítico?",
+     "o": [
+      "Benchmarking.",
+      "Teoría de colas.",
+      "Simulación.",
+      "Reglas basadas en la experiencia."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:4"
+    },
+    {
+     "n": 5,
+     "q": "Dentro de las arquitecturas de almacenamiento, las siglas inglesas SSA responden a:",
+     "o": [
+      "Serialized Storage Area.",
+      "Serial Storage Area.",
+      "Serial Storage Architecture.",
+      "Serialized Storage Architecture."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:5"
+    },
+    {
+     "n": 6,
+     "q": "Señale cuál de las siguientes opciones NO es una herramienta de benchmarking de aplicaciones web:",
+     "o": [
+      "JMeter.",
+      "OpenSTA.",
+      "ApacheBench.",
+      "JUnit."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:6"
+    },
+    {
+     "n": 7,
+     "q": "¿Cuál de las siguientes afirmaciones sobre iSCSI es FALSA?",
+     "o": [
+      "Es un estándar de la IETF.",
+      "Utiliza por defecto los puertos TCP 860 y TCP 3260.",
+      "Necesita una arquitectura de cableado independiente.",
+      "Usa CHAP como principal método de autenticación."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:7"
+    },
+    {
+     "n": 8,
+     "q": "La longitud de onda alrededor de la cual un medio de transmisión basado en fibra óptica se dice que está trabajando en 3ª ventana es:",
+     "o": [
+      "750 nm.",
+      "820 nm.",
+      "1310 nm.",
+      "1550 nm."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:8"
+    },
+    {
+     "n": 9,
+     "q": "Una copia de seguridad que incluye todos los archivos creados o modificados desde la última copia completa, sin marcarlos individualmente como copiados, es una copia de seguridad:",
+     "o": [
+      "Acumulativa.",
+      "Intermedia.",
+      "Incremental.",
+      "Diferencial."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:9"
+    },
+    {
+     "n": 10,
+     "q": "La velocidad de transferencia base (1x) de un disco Blu-ray es de:",
+     "o": [
+      "54 Mbits/s.",
+      "4,5 MBytes/s.",
+      "36 MBytes/s.",
+      "9 MBytes/s."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:10"
+    },
+    {
+     "n": 11,
+     "q": "La tecnología de transmisión 100Base-FX:",
+     "o": [
+      "Utiliza cable UTP de categoría 5 o superior.",
+      "Tiene una longitud máxima de 2 kilómetros para transmisiones half-duplex y 400 metros para transmisiones full-duplex.",
+      "Es compatible con la tecnología 10Base-FL.",
+      "Puede usar conectores MIC."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:11"
+    },
+    {
+     "n": 12,
+     "q": "Una desventaja de la topología física de estrella es que:",
+     "o": [
+      "Requiere más cable que la topología de bus.",
+      "Se requieren terminadores.",
+      "Es difícil conectar nuevos nodos a la red.",
+      "Toda la red se caería si hubiera una ruptura en el cable principal."
+     ],
+     "a": 0,
+     "id": "o:2010-L:IV:12"
+    },
+    {
+     "n": 13,
+     "q": "El cable UTP (Unshielded Twisted Pair):",
+     "o": [
+      "No es tan susceptible a las interferencias electromagnéticas como el cable STP (Shielded Twisted Pair).",
+      "Es más barato y fácil de manipular que el STP.",
+      "Tiene una lámina externa de aluminio o de cobre trenzado alrededor del conjunto de pares.",
+      "Tiene una pantalla protectora para cada par de hilos."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:13"
+    },
+    {
+     "n": 14,
+     "q": "¿Cuál de los siguientes estados NO corresponde con ninguno de los estados en los que puede estar un puerto de un dispositivo de interconexión, según lo definido en el estándar 802.1D para el protocolo Spanning Tree?",
+     "o": [
+      "Blocking (Bloqueando).",
+      "Listening (Escuchando).",
+      "Learning (Aprendiendo).",
+      "Receiving (Recibiendo)."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:14"
+    },
+    {
+     "n": 15,
+     "q": "¿Cuál de los siguientes protocolos de enrutamiento NO soporta VLSM (Variable Length Subnet Mask - Máscara de subred de tamaño variable)?",
+     "o": [
+      "RIPv2.",
+      "EIGRP.",
+      "IGRP.",
+      "OSPF."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:15"
+    },
+    {
+     "n": 16,
+     "q": "Un agente SNMP envía traps a un sistema administrador de red a través del puerto:",
+     "o": [
+      "162.",
+      "126.",
+      "161.",
+      "25."
+     ],
+     "a": 0,
+     "id": "o:2010-L:IV:16"
+    },
+    {
+     "n": 17,
+     "q": "Una red administrada a través de SNMP contempla tres componentes clave. ¿Cuál de los siguientes NO es uno de ellos?",
+     "o": [
+      "Dispositivos administrados.",
+      "Agentes.",
+      "Sistemas administradores de red (NMS).",
+      "Registro de ubicación de visitantes (VLR)."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:17"
+    },
+    {
+     "n": 18,
+     "q": "Respecto al protocolo ligero de acceso a directorios (LDAPv3):",
+     "o": [
+      "No admite TCP/IP.",
+      "No es un protocolo abierto.",
+      "No requiere X.500.",
+      "Es dependiente del proveedor."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:18"
+    },
+    {
+     "n": 19,
+     "q": "Dada la red 193.168.14.192/27, podemos decir que:",
+     "o": [
+      "La dirección de broadcast de dicha red es la 193.168.14.255.",
+      "Admite hasta 30 hosts, sin contar las direcciones de identificación de red y de broadcast.",
+      "La dirección IP 193.168.14.225 pertenece a dicha red.",
+      "Es una red con direccionamiento privado."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:19"
+    },
+    {
+     "n": 20,
+     "q": "¿Cuál de los siguientes NO se encuentra entre los elementos de un Sistema de Gestión de Red?",
+     "o": [
+      "Gestor DHCP.",
+      "MIB.",
+      "Agente SNMP.",
+      "NMS."
+     ],
+     "a": 0,
+     "id": "o:2010-L:IV:20"
+    },
+    {
+     "n": 21,
+     "q": "Entre las diferencias en los protocolos IPv4 e IPv6 NO se encuentra que:",
+     "o": [
+      "La implementación del multicast es obligatoria en IPv6 y opcional en IPv4.",
+      "El MTU mínimo de IPv6 es de 1280 bytes frente a los 576 bytes de IPv4.",
+      "El encabezado de IPv6 sin opciones es menor que el encabezado de IPv4 sin opciones.",
+      "El soporte para IPsec es obligatorio en IPv6 y opcional en IPv4."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:21"
+    },
+    {
+     "n": 22,
+     "q": "Un socket necesita, para estar correctamente definido, especificar el protocolo de nivel de:",
+     "o": [
+      "Enlace.",
+      "Red.",
+      "Transporte.",
+      "Aplicación."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:22"
+    },
+    {
+     "n": 23,
+     "q": "El protocolo FTP es un protocolo:",
+     "o": [
+      "Seguro.",
+      "Orientado a conexión.",
+      "De nivel de enlace.",
+      "Diseñado para gestionar señalización de red."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:23"
+    },
+    {
+     "n": 24,
+     "q": "¿Cuántas direcciones IP serán asignadas en la subred 134.141.0.0/24, sin considerar las direcciones de subred y de broadcast?",
+     "o": [
+      "256.",
+      "254.",
+      "30.",
+      "64."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:24"
+    },
+    {
+     "n": 25,
+     "q": "Hablando del modelo OSI, ¿cuál de las siguientes parejas NO es correcta?",
+     "o": [
+      "Nivel 4 – HDLC.",
+      "Nivel 1 – CSMA/CD.",
+      "Nivel 3 – X.25.",
+      "Nivel 2 – LAPB."
+     ],
+     "a": 0,
+     "id": "o:2010-L:IV:25"
+    },
+    {
+     "n": 26,
+     "q": "¿Cuál de las siguientes definiciones explica de mejor manera lo que es el throughput de un sistema informático?",
+     "o": [
+      "La cantidad de trabajo útil ejecutada por unidad de tiempo en un entorno de carga determinado.",
+      "Es la máxima cantidad de trabajo útil que se puede ejecutar por unidad de tiempo en un entorno de carga determinado.",
+      "Es el porcentaje de tiempo durante el cual dos o más componentes del sistema están utilizados simultáneamente.",
+      "Es el porcentaje de tiempo durante el cual se está utilizando un componente del sistema informático."
+     ],
+     "a": 0,
+     "id": "o:2010-L:IV:26"
+    },
+    {
+     "n": 27,
+     "q": "Una dirección IP identifica:",
+     "o": [
+      "Una conexión.",
+      "Una interfaz de tarjeta de red.",
+      "Un ordenador.",
+      "Una aplicación interactiva."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:27"
+    },
+    {
+     "n": 28,
+     "q": "El protocolo MPLS (Multiprotocol Label Switching), ¿entre qué capas del modelo OSI opera?",
+     "o": [
+      "Entre la capa física y la de enlace de datos.",
+      "Entre la capa de enlace de datos y la capa de red.",
+      "Entre la capa de red y la capa de transporte.",
+      "Entre la capa de transporte y las capas superiores."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:28"
+    },
+    {
+     "n": 29,
+     "q": "Dentro del nivel AAL de ATM, AAL2 se caracteriza por tener:",
+     "o": [
+      "Retardo constante y tasa de bit variable.",
+      "Retardo variable y tasa de bit constante.",
+      "Retardo variable y tasa de bit variable.",
+      "Retardo constante y tasa de bit constante."
+     ],
+     "a": 0,
+     "id": "o:2010-L:IV:29"
+    },
+    {
+     "n": 30,
+     "q": "La especificación PKCS#3 de RSA se refiere a:",
+     "o": [
+      "El estándar criptográfico RSA.",
+      "La sintaxis de la información de clave privada.",
+      "El intercambio de claves Diffie-Hellman.",
+      "La sintaxis del mensaje criptográfico."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:30"
+    },
+    {
+     "n": 31,
+     "q": "En relación a IPSec, señale la opción INCORRECTA:",
+     "o": [
+      "Se definió originariamente en las RFCs 1825 y 1829.",
+      "Tanto AH (Authentication Header) como ESP (Encapsulating Security Payload) proporcionan integridad y autenticación en la comunicación.",
+      "En modo transporte con AH no es posible traducir direcciones mediante NAT transversal.",
+      "ESP debe implementar obligatoriamente el algoritmo AES-CBC con claves de 128 bits."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:31"
+    },
+    {
+     "n": 32,
+     "q": "En los sistemas criptográficos híbridos:",
+     "o": [
+      "Se prescinde del cifrado simétrico.",
+      "Se cifra la clave de sesión mediante un cifrado simétrico.",
+      "Se cifra la clave de sesión mediante un cifrado asimétrico.",
+      "Se omite el uso de certificados digitales, cuando se dispone de plataformas PKI."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:32"
+    },
+    {
+     "n": 33,
+     "q": "¿Cuál de los siguientes perfiles de XAdES incluye los certificados y listas de revocación (consultas OCSP o CRLs) para poder verificar el documento firmado en el futuro incluso si las fuentes originales no estuvieran disponibles?",
+     "o": [
+      "XAdES-X.",
+      "XAdES-X-L.",
+      "XAdES-C.",
+      "Esta funcionalidad no se soporta en XAdES."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:33"
+    },
+    {
+     "n": 34,
+     "q": "El ataque conocido como \"ARP Spoofing\":",
+     "o": [
+      "Se impide con el uso de conmutadores (switches) en vez de concentradores (hubs).",
+      "Se efectúa en el nivel 3 de OSI ya que falsifica direcciones IP.",
+      "Sirve para interceptar tráfico en una red de área local (LAN), pero no para modificarlo.",
+      "Puede impedirse mediante DHCP snooping."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:34"
+    },
+    {
+     "n": 35,
+     "q": "Un documento firmado digitalmente incluye la huella digital:",
+     "o": [
+      "De la clave privada del firmante, cifrada con su clave pública.",
+      "De la clave pública del firmante, cifrada con su clave privada.",
+      "Del documento firmado, cifrada con la clave privada del firmante.",
+      "Del documento firmado, cifrada con la clave pública del firmante."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:35"
+    },
+    {
+     "n": 36,
+     "q": "¿Cuál es el acrónimo del organismo responsable de definir toda la arquitectura de internet?",
+     "o": [
+      "IETF.",
+      "ICANN.",
+      "IAB.",
+      "IRTF."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:36"
+    },
+    {
+     "n": 37,
+     "q": "Respecto a la Web 2.0 se puede afirmar que:",
+     "o": [
+      "Transforma software del web hacia la plataforma de escritorio.",
+      "Se trata de una actitud evolutiva, más que una tecnología.",
+      "Pretende sustituir a las redes sociales, al manejar usuarios y comunidades.",
+      "Encapsula APIs o XML para impedir que las aplicaciones puedan ser manipuladas por otros."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:37"
+    },
+    {
+     "n": 38,
+     "q": "La autoridad encargada de la asignación de nombres de dominio de primer nivel genéricos (gTLD) y de códigos de países (ccTLD) únicos en Internet es:",
+     "o": [
+      "IANA.",
+      "NIST.",
+      "ICANN.",
+      "IETF."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:38"
+    },
+    {
+     "n": 39,
+     "q": "En tecnología xDSL, el equipo encargado de separar las frecuencias entregando el servicio de voz a la red telefónica tradicional y los datos a la red de datos o a Internet directamente, se denomina:",
+     "o": [
+      "Splitter.",
+      "DSLAM.",
+      "Microfiltro.",
+      "Módem xDSL."
+     ],
+     "a": -1,
+     "id": "o:2010-L:IV:39"
+    },
+    {
+     "n": 40,
+     "q": "Existe una variedad de tecnologías xDSL que se caracterizan por:",
+     "o": [
+      "La infraestructura física que soporta el servicio: par de cobre, fibra óptica u otros medios de transmisión.",
+      "El número de canales de alta velocidad disponibles.",
+      "Por la compatibilidad, o no, con la transmisión de voz, y la calidad de la misma.",
+      "Su simetría/asimetría en los canales de subida y bajada de datos."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:40"
+    },
+    {
+     "n": 41,
+     "q": "¿Cuál de las siguientes NO es una tecnología xDSL?",
+     "o": [
+      "VDSL.",
+      "DDSL.",
+      "HDSL.",
+      "ADSL."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:41"
+    },
+    {
+     "n": 42,
+     "q": "¿Cuál es el estándar correspondiente al método de compresión ADPCM (Adaptive Differential Pulse Code Modulation) de la voz?",
+     "o": [
+      "G.711.",
+      "G.726.",
+      "G.728.",
+      "G.729."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:42"
+    },
+    {
+     "n": 43,
+     "q": "El códec G.729 especificado por la ITU-T para la codificación de voz para su uso en sistemas de Voz sobre IP, ¿a qué tasas de bit puede operar?",
+     "o": [
+      "A 56 o 64 kbps.",
+      "A 6.4, 8 o 11.8 kbps.",
+      "Únicamente a 8 kbps.",
+      "A 5.3 o 6.4 kbps."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:43"
+    },
+    {
+     "n": 44,
+     "q": "La recomendación para VoIP, definida en 1996 por la UIT es el:",
+     "o": [
+      "H.261.",
+      "H.320.",
+      "H.221.",
+      "H.323."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:44"
+    },
+    {
+     "n": 45,
+     "q": "En el ámbito de las tecnologías de comunicaciones móviles, el orden cronológico de protocolos, de mayor a menor antigüedad es:",
+     "o": [
+      "GSM, UMTS, HSUPA, HSDPA.",
+      "GSM, UMTS, HSDPA, HSUPA.",
+      "GSM, HSUPA, HSDPA, UMTS.",
+      "UMTS, GSM, HSDPA, HSUPA."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:45"
+    },
+    {
+     "n": 46,
+     "q": "¿Qué tipo de modulación usa UMTS HSDPA (High-Speed Downlink Packet Access)?",
+     "o": [
+      "QPSK.",
+      "16QAM.",
+      "64QAM.",
+      "256QAM."
+     ],
+     "a": -1,
+     "id": "o:2010-L:IV:46"
+    },
+    {
+     "n": 47,
+     "q": "El protocolo de acceso de datos para redes de telefonía móvil calificado como generación 3.75 (3.75G) es:",
+     "o": [
+      "GPRS.",
+      "HSDPA.",
+      "HSUPA.",
+      "UMTS."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:47"
+    },
+    {
+     "n": 48,
+     "q": "¿En qué banda de frecuencias y hasta qué velocidad funciona el estándar 802.11a?",
+     "o": [
+      "2,4 GHz y hasta 11 Mbps.",
+      "5 GHz y hasta 54 Mbps.",
+      "2,4 GHz y hasta 54 Mbps.",
+      "5 GHz y hasta 11 Mbps."
+     ],
+     "a": 1,
+     "id": "o:2010-L:IV:48"
+    },
+    {
+     "n": 49,
+     "q": "De las siguientes opciones, señale aquella que representa la máxima velocidad a la que un dispositivo inalámbrico puede enviar datos conforme al estándar IEEE indicado:",
+     "o": [
+      "802.11a usando DSSS, a 11 Mbps.",
+      "802.11a usando DSSS, a 54 Mbps.",
+      "802.11b usando OFDM, a 54 Mbps.",
+      "802.11g usando OFDM, a 54 Mbps."
+     ],
+     "a": 3,
+     "id": "o:2010-L:IV:49"
+    },
+    {
+     "n": 50,
+     "q": "Señale cuál de las siguientes características de seguridad está incluida tanto en el estándar WPA2 como en el estándar WEP:",
+     "o": [
+      "Intercambio dinámico de claves.",
+      "Autenticación 802.1x.",
+      "Preshared Keys (PSK).",
+      "Encriptación AES."
+     ],
+     "a": 2,
+     "id": "o:2010-L:IV:50"
+    }
+   ]
+  }
+ ],
+ "reserva": [
+  {
+   "n": 1,
+   "q": "¿Cuál de las siguientes sentencias JCL (Job Control Language) marca el final de un trabajo?",
+   "o": [
+    "//",
+    "// JOB",
+    "//*",
+    "// DD"
+   ],
+   "a": 0,
+   "id": "o:2010-L:R-IV:1"
+  },
+  {
+   "n": 2,
+   "q": "Un sistema compuesto por 15 usuarios intercambian información cifrada mediante AES. Si los canales de comunicación entre usuarios son 2 a 2 (es decir, todos intercambian información con todos), ¿cuántas claves son necesarias?",
+   "o": [
+    "15.",
+    "105.",
+    "210.",
+    "30."
+   ],
+   "a": 1,
+   "id": "o:2010-L:R-IV:2"
+  },
+  {
+   "n": 3,
+   "q": "La normativa que establece las condiciones técnicas para la emisión del servicio de televisión digital terrestre (TDT) en alta definición es:",
+   "o": [
+    "Ley 7/2010.",
+    "Real Decreto 691/2010.",
+    "Directiva 98/48/CE.",
+    "Real Decreto 944/2005."
+   ],
+   "a": 1,
+   "id": "o:2010-L:R-IV:3"
+  }
+ ]
+}

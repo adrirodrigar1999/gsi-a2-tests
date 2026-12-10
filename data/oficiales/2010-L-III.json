@@ -1,0 +1,1257 @@
+{
+ "id": "2010-L-III",
+ "nombre": "Convocatoria 2010 · Ingreso libre",
+ "variante": "Bloques I y II + bloque III",
+ "penalizacion": 0.3333333333333333,
+ "minutos": 90,
+ "partes": [
+  {
+   "nombre": "Bloques I y II",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "La Sala competente en las causas contra Diputados y Senadores es:",
+     "o": [
+      "La Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+      "La Sala de lo Penal del Tribunal Supremo.",
+      "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+      "La Sala de lo Penal de la Audiencia Nacional."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:1"
+    },
+    {
+     "n": 2,
+     "q": "Según la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, tienen la condición de alto cargo:",
+     "o": [
+      "Todos los órganos superiores y directivos.",
+      "Los órganos superiores y directivos, excepto los Subdirectores Generales y asimilados.",
+      "Los órganos superiores y directivos que son: Ministro, Secretario de Estado, Subsecretario, Secretario General Técnico, Director General y Subdirector General.",
+      "Todos los órganos directivos."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:2"
+    },
+    {
+     "n": 3,
+     "q": "¿Puede el Estado transferir o delegar a las Comunidades Autónomas facultades que son de su titularidad?",
+     "o": [
+      "No, en ningún caso.",
+      "Sí, mediante Ley Orgánica, en relación con cualquier tipo de facultades.",
+      "Sí, mediante Ley Orgánica, en relación con las facultades que por su propia naturaleza sean susceptibles de transferencia o delegación, sin que el Estado se pueda reservar ninguna forma de control.",
+      "Sí, mediante Ley Orgánica, en relación con las facultades que por su propia naturaleza sean susceptibles de transferencia o delegación, previendo en cada caso la correspondiente transferencia de medios financieros, así como las formas de control que se reserve el Estado."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:3"
+    },
+    {
+     "n": 4,
+     "q": "De conformidad a lo establecido en la Constitución Española, las Cortes pueden delegar en el Gobierno la potestad de dictar normas con rango de Ley. Cuando se trata de que el Gobierno elabore y apruebe textos articulados esta delegación tiene que otorgarse mediante:",
+     "o": [
+      "Ley Orgánica.",
+      "Ley de Bases.",
+      "Ley ordinaria.",
+      "Mandato."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:4"
+    },
+    {
+     "n": 5,
+     "q": "La iniciativa legislativa para la reforma de la Constitución Española de 1978:",
+     "o": [
+      "Le corresponde exclusivamente al Congreso y al Senado.",
+      "Puede ser ejercida por el Tribunal Constitucional.",
+      "Puede ser instada por las Asambleas de las Comunidades Autónomas.",
+      "Le corresponde exclusivamente al Gobierno."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:5"
+    },
+    {
+     "n": 6,
+     "q": "El Rey podrá presidir las sesiones del Consejo de Ministros:",
+     "o": [
+      "Cuando el Rey, por razones de interés general, así lo decida.",
+      "A petición del Pleno del Consejo de Ministros.",
+      "A petición del Presidente del Gobierno.",
+      "No está prevista constitucionalmente la presidencia del Consejo de Ministros por parte del Rey."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:6"
+    },
+    {
+     "n": 7,
+     "q": "Según la Constitución, las poblaciones de Ceuta y Melilla estarán representadas por:",
+     "o": [
+      "Un diputado y un senador, cada una de ellas.",
+      "Dos diputados y un senador, cada una de ellas.",
+      "Un diputado y dos senadores, cada una de ellas.",
+      "Dos diputados y dos senadores, cada una de ellas."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:7"
+    },
+    {
+     "n": 8,
+     "q": "La Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, en el ámbito de la Sociedad de la Información obliga al Gobierno:",
+     "o": [
+      "A promover los contenidos creados por mujeres en el ámbito de la Sociedad de la Información.",
+      "A proteger los contenidos creados por mujeres en el ámbito de la Sociedad de la Información con medidas especiales de propiedad intelectual.",
+      "A diseñar webs de contenido específico femenino.",
+      "A incorporar, en las convocatorias de empleo público, a igual número de funcionarios y funcionarias."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:8"
+    },
+    {
+     "n": 9,
+     "q": "Según la Ley Orgánica 3/2007, los actos y las cláusulas de los negocios jurídicos que causen discriminación por razón de sexo:",
+     "o": [
+      "Se considerarán nulos y sin efecto.",
+      "Están sometidos a una tasa fiscal especial (Tasa Tobin).",
+      "Son impugnables ante los juzgados especiales contra la violencia de género.",
+      "Si son actos administrativos, el recurso se debe interponer, en todo caso, ante el Ministerio de Igualdad."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:9"
+    },
+    {
+     "n": 10,
+     "q": "Un prestador de servicios de certificación, ¿durante qué periodo de tiempo tiene que conservar la información relativa a los certificados reconocidos expedidos, de manera que puedan verificarse las firmas efectuadas con los mismos, de acuerdo a lo dispuesto en la Ley 59/2003, de 19 de diciembre, de Firma electrónica?",
+     "o": [
+      "Al menos durante 15 años contados desde la fecha de fin de validez del certificado.",
+      "Al menos durante 15 años contados desde el momento de su expedición.",
+      "Un máximo de 15 años contados desde la fecha de fin de validez del certificado.",
+      "Un máximo de 15 años contados desde el momento de su expedición."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:10"
+    },
+    {
+     "n": 11,
+     "q": "¿Cuándo se puede utilizar el Servicio de Verificación de Datos de Identidad para consultar datos de carácter personal?",
+     "o": [
+      "Cuando se cuente con el consentimiento del interesado y los datos sean necesarios para el trámite.",
+      "Sólo se puede utilizar para consultar datos que no sean de carácter personal.",
+      "Sólo en caso de que sean datos de nivel de protección alto.",
+      "Se contemplaba un periodo de transición, pero a partir del 1 de enero de 2011, el Servicio de Verificación de Datos de Identidad será obligatorio en todo caso."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:11"
+    },
+    {
+     "n": 12,
+     "q": "Según el Real Decreto 1720/2007, la conservación de una copia de respaldo de los datos en un lugar diferente de aquél en que se encuentren los equipos informáticos que los tratan, es una medida de protección de nivel:",
+     "o": [
+      "Básico.",
+      "Medio.",
+      "Alto.",
+      "No se contempla esta medida de protección."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:12"
+    },
+    {
+     "n": 13,
+     "q": "Según el Real Decreto 1671/2009, las sedes electrónicas de la Administración General del Estado se crean:",
+     "o": [
+      "Por Orden Ministerial o Resolución del titular del organismo.",
+      "Por Real Decreto del Presidente del Gobierno.",
+      "Por Orden conjunta del Ministerio de la Presidencia y del Ministerio del que se trate.",
+      "Por Acuerdo del Consejo Superior de Administración Electrónica."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:13"
+    },
+    {
+     "n": 14,
+     "q": "Las comunicaciones efectuadas a ciudadanos a través de medios electrónicos serán válidas de acuerdo al artículo 27 de la Ley 11/2007, de acceso electrónico de los ciudadanos a los servicios públicos, siempre que:",
+     "o": [
+      "Exista constancia de la transmisión y recepción, de sus fechas y se identifique fidedignamente al destinatario de las mismas.",
+      "Exista constancia de la transmisión y recepción, de sus fechas y se identifique fidedignamente al remitente y al destinatario de las mismas.",
+      "Exista constancia de la transmisión y recepción, de sus fechas, del contenido íntegro de las comunicaciones y se identifique fidedignamente al remitente y al destinatario de las mismas.",
+      "Exista constancia de la transmisión y recepción, de sus fechas, del contenido íntegro de las comunicaciones, se identifique fidedignamente al remitente y al destinatario de las mismas y una norma con rango de Ley permita el uso de un medio electrónico en el procedimiento."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:14"
+    },
+    {
+     "n": 15,
+     "q": "Respecto a los cómputos de plazos, la Ley 11/2007, de acceso electrónico de los ciudadanos a los servicios públicos, dispone que:",
+     "o": [
+      "Se consideran hábiles los 365 días del año, debiendo estar operativos los registros 365x24.",
+      "Cada sede electrónica en la que esté disponible un registro electrónico determinará, atendiendo al ámbito territorial en el que ejerce sus competencias el titular de aquella, los días que se considerarán inhábiles.",
+      "Serán hábiles todos los días, con excepción de las fiestas de la Constitución, Navidad y Año Nuevo.",
+      "Serán hábiles todos los días, excepto aquellos en que en el Registro se hagan labores de mantenimiento informático que impidan su servicio."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:15"
+    },
+    {
+     "n": 16,
+     "q": "Dentro del contenido mínimo de una Sede Electrónica NO se encuentra:",
+     "o": [
+      "Identificación, órgano titular y responsables de gestión.",
+      "Sistemas de firma electrónica que sean admitidos o utilizados en la Sede.",
+      "Sistemas de verificación de los certificados de la Sede.",
+      "Relación de funcionarios habilitados para actuar ante la Sede."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:16"
+    },
+    {
+     "n": 17,
+     "q": "El directorio de Sedes Electrónicas de la Administración General del Estado y sus organismos públicos es gestionado por:",
+     "o": [
+      "La Presidencia del Gobierno.",
+      "El Ministerio de la Presidencia.",
+      "La Red SARA.",
+      "El Consejo Superior de Administración Electrónica."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:17"
+    },
+    {
+     "n": 18,
+     "q": "Indique cuál NO es una de las condiciones que debe cumplir un documento electrónico para ser considerado copia electrónica auténtica:",
+     "o": [
+      "Que sea autorizada mediante firma electrónica.",
+      "Que incorpore un sello automatizado que refleje el carácter de copia en la impresión del documento.",
+      "Que la copia sea obtenida conforme a las normas de competencia y procedimiento.",
+      "Que el documento electrónico original se encuentre en poder de la Administración."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:18"
+    },
+    {
+     "n": 19,
+     "q": "Para que las imágenes electrónicas realizadas por la Administración de documentos en soporte no electrónico tengan la naturaleza de copias electrónicas auténticas, con el alcance y efectos previstos en el art. 46 de la Ley 30/1992, se deben cumplir ciertos requisitos. ¿Cuál de los siguientes NO es uno de ellos?",
+     "o": [
+      "Que la copia electrónica incluya su carácter de copia entre los metadatos asociados.",
+      "Que el documento copiado sea un original o una copia auténtica.",
+      "Que las imágenes electrónicas estén codificadas conforme a alguno de los formatos y con los niveles de calidad y condiciones técnicas especificados en el Esquema Nacional de Interoperabilidad.",
+      "Que en los metadatos se incluya el órgano y lugar donde se custodia el original o copia auténtica en soporte no electrónico."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:19"
+    },
+    {
+     "n": 20,
+     "q": "Señale cuál de los siguientes servicios NO se ofrece en la plataforma de validación y firma electrónica @firma:",
+     "o": [
+      "Sellado de tiempo (TSA) según la RFC 3161.",
+      "Validación, conforme a la RFC 3280, de certificados X.509 de todas las Autoridades de Certificación reconocidas en el país por el Ministerio de Industria, Turismo y Comercio.",
+      "Expedición de certificados de firma electrónica del personal al servicio de las Administraciones Públicas para el cumplimiento de sus funciones.",
+      "Validación de firma vía servicios web (WS) de un elemento firmado."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:20"
+    },
+    {
+     "n": 21,
+     "q": "¿Cuál de las siguientes afirmaciones en referencia a la arquitectura de computadores CISC (Complex Instruction Set Computer) es FALSA?",
+     "o": [
+      "Se caracteriza por tener un juego de instrucciones máquina muy amplio.",
+      "Tiene muchos modos de direccionamiento.",
+      "Tiene varios formatos de instrucción (de longitud variable).",
+      "Su unidad de control es cableada."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:21"
+    },
+    {
+     "n": 22,
+     "q": "¿Cuál de las siguientes características NO corresponde a una unidad de estado sólido (SSD)?",
+     "o": [
+      "No contiene partes móviles.",
+      "Son discos menos ruidosos que los magnéticos.",
+      "El precio por MB es menor que en los discos magnéticos.",
+      "Existen para varias interfaces (SATA, PATA, etc.)."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:22"
+    },
+    {
+     "n": 23,
+     "q": "En los dispositivos tipo escáner, la resolución interpolada es:",
+     "o": [
+      "Una resolución calculada que genera nuevos puntos a partir de otros reales más próximos.",
+      "La cantidad de puntos individuales de una imagen captada mediante el sensor.",
+      "La empleada por los programas OCR para identificar el texto.",
+      "La que determina la profundidad del color."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:23"
+    },
+    {
+     "n": 24,
+     "q": "Si en un sistema UNIX, se quiere que el archivo test.txt pueda ser leído, modificado (escrito) y ejecutado por su propietario, leído y ejecutado por los usuarios que pertenecen al mismo grupo que el propietario, y tan sólo leído por el resto, ¿qué instrucción de las siguientes se debe ejecutar?",
+     "o": [
+      "chmod 652 test.txt",
+      "chmod 754 test.txt",
+      "chmod 654 test.txt",
+      "chmod 752 test.txt"
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:24"
+    },
+    {
+     "n": 25,
+     "q": "¿Cuál de las siguientes políticas de planificación es de tipo preemptive?",
+     "o": [
+      "Shortest Job First (SJF).",
+      "Shortest Remaining Time First (SRTF).",
+      "First-come, first-served (FCFS).",
+      "Shortest Process Next (SPN)."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:25"
+    },
+    {
+     "n": 26,
+     "q": "Indique la respuesta INCORRECTA sobre el protocolo SMB:",
+     "o": [
+      "Protocolo de red que permite compartir archivos e impresoras (entre otras cosas) entre nodos de una red.",
+      "Microsoft añadió algunas extensiones al protocolo y lo renombró como CIFS (Common Internet File System).",
+      "Las iniciales SMB responden a Service Message Block.",
+      "SAMBA es una implementación libre del protocolo para entornos GNU/Linux y Unix."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:26"
+    },
+    {
+     "n": 27,
+     "q": "¿Qué realiza la sentencia \"df -h | grep /unidad/temporal | grep -v grep | wc -l\" en el sistema operativo Linux?",
+     "o": [
+      "Cuenta el número de ficheros que se llaman temporal.",
+      "Lista las unidades extraíbles del sistema.",
+      "Cuenta el número de filesystems que contienen /unidad/temporal en su path de montaje.",
+      "Cuenta el número de procesos cuyo nombre contiene /unidad/temporal."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:27"
+    },
+    {
+     "n": 28,
+     "q": "¿Cuál de los siguientes lenguajes NO es un lenguaje que sigue el modelo de orientación a objetos basada en clases?",
+     "o": [
+      "JavaScript.",
+      "Java.",
+      "C++.",
+      "Eiffel."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:28"
+    },
+    {
+     "n": 29,
+     "q": "COBOL es el acrónimo de:",
+     "o": [
+      "COmputer Business-Oriented Language (Lenguaje de Ordenador Orientado a Negocios).",
+      "COmmon Business-Oriented Language (Lenguaje Común Orientado a Negocios).",
+      "Common Object Business Oriented Language (Lenguaje Común Orientado a Objetos de Negocio).",
+      "No es un acrónimo."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:29"
+    },
+    {
+     "n": 30,
+     "q": "¿Cuál de las siguientes NO es una de las llamadas doce reglas de Codd?",
+     "o": [
+      "Independencia física de los datos.",
+      "Independencia de distribución.",
+      "Independencia de actualización.",
+      "Independencia de integridad."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:30"
+    },
+    {
+     "n": 31,
+     "q": "Se dice que un SGBD cumple el ACID test si observa las propiedades de:",
+     "o": [
+      "(A)tomicidad, (C)onsistencia, (I)ntegridad y (D)urabilidad.",
+      "(A)tomicidad, (C)onfidencialidad, (I)ntegridad y (D)urabilidad.",
+      "(A)tomicidad, (C)onfidencialidad, a(I)slamiento y (D)urabilidad.",
+      "(A)tomicidad, (C)onsistencia, a(I)slamiento y (D)urabilidad."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:31"
+    },
+    {
+     "n": 32,
+     "q": "En el contexto del PL-SQL, ¿cuál es el nombre que se da a los segmentos de memoria utilizados para realizar operaciones con los registros devueltos tras ejecutar una sentencia SELECT?",
+     "o": [
+      "Row Trigger.",
+      "Statement Trigger.",
+      "Cursor.",
+      "Puntero."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:32"
+    },
+    {
+     "n": 33,
+     "q": "Dentro de las arquitecturas orientadas a servicios, ¿cuál de las siguientes definiciones se ajusta mejor a lo que es un ESB (Enterprise Service Bus)?",
+     "o": [
+      "Es el encargado de definir y verificar el cumplimiento de los acuerdos de nivel de servicio.",
+      "Es una infraestructura y un sistema de eventos que permiten conectar cualquier recurso de tecnologías de la información sin importar la tecnología que utiliza el recurso.",
+      "Es el repositorio de datos donde está almacenada la información que quiere ser compartida a través de los web services.",
+      "Es el registro y repositorio de los web services."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:33"
+    },
+    {
+     "n": 34,
+     "q": "En IPv4, la cabecera IP tiene un campo denominado TTL (Time To Live) que indica el número máximo de encaminadores que un paquete puede atravesar. ¿Cuál es el rango de valores que puede tomar este campo?",
+     "o": [
+      "0-15.",
+      "0-255.",
+      "0-5.",
+      "0-127."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:34"
+    },
+    {
+     "n": 35,
+     "q": "¿Cuál de los siguientes NO es un campo de control en el segmento TCP?",
+     "o": [
+      "URG.",
+      "PSH.",
+      "END.",
+      "ACK."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:35"
+    },
+    {
+     "n": 36,
+     "q": "¿Cómo se comenta una línea en XML (eXtensible Markup Language)?",
+     "o": [
+      "/* Esto es un comentario */",
+      "// Esto es un comentario",
+      "# Esto es un comentario",
+      "<!-- Esto es un comentario -->"
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:36"
+    },
+    {
+     "n": 37,
+     "q": "La segunda versión de la Metodología de Análisis y Gestión de Riesgos de los Sistemas de Información (MAGERIT v2) define un conjunto de procesos para realizar el análisis y gestión de riesgos. ¿Cuál de las siguientes actividades pertenece al proceso P1 \"Planificación\"?",
+     "o": [
+      "Lanzamiento del proyecto.",
+      "Toma de decisiones.",
+      "Ejecución del plan.",
+      "Estimación del estado de riesgo."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:37"
+    },
+    {
+     "n": 38,
+     "q": "Según MAGERIT v2 los activos se agrupan en capas que van de la capa 1 a la capa 5. ¿En qué capa se encuentra el Hardware?",
+     "o": [
+      "Capa 1.",
+      "Capa 2.",
+      "Capa 3.",
+      "Capa 4."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:38"
+    },
+    {
+     "n": 39,
+     "q": "¿Cuál de los siguientes elementos de VoiceXML v2.0 captura un evento de ayuda?",
+     "o": [
+      "<catch>",
+      "<help>",
+      "<field>",
+      "<record>"
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:39"
+    },
+    {
+     "n": 40,
+     "q": "Actualmente, el World Wide Web Consortium (W3C) trabaja en los siguientes estándares y herramientas de integración de datos de entrada. Seleccionar la respuesta ERRÓNEA:",
+     "o": [
+      "SRGS tiene como función principal permitir que una aplicación de voz indique a un reconocedor qué es lo que tiene que escuchar, es decir, palabras, modelos en los que estas palabras surgen, lenguaje hablado de cada palabra, etc.",
+      "SSML, lenguaje de marcado de Síntesis del Habla, basado en XML, forma parte del proceso de salida de información y funciona como componente de conversión ayudando a generar habla sintética.",
+      "SISR permite describir anotaciones sobre reglas gramaticales para extraer resultados semánticos a través del reconocimiento del habla. El resultado obtenido puede expresarse en formato XML, usando el lenguaje EMMA.",
+      "EMMA es un lenguaje de etiquetado que permite crear diálogos con los que se puede interactuar escuchando comandos hablados, controlables a través de entradas de voz."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:40"
+    },
+    {
+     "n": 41,
+     "q": "El IVR (Interactive Voice Response), para brindar mejores servicios involucra otras tecnologías. Indicar la ERRÓNEA:",
+     "o": [
+      "DTMF (Dual Tone Multi Frequency) es la tecnología de tonos utilizada para el marcado.",
+      "TTS (Text To Speech) le da capacidad de transformar texto a audio que escucha el operador.",
+      "ASR (Reconocimiento de Voz) le da la capacidad de reconocer las palabras del usuario y aceptarlas como órdenes.",
+      "MSCML (Media Server Control Markup Language): lo que le permite controlar cualquier Media Resource Function (MRF)."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:41"
+    },
+    {
+     "n": 42,
+     "q": "De las siguientes normas, ¿cuál está referida al código de buenas prácticas en gestión de la seguridad de la información?",
+     "o": [
+      "ISO/IEC 13335-2.",
+      "ISO/IEC 17799:2005.",
+      "UNE 71502:2004.",
+      "ISO 10646."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:42"
+    },
+    {
+     "n": 43,
+     "q": "¿Cómo se conoce a la disciplina en la que se estudian y aplican técnicas que permiten el ocultamiento de información o archivos, dentro de otros, llamados portadores, de modo que NO se perciba su existencia?",
+     "o": [
+      "Esteganografía.",
+      "Criptografía.",
+      "Criptoanálisis.",
+      "Estegoanálisis."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:43"
+    },
+    {
+     "n": 44,
+     "q": "En el contexto de la seguridad lógica, si hablamos de una bomba lógica ¿cuál de las siguientes afirmaciones es verdadera?",
+     "o": [
+      "El código se replica al activarse.",
+      "Su efecto es retardado.",
+      "No se activan por eventos.",
+      "Es otra manera de referirse a los troyanos."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:44"
+    },
+    {
+     "n": 45,
+     "q": "Algunas Comunidades Autónomas han realizado de forma gratuita y totalmente personalizada distribuciones de software libre. Indique la asociación INCORRECTA:",
+     "o": [
+      "LliureX – Valencia.",
+      "MAX – Madrid.",
+      "LinKat – Cataluña.",
+      "MEDUXA – Baleares."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:45"
+    },
+    {
+     "n": 46,
+     "q": "En lo relativo a la rentabilidad de las inversiones, ¿cuál de los siguientes métodos es un método dinámico de selección de inversiones?",
+     "o": [
+      "VAN (Valor Actual Neto).",
+      "El método del flujo total por unidad monetaria comprometida.",
+      "El método de comparación de costes.",
+      "El método del payback."
+     ],
+     "a": 0,
+     "id": "o:2010-L:I-II:46"
+    },
+    {
+     "n": 47,
+     "q": "Según el modelo de referencia de workflow de la WfMC (Workflow Management Coalition), ¿cuál de los siguientes elementos interpreta la descripción de los workflows y controla las diferentes instancias de éstos, así como añade elementos a la lista de trabajo de los usuarios e invoca las aplicaciones necesarias?",
+     "o": [
+      "El motor de workflow (Workflow engine).",
+      "La interfaz de programación de aplicaciones de workflow (WAPI o Workflow Application Programming Interface).",
+      "El cliente de workflow (Workflow client).",
+      "El servicio de representación de workflow (Workflow Enactment Service)."
+     ],
+     "a": 3,
+     "id": "o:2010-L:I-II:47"
+    },
+    {
+     "n": 48,
+     "q": "De las siguientes sentencias, indicar la correcta:",
+     "o": [
+      "Cuanto mayor sea el Payback de un sistema, más atractivo será para la organización acometer su implantación.",
+      "Cuanto menor sea el Payback de un sistema, más atractivo será para la organización acometer su implantación.",
+      "Cuando el Payback es mayor que el máximo período definido por la empresa, entonces se debe aceptar el proyecto.",
+      "El Payback de un sistema no muestra si es atractivo o no para la organización acometer su implantación."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:48"
+    },
+    {
+     "n": 49,
+     "q": "¿Cuál es el estándar de la Organización Internacional para la Normalización (ISO) para el archivo de documentos electrónicos PDF/A?",
+     "o": [
+      "ISO 14000-1.",
+      "ISO 18001.",
+      "ISO 19005-1.",
+      "ISO 690."
+     ],
+     "a": 2,
+     "id": "o:2010-L:I-II:49"
+    },
+    {
+     "n": 50,
+     "q": "Si hablamos del control automatizado de documentos electrónicos a través de su ciclo de vida completo en una organización, desde su creación inicial hasta su archivado final, estamos hablando de:",
+     "o": [
+      "Desarrollo de software.",
+      "Gestión documental.",
+      "Sistemas gestores de base de datos.",
+      "Sistemas de soporte a la decisión."
+     ],
+     "a": 1,
+     "id": "o:2010-L:I-II:50"
+    }
+   ]
+  },
+  {
+   "nombre": "Bloque III",
+   "preguntas": [
+    {
+     "n": 1,
+     "q": "¿Con qué nombre se conoce a las herramientas CASE adaptables que permiten la definición de nuestra propia técnica de modelado, pudiendo definir nuestros propios elementos y símbolos de las notaciones a utilizar?",
+     "o": [
+      "Upper CASE (U-CASE).",
+      "MetaCASE.",
+      "CAST (Computer-Aided Software Testing).",
+      "IPSE (Integrated Programming Support Environment)."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:1"
+    },
+    {
+     "n": 2,
+     "q": "¿Cuál de los siguientes modelos de ciclo de vida tiene en cuenta el análisis de riesgos?",
+     "o": [
+      "Extreme Programming.",
+      "Modelo de ciclo de vida en cascada.",
+      "El modelo de ciclo de vida en Y.",
+      "Modelo de ciclo de vida en espiral."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:2"
+    },
+    {
+     "n": 3,
+     "q": "¿Cuál de las siguientes NO es una metodología ágil de desarrollo?",
+     "o": [
+      "Programación Extrema (XP).",
+      "SCRUM.",
+      "RDS.",
+      "Feature-Driven Development (FDD)."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:3"
+    },
+    {
+     "n": 4,
+     "q": "¿A qué perfil pertenece el Responsable de Calidad según Métrica 3?",
+     "o": [
+      "Perfil Jefe de Proyecto.",
+      "Perfil Consultor.",
+      "Perfil Analista.",
+      "Perfil Programador."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:4"
+    },
+    {
+     "n": 5,
+     "q": "¿Qué técnica es utilizada para identificar las dependencias en un proyecto?",
+     "o": [
+      "Los diagramas de Gantt.",
+      "Program Evaluation & Review Technique.",
+      "Estructura de Descomposición de Trabajo (WBS).",
+      "Diagrama de Extrapolación."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:5"
+    },
+    {
+     "n": 6,
+     "q": "Señale cuál de las siguientes NO es una técnica de la Interfaz de Gestión de Proyectos de la metodología Métrica v3:",
+     "o": [
+      "Diagrama de Extrapolación.",
+      "Staffing Size.",
+      "Catalogación.",
+      "Diagrama de Gantt."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:6"
+    },
+    {
+     "n": 7,
+     "q": "¿Cuál de las siguientes tareas NO se engloba, en Métrica v3, en la actividad de Planificación de la Interfaz de Gestión de Proyectos?",
+     "o": [
+      "Selección de la Estrategia de Desarrollo.",
+      "Establecimiento del Calendario de Hitos y Entregas.",
+      "Planificación Detallada de Actividades y Recursos Necesarios.",
+      "Planificación Detallada de las pruebas del Sistema."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:7"
+    },
+    {
+     "n": 8,
+     "q": "¿Qué tipo de diagrama permite estimar la desviación de un proyecto?",
+     "o": [
+      "Diagrama de Extrapolación.",
+      "PERT.",
+      "CPM.",
+      "El histograma de recursos."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:8"
+    },
+    {
+     "n": 9,
+     "q": "¿En qué se diferencian JRP y JAD?",
+     "o": [
+      "El JRP es una técnica de estimación y el JAD es una técnica de captura de requisitos.",
+      "El JRP es un modelo de ciclo de vida utilizado en el desarrollo de aplicaciones mientras que el JAD es una IDE (Integrated Development Environment) empleada en JAVA.",
+      "Son distintas herramientas que permiten la gestión de la configuración del software.",
+      "Son sesiones de trabajo que permiten identificar los requisitos de un sistema. Se diferencian en los perfiles que actúan en ellas y en los resultados de éstas."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:9"
+    },
+    {
+     "n": 10,
+     "q": "¿Qué tipo de diagrama permite representar un algoritmo?",
+     "o": [
+      "Diagrama de Clases.",
+      "Flujograma de Sistemas.",
+      "Flujograma de Programas.",
+      "Diagrama de Flujo de Datos."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:10"
+    },
+    {
+     "n": 11,
+     "q": "¿Cuál de los siguientes elementos NO pertenece al Modelo Conceptual de Procesos?",
+     "o": [
+      "El Diccionario de Datos.",
+      "El Diagrama de Flujo de Datos.",
+      "Las especificaciones de procesos.",
+      "El Diagrama Entidad Relación."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:11"
+    },
+    {
+     "n": 12,
+     "q": "¿Cuál de las siguientes operaciones pertenece al lenguaje de definición de datos (DDL) en SQL?",
+     "o": [
+      "GRANT.",
+      "UPDATE.",
+      "DELETE.",
+      "TRUNCATE."
+     ],
+     "a": -1,
+     "id": "o:2010-L:III:12"
+    },
+    {
+     "n": 13,
+     "q": "Para que una tabla esté en segunda forma normal, ¿cuál de los siguientes requisitos NO es necesario?",
+     "o": [
+      "Que la tabla contenga una clave primaria.",
+      "Que la clave primaria no contenga atributos nulos.",
+      "Que los atributos que no forman parte de ninguna clave no dependan de forma completa de la clave principal.",
+      "Que no exista ninguna dependencia funcional transitiva entre los atributos que no son clave."
+     ],
+     "a": -1,
+     "id": "o:2010-L:III:13"
+    },
+    {
+     "n": 14,
+     "q": "¿Qué se intenta conseguir al aplicar técnicas de desnormalización en algunas tablas en una base de datos que fue normalizada previamente?",
+     "o": [
+      "Optimizar el desempeño de la base de datos.",
+      "Evitar datos redundantes.",
+      "Proteger la integridad de los datos.",
+      "Facilitar el uso al usuario final."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:14"
+    },
+    {
+     "n": 15,
+     "q": "¿Cuál de los siguientes algoritmos de ordenación es inestable?",
+     "o": [
+      "Merge sort.",
+      "Bubble sort.",
+      "Quicksort.",
+      "Insertion sort."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:15"
+    },
+    {
+     "n": 16,
+     "q": "¿Cuál de las siguientes estructuras de datos requiere más capacidad de almacenamiento de información?",
+     "o": [
+      "Árbol Binario.",
+      "Lista.",
+      "Lista enlazada.",
+      "Árbol-B."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:16"
+    },
+    {
+     "n": 17,
+     "q": "Dado un grafo G = (V, E) donde V es el conjunto de vértices y E es el conjunto de aristas. Diremos que es hamiltoniano si:",
+     "o": [
+      "Todos los vértices tienen el mismo grado.",
+      "Contiene un ciclo que pasa por todos los vértices del grafo.",
+      "No contiene ciclos.",
+      "Es conexo y contiene un ciclo."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:17"
+    },
+    {
+     "n": 18,
+     "q": "¿Qué pruebas tienen como objetivo comprobar que los cambios sobre un componente de un sistema de información no introducen un comportamiento no deseado o errores adicionales en otros componentes no modificados?",
+     "o": [
+      "Pruebas Unitarias.",
+      "Pruebas del Sistema.",
+      "Pruebas de Implantación.",
+      "Pruebas de Regresión."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:18"
+    },
+    {
+     "n": 19,
+     "q": "Según la metodología MÉTRICA 3, en la tarea \"Preparación del Entorno de Construcción\" participan:",
+     "o": [
+      "Programadores, Técnicos de Sistemas, Técnicos de Operación, Administradores de Bases de Datos.",
+      "Técnicos de Sistemas, Técnicos de Operación, Administradores de Bases de Datos.",
+      "Equipo del Proyecto, Técnicos de Sistemas, Equipo de Operación, Administradores de Bases de Datos.",
+      "Programadores, Equipo de Arquitectura, Administradores de Bases de Datos."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:19"
+    },
+    {
+     "n": 20,
+     "q": "¿Cuál de los siguientes métodos es una prueba de caja blanca?",
+     "o": [
+      "Prueba de la tabla ortogonal.",
+      "Partición equivalente.",
+      "Métodos de prueba basados en grafos.",
+      "Prueba del camino básico."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:20"
+    },
+    {
+     "n": 21,
+     "q": "¿Cuál de los siguientes productos resulta del proceso de Construcción del SI según Métrica v3?",
+     "o": [
+      "Catálogo de Requisitos.",
+      "Especificaciones de Construcción del Sistema.",
+      "Modelo de Datos.",
+      "Manuales de Usuario."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:21"
+    },
+    {
+     "n": 22,
+     "q": "¿Cuál de las siguientes herramientas permite realizar pruebas de regresión en el software?",
+     "o": [
+      "JMeter.",
+      "Snort.",
+      "Atrio.",
+      "JBPM."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:22"
+    },
+    {
+     "n": 23,
+     "q": "¿En cuál de las siguientes pruebas interviene el usuario final?",
+     "o": [
+      "Pruebas de Caja Blanca.",
+      "Pruebas de Aceptación.",
+      "Pruebas de Implantación.",
+      "Pruebas de Regresión."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:23"
+    },
+    {
+     "n": 24,
+     "q": "Cuando un sistema se debe modificar para que contemple un cambio en las necesidades de los usuarios, se hace referencia al:",
+     "o": [
+      "Mantenimiento Correctivo.",
+      "Mantenimiento Evolutivo.",
+      "Mantenimiento Adaptativo.",
+      "Mantenimiento Perfectivo."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:24"
+    },
+    {
+     "n": 25,
+     "q": "Para las pruebas de caja transparente, señale la opción correcta:",
+     "o": [
+      "Aseguran la ausencia absoluta de defectos.",
+      "Comprueban la funcionalidad de un programa.",
+      "Se realizan ignorando completamente la estructura interna de un programa.",
+      "Exigen el conocimiento de la estructura interna del programa."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:25"
+    },
+    {
+     "n": 26,
+     "q": "Elija la opción que corresponde a una relación entre casos de uso en UML:",
+     "o": [
+      "Extiende.",
+      "Referencia.",
+      "Hereda.",
+      "Vincula."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:26"
+    },
+    {
+     "n": 27,
+     "q": "¿Cuál de las siguientes es una característica propia del Proceso Unificado de Desarrollo de Software (PUDS)?",
+     "o": [
+      "Se basa en las Historias de Usuario.",
+      "Proceso centrado en la arquitectura.",
+      "Existe una continua refactorización del código.",
+      "No contempla la gestión del proyecto."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:27"
+    },
+    {
+     "n": 28,
+     "q": "¿Cuál de los siguientes diagramas NO aparece recogido en UML?",
+     "o": [
+      "Diagrama de secuencia.",
+      "Diagrama de actividades.",
+      "Diagrama de estados.",
+      "Diagrama de perspectiva."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:28"
+    },
+    {
+     "n": 29,
+     "q": "¿Cuál de los siguientes términos NO es una técnica empleada en Minería de Datos?",
+     "o": [
+      "Las redes neuronales.",
+      "Look and Find.",
+      "Los árboles de decisión.",
+      "Las redes bayesianas."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:29"
+    },
+    {
+     "n": 30,
+     "q": "¿Qué tipo de nodo de control se emplea en un diagrama de actividades de UML 2.0 para indicar la sincronización de varios flujos concurrentes en uno sólo?",
+     "o": [
+      "División (fork node).",
+      "Bifurcación (decision node).",
+      "Fusión (merge node).",
+      "Unión (join node)."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:30"
+    },
+    {
+     "n": 31,
+     "q": "¿Cuál de los siguientes mecanismos NO se utiliza para definir un perfil (profile) en UML 2.0?",
+     "o": [
+      "Estereotipos.",
+      "Valores etiquetados.",
+      "Artefactos.",
+      "Restricciones."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:31"
+    },
+    {
+     "n": 32,
+     "q": "Dentro de los productos que engloba la plataforma .NET, las funciones de un servidor web las realiza:",
+     "o": [
+      "IIS (Internet Information Services).",
+      "Apache.",
+      "Joomla.",
+      "Microsoft Web Server."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:32"
+    },
+    {
+     "n": 33,
+     "q": "¿Para qué sirve la palabra clave \"static\" en Java?",
+     "o": [
+      "Indica que aquel método o variable al que precede es constante, es decir, no puede modificarse.",
+      "Permite indicar que el método o la variable al que precede pertenece a la clase en lugar de al objeto.",
+      "Indica que la variable o método al que precede no puede ser accedida desde otras clases.",
+      "Indica que la variable o método al que precede no puede ser accedida desde la clase a la que pertenece."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:33"
+    },
+    {
+     "n": 34,
+     "q": "¿Qué librería de .NET permite aplicar el patrón \"Inversion of Control\"?",
+     "o": [
+      "Unity Application Block.",
+      "Logging Application Block.",
+      "Ajax Control Toolkit.",
+      "Cached XML Data Mapper."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:34"
+    },
+    {
+     "n": 35,
+     "q": "¿Cuál de las siguientes partes de SOAP sirve para expresar instancias de tipos de datos definidos por la aplicación?",
+     "o": [
+      "SOAP envelope.",
+      "SOAP binding framework.",
+      "SOAP encoding rules.",
+      "SOAP RPC representation."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:35"
+    },
+    {
+     "n": 36,
+     "q": "Indique cuál de las siguientes definiciones se corresponde con BizTalk:",
+     "o": [
+      "Es un servidor que permite gestionar procesos de negocio por medio de adaptadores diseñados al efecto, capacitándolo para operar diferentes tipos de software.",
+      "Es una librería de .NET que permite la comunicación por IRC facilitando la implementación de chats.",
+      "Es un servidor web de .NET especialmente adaptado para tecnologías móviles.",
+      "Es un componente que pertenece al CLR de .NET y que facilita la ejecución de la aplicación."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:36"
+    },
+    {
+     "n": 37,
+     "q": "A partir de ASP.NET 2.0, ¿en qué carpeta se guarda el código compilado para controles, componentes y otro código que pueda ser referenciado por la aplicación (los archivos .dll)?",
+     "o": [
+      "App_Data.",
+      "Bin.",
+      "App_WebReferences.",
+      "Compilation."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:37"
+    },
+    {
+     "n": 38,
+     "q": "La compañía que desarrolló la tecnología JSP es:",
+     "o": [
+      "Sun Microsystems.",
+      "Microsoft.",
+      "Google.",
+      "IBM."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:38"
+    },
+    {
+     "n": 39,
+     "q": "El nivel 5 del Modelo de Capacidad y Madurez (CMMI), nivel optimizado, tiene como objetivo:",
+     "o": [
+      "Gestionar cuantitativamente los procesos para lograr los objetivos de calidad y ejecución del proceso establecidos por el proyecto.",
+      "El entendimiento cuantitativo de los procesos de la organización.",
+      "Mejorar la calidad de los procesos de la organización, en base a un entendimiento de las causas comunes de variación.",
+      "Proporcionar datos de la ejecución de procesos."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:39"
+    },
+    {
+     "n": 40,
+     "q": "¿Cuál de las siguientes tecnologías de programación se ejecuta en el servidor?",
+     "o": [
+      "JavaScript.",
+      "Applets.",
+      "JSP.",
+      "VisualScript."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:40"
+    },
+    {
+     "n": 41,
+     "q": "Señale cuál de éstas es una de las funciones del Grupo de Aseguramiento de la Calidad (según Métrica v3):",
+     "o": [
+      "Definir los recursos que se necesitan para instalar el sistema.",
+      "Identificar las posibles desviaciones en los estándares aplicados, así como en los requisitos y procedimientos especificados.",
+      "Notificar a los desarrolladores de las anomalías encontradas en el proceso de desarrollo.",
+      "Documentar las pruebas según el estándar ISO 9000:2000."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:41"
+    },
+    {
+     "n": 42,
+     "q": "En el proceso de Análisis del Sistema de Información (según Métrica v3), ¿qué acción realiza el grupo de Aseguramiento de la Calidad en relación al Plan de Pruebas?",
+     "o": [
+      "Define su contenido.",
+      "Revisa los resultados de pruebas ejecutadas en este proceso.",
+      "Revisa la existencia de una normativa para la gestión de los resultados de las pruebas, que permita constatar que se han realizado y descubrir las diferencias entre los resultados esperados y los obtenidos.",
+      "Coordina su realización para que cumplan en su definición los criterios establecidos en el plan de aseguramiento de la calidad."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:42"
+    },
+    {
+     "n": 43,
+     "q": "¿Cuál de los siguientes NO es un factor de calidad en el modelo de McCall?",
+     "o": [
+      "Accesibilidad.",
+      "Corrección.",
+      "Reusabilidad.",
+      "Interoperabilidad."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:43"
+    },
+    {
+     "n": 44,
+     "q": "En el contexto de herramientas de evaluación de la accesibilidad web, señale la herramienta INCORRECTA:",
+     "o": [
+      "WAVE.",
+      "TrueCrypt.",
+      "CSS Analyser.",
+      "TAW."
+     ],
+     "a": 1,
+     "id": "o:2010-L:III:44"
+    },
+    {
+     "n": 45,
+     "q": "Entre las técnicas más comúnmente usadas en Datamining, ¿cuál de las siguientes clasifica cada registro en un conjunto de datos basado en una combinación de las clases de los k registros más similares a él en un conjunto de datos históricos (donde k ≥ 1)?",
+     "o": [
+      "Redes neuronales artificiales.",
+      "Árboles de decisión.",
+      "Método del vecino más cercano.",
+      "Regla de Inducción."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:45"
+    },
+    {
+     "n": 46,
+     "q": "¿Qué categoría de sistema OLAP está basada u orientada a la web?",
+     "o": [
+      "SOLAP.",
+      "DOLAP.",
+      "WOLAP.",
+      "RTOLAP."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:46"
+    },
+    {
+     "n": 47,
+     "q": "Entre las técnicas usadas en minería de datos, se encuentran las redes neuronales artificiales. ¿Cuál de los siguientes es uno de sus modelos?",
+     "o": [
+      "Redes de Shelman.",
+      "Redes de Coperfield.",
+      "Redes ART.",
+      "Máquina de Gauss."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:47"
+    },
+    {
+     "n": 48,
+     "q": "¿En qué tipo de técnica de minería de datos se utiliza el algoritmo K-medoids?",
+     "o": [
+      "Predicción.",
+      "Categorización.",
+      "Clustering.",
+      "Estadísticas."
+     ],
+     "a": 2,
+     "id": "o:2010-L:III:48"
+    },
+    {
+     "n": 49,
+     "q": "Sobre un Data Warehouse con información de las ventas nacionales de una compañía, se quiere consultar los datos pero a nivel de ventas provinciales. ¿Qué operación debemos realizar en el almacén de datos para obtener dichos datos?",
+     "o": [
+      "Drill-Down.",
+      "Slice & Dice.",
+      "Roll-Up.",
+      "Drill-Through."
+     ],
+     "a": 0,
+     "id": "o:2010-L:III:49"
+    },
+    {
+     "n": 50,
+     "q": "¿En qué año se ha producido la última revisión del estándar ANSI SQL?",
+     "o": [
+      "1992.",
+      "2003.",
+      "2006.",
+      "2008."
+     ],
+     "a": 3,
+     "id": "o:2010-L:III:50"
+    }
+   ]
+  }
+ ],
+ "reserva": [
+  {
+   "n": 1,
+   "q": "Cuando describimos o identificamos requisitos de una aplicación con términos como eficiencia, accesibilidad, usabilidad o precio deseados, estamos hablando de requisitos:",
+   "o": [
+    "Funcionales.",
+    "No funcionales.",
+    "Web.",
+    "No son requisitos."
+   ],
+   "a": 1,
+   "id": "o:2010-L:R-III:1"
+  },
+  {
+   "n": 2,
+   "q": "En los diagramas estructurados (Nassi-Schneiderman):",
+   "o": [
+    "Las flechas de unión son verticales.",
+    "No hay flechas de unión.",
+    "Cada posible acción se representa con una figura diferente.",
+    "Las cajas no son contiguas."
+   ],
+   "a": 1,
+   "id": "o:2010-L:R-III:2"
+  },
+  {
+   "n": 3,
+   "q": "La norma UNE 139802:2003 establece requisitos de accesibilidad del software de los ordenadores para las personas con discapacidad, agrupados en:",
+   "o": [
+    "7 categorías: Teclado, dispositivos apuntadores, pantalla, sonido y multimedia, notificación al usuario, información de objetos, tiempo.",
+    "8 categorías: Teclado, dispositivos apuntadores, pantalla, sonido y multimedia, notificación al usuario, información de objetos, tiempo, documentación.",
+    "11 categorías: Principios generales, teclado, dispositivos apuntadores, pantalla, sonido, multimedia, notificación al usuario, información de objetos, tiempo, documentación, otros.",
+    "10 categorías: Principios generales, teclado, dispositivos apuntadores, pantalla, sonido y multimedia, notificación al usuario, información de objetos, tiempo, documentación, otros."
+   ],
+   "a": 3,
+   "id": "o:2010-L:R-III:3"
+  }
+ ]
+}
